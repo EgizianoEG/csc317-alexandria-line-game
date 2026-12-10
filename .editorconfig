@@ -1,0 +1,28 @@
+# EditorConfig for Alexandria Line (Godot 4)
+# https://editorconfig.org
+
+root = true
+
+[*]
+charset = utf-8
+end_of_line = lf
+insert_final_newline = true
+trim_trailing_whitespace = true
+
+# GDScript & Godot shaders use tabs (Godot editor default)
+[*.{gd,gdshader,gdshaderinc}]
+indent_style = tab
+indent_size = 4
+
+# Godot scene/resource/config files
+[*.{tscn,tres,godot,cfg,import}]
+indent_style = tab
+indent_size = 4
+
+# Markdown, JSON, YAML
+[*.{md,json,yml,yaml}]
+indent_style = space
+indent_size = 2
+
+[*.md]
+trim_trailing_whitespace = false
