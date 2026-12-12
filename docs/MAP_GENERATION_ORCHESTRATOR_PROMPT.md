@@ -130,9 +130,20 @@ The map MUST remain **100% tram-model-agnostic** so you can swap or run multiple
 
 ---
 
-## 3. PHASED MULTI-AGENT EXECUTION WORKFLOW (GATE-LOCKED)
+## 3. PHASED MULTI-AGENT EXECUTION WORKFLOW (PARALLELIZED & GATE-LOCKED)
 
-Spawn specialist subagents in this gated sequence. **Phase `N+1` MUST NOT start until Phase `N` emits its artifacts and passes its exit gate.** Enforce strict file ownership so no two agents edit the same `.tscn` or `.gd` file.
+Spawn specialist subagents using **explicit parallel batches** wherever file ownership does not overlap, while keeping **gate locks** between dependent stages so no two agents ever edit the same `.tscn`, `.gd`, or `.json` file:
+
+- **Parallel Batch 1 (Launch Together Immediately):**
+  - `Phase 0` (**Visual Reference Audit Agent** — reads `docs/references/` → writes `visual_reference_brief.json`)
+  - `Phase 1A` (**OSM Overpass Fetcher Agent** — fetches/caches `raw/*.overpass.json` and extracts raw track/switch/coastline topology)
+- **Sync Gate 1:** `Phase 1B` (**Blueprint & Placement Compiler**) merges `visual_reference_brief.json` + `raw/*.overpass.json` → emits `blueprints/*.json` + `compiled/*.geo.json` + `compiled/*.placements.json` and passes offline Python clearance/seam checks.
+- **Parallel Batch 2 (Launch 3 Subagents Simultaneously after Sync Gate 1):**
+  - `Phase 2A` (**CC0 PBR Assets & Shaders Agent** — owns `docs/CREDITS.md`, `assets/textures/world/*`, `shaders/*.gdshader`)
+  - `Phase 2B` (**Prop Kit & Hero Landmarks Agent** — owns `assets/models/world/*`, `scenes/world/landmarks/*.tscn`)
+  - `Phase 3A` (**World Domain Contract Scripts Agent** — owns `scripts/data/*.gd`, `scripts/world/*.gd` excluding `gen/` and `qa/`)
+- **Sync Gate 2 → `Phase 3B` (Segment Synthesizer Agent):** Runs headless `build_segment.gd` (Passes A → F) to generate `scenes/world/segments/*.tscn` and mount `alexandria_world.tscn`.
+- **Sync Gate 3 → `Phase 4` (5-Gate QA Verifier Agent):** Runs Gates 1–5 + up to 2 targeted self-healing repair loops.
 
 ### Phase 0 — Visual Reference Audit Agent (`docs/references/`)
 - **Inputs:** All aerial & street-level photographs in `docs/references/` (skip gracefully if folder is empty, otherwise mandatory).
