@@ -1,0 +1,5948 @@
+{
+  "schema_version": "1.0.0",
+  "segment_id": "seg_00_raml_terminus",
+  "platforms": [
+    {
+      "platform_id": "raml_station_bahri",
+      "station_id": "raml_station",
+      "name_en": "Mahatet El Raml",
+      "name_ar": "محطة الرمل",
+      "served_edge_id": "seg_00_raml_terminus__city_tram_west_bahri",
+      "served_offset_m": 222.0,
+      "side": "BAHRI",
+      "length_m": 54.0,
+      "width_m": 3.0,
+      "height_above_tor_m": 0.32,
+      "coping_offset_m": 1.33,
+      "carbody_gap_m": 0.08,
+      "center_xyz": [
+        -93.678,
+        4.2,
+        44.356
+      ],
+      "tangent_xz": [
+        0.689875,
+        -0.723928
+      ],
+      "outward_normal_xz": [
+        -0.723928,
+        -0.689875
+      ],
+      "has_canopy": false
+    },
+    {
+      "platform_id": "raml_station_qibly",
+      "station_id": "raml_station",
+      "name_en": "Mahatet El Raml",
+      "name_ar": "محطة الرمل",
+      "served_edge_id": "seg_00_raml_terminus__raml_stub_bay_3",
+      "served_offset_m": 32.0,
+      "side": "QIBLY",
+      "length_m": 54.0,
+      "width_m": 3.0,
+      "height_above_tor_m": 0.32,
+      "coping_offset_m": 1.33,
+      "carbody_gap_m": 0.08,
+      "center_xyz": [
+        33.754,
+        4.2,
+        -11.781
+      ],
+      "tangent_xz": [
+        0.668596,
+        -0.743626
+      ],
+      "outward_normal_xz": [
+        0.743626,
+        0.668596
+      ],
+      "has_canopy": false
+    }
+  ],
+  "catenary_masts": [
+    {
+      "kind": "side_cantilever",
+      "pos_xyz": [
+        99.144,
+        4.2,
+        -87.244
+      ],
+      "yaw_rad": 2.2218,
+      "clearance_m": 2.4
+    },
+    {
+      "kind": "side_cantilever",
+      "pos_xyz": [
+        -266.083,
+        4.2,
+        154.693
+      ],
+      "yaw_rad": 1.9389,
+      "clearance_m": 2.4
+    },
+    {
+      "kind": "side_cantilever",
+      "pos_xyz": [
+        -238.149,
+        4.2,
+        143.786
+      ],
+      "yaw_rad": 1.9443,
+      "clearance_m": 2.4
+    },
+    {
+      "kind": "side_cantilever",
+      "pos_xyz": [
+        -210.217,
+        4.2,
+        132.841
+      ],
+      "yaw_rad": 1.9443,
+      "clearance_m": 2.4
+    },
+    {
+      "kind": "side_cantilever",
+      "pos_xyz": [
+        -182.475,
+        4.2,
+        121.558
+      ],
+      "yaw_rad": 1.964,
+      "clearance_m": 2.4
+    },
+    {
+      "kind": "side_cantilever",
+      "pos_xyz": [
+        -156.523,
+        4.2,
+        107.929
+      ],
+      "yaw_rad": 2.2261,
+      "clearance_m": 2.4
+    },
+    {
+      "kind": "side_cantilever",
+      "pos_xyz": [
+        -134.459,
+        4.2,
+        88.501
+      ],
+      "yaw_rad": 2.4227,
+      "clearance_m": 2.4
+    },
+    {
+      "kind": "side_cantilever",
+      "pos_xyz": [
+        -44.26,
+        4.2,
+        9.526
+      ],
+      "yaw_rad": 2.1225,
+      "clearance_m": 2.4
+    },
+    {
+      "kind": "side_cantilever",
+      "pos_xyz": [
+        -18.711,
+        4.2,
+        -6.199
+      ],
+      "yaw_rad": 2.1225,
+      "clearance_m": 2.4
+    },
+    {
+      "kind": "side_cantilever",
+      "pos_xyz": [
+        55.452,
+        4.2,
+        -56.929
+      ],
+      "yaw_rad": 2.1806,
+      "clearance_m": 2.4
+    },
+    {
+      "kind": "side_cantilever",
+      "pos_xyz": [
+        80.234,
+        4.2,
+        -73.881
+      ],
+      "yaw_rad": 2.1699,
+      "clearance_m": 2.4
+    }
+  ],
+  "wire_spans": [
+    {
+      "edge_id": "seg_00_raml_terminus__bahri_main_trunk",
+      "contact_start_xyz": [
+        0.105,
+        9.9,
+        0.121
+      ],
+      "contact_end_xyz": [
+        21.037,
+        9.9,
+        -18.36
+      ],
+      "messenger_start_xyz": [
+        0.052,
+        10.75,
+        0.061
+      ],
+      "messenger_end_xyz": [
+        21.089,
+        10.75,
+        -18.299
+      ],
+      "dropper_spacing_m": 6.5,
+      "span_length_m": 27.922
+    },
+    {
+      "edge_id": "seg_00_raml_terminus__bahri_main_trunk",
+      "contact_start_xyz": [
+        21.037,
+        9.9,
+        -18.36
+      ],
+      "contact_end_xyz": [
+        42.388,
+        9.9,
+        -36.356
+      ],
+      "messenger_start_xyz": [
+        21.089,
+        10.75,
+        -18.299
+      ],
+      "messenger_end_xyz": [
+        42.336,
+        10.75,
+        -36.416
+      ],
+      "dropper_spacing_m": 6.5,
+      "span_length_m": 27.922
+    },
+    {
+      "edge_id": "seg_00_raml_terminus__bahri_main_trunk",
+      "contact_start_xyz": [
+        42.388,
+        9.9,
+        -36.356
+      ],
+      "contact_end_xyz": [
+        63.346,
+        9.9,
+        -54.807
+      ],
+      "messenger_start_xyz": [
+        42.336,
+        10.75,
+        -36.416
+      ],
+      "messenger_end_xyz": [
+        63.398,
+        10.75,
+        -54.747
+      ],
+      "dropper_spacing_m": 6.5,
+      "span_length_m": 27.922
+    },
+    {
+      "edge_id": "seg_00_raml_terminus__bahri_main_trunk",
+      "contact_start_xyz": [
+        63.346,
+        9.9,
+        -54.807
+      ],
+      "contact_end_xyz": [
+        85.599,
+        9.9,
+        -71.697
+      ],
+      "messenger_start_xyz": [
+        63.398,
+        10.75,
+        -54.747
+      ],
+      "messenger_end_xyz": [
+        85.543,
+        10.75,
+        -71.755
+      ],
+      "dropper_spacing_m": 6.5,
+      "span_length_m": 27.909
+    },
+    {
+      "edge_id": "seg_00_raml_terminus__bahri_main_trunk",
+      "contact_start_xyz": [
+        85.599,
+        9.9,
+        -71.697
+      ],
+      "contact_end_xyz": [
+        106.553,
+        9.9,
+        -90.073
+      ],
+      "messenger_start_xyz": [
+        85.543,
+        10.75,
+        -71.755
+      ],
+      "messenger_end_xyz": [
+        106.602,
+        10.75,
+        -90.009
+      ],
+      "dropper_spacing_m": 6.5,
+      "span_length_m": 27.869
+    },
+    {
+      "edge_id": "seg_00_raml_terminus__bahri_main_trunk",
+      "contact_start_xyz": [
+        106.553,
+        9.9,
+        -90.073
+      ],
+      "contact_end_xyz": [
+        129.549,
+        9.9,
+        -105.82
+      ],
+      "messenger_start_xyz": [
+        106.602,
+        10.75,
+        -90.009
+      ],
+      "messenger_end_xyz": [
+        129.508,
+        10.75,
+        -105.888
+      ],
+      "dropper_spacing_m": 6.5,
+      "span_length_m": 27.873
+    },
+    {
+      "edge_id": "seg_00_raml_terminus__qibly_main_trunk",
+      "contact_start_xyz": [
+        96.516,
+        9.9,
+        -77.53
+      ],
+      "contact_end_xyz": [
+        113.423,
+        9.9,
+        -90.803
+      ],
+      "messenger_start_xyz": [
+        96.467,
+        10.75,
+        -77.593
+      ],
+      "messenger_end_xyz": [
+        113.47,
+        10.75,
+        -90.739
+      ],
+      "dropper_spacing_m": 6.5,
+      "span_length_m": 21.49
+    },
+    {
+      "edge_id": "seg_00_raml_terminus__qibly_main_trunk",
+      "contact_start_xyz": [
+        113.423,
+        9.9,
+        -90.803
+      ],
+      "contact_end_xyz": [
+        131.612,
+        9.9,
+        -102.207
+      ],
+      "messenger_start_xyz": [
+        113.47,
+        10.75,
+        -90.739
+      ],
+      "messenger_end_xyz": [
+        131.573,
+        10.75,
+        -102.277
+      ],
+      "dropper_spacing_m": 6.5,
+      "span_length_m": 21.468
+    },
+    {
+      "edge_id": "seg_00_raml_terminus__raml_stub_bay_2",
+      "contact_start_xyz": [
+        2.191,
+        9.9,
+        2.627
+      ],
+      "contact_end_xyz": [
+        20.817,
+        9.9,
+        -13.698
+      ],
+      "messenger_start_xyz": [
+        2.139,
+        10.75,
+        2.567
+      ],
+      "messenger_end_xyz": [
+        20.868,
+        10.75,
+        -13.637
+      ],
+      "dropper_spacing_m": 6.5,
+      "span_length_m": 24.766
+    },
+    {
+      "edge_id": "seg_00_raml_terminus__raml_stub_bay_2",
+      "contact_start_xyz": [
+        20.817,
+        9.9,
+        -13.698
+      ],
+      "contact_end_xyz": [
+        39.858,
+        9.9,
+        -29.537
+      ],
+      "messenger_start_xyz": [
+        20.868,
+        10.75,
+        -13.637
+      ],
+      "messenger_end_xyz": [
+        39.806,
+        10.75,
+        -29.598
+      ],
+      "dropper_spacing_m": 6.5,
+      "span_length_m": 24.766
+    },
+    {
+      "edge_id": "seg_00_raml_terminus__raml_stub_bay_2",
+      "contact_start_xyz": [
+        39.858,
+        9.9,
+        -29.537
+      ],
+      "contact_end_xyz": [
+        58.53,
+        9.9,
+        -45.81
+      ],
+      "messenger_start_xyz": [
+        39.806,
+        10.75,
+        -29.598
+      ],
+      "messenger_end_xyz": [
+        58.581,
+        10.75,
+        -45.748
+      ],
+      "dropper_spacing_m": 6.5,
+      "span_length_m": 24.766
+    },
+    {
+      "edge_id": "seg_00_raml_terminus__raml_stub_bay_2",
+      "contact_start_xyz": [
+        58.53,
+        9.9,
+        -45.81
+      ],
+      "contact_end_xyz": [
+        77.125,
+        9.9,
+        -62.127
+      ],
+      "messenger_start_xyz": [
+        58.581,
+        10.75,
+        -45.748
+      ],
+      "messenger_end_xyz": [
+        77.075,
+        10.75,
+        -62.19
+      ],
+      "dropper_spacing_m": 6.5,
+      "span_length_m": 24.752
+    },
+    {
+      "edge_id": "seg_00_raml_terminus__raml_stub_bay_2",
+      "contact_start_xyz": [
+        77.125,
+        9.9,
+        -62.127
+      ],
+      "contact_end_xyz": [
+        96.318,
+        9.9,
+        -77.781
+      ],
+      "messenger_start_xyz": [
+        77.075,
+        10.75,
+        -62.19
+      ],
+      "messenger_end_xyz": [
+        96.368,
+        10.75,
+        -77.719
+      ],
+      "dropper_spacing_m": 6.5,
+      "span_length_m": 24.766
+    },
+    {
+      "edge_id": "seg_00_raml_terminus__raml_stub_bay_3",
+      "contact_start_xyz": [
+        10.374,
+        9.9,
+        10.23
+      ],
+      "contact_end_xyz": [
+        28.774,
+        9.9,
+        -10.714
+      ],
+      "messenger_start_xyz": [
+        10.314,
+        10.75,
+        10.176
+      ],
+      "messenger_end_xyz": [
+        28.833,
+        10.75,
+        -10.66
+      ],
+      "dropper_spacing_m": 6.5,
+      "span_length_m": 27.876
+    },
+    {
+      "edge_id": "seg_00_raml_terminus__raml_stub_bay_3",
+      "contact_start_xyz": [
+        28.774,
+        9.9,
+        -10.714
+      ],
+      "contact_end_xyz": [
+        47.65,
+        9.9,
+        -31.23
+      ],
+      "messenger_start_xyz": [
+        28.833,
+        10.75,
+        -10.66
+      ],
+      "messenger_end_xyz": [
+        47.59,
+        10.75,
+        -31.283
+      ],
+      "dropper_spacing_m": 6.5,
+      "span_length_m": 27.876
+    },
+    {
+      "edge_id": "seg_00_raml_terminus__raml_stub_bay_3",
+      "contact_start_xyz": [
+        47.65,
+        9.9,
+        -31.23
+      ],
+      "contact_end_xyz": [
+        66.05,
+        9.9,
+        -52.173
+      ],
+      "messenger_start_xyz": [
+        47.59,
+        10.75,
+        -31.283
+      ],
+      "messenger_end_xyz": [
+        66.109,
+        10.75,
+        -52.12
+      ],
+      "dropper_spacing_m": 6.5,
+      "span_length_m": 27.876
+    },
+    {
+      "edge_id": "seg_00_raml_terminus__city_tram_throat_qibly",
+      "contact_start_xyz": [
+        4.304,
+        9.9,
+        -14.038
+      ],
+      "contact_end_xyz": [
+        27.091,
+        9.9,
+        -30.291
+      ],
+      "messenger_start_xyz": [
+        4.258,
+        10.75,
+        -14.104
+      ],
+      "messenger_end_xyz": [
+        27.137,
+        10.75,
+        -30.226
+      ],
+      "dropper_spacing_m": 6.5,
+      "span_length_m": 27.988
+    },
+    {
+      "edge_id": "seg_00_raml_terminus__city_tram_throat_qibly",
+      "contact_start_xyz": [
+        27.091,
+        9.9,
+        -30.291
+      ],
+      "contact_end_xyz": [
+        50.244,
+        9.9,
+        -46.019
+      ],
+      "messenger_start_xyz": [
+        27.137,
+        10.75,
+        -30.226
+      ],
+      "messenger_end_xyz": [
+        50.198,
+        10.75,
+        -46.085
+      ],
+      "dropper_spacing_m": 6.5,
+      "span_length_m": 27.988
+    },
+    {
+      "edge_id": "seg_00_raml_terminus__city_tram_throat_qibly",
+      "contact_start_xyz": [
+        50.244,
+        9.9,
+        -46.019
+      ],
+      "contact_end_xyz": [
+        73.094,
+        9.9,
+        -62.185
+      ],
+      "messenger_start_xyz": [
+        50.198,
+        10.75,
+        -46.085
+      ],
+      "messenger_end_xyz": [
+        73.139,
+        10.75,
+        -62.119
+      ],
+      "dropper_spacing_m": 6.5,
+      "span_length_m": 27.987
+    },
+    {
+      "edge_id": "seg_00_raml_terminus__city_tram_throat_qibly",
+      "contact_start_xyz": [
+        73.094,
+        9.9,
+        -62.185
+      ],
+      "contact_end_xyz": [
+        96.507,
+        9.9,
+        -77.523
+      ],
+      "messenger_start_xyz": [
+        73.139,
+        10.75,
+        -62.119
+      ],
+      "messenger_end_xyz": [
+        96.463,
+        10.75,
+        -77.589
+      ],
+      "dropper_spacing_m": 6.5,
+      "span_length_m": 27.988
+    },
+    {
+      "edge_id": "seg_00_raml_terminus__city_tram_west_qibly",
+      "contact_start_xyz": [
+        -274.485,
+        9.9,
+        164.666
+      ],
+      "contact_end_xyz": [
+        -248.635,
+        9.9,
+        154.041
+      ],
+      "messenger_start_xyz": [
+        -274.515,
+        10.75,
+        164.592
+      ],
+      "messenger_end_xyz": [
+        -248.606,
+        10.75,
+        154.115
+      ],
+      "dropper_spacing_m": 6.5,
+      "span_length_m": 27.947
+    },
+    {
+      "edge_id": "seg_00_raml_terminus__city_tram_west_qibly",
+      "contact_start_xyz": [
+        -248.635,
+        9.9,
+        154.041
+      ],
+      "contact_end_xyz": [
+        -222.548,
+        9.9,
+        144.011
+      ],
+      "messenger_start_xyz": [
+        -248.606,
+        10.75,
+        154.115
+      ],
+      "messenger_end_xyz": [
+        -222.578,
+        10.75,
+        143.936
+      ],
+      "dropper_spacing_m": 6.5,
+      "span_length_m": 27.947
+    },
+    {
+      "edge_id": "seg_00_raml_terminus__city_tram_west_qibly",
+      "contact_start_xyz": [
+        -222.548,
+        9.9,
+        144.011
+      ],
+      "contact_end_xyz": [
+        -196.803,
+        9.9,
+        133.147
+      ],
+      "messenger_start_xyz": [
+        -222.578,
+        10.75,
+        143.936
+      ],
+      "messenger_end_xyz": [
+        -196.771,
+        10.75,
+        133.22
+      ],
+      "dropper_spacing_m": 6.5,
+      "span_length_m": 27.944
+    },
+    {
+      "edge_id": "seg_00_raml_terminus__city_tram_west_qibly",
+      "contact_start_xyz": [
+        -196.803,
+        9.9,
+        133.147
+      ],
+      "contact_end_xyz": [
+        -171.098,
+        9.9,
+        122.173
+      ],
+      "messenger_start_xyz": [
+        -196.771,
+        10.75,
+        133.22
+      ],
+      "messenger_end_xyz": [
+        -171.132,
+        10.75,
+        122.1
+      ],
+      "dropper_spacing_m": 6.5,
+      "span_length_m": 27.946
+    },
+    {
+      "edge_id": "seg_00_raml_terminus__city_tram_west_qibly",
+      "contact_start_xyz": [
+        -171.098,
+        9.9,
+        122.173
+      ],
+      "contact_end_xyz": [
+        -147.563,
+        9.9,
+        107.366
+      ],
+      "messenger_start_xyz": [
+        -171.132,
+        10.75,
+        122.1
+      ],
+      "messenger_end_xyz": [
+        -147.512,
+        10.75,
+        107.427
+      ],
+      "dropper_spacing_m": 6.5,
+      "span_length_m": 27.807
+    },
+    {
+      "edge_id": "seg_00_raml_terminus__city_tram_west_qibly",
+      "contact_start_xyz": [
+        -147.563,
+        9.9,
+        107.366
+      ],
+      "contact_end_xyz": [
+        -126.861,
+        9.9,
+        88.635
+      ],
+      "messenger_start_xyz": [
+        -147.512,
+        10.75,
+        107.427
+      ],
+      "messenger_end_xyz": [
+        -126.914,
+        10.75,
+        88.575
+      ],
+      "dropper_spacing_m": 6.5,
+      "span_length_m": 27.929
+    },
+    {
+      "edge_id": "seg_00_raml_terminus__city_tram_west_qibly",
+      "contact_start_xyz": [
+        -126.861,
+        9.9,
+        88.635
+      ],
+      "contact_end_xyz": [
+        -107.469,
+        9.9,
+        68.536
+      ],
+      "messenger_start_xyz": [
+        -126.914,
+        10.75,
+        88.575
+      ],
+      "messenger_end_xyz": [
+        -107.411,
+        10.75,
+        68.591
+      ],
+      "dropper_spacing_m": 6.5,
+      "span_length_m": 27.92
+    },
+    {
+      "edge_id": "seg_00_raml_terminus__city_tram_west_qibly",
+      "contact_start_xyz": [
+        -107.469,
+        9.9,
+        68.536
+      ],
+      "contact_end_xyz": [
+        -88.045,
+        9.9,
+        48.453
+      ],
+      "messenger_start_xyz": [
+        -107.411,
+        10.75,
+        68.591
+      ],
+      "messenger_end_xyz": [
+        -88.101,
+        10.75,
+        48.395
+      ],
+      "dropper_spacing_m": 6.5,
+      "span_length_m": 27.944
+    },
+    {
+      "edge_id": "seg_00_raml_terminus__city_tram_west_qibly",
+      "contact_start_xyz": [
+        -88.045,
+        9.9,
+        48.453
+      ],
+      "contact_end_xyz": [
+        -66.982,
+        9.9,
+        30.109
+      ],
+      "messenger_start_xyz": [
+        -88.101,
+        10.75,
+        48.395
+      ],
+      "messenger_end_xyz": [
+        -66.94,
+        10.75,
+        30.177
+      ],
+      "dropper_spacing_m": 6.5,
+      "span_length_m": 27.916
+    },
+    {
+      "edge_id": "seg_00_raml_terminus__city_tram_west_qibly",
+      "contact_start_xyz": [
+        -66.982,
+        9.9,
+        30.109
+      ],
+      "contact_end_xyz": [
+        -43.109,
+        9.9,
+        15.576
+      ],
+      "messenger_start_xyz": [
+        -66.94,
+        10.75,
+        30.177
+      ],
+      "messenger_end_xyz": [
+        -43.152,
+        10.75,
+        15.508
+      ],
+      "dropper_spacing_m": 6.5,
+      "span_length_m": 27.947
+    },
+    {
+      "edge_id": "seg_00_raml_terminus__city_tram_west_qibly",
+      "contact_start_xyz": [
+        -43.109,
+        9.9,
+        15.576
+      ],
+      "contact_end_xyz": [
+        -19.576,
+        9.9,
+        0.499
+      ],
+      "messenger_start_xyz": [
+        -43.152,
+        10.75,
+        15.508
+      ],
+      "messenger_end_xyz": [
+        -19.533,
+        10.75,
+        0.567
+      ],
+      "dropper_spacing_m": 6.5,
+      "span_length_m": 27.947
+    },
+    {
+      "edge_id": "seg_00_raml_terminus__city_tram_west_qibly",
+      "contact_start_xyz": [
+        -19.576,
+        9.9,
+        0.499
+      ],
+      "contact_end_xyz": [
+        4.297,
+        9.9,
+        -14.034
+      ],
+      "messenger_start_xyz": [
+        -19.533,
+        10.75,
+        0.567
+      ],
+      "messenger_end_xyz": [
+        4.255,
+        10.75,
+        -14.102
+      ],
+      "dropper_spacing_m": 6.5,
+      "span_length_m": 27.947
+    },
+    {
+      "edge_id": "seg_00_raml_terminus__city_tram_west_bahri",
+      "contact_start_xyz": [
+        -276.357,
+        9.9,
+        161.4
+      ],
+      "contact_end_xyz": [
+        -251.897,
+        9.9,
+        151.579
+      ],
+      "messenger_start_xyz": [
+        -276.386,
+        10.75,
+        161.325
+      ],
+      "messenger_end_xyz": [
+        -251.867,
+        10.75,
+        151.654
+      ],
+      "dropper_spacing_m": 6.5,
+      "span_length_m": 26.357
+    },
+    {
+      "edge_id": "seg_00_raml_terminus__city_tram_west_bahri",
+      "contact_start_xyz": [
+        -251.897,
+        9.9,
+        151.579
+      ],
+      "contact_end_xyz": [
+        -227.24,
+        9.9,
+        142.261
+      ],
+      "messenger_start_xyz": [
+        -251.867,
+        10.75,
+        151.654
+      ],
+      "messenger_end_xyz": [
+        -227.269,
+        10.75,
+        142.187
+      ],
+      "dropper_spacing_m": 6.5,
+      "span_length_m": 26.357
+    },
+    {
+      "edge_id": "seg_00_raml_terminus__city_tram_west_bahri",
+      "contact_start_xyz": [
+        -227.24,
+        9.9,
+        142.261
+      ],
+      "contact_end_xyz": [
+        -202.799,
+        9.9,
+        132.405
+      ],
+      "messenger_start_xyz": [
+        -227.269,
+        10.75,
+        142.187
+      ],
+      "messenger_end_xyz": [
+        -202.769,
+        10.75,
+        132.479
+      ],
+      "dropper_spacing_m": 6.5,
+      "span_length_m": 26.355
+    },
+    {
+      "edge_id": "seg_00_raml_terminus__city_tram_west_bahri",
+      "contact_start_xyz": [
+        -202.799,
+        9.9,
+        132.405
+      ],
+      "contact_end_xyz": [
+        -178.328,
+        9.9,
+        122.61
+      ],
+      "messenger_start_xyz": [
+        -202.769,
+        10.75,
+        132.479
+      ],
+      "messenger_end_xyz": [
+        -178.359,
+        10.75,
+        122.536
+      ],
+      "dropper_spacing_m": 6.5,
+      "span_length_m": 26.357
+    },
+    {
+      "edge_id": "seg_00_raml_terminus__city_tram_west_bahri",
+      "contact_start_xyz": [
+        -178.328,
+        9.9,
+        122.61
+      ],
+      "contact_end_xyz": [
+        -155.329,
+        9.9,
+        109.837
+      ],
+      "messenger_start_xyz": [
+        -178.359,
+        10.75,
+        122.536
+      ],
+      "messenger_end_xyz": [
+        -155.281,
+        10.75,
+        109.9
+      ],
+      "dropper_spacing_m": 6.5,
+      "span_length_m": 26.315
+    },
+    {
+      "edge_id": "seg_00_raml_terminus__city_tram_west_bahri",
+      "contact_start_xyz": [
+        -155.329,
+        9.9,
+        109.837
+      ],
+      "contact_end_xyz": [
+        -135.074,
+        9.9,
+        93.091
+      ],
+      "messenger_start_xyz": [
+        -155.281,
+        10.75,
+        109.9
+      ],
+      "messenger_end_xyz": [
+        -135.134,
+        10.75,
+        93.038
+      ],
+      "dropper_spacing_m": 6.5,
+      "span_length_m": 26.263
+    },
+    {
+      "edge_id": "seg_00_raml_terminus__city_tram_west_bahri",
+      "contact_start_xyz": [
+        -135.074,
+        9.9,
+        93.091
+      ],
+      "contact_end_xyz": [
+        -117.617,
+        9.9,
+        73.347
+      ],
+      "messenger_start_xyz": [
+        -135.134,
+        10.75,
+        93.038
+      ],
+      "messenger_end_xyz": [
+        -117.559,
+        10.75,
+        73.402
+      ],
+      "dropper_spacing_m": 6.5,
+      "span_length_m": 26.351
+    },
+    {
+      "edge_id": "seg_00_raml_terminus__city_tram_west_bahri",
+      "contact_start_xyz": [
+        -117.617,
+        9.9,
+        73.347
+      ],
+      "contact_end_xyz": [
+        -99.202,
+        9.9,
+        54.487
+      ],
+      "messenger_start_xyz": [
+        -117.559,
+        10.75,
+        73.402
+      ],
+      "messenger_end_xyz": [
+        -99.26,
+        10.75,
+        54.432
+      ],
+      "dropper_spacing_m": 6.5,
+      "span_length_m": 26.357
+    },
+    {
+      "edge_id": "seg_00_raml_terminus__city_tram_west_bahri",
+      "contact_start_xyz": [
+        -99.202,
+        9.9,
+        54.487
+      ],
+      "contact_end_xyz": [
+        -80.631,
+        9.9,
+        35.831
+      ],
+      "messenger_start_xyz": [
+        -99.26,
+        10.75,
+        54.432
+      ],
+      "messenger_end_xyz": [
+        -80.581,
+        10.75,
+        35.893
+      ],
+      "dropper_spacing_m": 6.5,
+      "span_length_m": 26.312
+    },
+    {
+      "edge_id": "seg_00_raml_terminus__city_tram_west_bahri",
+      "contact_start_xyz": [
+        -80.631,
+        9.9,
+        35.831
+      ],
+      "contact_end_xyz": [
+        -58.615,
+        9.9,
+        21.367
+      ],
+      "messenger_start_xyz": [
+        -80.581,
+        10.75,
+        35.893
+      ],
+      "messenger_end_xyz": [
+        -58.657,
+        10.75,
+        21.299
+      ],
+      "dropper_spacing_m": 6.5,
+      "span_length_m": 26.334
+    },
+    {
+      "edge_id": "seg_00_raml_terminus__city_tram_west_bahri",
+      "contact_start_xyz": [
+        -58.615,
+        9.9,
+        21.367
+      ],
+      "contact_end_xyz": [
+        -36.337,
+        9.9,
+        7.279
+      ],
+      "messenger_start_xyz": [
+        -58.657,
+        10.75,
+        21.299
+      ],
+      "messenger_end_xyz": [
+        -36.295,
+        10.75,
+        7.347
+      ],
+      "dropper_spacing_m": 6.5,
+      "span_length_m": 26.357
+    },
+    {
+      "edge_id": "seg_00_raml_terminus__city_tram_west_bahri",
+      "contact_start_xyz": [
+        -36.337,
+        9.9,
+        7.279
+      ],
+      "contact_end_xyz": [
+        -13.722,
+        9.9,
+        -6.275
+      ],
+      "messenger_start_xyz": [
+        -36.295,
+        10.75,
+        7.347
+      ],
+      "messenger_end_xyz": [
+        -13.767,
+        10.75,
+        -6.342
+      ],
+      "dropper_spacing_m": 6.5,
+      "span_length_m": 26.357
+    },
+    {
+      "edge_id": "seg_00_raml_terminus__city_tram_west_bahri",
+      "contact_start_xyz": [
+        -13.722,
+        9.9,
+        -6.275
+      ],
+      "contact_end_xyz": [
+        7.899,
+        9.9,
+        -21.352
+      ],
+      "messenger_start_xyz": [
+        -13.767,
+        10.75,
+        -6.342
+      ],
+      "messenger_end_xyz": [
+        7.944,
+        10.75,
+        -21.286
+      ],
+      "dropper_spacing_m": 6.5,
+      "span_length_m": 26.357
+    },
+    {
+      "edge_id": "seg_00_raml_terminus__city_tram_west_bahri",
+      "contact_start_xyz": [
+        7.899,
+        9.9,
+        -21.352
+      ],
+      "contact_end_xyz": [
+        29.863,
+        9.9,
+        -35.928
+      ],
+      "messenger_start_xyz": [
+        7.944,
+        10.75,
+        -21.286
+      ],
+      "messenger_end_xyz": [
+        29.817,
+        10.75,
+        -35.993
+      ],
+      "dropper_spacing_m": 6.5,
+      "span_length_m": 26.357
+    },
+    {
+      "edge_id": "seg_00_raml_terminus__city_tram_west_bahri",
+      "contact_start_xyz": [
+        29.863,
+        9.9,
+        -35.928
+      ],
+      "contact_end_xyz": [
+        51.286,
+        9.9,
+        -51.285
+      ],
+      "messenger_start_xyz": [
+        29.817,
+        10.75,
+        -35.993
+      ],
+      "messenger_end_xyz": [
+        51.332,
+        10.75,
+        -51.22
+      ],
+      "dropper_spacing_m": 6.5,
+      "span_length_m": 26.357
+    },
+    {
+      "edge_id": "seg_00_raml_terminus__city_tram_west_bahri",
+      "contact_start_xyz": [
+        51.286,
+        9.9,
+        -51.285
+      ],
+      "contact_end_xyz": [
+        73.179,
+        9.9,
+        -65.964
+      ],
+      "messenger_start_xyz": [
+        51.332,
+        10.75,
+        -51.22
+      ],
+      "messenger_end_xyz": [
+        73.134,
+        10.75,
+        -66.03
+      ],
+      "dropper_spacing_m": 6.5,
+      "span_length_m": 26.357
+    },
+    {
+      "edge_id": "seg_00_raml_terminus__city_tram_west_bahri",
+      "contact_start_xyz": [
+        73.179,
+        9.9,
+        -65.964
+      ],
+      "contact_end_xyz": [
+        94.765,
+        9.9,
+        -81.092
+      ],
+      "messenger_start_xyz": [
+        73.134,
+        10.75,
+        -66.03
+      ],
+      "messenger_end_xyz": [
+        94.81,
+        10.75,
+        -81.026
+      ],
+      "dropper_spacing_m": 6.5,
+      "span_length_m": 26.357
+    }
+  ],
+  "switch_levers": [
+    {
+      "switch_id": "sw_raml_stub_south",
+      "osm_node_id": 5810380947,
+      "junction_name": "Mahatet El Raml South Stub Turnout",
+      "default_aspect": "STRAIGHT",
+      "switch_pos_xyz": [
+        66.169,
+        4.2,
+        -52.066
+      ],
+      "lever_pos_xyz": [
+        67.901,
+        4.2,
+        -50.334
+      ],
+      "track_clearance_m": 2.447,
+      "yaw_rad": 2.0908
+    },
+    {
+      "switch_id": "sw_raml_throat_west",
+      "osm_node_id": 5149459857,
+      "junction_name": "Mahatet El Raml West Throat Diamond/Turnout",
+      "default_aspect": "STRAIGHT",
+      "switch_pos_xyz": [
+        67.856,
+        4.2,
+        -58.475
+      ],
+      "lever_pos_xyz": [
+        64.856,
+        4.2,
+        -63.671
+      ],
+      "track_clearance_m": 2.64,
+      "yaw_rad": 2.0908
+    },
+    {
+      "switch_id": "sw_raml_throat_bahri_east",
+      "osm_node_id": 5810380937,
+      "junction_name": "Mahatet El Raml East Bahri Mainline Junction",
+      "default_aspect": "STRAIGHT",
+      "switch_pos_xyz": [
+        94.855,
+        4.2,
+        -80.96
+      ],
+      "lever_pos_xyz": [
+        93.63,
+        4.2,
+        -83.082
+      ],
+      "track_clearance_m": 2.43,
+      "yaw_rad": 2.0908
+    },
+    {
+      "switch_id": "sw_raml_throat_qibly_east",
+      "osm_node_id": 1884999056,
+      "junction_name": "Mahatet El Raml East Qibly Mainline Junction",
+      "default_aspect": "STRAIGHT",
+      "switch_pos_xyz": [
+        96.418,
+        4.2,
+        -77.656
+      ],
+      "lever_pos_xyz": [
+        98.15,
+        4.2,
+        -75.923
+      ],
+      "track_clearance_m": 2.431,
+      "yaw_rad": 2.0908
+    }
+  ],
+  "traffic_officers": [
+    {
+      "crossing_id": "xing_safeya_zaghloul",
+      "name_en": "Safeya Zaghloul Street Crossing",
+      "name_ar": "تقاطع شارع صفية زغلول",
+      "highway_way_id": 42316059,
+      "crossing_center_xyz": [
+        -83.752,
+        4.2,
+        41.117
+      ],
+      "officer_pos_xyz": [
+        -86.002,
+        4.2,
+        37.22
+      ],
+      "track_clearance_m": 2.43,
+      "stop_bar_bahri_xyz": [
+        -86.982,
+        4.2,
+        35.477
+      ],
+      "stop_bar_qibly_xyz": [
+        -80.523,
+        4.2,
+        46.758
+      ],
+      "yaw_rad": 2.0908
+    }
+  ],
+  "streetlamps": [
+    {
+      "kind": "corniche_double_lantern",
+      "pos_xyz": [
+        -344.195,
+        3.9499999999999997,
+        35.857
+      ],
+      "yaw_rad": 1.8896
+    },
+    {
+      "kind": "corniche_double_lantern",
+      "pos_xyz": [
+        -327.101,
+        3.9499999999999997,
+        30.216
+      ],
+      "yaw_rad": 1.8896
+    },
+    {
+      "kind": "corniche_double_lantern",
+      "pos_xyz": [
+        -310.336,
+        3.9499999999999997,
+        25.546
+      ],
+      "yaw_rad": 1.6474
+    },
+    {
+      "kind": "corniche_double_lantern",
+      "pos_xyz": [
+        -292.037,
+        3.9499999999999997,
+        24.467
+      ],
+      "yaw_rad": 1.9439
+    },
+    {
+      "kind": "corniche_double_lantern",
+      "pos_xyz": [
+        -275.275,
+        3.9499999999999997,
+        17.906
+      ],
+      "yaw_rad": 1.9439
+    },
+    {
+      "kind": "corniche_double_lantern",
+      "pos_xyz": [
+        -258.514,
+        3.9499999999999997,
+        11.344
+      ],
+      "yaw_rad": 1.9439
+    },
+    {
+      "kind": "corniche_double_lantern",
+      "pos_xyz": [
+        -241.898,
+        3.9499999999999997,
+        4.224
+      ],
+      "yaw_rad": 1.9793
+    },
+    {
+      "kind": "corniche_double_lantern",
+      "pos_xyz": [
+        -225.379,
+        3.9499999999999997,
+        -2.926
+      ],
+      "yaw_rad": 1.9793
+    },
+    {
+      "kind": "corniche_double_lantern",
+      "pos_xyz": [
+        -208.905,
+        3.9499999999999997,
+        -10.397
+      ],
+      "yaw_rad": 2.0217
+    },
+    {
+      "kind": "corniche_double_lantern",
+      "pos_xyz": [
+        -192.704,
+        3.9499999999999997,
+        -18.241
+      ],
+      "yaw_rad": 2.0217
+    },
+    {
+      "kind": "corniche_double_lantern",
+      "pos_xyz": [
+        -176.503,
+        3.9499999999999997,
+        -26.085
+      ],
+      "yaw_rad": 2.0217
+    },
+    {
+      "kind": "corniche_double_lantern",
+      "pos_xyz": [
+        -160.511,
+        3.9499999999999997,
+        -34.542
+      ],
+      "yaw_rad": 2.0637
+    },
+    {
+      "kind": "corniche_double_lantern",
+      "pos_xyz": [
+        -144.653,
+        3.9499999999999997,
+        -43.059
+      ],
+      "yaw_rad": 2.0637
+    },
+    {
+      "kind": "corniche_double_lantern",
+      "pos_xyz": [
+        -128.752,
+        3.9499999999999997,
+        -51.624
+      ],
+      "yaw_rad": 2.0917
+    },
+    {
+      "kind": "corniche_double_lantern",
+      "pos_xyz": [
+        -113.14,
+        3.9499999999999997,
+        -60.582
+      ],
+      "yaw_rad": 2.0917
+    },
+    {
+      "kind": "corniche_double_lantern",
+      "pos_xyz": [
+        -97.527,
+        3.9499999999999997,
+        -69.541
+      ],
+      "yaw_rad": 2.0917
+    },
+    {
+      "kind": "corniche_double_lantern",
+      "pos_xyz": [
+        -81.92,
+        3.9499999999999997,
+        -78.785
+      ],
+      "yaw_rad": 2.158
+    },
+    {
+      "kind": "corniche_double_lantern",
+      "pos_xyz": [
+        -66.935,
+        3.9499999999999997,
+        -88.757
+      ],
+      "yaw_rad": 2.158
+    },
+    {
+      "kind": "corniche_double_lantern",
+      "pos_xyz": [
+        -51.95,
+        3.9499999999999997,
+        -98.73
+      ],
+      "yaw_rad": 2.158
+    },
+    {
+      "kind": "corniche_double_lantern",
+      "pos_xyz": [
+        -36.965,
+        3.9499999999999997,
+        -108.702
+      ],
+      "yaw_rad": 2.158
+    },
+    {
+      "kind": "corniche_double_lantern",
+      "pos_xyz": [
+        -22.5,
+        3.9499999999999997,
+        -119.648
+      ],
+      "yaw_rad": 2.2228
+    },
+    {
+      "kind": "corniche_double_lantern",
+      "pos_xyz": [
+        -8.192,
+        3.9499999999999997,
+        -130.57
+      ],
+      "yaw_rad": 2.2228
+    },
+    {
+      "kind": "corniche_double_lantern",
+      "pos_xyz": [
+        6.061,
+        3.9499999999999997,
+        -141.626
+      ],
+      "yaw_rad": 2.2406
+    },
+    {
+      "kind": "corniche_double_lantern",
+      "pos_xyz": [
+        20.172,
+        3.9499999999999997,
+        -152.802
+      ],
+      "yaw_rad": 2.2406
+    },
+    {
+      "kind": "corniche_double_lantern",
+      "pos_xyz": [
+        34.25,
+        3.9499999999999997,
+        -164.056
+      ],
+      "yaw_rad": 2.2514
+    },
+    {
+      "kind": "corniche_double_lantern",
+      "pos_xyz": [
+        48.239,
+        3.9499999999999997,
+        -175.383
+      ],
+      "yaw_rad": 2.2514
+    },
+    {
+      "kind": "corniche_double_lantern",
+      "pos_xyz": [
+        62.229,
+        3.9499999999999997,
+        -186.709
+      ],
+      "yaw_rad": 2.2514
+    },
+    {
+      "kind": "corridor_streetlamp",
+      "pos_xyz": [
+        59.39,
+        4.2,
+        -59.767
+      ],
+      "yaw_rad": 2.2811
+    },
+    {
+      "kind": "corridor_streetlamp",
+      "pos_xyz": [
+        85.463,
+        4.2,
+        -80.873
+      ],
+      "yaw_rad": 2.3443
+    },
+    {
+      "kind": "corridor_streetlamp",
+      "pos_xyz": [
+        112.553,
+        4.2,
+        -102.875
+      ],
+      "yaw_rad": 2.2002
+    }
+  ],
+  "palms": [
+    {
+      "pos_xyz": [
+        57.249,
+        4.2,
+        -149.591
+      ],
+      "yaw_rad": 2.364,
+      "scale": 1.249
+    },
+    {
+      "pos_xyz": [
+        61.956,
+        4.2,
+        -153.449
+      ],
+      "yaw_rad": 2.367,
+      "scale": 1.249
+    },
+    {
+      "pos_xyz": [
+        67.846,
+        4.2,
+        -158.416
+      ],
+      "yaw_rad": 2.421,
+      "scale": 0.903
+    },
+    {
+      "pos_xyz": [
+        50.73,
+        4.2,
+        -144.391
+      ],
+      "yaw_rad": 2.421,
+      "scale": 0.903
+    },
+    {
+      "pos_xyz": [
+        -335.657,
+        4.2,
+        36.199
+      ],
+      "yaw_rad": 2.594,
+      "scale": 0.954
+    },
+    {
+      "pos_xyz": [
+        -310.106,
+        4.2,
+        28.537
+      ],
+      "yaw_rad": 2.888,
+      "scale": 0.963
+    },
+    {
+      "pos_xyz": [
+        -281.631,
+        4.2,
+        23.615
+      ],
+      "yaw_rad": 2.78,
+      "scale": 0.957
+    },
+    {
+      "pos_xyz": [
+        -255.39,
+        4.2,
+        13.333
+      ],
+      "yaw_rad": 3.075,
+      "scale": 0.978
+    },
+    {
+      "pos_xyz": [
+        -229.694,
+        4.2,
+        2.21
+      ],
+      "yaw_rad": 2.226,
+      "scale": 1.203
+    },
+    {
+      "pos_xyz": [
+        -203.997,
+        4.2,
+        -9.44
+      ],
+      "yaw_rad": 2.171,
+      "scale": 1.206
+    },
+    {
+      "pos_xyz": [
+        -178.796,
+        4.2,
+        -21.642
+      ],
+      "yaw_rad": 2.835,
+      "scale": 1.174
+    },
+    {
+      "pos_xyz": [
+        -153.806,
+        4.2,
+        -34.738
+      ],
+      "yaw_rad": 4.924,
+      "scale": 1.193
+    },
+    {
+      "pos_xyz": [
+        -129.138,
+        4.2,
+        -47.987
+      ],
+      "yaw_rad": 4.739,
+      "scale": 1.201
+    },
+    {
+      "pos_xyz": [
+        -104.708,
+        4.2,
+        -61.962
+      ],
+      "yaw_rad": 5.037,
+      "scale": 1.21
+    },
+    {
+      "pos_xyz": [
+        -80.258,
+        4.2,
+        -76.287
+      ],
+      "yaw_rad": 5.351,
+      "scale": 1.219
+    },
+    {
+      "pos_xyz": [
+        -56.948,
+        4.2,
+        -91.8
+      ],
+      "yaw_rad": 6.102,
+      "scale": 1.136
+    },
+    {
+      "pos_xyz": [
+        -33.398,
+        4.2,
+        -107.556
+      ],
+      "yaw_rad": 6.232,
+      "scale": 1.154
+    },
+    {
+      "pos_xyz": [
+        -11.141,
+        4.2,
+        -124.545
+      ],
+      "yaw_rad": 0.133,
+      "scale": 1.145
+    },
+    {
+      "pos_xyz": [
+        11.06,
+        4.2,
+        -141.758
+      ],
+      "yaw_rad": 1.638,
+      "scale": 1.108
+    },
+    {
+      "pos_xyz": [
+        33.029,
+        4.2,
+        -159.208
+      ],
+      "yaw_rad": 1.69,
+      "scale": 1.105
+    },
+    {
+      "pos_xyz": [
+        54.79,
+        4.2,
+        -176.827
+      ],
+      "yaw_rad": 1.508,
+      "scale": 1.113
+    }
+  ],
+  "tetrapods": [
+    {
+      "pos_xyz": [
+        -347.258,
+        0.65,
+        29.767
+      ],
+      "rot_xyz": [
+        -0.132,
+        2.393,
+        -0.028
+      ],
+      "scale": 1.13
+    },
+    {
+      "pos_xyz": [
+        -348.825,
+        -0.15,
+        25.019
+      ],
+      "rot_xyz": [
+        0.055,
+        1.695,
+        -0.014
+      ],
+      "scale": 1.13
+    },
+    {
+      "pos_xyz": [
+        -342.001,
+        0.65,
+        29.103
+      ],
+      "rot_xyz": [
+        -0.039,
+        4.515,
+        0.2
+      ],
+      "scale": 1.011
+    },
+    {
+      "pos_xyz": [
+        -343.568,
+        -0.15,
+        24.355
+      ],
+      "rot_xyz": [
+        -0.151,
+        5.739,
+        0.203
+      ],
+      "scale": 1.011
+    },
+    {
+      "pos_xyz": [
+        -337.606,
+        0.65,
+        25.826
+      ],
+      "rot_xyz": [
+        -0.113,
+        1.308,
+        -0.09
+      ],
+      "scale": 1.214
+    },
+    {
+      "pos_xyz": [
+        -339.173,
+        -0.15,
+        21.078
+      ],
+      "rot_xyz": [
+        0.199,
+        5.211,
+        0.02
+      ],
+      "scale": 1.214
+    },
+    {
+      "pos_xyz": [
+        -332.538,
+        0.65,
+        24.592
+      ],
+      "rot_xyz": [
+        0.036,
+        4.201,
+        0.102
+      ],
+      "scale": 1.165
+    },
+    {
+      "pos_xyz": [
+        -334.105,
+        -0.15,
+        19.844
+      ],
+      "rot_xyz": [
+        -0.144,
+        4.824,
+        0.04
+      ],
+      "scale": 1.165
+    },
+    {
+      "pos_xyz": [
+        -327.948,
+        0.65,
+        21.909
+      ],
+      "rot_xyz": [
+        0.199,
+        4.598,
+        -0.108
+      ],
+      "scale": 1.295
+    },
+    {
+      "pos_xyz": [
+        -329.515,
+        -0.15,
+        17.16
+      ],
+      "rot_xyz": [
+        0.157,
+        6.216,
+        -0.248
+      ],
+      "scale": 1.295
+    },
+    {
+      "pos_xyz": [
+        -322.339,
+        0.65,
+        22.31
+      ],
+      "rot_xyz": [
+        -0.128,
+        4.462,
+        0.247
+      ],
+      "scale": 1.045
+    },
+    {
+      "pos_xyz": [
+        -323.906,
+        -0.15,
+        17.562
+      ],
+      "rot_xyz": [
+        -0.167,
+        3.64,
+        0.082
+      ],
+      "scale": 1.045
+    },
+    {
+      "pos_xyz": [
+        -317.428,
+        0.65,
+        20.599
+      ],
+      "rot_xyz": [
+        0.227,
+        1.89,
+        -0.226
+      ],
+      "scale": 1.055
+    },
+    {
+      "pos_xyz": [
+        -318.995,
+        -0.15,
+        15.851
+      ],
+      "rot_xyz": [
+        -0.106,
+        4.799,
+        0.139
+      ],
+      "scale": 1.055
+    },
+    {
+      "pos_xyz": [
+        -311.538,
+        0.65,
+        17.717
+      ],
+      "rot_xyz": [
+        0.247,
+        0.53,
+        -0.11
+      ],
+      "scale": 1.265
+    },
+    {
+      "pos_xyz": [
+        -311.92,
+        -0.15,
+        12.732
+      ],
+      "rot_xyz": [
+        0.1,
+        2.014,
+        -0.19
+      ],
+      "scale": 1.265
+    },
+    {
+      "pos_xyz": [
+        -305.203,
+        0.65,
+        20.288
+      ],
+      "rot_xyz": [
+        0.185,
+        1.741,
+        -0.234
+      ],
+      "scale": 1.022
+    },
+    {
+      "pos_xyz": [
+        -304.181,
+        -0.15,
+        15.394
+      ],
+      "rot_xyz": [
+        0.002,
+        4.567,
+        0.134
+      ],
+      "scale": 1.022
+    },
+    {
+      "pos_xyz": [
+        -301.16,
+        0.65,
+        19.794
+      ],
+      "rot_xyz": [
+        0.159,
+        6.019,
+        0.113
+      ],
+      "scale": 1.123
+    },
+    {
+      "pos_xyz": [
+        -301.582,
+        -0.15,
+        14.812
+      ],
+      "rot_xyz": [
+        -0.03,
+        0.975,
+        -0.058
+      ],
+      "scale": 1.123
+    },
+    {
+      "pos_xyz": [
+        -296.803,
+        0.65,
+        19.9
+      ],
+      "rot_xyz": [
+        0.237,
+        3.799,
+        0.145
+      ],
+      "scale": 1.031
+    },
+    {
+      "pos_xyz": [
+        -298.34,
+        -0.15,
+        15.142
+      ],
+      "rot_xyz": [
+        -0.035,
+        4.549,
+        -0.172
+      ],
+      "scale": 1.031
+    },
+    {
+      "pos_xyz": [
+        -292.301,
+        0.65,
+        17.757
+      ],
+      "rot_xyz": [
+        0.041,
+        6.151,
+        0.107
+      ],
+      "scale": 1.084
+    },
+    {
+      "pos_xyz": [
+        -294.123,
+        -0.15,
+        13.101
+      ],
+      "rot_xyz": [
+        0.091,
+        0.277,
+        0.201
+      ],
+      "scale": 1.083
+    },
+    {
+      "pos_xyz": [
+        -287.37,
+        0.65,
+        16.087
+      ],
+      "rot_xyz": [
+        -0.198,
+        3.226,
+        0.095
+      ],
+      "scale": 1.055
+    },
+    {
+      "pos_xyz": [
+        -289.193,
+        -0.15,
+        11.43
+      ],
+      "rot_xyz": [
+        0.113,
+        1.153,
+        -0.055
+      ],
+      "scale": 1.055
+    },
+    {
+      "pos_xyz": [
+        -282.791,
+        0.65,
+        13.519
+      ],
+      "rot_xyz": [
+        -0.03,
+        4.618,
+        0.039
+      ],
+      "scale": 1.14
+    },
+    {
+      "pos_xyz": [
+        -284.614,
+        -0.15,
+        8.863
+      ],
+      "rot_xyz": [
+        0.227,
+        5.178,
+        -0.246
+      ],
+      "scale": 1.14
+    },
+    {
+      "pos_xyz": [
+        -277.374,
+        0.65,
+        13.093
+      ],
+      "rot_xyz": [
+        0.178,
+        2.986,
+        -0.023
+      ],
+      "scale": 0.956
+    },
+    {
+      "pos_xyz": [
+        -279.197,
+        -0.15,
+        8.437
+      ],
+      "rot_xyz": [
+        -0.136,
+        3.702,
+        0.211
+      ],
+      "scale": 0.955
+    },
+    {
+      "pos_xyz": [
+        -273.326,
+        0.65,
+        9.169
+      ],
+      "rot_xyz": [
+        -0.094,
+        0.026,
+        -0.136
+      ],
+      "scale": 1.21
+    },
+    {
+      "pos_xyz": [
+        -275.148,
+        -0.15,
+        4.513
+      ],
+      "rot_xyz": [
+        0.241,
+        4.129,
+        0.242
+      ],
+      "scale": 1.21
+    },
+    {
+      "pos_xyz": [
+        -268.254,
+        0.65,
+        7.86
+      ],
+      "rot_xyz": [
+        -0.238,
+        5.132,
+        -0.202
+      ],
+      "scale": 1.136
+    },
+    {
+      "pos_xyz": [
+        -270.076,
+        -0.15,
+        3.204
+      ],
+      "rot_xyz": [
+        -0.228,
+        5.832,
+        -0.192
+      ],
+      "scale": 1.136
+    },
+    {
+      "pos_xyz": [
+        -263.244,
+        0.65,
+        6.392
+      ],
+      "rot_xyz": [
+        -0.113,
+        5.869,
+        -0.036
+      ],
+      "scale": 1.083
+    },
+    {
+      "pos_xyz": [
+        -265.067,
+        -0.15,
+        1.736
+      ],
+      "rot_xyz": [
+        -0.052,
+        4.492,
+        0.237
+      ],
+      "scale": 1.083
+    },
+    {
+      "pos_xyz": [
+        -258.802,
+        0.65,
+        3.94
+      ],
+      "rot_xyz": [
+        0.013,
+        1.495,
+        0.08
+      ],
+      "scale": 1.157
+    },
+    {
+      "pos_xyz": [
+        -260.788,
+        -0.15,
+        -0.649
+      ],
+      "rot_xyz": [
+        -0.096,
+        1.295,
+        -0.229
+      ],
+      "scale": 1.157
+    },
+    {
+      "pos_xyz": [
+        -254.124,
+        0.65,
+        1.656
+      ],
+      "rot_xyz": [
+        -0.226,
+        3.739,
+        -0.211
+      ],
+      "scale": 1.185
+    },
+    {
+      "pos_xyz": [
+        -256.11,
+        -0.15,
+        -2.933
+      ],
+      "rot_xyz": [
+        0.085,
+        4.067,
+        -0.169
+      ],
+      "scale": 1.185
+    },
+    {
+      "pos_xyz": [
+        -248.811,
+        0.65,
+        0.842
+      ],
+      "rot_xyz": [
+        -0.241,
+        5.747,
+        0.093
+      ],
+      "scale": 1.026
+    },
+    {
+      "pos_xyz": [
+        -250.797,
+        -0.15,
+        -3.747
+      ],
+      "rot_xyz": [
+        0.136,
+        6.232,
+        0.108
+      ],
+      "scale": 1.026
+    },
+    {
+      "pos_xyz": [
+        -244.482,
+        0.65,
+        -2.249
+      ],
+      "rot_xyz": [
+        0.095,
+        4.523,
+        0.057
+      ],
+      "scale": 1.156
+    },
+    {
+      "pos_xyz": [
+        -246.468,
+        -0.15,
+        -6.837
+      ],
+      "rot_xyz": [
+        0.099,
+        4.631,
+        -0.246
+      ],
+      "scale": 1.156
+    },
+    {
+      "pos_xyz": [
+        -239.145,
+        0.65,
+        -3.009
+      ],
+      "rot_xyz": [
+        -0.143,
+        5.135,
+        0.098
+      ],
+      "scale": 0.99
+    },
+    {
+      "pos_xyz": [
+        -241.131,
+        -0.15,
+        -7.598
+      ],
+      "rot_xyz": [
+        -0.026,
+        5.525,
+        -0.04
+      ],
+      "scale": 0.99
+    },
+    {
+      "pos_xyz": [
+        -235.388,
+        0.65,
+        -7.42
+      ],
+      "rot_xyz": [
+        0.066,
+        0.531,
+        0.123
+      ],
+      "scale": 1.288
+    },
+    {
+      "pos_xyz": [
+        -237.374,
+        -0.15,
+        -12.009
+      ],
+      "rot_xyz": [
+        -0.049,
+        4.462,
+        -0.224
+      ],
+      "scale": 1.288
+    },
+    {
+      "pos_xyz": [
+        -229.517,
+        0.65,
+        -6.948
+      ],
+      "rot_xyz": [
+        -0.214,
+        5.774,
+        0.142
+      ],
+      "scale": 0.966
+    },
+    {
+      "pos_xyz": [
+        -231.503,
+        -0.15,
+        -11.536
+      ],
+      "rot_xyz": [
+        -0.126,
+        5.394,
+        -0.199
+      ],
+      "scale": 0.966
+    },
+    {
+      "pos_xyz": [
+        -224.743,
+        0.65,
+        -9.009
+      ],
+      "rot_xyz": [
+        -0.202,
+        6.23,
+        -0.041
+      ],
+      "scale": 0.965
+    },
+    {
+      "pos_xyz": [
+        -226.729,
+        -0.15,
+        -13.597
+      ],
+      "rot_xyz": [
+        -0.136,
+        3.14,
+        -0.063
+      ],
+      "scale": 0.965
+    },
+    {
+      "pos_xyz": [
+        -220.909,
+        0.65,
+        -13.241
+      ],
+      "rot_xyz": [
+        -0.166,
+        1.992,
+        -0.019
+      ],
+      "scale": 1.241
+    },
+    {
+      "pos_xyz": [
+        -222.895,
+        -0.15,
+        -17.83
+      ],
+      "rot_xyz": [
+        0.217,
+        1.774,
+        0.236
+      ],
+      "scale": 1.241
+    },
+    {
+      "pos_xyz": [
+        -215.769,
+        0.65,
+        -14.019
+      ],
+      "rot_xyz": [
+        0.176,
+        5.29,
+        0.07
+      ],
+      "scale": 1.073
+    },
+    {
+      "pos_xyz": [
+        -217.948,
+        -0.15,
+        -18.519
+      ],
+      "rot_xyz": [
+        -0.043,
+        2.112,
+        -0.13
+      ],
+      "scale": 1.073
+    },
+    {
+      "pos_xyz": [
+        -211.042,
+        0.65,
+        -16.188
+      ],
+      "rot_xyz": [
+        0.178,
+        5.668,
+        0.191
+      ],
+      "scale": 1.06
+    },
+    {
+      "pos_xyz": [
+        -213.221,
+        -0.15,
+        -20.689
+      ],
+      "rot_xyz": [
+        0.081,
+        5.074,
+        0.161
+      ],
+      "scale": 1.06
+    },
+    {
+      "pos_xyz": [
+        -206.628,
+        0.65,
+        -19.004
+      ],
+      "rot_xyz": [
+        0.214,
+        1.792,
+        0.023
+      ],
+      "scale": 1.131
+    },
+    {
+      "pos_xyz": [
+        -208.807,
+        -0.15,
+        -23.504
+      ],
+      "rot_xyz": [
+        0.137,
+        3.705,
+        0.191
+      ],
+      "scale": 1.131
+    },
+    {
+      "pos_xyz": [
+        -202.322,
+        0.65,
+        -22.042
+      ],
+      "rot_xyz": [
+        0.078,
+        4.379,
+        0.039
+      ],
+      "scale": 1.231
+    },
+    {
+      "pos_xyz": [
+        -204.501,
+        -0.15,
+        -26.543
+      ],
+      "rot_xyz": [
+        -0.209,
+        1.59,
+        0.099
+      ],
+      "scale": 1.231
+    },
+    {
+      "pos_xyz": [
+        -196.775,
+        0.65,
+        -22.519
+      ],
+      "rot_xyz": [
+        -0.115,
+        4.883,
+        -0.166
+      ],
+      "scale": 1.0
+    },
+    {
+      "pos_xyz": [
+        -198.954,
+        -0.15,
+        -27.019
+      ],
+      "rot_xyz": [
+        0.147,
+        1.101,
+        -0.215
+      ],
+      "scale": 1.0
+    },
+    {
+      "pos_xyz": [
+        -192.714,
+        0.65,
+        -26.065
+      ],
+      "rot_xyz": [
+        0.035,
+        2.219,
+        -0.006
+      ],
+      "scale": 1.165
+    },
+    {
+      "pos_xyz": [
+        -194.893,
+        -0.15,
+        -30.565
+      ],
+      "rot_xyz": [
+        0.089,
+        4.61,
+        -0.242
+      ],
+      "scale": 1.165
+    },
+    {
+      "pos_xyz": [
+        -187.678,
+        0.65,
+        -27.596
+      ],
+      "rot_xyz": [
+        0.215,
+        1.085,
+        0.068
+      ],
+      "scale": 1.07
+    },
+    {
+      "pos_xyz": [
+        -189.857,
+        -0.15,
+        -32.096
+      ],
+      "rot_xyz": [
+        -0.1,
+        5.623,
+        -0.227
+      ],
+      "scale": 1.07
+    },
+    {
+      "pos_xyz": [
+        -183.726,
+        0.65,
+        -31.366
+      ],
+      "rot_xyz": [
+        0.029,
+        0.351,
+        0.195
+      ],
+      "scale": 1.265
+    },
+    {
+      "pos_xyz": [
+        -185.905,
+        -0.15,
+        -35.866
+      ],
+      "rot_xyz": [
+        -0.177,
+        0.689,
+        -0.032
+      ],
+      "scale": 1.265
+    },
+    {
+      "pos_xyz": [
+        -178.925,
+        0.65,
+        -33.382
+      ],
+      "rot_xyz": [
+        -0.147,
+        3.004,
+        -0.243
+      ],
+      "scale": 1.233
+    },
+    {
+      "pos_xyz": [
+        -181.104,
+        -0.15,
+        -37.882
+      ],
+      "rot_xyz": [
+        -0.102,
+        2.42,
+        -0.029
+      ],
+      "scale": 1.233
+    },
+    {
+      "pos_xyz": [
+        -174.094,
+        0.65,
+        -34.894
+      ],
+      "rot_xyz": [
+        0.141,
+        2.339,
+        0.001
+      ],
+      "scale": 1.129
+    },
+    {
+      "pos_xyz": [
+        -176.46,
+        -0.15,
+        -39.299
+      ],
+      "rot_xyz": [
+        -0.037,
+        4.589,
+        -0.233
+      ],
+      "scale": 1.129
+    },
+    {
+      "pos_xyz": [
+        -169.04,
+        0.65,
+        -36.473
+      ],
+      "rot_xyz": [
+        0.171,
+        0.219,
+        0.048
+      ],
+      "scale": 1.013
+    },
+    {
+      "pos_xyz": [
+        -171.406,
+        -0.15,
+        -40.878
+      ],
+      "rot_xyz": [
+        0.247,
+        3.444,
+        -0.081
+      ],
+      "scale": 1.013
+    },
+    {
+      "pos_xyz": [
+        -164.474,
+        0.65,
+        -38.962
+      ],
+      "rot_xyz": [
+        0.034,
+        4.097,
+        0.011
+      ],
+      "scale": 1.016
+    },
+    {
+      "pos_xyz": [
+        -166.84,
+        -0.15,
+        -43.367
+      ],
+      "rot_xyz": [
+        -0.046,
+        1.881,
+        -0.081
+      ],
+      "scale": 1.016
+    },
+    {
+      "pos_xyz": [
+        -160.638,
+        0.65,
+        -42.81
+      ],
+      "rot_xyz": [
+        -0.216,
+        2.277,
+        -0.081
+      ],
+      "scale": 1.2
+    },
+    {
+      "pos_xyz": [
+        -163.004,
+        -0.15,
+        -47.215
+      ],
+      "rot_xyz": [
+        0.212,
+        0.222,
+        0.124
+      ],
+      "scale": 1.2
+    },
+    {
+      "pos_xyz": [
+        -155.543,
+        0.65,
+        -44.312
+      ],
+      "rot_xyz": [
+        0.236,
+        4.279,
+        0.066
+      ],
+      "scale": 1.073
+    },
+    {
+      "pos_xyz": [
+        -157.908,
+        -0.15,
+        -48.717
+      ],
+      "rot_xyz": [
+        -0.103,
+        3.268,
+        0.174
+      ],
+      "scale": 1.073
+    },
+    {
+      "pos_xyz": [
+        -150.857,
+        0.65,
+        -46.577
+      ],
+      "rot_xyz": [
+        -0.127,
+        5.996,
+        -0.073
+      ],
+      "scale": 1.047
+    },
+    {
+      "pos_xyz": [
+        -153.222,
+        -0.15,
+        -50.982
+      ],
+      "rot_xyz": [
+        0.119,
+        2.297,
+        0.192
+      ],
+      "scale": 1.047
+    },
+    {
+      "pos_xyz": [
+        -146.241,
+        0.65,
+        -48.973
+      ],
+      "rot_xyz": [
+        0.177,
+        5.508,
+        -0.242
+      ],
+      "scale": 1.039
+    },
+    {
+      "pos_xyz": [
+        -148.607,
+        -0.15,
+        -53.378
+      ],
+      "rot_xyz": [
+        0.169,
+        1.574,
+        -0.093
+      ],
+      "scale": 1.039
+    },
+    {
+      "pos_xyz": [
+        -141.362,
+        0.65,
+        -50.879
+      ],
+      "rot_xyz": [
+        0.124,
+        0.142,
+        -0.098
+      ],
+      "scale": 0.965
+    },
+    {
+      "pos_xyz": [
+        -143.728,
+        -0.15,
+        -55.284
+      ],
+      "rot_xyz": [
+        -0.21,
+        3.311,
+        0.192
+      ],
+      "scale": 0.965
+    },
+    {
+      "pos_xyz": [
+        -137.415,
+        0.65,
+        -54.52
+      ],
+      "rot_xyz": [
+        0.057,
+        1.64,
+        0.024
+      ],
+      "scale": 1.122
+    },
+    {
+      "pos_xyz": [
+        -139.78,
+        -0.15,
+        -58.924
+      ],
+      "rot_xyz": [
+        0.135,
+        4.756,
+        0.175
+      ],
+      "scale": 1.122
+    },
+    {
+      "pos_xyz": [
+        -133.136,
+        0.65,
+        -57.543
+      ],
+      "rot_xyz": [
+        -0.034,
+        2.65,
+        0.179
+      ],
+      "scale": 1.196
+    },
+    {
+      "pos_xyz": [
+        -135.502,
+        -0.15,
+        -61.948
+      ],
+      "rot_xyz": [
+        0.109,
+        3.333,
+        -0.048
+      ],
+      "scale": 1.196
+    },
+    {
+      "pos_xyz": [
+        -128.785,
+        0.65,
+        -60.121
+      ],
+      "rot_xyz": [
+        -0.225,
+        3.846,
+        0.137
+      ],
+      "scale": 1.205
+    },
+    {
+      "pos_xyz": [
+        -131.274,
+        -0.15,
+        -64.458
+      ],
+      "rot_xyz": [
+        0.227,
+        5.139,
+        0.214
+      ],
+      "scale": 1.205
+    },
+    {
+      "pos_xyz": [
+        -123.947,
+        0.65,
+        -62.138
+      ],
+      "rot_xyz": [
+        0.025,
+        0.04,
+        0.236
+      ],
+      "scale": 1.128
+    },
+    {
+      "pos_xyz": [
+        -126.436,
+        -0.15,
+        -66.475
+      ],
+      "rot_xyz": [
+        -0.106,
+        1.627,
+        0.19
+      ],
+      "scale": 1.128
+    },
+    {
+      "pos_xyz": [
+        -119.092,
+        0.65,
+        -64.125
+      ],
+      "rot_xyz": [
+        0.011,
+        4.334,
+        -0.001
+      ],
+      "scale": 1.047
+    },
+    {
+      "pos_xyz": [
+        -121.581,
+        -0.15,
+        -68.462
+      ],
+      "rot_xyz": [
+        -0.088,
+        3.169,
+        -0.129
+      ],
+      "scale": 1.047
+    },
+    {
+      "pos_xyz": [
+        -115.651,
+        0.65,
+        -68.577
+      ],
+      "rot_xyz": [
+        -0.008,
+        5.759,
+        -0.172
+      ],
+      "scale": 1.298
+    },
+    {
+      "pos_xyz": [
+        -118.14,
+        -0.15,
+        -72.913
+      ],
+      "rot_xyz": [
+        0.093,
+        0.545,
+        0.22
+      ],
+      "scale": 1.298
+    },
+    {
+      "pos_xyz": [
+        -110.868,
+        0.65,
+        -70.688
+      ],
+      "rot_xyz": [
+        -0.068,
+        0.095,
+        -0.134
+      ],
+      "scale": 1.234
+    },
+    {
+      "pos_xyz": [
+        -113.356,
+        -0.15,
+        -75.025
+      ],
+      "rot_xyz": [
+        0.156,
+        2.244,
+        0.238
+      ],
+      "scale": 1.234
+    },
+    {
+      "pos_xyz": [
+        -105.152,
+        0.65,
+        -71.175
+      ],
+      "rot_xyz": [
+        -0.207,
+        1.414,
+        -0.224
+      ],
+      "scale": 0.951
+    },
+    {
+      "pos_xyz": [
+        -107.64,
+        -0.15,
+        -75.512
+      ],
+      "rot_xyz": [
+        -0.008,
+        4.11,
+        -0.138
+      ],
+      "scale": 0.951
+    },
+    {
+      "pos_xyz": [
+        -101.493,
+        0.65,
+        -75.246
+      ],
+      "rot_xyz": [
+        0.231,
+        0.393,
+        -0.171
+      ],
+      "scale": 1.151
+    },
+    {
+      "pos_xyz": [
+        -103.981,
+        -0.15,
+        -79.583
+      ],
+      "rot_xyz": [
+        0.045,
+        0.67,
+        0.181
+      ],
+      "scale": 1.151
+    },
+    {
+      "pos_xyz": [
+        -97.296,
+        0.65,
+        -78.38
+      ],
+      "rot_xyz": [
+        0.185,
+        3.392,
+        0.094
+      ],
+      "scale": 1.224
+    },
+    {
+      "pos_xyz": [
+        -99.784,
+        -0.15,
+        -82.717
+      ],
+      "rot_xyz": [
+        -0.152,
+        1.791,
+        -0.054
+      ],
+      "scale": 1.224
+    },
+    {
+      "pos_xyz": [
+        -92.601,
+        0.65,
+        -80.647
+      ],
+      "rot_xyz": [
+        -0.179,
+        3.383,
+        0.116
+      ],
+      "scale": 1.181
+    },
+    {
+      "pos_xyz": [
+        -95.09,
+        -0.15,
+        -84.984
+      ],
+      "rot_xyz": [
+        -0.063,
+        5.922,
+        0.169
+      ],
+      "scale": 1.181
+    },
+    {
+      "pos_xyz": [
+        -88.69,
+        0.65,
+        -83.543
+      ],
+      "rot_xyz": [
+        -0.166,
+        3.967,
+        0.073
+      ],
+      "scale": 1.243
+    },
+    {
+      "pos_xyz": [
+        -91.46,
+        -0.15,
+        -87.706
+      ],
+      "rot_xyz": [
+        -0.147,
+        3.746,
+        -0.248
+      ],
+      "scale": 1.243
+    },
+    {
+      "pos_xyz": [
+        -83.505,
+        0.65,
+        -85.137
+      ],
+      "rot_xyz": [
+        0.001,
+        4.81,
+        -0.053
+      ],
+      "scale": 1.063
+    },
+    {
+      "pos_xyz": [
+        -86.275,
+        -0.15,
+        -89.299
+      ],
+      "rot_xyz": [
+        0.112,
+        3.691,
+        0.073
+      ],
+      "scale": 1.063
+    },
+    {
+      "pos_xyz": [
+        -79.363,
+        0.65,
+        -88.3
+      ],
+      "rot_xyz": [
+        -0.093,
+        1.87,
+        0.193
+      ],
+      "scale": 1.102
+    },
+    {
+      "pos_xyz": [
+        -82.133,
+        -0.15,
+        -92.462
+      ],
+      "rot_xyz": [
+        -0.209,
+        2.248,
+        -0.167
+      ],
+      "scale": 1.102
+    },
+    {
+      "pos_xyz": [
+        -74.464,
+        0.65,
+        -90.324
+      ],
+      "rot_xyz": [
+        -0.017,
+        2.177,
+        0.059
+      ],
+      "scale": 0.982
+    },
+    {
+      "pos_xyz": [
+        -77.234,
+        -0.15,
+        -94.487
+      ],
+      "rot_xyz": [
+        -0.179,
+        6.091,
+        -0.177
+      ],
+      "scale": 0.982
+    },
+    {
+      "pos_xyz": [
+        -70.318,
+        0.65,
+        -93.479
+      ],
+      "rot_xyz": [
+        0.027,
+        4.478,
+        -0.204
+      ],
+      "scale": 1.021
+    },
+    {
+      "pos_xyz": [
+        -73.088,
+        -0.15,
+        -97.642
+      ],
+      "rot_xyz": [
+        0.155,
+        2.617,
+        0.081
+      ],
+      "scale": 1.021
+    },
+    {
+      "pos_xyz": [
+        -66.597,
+        0.65,
+        -97.273
+      ],
+      "rot_xyz": [
+        0.237,
+        3.735,
+        0.151
+      ],
+      "scale": 1.149
+    },
+    {
+      "pos_xyz": [
+        -69.367,
+        -0.15,
+        -101.436
+      ],
+      "rot_xyz": [
+        -0.045,
+        4.155,
+        -0.029
+      ],
+      "scale": 1.149
+    },
+    {
+      "pos_xyz": [
+        -61.353,
+        0.65,
+        -98.78
+      ],
+      "rot_xyz": [
+        0.154,
+        2.09,
+        0.118
+      ],
+      "scale": 0.956
+    },
+    {
+      "pos_xyz": [
+        -64.123,
+        -0.15,
+        -102.942
+      ],
+      "rot_xyz": [
+        0.226,
+        1.514,
+        -0.032
+      ],
+      "scale": 0.956
+    },
+    {
+      "pos_xyz": [
+        -58.021,
+        0.65,
+        -103.159
+      ],
+      "rot_xyz": [
+        -0.067,
+        0.658,
+        -0.197
+      ],
+      "scale": 1.166
+    },
+    {
+      "pos_xyz": [
+        -60.791,
+        -0.15,
+        -107.322
+      ],
+      "rot_xyz": [
+        0.025,
+        0.012,
+        -0.17
+      ],
+      "scale": 1.166
+    },
+    {
+      "pos_xyz": [
+        -53.51,
+        0.65,
+        -105.766
+      ],
+      "rot_xyz": [
+        -0.028,
+        4.298,
+        -0.083
+      ],
+      "scale": 1.128
+    },
+    {
+      "pos_xyz": [
+        -56.28,
+        -0.15,
+        -109.929
+      ],
+      "rot_xyz": [
+        0.041,
+        0.724,
+        -0.071
+      ],
+      "scale": 1.128
+    },
+    {
+      "pos_xyz": [
+        -48.627,
+        0.65,
+        -107.815
+      ],
+      "rot_xyz": [
+        0.138,
+        3.441,
+        0.047
+      ],
+      "scale": 1.011
+    },
+    {
+      "pos_xyz": [
+        -51.397,
+        -0.15,
+        -111.977
+      ],
+      "rot_xyz": [
+        -0.066,
+        2.81,
+        -0.159
+      ],
+      "scale": 1.011
+    },
+    {
+      "pos_xyz": [
+        -45.468,
+        0.65,
+        -112.454
+      ],
+      "rot_xyz": [
+        0.088,
+        1.732,
+        0.218
+      ],
+      "scale": 1.257
+    },
+    {
+      "pos_xyz": [
+        -48.238,
+        -0.15,
+        -116.616
+      ],
+      "rot_xyz": [
+        0.17,
+        1.889,
+        -0.148
+      ],
+      "scale": 1.257
+    },
+    {
+      "pos_xyz": [
+        -40.394,
+        0.65,
+        -114.216
+      ],
+      "rot_xyz": [
+        0.201,
+        6.037,
+        0.017
+      ],
+      "scale": 1.101
+    },
+    {
+      "pos_xyz": [
+        -43.165,
+        -0.15,
+        -118.379
+      ],
+      "rot_xyz": [
+        -0.008,
+        0.264,
+        0.22
+      ],
+      "scale": 1.101
+    },
+    {
+      "pos_xyz": [
+        -37.254,
+        0.65,
+        -118.211
+      ],
+      "rot_xyz": [
+        -0.234,
+        0.29,
+        0.148
+      ],
+      "scale": 1.254
+    },
+    {
+      "pos_xyz": [
+        -40.288,
+        -0.15,
+        -122.186
+      ],
+      "rot_xyz": [
+        -0.211,
+        1.696,
+        0.185
+      ],
+      "scale": 1.254
+    },
+    {
+      "pos_xyz": [
+        -32.269,
+        0.65,
+        -120.252
+      ],
+      "rot_xyz": [
+        -0.096,
+        2.412,
+        -0.137
+      ],
+      "scale": 1.091
+    },
+    {
+      "pos_xyz": [
+        -35.303,
+        -0.15,
+        -124.226
+      ],
+      "rot_xyz": [
+        -0.023,
+        0.087,
+        0.185
+      ],
+      "scale": 1.091
+    },
+    {
+      "pos_xyz": [
+        -28.275,
+        0.65,
+        -123.589
+      ],
+      "rot_xyz": [
+        -0.086,
+        6.1,
+        -0.023
+      ],
+      "scale": 1.118
+    },
+    {
+      "pos_xyz": [
+        -31.309,
+        -0.15,
+        -127.564
+      ],
+      "rot_xyz": [
+        -0.021,
+        2.998,
+        -0.196
+      ],
+      "scale": 1.118
+    },
+    {
+      "pos_xyz": [
+        -25.005,
+        0.65,
+        -127.875
+      ],
+      "rot_xyz": [
+        0.08,
+        2.371,
+        -0.164
+      ],
+      "scale": 1.284
+    },
+    {
+      "pos_xyz": [
+        -28.038,
+        -0.15,
+        -131.849
+      ],
+      "rot_xyz": [
+        -0.066,
+        0.438,
+        0.237
+      ],
+      "scale": 1.284
+    },
+    {
+      "pos_xyz": [
+        -20.171,
+        0.65,
+        -130.113
+      ],
+      "rot_xyz": [
+        -0.004,
+        4.468,
+        0.055
+      ],
+      "scale": 1.149
+    },
+    {
+      "pos_xyz": [
+        -23.205,
+        -0.15,
+        -134.087
+      ],
+      "rot_xyz": [
+        -0.192,
+        5.491,
+        -0.107
+      ],
+      "scale": 1.149
+    },
+    {
+      "pos_xyz": [
+        -16.766,
+        0.65,
+        -134.222
+      ],
+      "rot_xyz": [
+        0.027,
+        3.679,
+        -0.194
+      ],
+      "scale": 1.289
+    },
+    {
+      "pos_xyz": [
+        -19.8,
+        -0.15,
+        -138.196
+      ],
+      "rot_xyz": [
+        0.049,
+        1.12,
+        0.02
+      ],
+      "scale": 1.289
+    },
+    {
+      "pos_xyz": [
+        -11.432,
+        0.65,
+        -135.804
+      ],
+      "rot_xyz": [
+        -0.057,
+        5.429,
+        0.203
+      ],
+      "scale": 1.058
+    },
+    {
+      "pos_xyz": [
+        -14.466,
+        -0.15,
+        -139.778
+      ],
+      "rot_xyz": [
+        0.07,
+        5.251,
+        0.158
+      ],
+      "scale": 1.058
+    },
+    {
+      "pos_xyz": [
+        -7.441,
+        0.65,
+        -139.145
+      ],
+      "rot_xyz": [
+        0.023,
+        1.207,
+        -0.085
+      ],
+      "scale": 1.085
+    },
+    {
+      "pos_xyz": [
+        -10.474,
+        -0.15,
+        -143.119
+      ],
+      "rot_xyz": [
+        -0.001,
+        5.083,
+        -0.037
+      ],
+      "scale": 1.085
+    },
+    {
+      "pos_xyz": [
+        -3.854,
+        0.65,
+        -142.871
+      ],
+      "rot_xyz": [
+        0.09,
+        4.678,
+        0.24
+      ],
+      "scale": 1.175
+    },
+    {
+      "pos_xyz": [
+        -6.958,
+        -0.15,
+        -146.791
+      ],
+      "rot_xyz": [
+        -0.153,
+        6.197,
+        0.118
+      ],
+      "scale": 1.175
+    },
+    {
+      "pos_xyz": [
+        0.33,
+        0.65,
+        -145.964
+      ],
+      "rot_xyz": [
+        0.148,
+        2.85,
+        -0.188
+      ],
+      "scale": 1.155
+    },
+    {
+      "pos_xyz": [
+        -2.774,
+        -0.15,
+        -149.883
+      ],
+      "rot_xyz": [
+        0.239,
+        0.868,
+        0.033
+      ],
+      "scale": 1.155
+    },
+    {
+      "pos_xyz": [
+        4.354,
+        0.65,
+        -149.258
+      ],
+      "rot_xyz": [
+        -0.129,
+        5.079,
+        0.007
+      ],
+      "scale": 1.165
+    },
+    {
+      "pos_xyz": [
+        1.25,
+        -0.15,
+        -153.178
+      ],
+      "rot_xyz": [
+        -0.031,
+        2.729,
+        -0.241
+      ],
+      "scale": 1.165
+    },
+    {
+      "pos_xyz": [
+        8.884,
+        0.65,
+        -151.914
+      ],
+      "rot_xyz": [
+        -0.071,
+        1.918,
+        0.102
+      ],
+      "scale": 1.08
+    },
+    {
+      "pos_xyz": [
+        5.78,
+        -0.15,
+        -155.833
+      ],
+      "rot_xyz": [
+        -0.224,
+        2.897,
+        0.162
+      ],
+      "scale": 1.08
+    },
+    {
+      "pos_xyz": [
+        12.402,
+        0.65,
+        -155.847
+      ],
+      "rot_xyz": [
+        0.124,
+        3.009,
+        -0.051
+      ],
+      "scale": 1.185
+    },
+    {
+      "pos_xyz": [
+        9.298,
+        -0.15,
+        -159.767
+      ],
+      "rot_xyz": [
+        -0.246,
+        2.567,
+        -0.151
+      ],
+      "scale": 1.185
+    },
+    {
+      "pos_xyz": [
+        16.738,
+        0.65,
+        -158.749
+      ],
+      "rot_xyz": [
+        -0.233,
+        2.269,
+        0.195
+      ],
+      "scale": 1.136
+    },
+    {
+      "pos_xyz": [
+        13.633,
+        -0.15,
+        -162.668
+      ],
+      "rot_xyz": [
+        0.118,
+        6.025,
+        0.243
+      ],
+      "scale": 1.136
+    },
+    {
+      "pos_xyz": [
+        21.699,
+        0.65,
+        -160.86
+      ],
+      "rot_xyz": [
+        0.168,
+        0.708,
+        0.127
+      ],
+      "scale": 0.97
+    },
+    {
+      "pos_xyz": [
+        18.594,
+        -0.15,
+        -164.78
+      ],
+      "rot_xyz": [
+        -0.179,
+        4.712,
+        -0.201
+      ],
+      "scale": 0.97
+    },
+    {
+      "pos_xyz": [
+        24.754,
+        0.65,
+        -165.296
+      ],
+      "rot_xyz": [
+        -0.081,
+        3.363,
+        -0.22
+      ],
+      "scale": 1.153
+    },
+    {
+      "pos_xyz": [
+        21.608,
+        -0.15,
+        -169.182
+      ],
+      "rot_xyz": [
+        -0.088,
+        2.901,
+        0.07
+      ],
+      "scale": 1.153
+    },
+    {
+      "pos_xyz": [
+        29.48,
+        0.65,
+        -167.722
+      ],
+      "rot_xyz": [
+        0.235,
+        4.533,
+        -0.112
+      ],
+      "scale": 1.026
+    },
+    {
+      "pos_xyz": [
+        26.334,
+        -0.15,
+        -171.608
+      ],
+      "rot_xyz": [
+        -0.132,
+        0.238,
+        0.09
+      ],
+      "scale": 1.026
+    },
+    {
+      "pos_xyz": [
+        32.391,
+        0.65,
+        -172.391
+      ],
+      "rot_xyz": [
+        -0.034,
+        3.574,
+        -0.048
+      ],
+      "scale": 1.236
+    },
+    {
+      "pos_xyz": [
+        29.244,
+        -0.15,
+        -176.277
+      ],
+      "rot_xyz": [
+        -0.165,
+        4.765,
+        -0.014
+      ],
+      "scale": 1.236
+    },
+    {
+      "pos_xyz": [
+        37.74,
+        0.65,
+        -174.048
+      ],
+      "rot_xyz": [
+        -0.186,
+        1.823,
+        -0.216
+      ],
+      "scale": 0.993
+    },
+    {
+      "pos_xyz": [
+        34.594,
+        -0.15,
+        -177.934
+      ],
+      "rot_xyz": [
+        -0.149,
+        1.425,
+        0.134
+      ],
+      "scale": 0.993
+    },
+    {
+      "pos_xyz": [
+        41.462,
+        0.65,
+        -177.715
+      ],
+      "rot_xyz": [
+        -0.141,
+        5.61,
+        -0.058
+      ],
+      "scale": 1.052
+    },
+    {
+      "pos_xyz": [
+        38.316,
+        -0.15,
+        -181.601
+      ],
+      "rot_xyz": [
+        0.198,
+        2.03,
+        -0.059
+      ],
+      "scale": 1.052
+    },
+    {
+      "pos_xyz": [
+        45.777,
+        0.65,
+        -180.649
+      ],
+      "rot_xyz": [
+        0.152,
+        2.742,
+        -0.014
+      ],
+      "scale": 1.002
+    },
+    {
+      "pos_xyz": [
+        42.631,
+        -0.15,
+        -184.535
+      ],
+      "rot_xyz": [
+        0.144,
+        2.102,
+        0.106
+      ],
+      "scale": 1.002
+    },
+    {
+      "pos_xyz": [
+        49.534,
+        0.65,
+        -184.272
+      ],
+      "rot_xyz": [
+        0.072,
+        4.24,
+        -0.205
+      ],
+      "scale": 1.054
+    },
+    {
+      "pos_xyz": [
+        46.388,
+        -0.15,
+        -188.158
+      ],
+      "rot_xyz": [
+        -0.068,
+        6.013,
+        0.24
+      ],
+      "scale": 1.054
+    },
+    {
+      "pos_xyz": [
+        53.727,
+        0.65,
+        -187.357
+      ],
+      "rot_xyz": [
+        0.184,
+        4.142,
+        0.077
+      ],
+      "scale": 1.026
+    },
+    {
+      "pos_xyz": [
+        50.581,
+        -0.15,
+        -191.243
+      ],
+      "rot_xyz": [
+        0.052,
+        1.336,
+        0.034
+      ],
+      "scale": 1.026
+    },
+    {
+      "pos_xyz": [
+        57.314,
+        0.65,
+        -191.19
+      ],
+      "rot_xyz": [
+        0.213,
+        4.39,
+        0.026
+      ],
+      "scale": 1.11
+    },
+    {
+      "pos_xyz": [
+        54.168,
+        -0.15,
+        -195.076
+      ],
+      "rot_xyz": [
+        -0.058,
+        4.568,
+        -0.007
+      ],
+      "scale": 1.11
+    },
+    {
+      "pos_xyz": [
+        60.534,
+        0.65,
+        -195.151
+      ],
+      "rot_xyz": [
+        0.199,
+        2.093,
+        -0.095
+      ],
+      "scale": 1.223
+    },
+    {
+      "pos_xyz": [
+        57.243,
+        -0.15,
+        -198.915
+      ],
+      "rot_xyz": [
+        0.197,
+        3.739,
+        0.11
+      ],
+      "scale": 1.223
+    },
+    {
+      "pos_xyz": [
+        64.691,
+        0.65,
+        -198.297
+      ],
+      "rot_xyz": [
+        -0.225,
+        5.287,
+        0.222
+      ],
+      "scale": 1.18
+    },
+    {
+      "pos_xyz": [
+        61.399,
+        -0.15,
+        -202.061
+      ],
+      "rot_xyz": [
+        -0.197,
+        1.186,
+        -0.245
+      ],
+      "scale": 1.18
+    },
+    {
+      "pos_xyz": [
+        69.02,
+        0.65,
+        -201.247
+      ],
+      "rot_xyz": [
+        0.163,
+        3.611,
+        -0.05
+      ],
+      "scale": 1.107
+    },
+    {
+      "pos_xyz": [
+        65.728,
+        -0.15,
+        -205.01
+      ],
+      "rot_xyz": [
+        -0.14,
+        2.365,
+        -0.044
+      ],
+      "scale": 1.107
+    }
+  ],
+  "parapet_piers": [
+    {
+      "pos_xyz": [
+        -344.884,
+        3.8,
+        33.768
+      ],
+      "yaw_rad": 1.8896
+    },
+    {
+      "pos_xyz": [
+        -327.791,
+        3.8,
+        28.127
+      ],
+      "yaw_rad": 1.8896
+    },
+    {
+      "pos_xyz": [
+        -310.504,
+        3.8,
+        23.353
+      ],
+      "yaw_rad": 1.6474
+    },
+    {
+      "pos_xyz": [
+        -292.839,
+        3.8,
+        22.418
+      ],
+      "yaw_rad": 1.9439
+    },
+    {
+      "pos_xyz": [
+        -276.077,
+        3.8,
+        15.857
+      ],
+      "yaw_rad": 1.9439
+    },
+    {
+      "pos_xyz": [
+        -259.316,
+        3.8,
+        9.296
+      ],
+      "yaw_rad": 1.9439
+    },
+    {
+      "pos_xyz": [
+        -242.772,
+        3.8,
+        2.205
+      ],
+      "yaw_rad": 1.9793
+    },
+    {
+      "pos_xyz": [
+        -226.253,
+        3.8,
+        -4.945
+      ],
+      "yaw_rad": 1.9793
+    },
+    {
+      "pos_xyz": [
+        -209.863,
+        3.8,
+        -12.377
+      ],
+      "yaw_rad": 2.0217
+    },
+    {
+      "pos_xyz": [
+        -193.662,
+        3.8,
+        -20.221
+      ],
+      "yaw_rad": 2.0217
+    },
+    {
+      "pos_xyz": [
+        -177.462,
+        3.8,
+        -28.065
+      ],
+      "yaw_rad": 2.0217
+    },
+    {
+      "pos_xyz": [
+        -161.552,
+        3.8,
+        -36.48
+      ],
+      "yaw_rad": 2.0637
+    },
+    {
+      "pos_xyz": [
+        -145.694,
+        3.8,
+        -44.997
+      ],
+      "yaw_rad": 2.0637
+    },
+    {
+      "pos_xyz": [
+        -129.847,
+        3.8,
+        -53.532
+      ],
+      "yaw_rad": 2.0917
+    },
+    {
+      "pos_xyz": [
+        -114.235,
+        3.8,
+        -62.491
+      ],
+      "yaw_rad": 2.0917
+    },
+    {
+      "pos_xyz": [
+        -98.622,
+        3.8,
+        -71.449
+      ],
+      "yaw_rad": 2.0917
+    },
+    {
+      "pos_xyz": [
+        -83.139,
+        3.8,
+        -80.616
+      ],
+      "yaw_rad": 2.158
+    },
+    {
+      "pos_xyz": [
+        -68.154,
+        3.8,
+        -90.589
+      ],
+      "yaw_rad": 2.158
+    },
+    {
+      "pos_xyz": [
+        -53.169,
+        3.8,
+        -100.561
+      ],
+      "yaw_rad": 2.158
+    },
+    {
+      "pos_xyz": [
+        -38.184,
+        3.8,
+        -110.534
+      ],
+      "yaw_rad": 2.158
+    },
+    {
+      "pos_xyz": [
+        -23.835,
+        3.8,
+        -121.397
+      ],
+      "yaw_rad": 2.2228
+    },
+    {
+      "pos_xyz": [
+        -9.526,
+        3.8,
+        -132.319
+      ],
+      "yaw_rad": 2.2228
+    },
+    {
+      "pos_xyz": [
+        4.695,
+        3.8,
+        -143.351
+      ],
+      "yaw_rad": 2.2406
+    },
+    {
+      "pos_xyz": [
+        18.806,
+        3.8,
+        -154.527
+      ],
+      "yaw_rad": 2.2406
+    },
+    {
+      "pos_xyz": [
+        32.865,
+        3.8,
+        -165.766
+      ],
+      "yaw_rad": 2.2514
+    },
+    {
+      "pos_xyz": [
+        46.855,
+        3.8,
+        -177.093
+      ],
+      "yaw_rad": 2.2514
+    },
+    {
+      "pos_xyz": [
+        60.845,
+        3.8,
+        -188.419
+      ],
+      "yaw_rad": 2.2514
+    }
+  ],
+  "bollards": [
+    {
+      "pos_xyz": [
+        16.165,
+        4.2,
+        -5.757
+      ],
+      "yaw_rad": 2.2826
+    },
+    {
+      "pos_xyz": [
+        67.672,
+        4.2,
+        -50.139
+      ],
+      "yaw_rad": 2.2811
+    },
+    {
+      "pos_xyz": [
+        94.336,
+        4.2,
+        -71.787
+      ],
+      "yaw_rad": 2.3443
+    },
+    {
+      "pos_xyz": [
+        120.028,
+        4.2,
+        -92.609
+      ],
+      "yaw_rad": 2.2002
+    }
+  ],
+  "awnings": [
+    {
+      "pos_xyz": [
+        -12.108,
+        7.6,
+        -49.932
+      ],
+      "yaw_rad": -2.598,
+      "color_index": 2
+    },
+    {
+      "pos_xyz": [
+        -135.116,
+        7.6,
+        116.667
+      ],
+      "yaw_rad": 2.3695,
+      "color_index": 1
+    },
+    {
+      "pos_xyz": [
+        -116.227,
+        7.6,
+        96.853
+      ],
+      "yaw_rad": 2.3695,
+      "color_index": 0
+    },
+    {
+      "pos_xyz": [
+        -87.75,
+        7.6,
+        67.416
+      ],
+      "yaw_rad": 2.3993,
+      "color_index": 2
+    },
+    {
+      "pos_xyz": [
+        -54.075,
+        7.6,
+        -17.024
+      ],
+      "yaw_rad": 0.5783,
+      "color_index": 1
+    },
+    {
+      "pos_xyz": [
+        -20.109,
+        7.6,
+        -42.077
+      ],
+      "yaw_rad": 0.5677,
+      "color_index": 1
+    },
+    {
+      "pos_xyz": [
+        -237.181,
+        7.6,
+        168.85
+      ],
+      "yaw_rad": 0.3583,
+      "color_index": 2
+    },
+    {
+      "pos_xyz": [
+        75.413,
+        7.6,
+        -40.94
+      ],
+      "yaw_rad": 2.339,
+      "color_index": 1
+    },
+    {
+      "pos_xyz": [
+        -259.115,
+        7.6,
+        123.513
+      ],
+      "yaw_rad": 0.3421,
+      "color_index": 0
+    },
+    {
+      "pos_xyz": [
+        -207.165,
+        7.6,
+        155.728
+      ],
+      "yaw_rad": 0.3709,
+      "color_index": 1
+    },
+    {
+      "pos_xyz": [
+        99.463,
+        7.6,
+        -30.861
+      ],
+      "yaw_rad": -1.1565,
+      "color_index": 1
+    }
+  ],
+  "rooftop_clutter": [
+    {
+      "kind": "ac_unit",
+      "pos_xyz": [
+        3.145,
+        18.0,
+        -60.135
+      ],
+      "yaw_rad": 1.078
+    },
+    {
+      "kind": "ac_unit",
+      "pos_xyz": [
+        -123.879,
+        21.2,
+        131.068
+      ],
+      "yaw_rad": 5.659
+    },
+    {
+      "kind": "water_tank",
+      "pos_xyz": [
+        -104.738,
+        24.4,
+        107.935
+      ],
+      "yaw_rad": 4.814
+    },
+    {
+      "kind": "water_tank",
+      "pos_xyz": [
+        -74.876,
+        18.0,
+        73.731
+      ],
+      "yaw_rad": 5.655
+    },
+    {
+      "kind": "water_tank",
+      "pos_xyz": [
+        -70.514,
+        21.2,
+        -6.727
+      ],
+      "yaw_rad": 0.609
+    },
+    {
+      "kind": "ac_unit",
+      "pos_xyz": [
+        -32.603,
+        18.0,
+        -34.191
+      ],
+      "yaw_rad": 3.303
+    },
+    {
+      "kind": "ac_unit",
+      "pos_xyz": [
+        -255.157,
+        21.2,
+        179.94
+      ],
+      "yaw_rad": 3.565
+    },
+    {
+      "kind": "ac_unit",
+      "pos_xyz": [
+        79.151,
+        21.2,
+        -32.07
+      ],
+      "yaw_rad": 3.94
+    },
+    {
+      "kind": "ac_unit",
+      "pos_xyz": [
+        -235.804,
+        21.2,
+        118.777
+      ],
+      "yaw_rad": 4.828
+    },
+    {
+      "kind": "water_tank",
+      "pos_xyz": [
+        -272.693,
+        21.2,
+        128.572
+      ],
+      "yaw_rad": 0.189
+    },
+    {
+      "kind": "ac_unit",
+      "pos_xyz": [
+        -222.173,
+        24.4,
+        162.288
+      ],
+      "yaw_rad": 6.211
+    },
+    {
+      "kind": "ac_unit",
+      "pos_xyz": [
+        -242.043,
+        21.2,
+        206.879
+      ],
+      "yaw_rad": 1.196
+    },
+    {
+      "kind": "water_tank",
+      "pos_xyz": [
+        79.764,
+        18.0,
+        -130.677
+      ],
+      "yaw_rad": 5.864
+    },
+    {
+      "kind": "ac_unit",
+      "pos_xyz": [
+        94.657,
+        43.6,
+        -45.336
+      ],
+      "yaw_rad": 2.69
+    }
+  ],
+  "parked_cars": [
+    {
+      "kind": "sedan",
+      "pos_xyz": [
+        -260.305,
+        4.2,
+        167.089
+      ],
+      "yaw_rad": 1.9204,
+      "color_index": 1
+    },
+    {
+      "kind": "sedan",
+      "pos_xyz": [
+        -239.635,
+        4.2,
+        159.554
+      ],
+      "yaw_rad": 1.9204,
+      "color_index": 1
+    },
+    {
+      "kind": "sedan",
+      "pos_xyz": [
+        -218.966,
+        4.2,
+        152.018
+      ],
+      "yaw_rad": 1.9204,
+      "color_index": 1
+    },
+    {
+      "kind": "alex_taxi",
+      "pos_xyz": [
+        -198.252,
+        4.2,
+        144.422
+      ],
+      "yaw_rad": 1.9347,
+      "color_index": 1
+    },
+    {
+      "kind": "sedan",
+      "pos_xyz": [
+        -177.406,
+        4.2,
+        136.228
+      ],
+      "yaw_rad": 2.0264,
+      "color_index": 1
+    },
+    {
+      "kind": "sedan",
+      "pos_xyz": [
+        -157.675,
+        4.2,
+        125.898
+      ],
+      "yaw_rad": 2.0906,
+      "color_index": 1
+    },
+    {
+      "kind": "sedan",
+      "pos_xyz": [
+        -139.218,
+        4.2,
+        112.577
+      ],
+      "yaw_rad": 2.2746,
+      "color_index": 1
+    },
+    {
+      "kind": "sedan",
+      "pos_xyz": [
+        -122.568,
+        4.2,
+        97.654
+      ],
+      "yaw_rad": 2.3573,
+      "color_index": 1
+    },
+    {
+      "kind": "sedan",
+      "pos_xyz": [
+        -107.029,
+        4.2,
+        82.08
+      ],
+      "yaw_rad": 2.3573,
+      "color_index": 1
+    },
+    {
+      "kind": "sedan",
+      "pos_xyz": [
+        -91.489,
+        4.2,
+        66.507
+      ],
+      "yaw_rad": 2.3573,
+      "color_index": 1
+    },
+    {
+      "kind": "sedan",
+      "pos_xyz": [
+        -75.95,
+        4.2,
+        50.934
+      ],
+      "yaw_rad": 2.3573,
+      "color_index": 1
+    },
+    {
+      "kind": "alex_taxi",
+      "pos_xyz": [
+        -302.455,
+        4.2,
+        107.102
+      ],
+      "yaw_rad": -2.7836,
+      "color_index": 0
+    },
+    {
+      "kind": "sedan",
+      "pos_xyz": [
+        -310.163,
+        4.2,
+        86.496
+      ],
+      "yaw_rad": -2.7836,
+      "color_index": 0
+    },
+    {
+      "kind": "alex_taxi",
+      "pos_xyz": [
+        -212.46,
+        4.2,
+        246.236
+      ],
+      "yaw_rad": -2.361,
+      "color_index": 3
+    },
+    {
+      "kind": "sedan",
+      "pos_xyz": [
+        -227.942,
+        4.2,
+        230.605
+      ],
+      "yaw_rad": -2.361,
+      "color_index": 3
+    },
+    {
+      "kind": "sedan",
+      "pos_xyz": [
+        -250.541,
+        4.2,
+        136.651
+      ],
+      "yaw_rad": -2.7808,
+      "color_index": 0
+    },
+    {
+      "kind": "sedan",
+      "pos_xyz": [
+        -258.308,
+        4.2,
+        116.068
+      ],
+      "yaw_rad": -2.7808,
+      "color_index": 0
+    },
+    {
+      "kind": "sedan",
+      "pos_xyz": [
+        -266.074,
+        4.2,
+        95.484
+      ],
+      "yaw_rad": -2.7808,
+      "color_index": 0
+    },
+    {
+      "kind": "alex_taxi",
+      "pos_xyz": [
+        -273.841,
+        4.2,
+        74.901
+      ],
+      "yaw_rad": -2.7808,
+      "color_index": 0
+    },
+    {
+      "kind": "sedan",
+      "pos_xyz": [
+        -206.798,
+        4.2,
+        167.968
+      ],
+      "yaw_rad": -1.1426,
+      "color_index": 2
+    },
+    {
+      "kind": "sedan",
+      "pos_xyz": [
+        -226.812,
+        4.2,
+        177.103
+      ],
+      "yaw_rad": -1.1426,
+      "color_index": 2
+    },
+    {
+      "kind": "alex_taxi",
+      "pos_xyz": [
+        -246.825,
+        4.2,
+        186.238
+      ],
+      "yaw_rad": -1.1426,
+      "color_index": 2
+    },
+    {
+      "kind": "sedan",
+      "pos_xyz": [
+        -6.333,
+        4.2,
+        -35.178
+      ],
+      "yaw_rad": -2.594,
+      "color_index": 2
+    },
+    {
+      "kind": "alex_taxi",
+      "pos_xyz": [
+        -17.786,
+        4.2,
+        -53.962
+      ],
+      "yaw_rad": -2.594,
+      "color_index": 2
+    },
+    {
+      "kind": "sedan",
+      "pos_xyz": [
+        117.329,
+        4.2,
+        -126.193
+      ],
+      "yaw_rad": -2.3851,
+      "color_index": 3
+    },
+    {
+      "kind": "alex_taxi",
+      "pos_xyz": [
+        102.228,
+        4.2,
+        -142.193
+      ],
+      "yaw_rad": -2.3851,
+      "color_index": 3
+    },
+    {
+      "kind": "sedan",
+      "pos_xyz": [
+        -40.063,
+        4.2,
+        -13.275
+      ],
+      "yaw_rad": -2.5554,
+      "color_index": 2
+    },
+    {
+      "kind": "sedan",
+      "pos_xyz": [
+        -52.233,
+        4.2,
+        -31.602
+      ],
+      "yaw_rad": -2.5554,
+      "color_index": 2
+    },
+    {
+      "kind": "sedan",
+      "pos_xyz": [
+        -29.13,
+        4.2,
+        68.268
+      ],
+      "yaw_rad": 2.3992,
+      "color_index": 0
+    },
+    {
+      "kind": "alex_taxi",
+      "pos_xyz": [
+        -14.258,
+        4.2,
+        52.057
+      ],
+      "yaw_rad": 2.3992,
+      "color_index": 0
+    },
+    {
+      "kind": "alex_taxi",
+      "pos_xyz": [
+        0.615,
+        4.2,
+        35.846
+      ],
+      "yaw_rad": 2.3992,
+      "color_index": 0
+    },
+    {
+      "kind": "alex_taxi",
+      "pos_xyz": [
+        15.487,
+        4.2,
+        19.634
+      ],
+      "yaw_rad": 2.3992,
+      "color_index": 0
+    },
+    {
+      "kind": "sedan",
+      "pos_xyz": [
+        30.382,
+        4.2,
+        3.454
+      ],
+      "yaw_rad": 2.3975,
+      "color_index": 2
+    },
+    {
+      "kind": "sedan",
+      "pos_xyz": [
+        45.283,
+        4.2,
+        -12.732
+      ],
+      "yaw_rad": 2.3975,
+      "color_index": 2
+    },
+    {
+      "kind": "sedan",
+      "pos_xyz": [
+        60.31,
+        4.2,
+        -28.63
+      ],
+      "yaw_rad": 2.3698,
+      "color_index": 2
+    },
+    {
+      "kind": "sedan",
+      "pos_xyz": [
+        76.033,
+        4.2,
+        -43.689
+      ],
+      "yaw_rad": 2.3192,
+      "color_index": 2
+    },
+    {
+      "kind": "sedan",
+      "pos_xyz": [
+        92.381,
+        4.2,
+        -58.151
+      ],
+      "yaw_rad": 2.2808,
+      "color_index": 2
+    },
+    {
+      "kind": "sedan",
+      "pos_xyz": [
+        109.343,
+        4.2,
+        -71.517
+      ],
+      "yaw_rad": 2.1927,
+      "color_index": 2
+    },
+    {
+      "kind": "sedan",
+      "pos_xyz": [
+        127.161,
+        4.2,
+        -83.866
+      ],
+      "yaw_rad": 2.1218,
+      "color_index": 2
+    },
+    {
+      "kind": "sedan",
+      "pos_xyz": [
+        33.574,
+        4.2,
+        -62.079
+      ],
+      "yaw_rad": -2.5768,
+      "color_index": 1
+    },
+    {
+      "kind": "sedan",
+      "pos_xyz": [
+        21.799,
+        4.2,
+        -80.663
+      ],
+      "yaw_rad": -2.5768,
+      "color_index": 1
+    },
+    {
+      "kind": "sedan",
+      "pos_xyz": [
+        79.093,
+        4.2,
+        -94.331
+      ],
+      "yaw_rad": -2.4661,
+      "color_index": 2
+    },
+    {
+      "kind": "alex_taxi",
+      "pos_xyz": [
+        65.336,
+        4.2,
+        -111.5
+      ],
+      "yaw_rad": -2.4661,
+      "color_index": 2
+    },
+    {
+      "kind": "sedan",
+      "pos_xyz": [
+        101.975,
+        4.2,
+        -57.705
+      ],
+      "yaw_rad": 0.4324,
+      "color_index": 0
+    },
+    {
+      "kind": "alex_taxi",
+      "pos_xyz": [
+        111.195,
+        4.2,
+        -37.73
+      ],
+      "yaw_rad": 0.4324,
+      "color_index": 0
+    },
+    {
+      "kind": "sedan",
+      "pos_xyz": [
+        120.413,
+        4.2,
+        -17.755
+      ],
+      "yaw_rad": 0.4323,
+      "color_index": 0
+    },
+    {
+      "kind": "sedan",
+      "pos_xyz": [
+        129.632,
+        4.2,
+        2.221
+      ],
+      "yaw_rad": 0.4326,
+      "color_index": 0
+    },
+    {
+      "kind": "alex_taxi",
+      "pos_xyz": [
+        138.854,
+        4.2,
+        22.195
+      ],
+      "yaw_rad": 0.4324,
+      "color_index": 2
+    },
+    {
+      "kind": "sedan",
+      "pos_xyz": [
+        22.541,
+        4.2,
+        125.255
+      ],
+      "yaw_rad": 2.1205,
+      "color_index": 3
+    },
+    {
+      "kind": "alex_taxi",
+      "pos_xyz": [
+        41.3,
+        4.2,
+        113.762
+      ],
+      "yaw_rad": 2.1205,
+      "color_index": 3
+    },
+    {
+      "kind": "sedan",
+      "pos_xyz": [
+        60.06,
+        4.2,
+        102.269
+      ],
+      "yaw_rad": 2.1205,
+      "color_index": 3
+    },
+    {
+      "kind": "sedan",
+      "pos_xyz": [
+        78.912,
+        4.2,
+        90.98
+      ],
+      "yaw_rad": 2.1097,
+      "color_index": 3
+    },
+    {
+      "kind": "alex_taxi",
+      "pos_xyz": [
+        97.794,
+        4.2,
+        79.689
+      ],
+      "yaw_rad": 2.1097,
+      "color_index": 3
+    },
+    {
+      "kind": "alex_taxi",
+      "pos_xyz": [
+        116.674,
+        4.2,
+        68.366
+      ],
+      "yaw_rad": 2.1162,
+      "color_index": 3
+    },
+    {
+      "kind": "sedan",
+      "pos_xyz": [
+        135.482,
+        4.2,
+        56.953
+      ],
+      "yaw_rad": 2.1162,
+      "color_index": 3
+    },
+    {
+      "kind": "alex_taxi",
+      "pos_xyz": [
+        154.261,
+        4.2,
+        45.603
+      ],
+      "yaw_rad": 2.0924,
+      "color_index": 3
+    },
+    {
+      "kind": "alex_taxi",
+      "pos_xyz": [
+        173.336,
+        4.2,
+        34.642
+      ],
+      "yaw_rad": 2.0924,
+      "color_index": 3
+    },
+    {
+      "kind": "sedan",
+      "pos_xyz": [
+        192.479,
+        4.2,
+        23.628
+      ],
+      "yaw_rad": 2.1281,
+      "color_index": 3
+    },
+    {
+      "kind": "sedan",
+      "pos_xyz": [
+        112.34,
+        4.2,
+        -110.696
+      ],
+      "yaw_rad": -0.9061,
+      "color_index": 1
+    },
+    {
+      "kind": "sedan",
+      "pos_xyz": [
+        95.023,
+        4.2,
+        -97.126
+      ],
+      "yaw_rad": -0.9061,
+      "color_index": 1
+    },
+    {
+      "kind": "sedan",
+      "pos_xyz": [
+        77.721,
+        4.2,
+        -83.927
+      ],
+      "yaw_rad": -0.9589,
+      "color_index": 1
+    },
+    {
+      "kind": "sedan",
+      "pos_xyz": [
+        59.712,
+        4.2,
+        -71.29
+      ],
+      "yaw_rad": -0.9589,
+      "color_index": 1
+    },
+    {
+      "kind": "alex_taxi",
+      "pos_xyz": [
+        41.703,
+        4.2,
+        -58.654
+      ],
+      "yaw_rad": -0.9589,
+      "color_index": 1
+    },
+    {
+      "kind": "sedan",
+      "pos_xyz": [
+        23.606,
+        4.2,
+        -46.3
+      ],
+      "yaw_rad": -0.9787,
+      "color_index": 1
+    },
+    {
+      "kind": "sedan",
+      "pos_xyz": [
+        5.351,
+        4.2,
+        -34.021
+      ],
+      "yaw_rad": -0.9787,
+      "color_index": 1
+    },
+    {
+      "kind": "sedan",
+      "pos_xyz": [
+        -12.929,
+        4.2,
+        -21.891
+      ],
+      "yaw_rad": -0.9924,
+      "color_index": 1
+    },
+    {
+      "kind": "sedan",
+      "pos_xyz": [
+        -31.351,
+        4.2,
+        -9.864
+      ],
+      "yaw_rad": -0.9924,
+      "color_index": 1
+    },
+    {
+      "kind": "alex_taxi",
+      "pos_xyz": [
+        -49.622,
+        4.2,
+        2.658
+      ],
+      "yaw_rad": -0.9577,
+      "color_index": 1
+    },
+    {
+      "kind": "sedan",
+      "pos_xyz": [
+        -67.614,
+        4.2,
+        15.317
+      ],
+      "yaw_rad": -0.9577,
+      "color_index": 1
+    },
+    {
+      "kind": "alex_taxi",
+      "pos_xyz": [
+        -72.312,
+        4.2,
+        18.678
+      ],
+      "yaw_rad": -2.3597,
+      "color_index": 2
+    },
+    {
+      "kind": "alex_taxi",
+      "pos_xyz": [
+        -87.778,
+        4.2,
+        3.054
+      ],
+      "yaw_rad": -2.3634,
+      "color_index": 2
+    },
+    {
+      "kind": "alex_taxi",
+      "pos_xyz": [
+        -103.221,
+        4.2,
+        -12.614
+      ],
+      "yaw_rad": -2.3634,
+      "color_index": 2
+    },
+    {
+      "kind": "sedan",
+      "pos_xyz": [
+        -193.437,
+        4.2,
+        184.38
+      ],
+      "yaw_rad": -0.8405,
+      "color_index": 1
+    },
+    {
+      "kind": "alex_taxi",
+      "pos_xyz": [
+        -209.826,
+        4.2,
+        199.057
+      ],
+      "yaw_rad": -0.8405,
+      "color_index": 1
+    },
+    {
+      "kind": "sedan",
+      "pos_xyz": [
+        -226.215,
+        4.2,
+        213.733
+      ],
+      "yaw_rad": -0.8405,
+      "color_index": 1
+    },
+    {
+      "kind": "sedan",
+      "pos_xyz": [
+        -99.615,
+        4.2,
+        43.546
+      ],
+      "yaw_rad": -0.744,
+      "color_index": 3
+    },
+    {
+      "kind": "sedan",
+      "pos_xyz": [
+        -114.515,
+        4.2,
+        59.732
+      ],
+      "yaw_rad": -0.744,
+      "color_index": 3
+    },
+    {
+      "kind": "sedan",
+      "pos_xyz": [
+        -129.415,
+        4.2,
+        75.918
+      ],
+      "yaw_rad": -0.744,
+      "color_index": 3
+    },
+    {
+      "kind": "sedan",
+      "pos_xyz": [
+        -144.164,
+        4.2,
+        91.558
+      ],
+      "yaw_rad": -0.8553,
+      "color_index": 3
+    },
+    {
+      "kind": "sedan",
+      "pos_xyz": [
+        -160.908,
+        4.2,
+        104.882
+      ],
+      "yaw_rad": -0.9831,
+      "color_index": 3
+    },
+    {
+      "kind": "sedan",
+      "pos_xyz": [
+        -179.482,
+        4.2,
+        115.697
+      ],
+      "yaw_rad": -1.0909,
+      "color_index": 3
+    },
+    {
+      "kind": "sedan",
+      "pos_xyz": [
+        -199.317,
+        4.2,
+        124.333
+      ],
+      "yaw_rad": -1.1723,
+      "color_index": 3
+    },
+    {
+      "kind": "sedan",
+      "pos_xyz": [
+        -219.608,
+        4.2,
+        132.569
+      ],
+      "yaw_rad": -1.1948,
+      "color_index": 3
+    },
+    {
+      "kind": "sedan",
+      "pos_xyz": [
+        -240.071,
+        4.2,
+        140.648
+      ],
+      "yaw_rad": -1.1948,
+      "color_index": 3
+    },
+    {
+      "kind": "sedan",
+      "pos_xyz": [
+        -260.525,
+        4.2,
+        148.261
+      ],
+      "yaw_rad": -1.2337,
+      "color_index": 3
+    },
+    {
+      "kind": "sedan",
+      "pos_xyz": [
+        -26.49,
+        4.2,
+        120.551
+      ],
+      "yaw_rad": 2.1863,
+      "color_index": 2
+    },
+    {
+      "kind": "alex_taxi",
+      "pos_xyz": [
+        -15.098,
+        4.2,
+        159.426
+      ],
+      "yaw_rad": -2.6133,
+      "color_index": 3
+    },
+    {
+      "kind": "sedan",
+      "pos_xyz": [
+        -26.19,
+        4.2,
+        140.426
+      ],
+      "yaw_rad": -2.6131,
+      "color_index": 3
+    },
+    {
+      "kind": "sedan",
+      "pos_xyz": [
+        -37.283,
+        4.2,
+        121.428
+      ],
+      "yaw_rad": -2.6132,
+      "color_index": 3
+    },
+    {
+      "kind": "sedan",
+      "pos_xyz": [
+        -48.375,
+        4.2,
+        102.429
+      ],
+      "yaw_rad": -2.6132,
+      "color_index": 3
+    },
+    {
+      "kind": "alex_taxi",
+      "pos_xyz": [
+        -8.084,
+        4.2,
+        127.056
+      ],
+      "yaw_rad": -0.8066,
+      "color_index": 0
+    },
+    {
+      "kind": "sedan",
+      "pos_xyz": [
+        -162.234,
+        4.2,
+        192.227
+      ],
+      "yaw_rad": -2.2646,
+      "color_index": 2
+    },
+    {
+      "kind": "sedan",
+      "pos_xyz": [
+        -179.148,
+        4.2,
+        178.159
+      ],
+      "yaw_rad": -2.2646,
+      "color_index": 2
+    },
+    {
+      "kind": "sedan",
+      "pos_xyz": [
+        -193.275,
+        4.2,
+        162.934
+      ],
+      "yaw_rad": -2.708,
+      "color_index": 2
+    },
+    {
+      "kind": "sedan",
+      "pos_xyz": [
+        -199.777,
+        4.2,
+        142.433
+      ],
+      "yaw_rad": -2.8764,
+      "color_index": 2
+    },
+    {
+      "kind": "sedan",
+      "pos_xyz": [
+        -208.118,
+        4.2,
+        121.724
+      ],
+      "yaw_rad": -2.7315,
+      "color_index": 0
+    },
+    {
+      "kind": "sedan",
+      "pos_xyz": [
+        -216.888,
+        4.2,
+        101.547
+      ],
+      "yaw_rad": -2.7315,
+      "color_index": 0
+    },
+    {
+      "kind": "alex_taxi",
+      "pos_xyz": [
+        -225.659,
+        4.2,
+        81.371
+      ],
+      "yaw_rad": -2.7315,
+      "color_index": 0
+    },
+    {
+      "kind": "sedan",
+      "pos_xyz": [
+        -234.43,
+        4.2,
+        61.195
+      ],
+      "yaw_rad": -2.7315,
+      "color_index": 0
+    },
+    {
+      "kind": "sedan",
+      "pos_xyz": [
+        -37.708,
+        4.2,
+        53.699
+      ],
+      "yaw_rad": -2.3622,
+      "color_index": 1
+    },
+    {
+      "kind": "sedan",
+      "pos_xyz": [
+        -53.171,
+        4.2,
+        38.05
+      ],
+      "yaw_rad": -2.3622,
+      "color_index": 1
+    }
+  ],
+  "spawn_points": [
+    {
+      "spawn_id": "spawn_raml_bahri_eastbound",
+      "route_id": "raml_blue_main",
+      "edge_id": "seg_00_raml_terminus__bahri_main_trunk",
+      "start_offset_m": 28.0,
+      "direction": 1,
+      "line_type": "RAML",
+      "pos_xyz": [
+        21.201,
+        4.2,
+        -18.29
+      ]
+    },
+    {
+      "spawn_id": "spawn_raml_qibly_bay2",
+      "route_id": "raml_blue_bay2",
+      "edge_id": "seg_00_raml_terminus__raml_stub_bay_2",
+      "start_offset_m": 25.0,
+      "direction": 1,
+      "line_type": "RAML",
+      "pos_xyz": [
+        20.0,
+        4.2,
+        -15.0
+      ]
+    },
+    {
+      "spawn_id": "spawn_madina_west_approach",
+      "route_id": "madina_yellow_city",
+      "edge_id": "seg_00_raml_terminus__city_tram_west_qibly",
+      "start_offset_m": 40.0,
+      "direction": 1,
+      "line_type": "MADINA",
+      "pos_xyz": [
+        -200.0,
+        4.2,
+        130.0
+      ]
+    }
+  ]
+}

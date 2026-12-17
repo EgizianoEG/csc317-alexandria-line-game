@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://38tcqg35rhgc"
+path="res://.godot/imported/StreetWall.obj-1d5141115346ad4e2453c4db5311dd8f.mesh"
+
+[deps]
+
+files=["res://.godot/imported/StreetWall.obj-1d5141115346ad4e2453c4db5311dd8f.mesh"]
+
+source_file="res://assets/models/world/raml/urban/StreetWall.obj"
+dest_files=["res://.godot/imported/StreetWall.obj-1d5141115346ad4e2453c4db5311dd8f.mesh", "res://.godot/imported/StreetWall.obj-1d5141115346ad4e2453c4db5311dd8f.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

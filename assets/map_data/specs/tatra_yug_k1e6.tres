@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="TramSpec" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/data/tram_spec.gd" id="1_spec"]
+
+[resource]
+script = ExtResource("1_spec")
+model_id = "tatra_yug_k1e6"
+display_name = "Tatra-Yug K1E6 (Raml)"
+scene_path = "res://scenes/tram/tatra_yug_k1e6.tscn"
+line_type = "RAML"
+car_lengths_m = PackedFloat32Array(15.4)
+bogie_spacings_m = PackedFloat32Array(7.5)
+carbody_width_m = 2.45
+carbody_height_m = 3.45
+pantograph_height_m = 5.7
+door_offsets_m = PackedFloat32Array(-4.6, 0.0, 4.6)
+max_speed_mps = 18.0
+accel_mps2 = 1.2
+brake_mps2 = 1.5

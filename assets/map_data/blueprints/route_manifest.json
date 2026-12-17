@@ -1,0 +1,189 @@
+{
+  "schema_version": "1.0.0",
+  "execution_mode": "bootstrap",
+  "corridor_spine": {
+    "origin_godot_xz": [0.0, 0.0],
+    "unit_dir_xz": [0.867837, -0.496848],
+    "qibly_normal_xz": [0.496848, 0.867837],
+    "bahri_normal_xz": [-0.496848, -0.867837]
+  },
+  "verified_osm_ways": {
+    "bahri_main_trunk": [530266075, 624199073],
+    "qibly_main_trunk": [28817577, 509241424],
+    "raml_stub_bays": [178125340, 614224642],
+    "raml_platforms": [614224646, 614224647],
+    "qaed_ibrahim_loop": [687668606],
+    "city_tram_approaches": [44639695, 509244232, 1181222683],
+    "coastline": 9557087,
+    "overpasses": [1181247153, 1181247152, 1181247150]
+  },
+  "verified_switches": [
+    {
+      "switch_id": "sw_raml_stub_south",
+      "osm_node_id": 5810380947,
+      "segment_id": "seg_00_raml_terminus",
+      "junction_name": "Mahatet El Raml South Stub Turnout",
+      "default_aspect": "STRAIGHT"
+    },
+    {
+      "switch_id": "sw_raml_throat_west",
+      "osm_node_id": 5149459857,
+      "segment_id": "seg_00_raml_terminus",
+      "junction_name": "Mahatet El Raml West Throat Diamond/Turnout",
+      "default_aspect": "STRAIGHT"
+    },
+    {
+      "switch_id": "sw_raml_throat_bahri_east",
+      "osm_node_id": 5810380937,
+      "segment_id": "seg_00_raml_terminus",
+      "junction_name": "Mahatet El Raml East Bahri Mainline Junction",
+      "default_aspect": "STRAIGHT"
+    },
+    {
+      "switch_id": "sw_raml_throat_qibly_east",
+      "osm_node_id": 1884999056,
+      "segment_id": "seg_00_raml_terminus",
+      "junction_name": "Mahatet El Raml East Qibly Mainline Junction",
+      "default_aspect": "STRAIGHT"
+    },
+    {
+      "switch_id": "sw_qaed_loop_west_bahri",
+      "osm_node_id": 6446573608,
+      "segment_id": "seg_01_raml_to_qaed_ibrahim",
+      "junction_name": "El Qaed Ibrahim West Loop-to-Bahri Merge",
+      "default_aspect": "STRAIGHT"
+    },
+    {
+      "switch_id": "sw_qaed_loop_west_qibly",
+      "osm_node_id": 6446573609,
+      "segment_id": "seg_01_raml_to_qaed_ibrahim",
+      "junction_name": "El Qaed Ibrahim West Loop-to-Qibly Turnout",
+      "default_aspect": "STRAIGHT"
+    },
+    {
+      "switch_id": "sw_qaed_loop_east_entry",
+      "osm_node_id": 6446573597,
+      "segment_id": "seg_01_raml_to_qaed_ibrahim",
+      "junction_name": "El Qaed Ibrahim East Turning Loop Entry",
+      "default_aspect": "STRAIGHT"
+    }
+  ],
+  "stations": [
+    {
+      "station_id": "raml_station",
+      "name_en": "Mahatet El Raml",
+      "name_ar": "محطة الرمل",
+      "osm_node_ids": [5149459855, 316824639],
+      "segment_id": "seg_00_raml_terminus",
+      "platform_length_m": 54.0,
+      "platform_side": "ISLAND",
+      "stop_index": 0
+    },
+    {
+      "station_id": "qaed_ibrahim",
+      "name_en": "El Qaed Ibrahim Mosque",
+      "name_ar": "محطة جامع القائد إبراهيم",
+      "osm_node_ids": [1263173062],
+      "segment_id": "seg_01_raml_to_qaed_ibrahim",
+      "platform_length_m": 48.0,
+      "platform_side": "ISLAND",
+      "stop_index": 1
+    },
+    {
+      "station_id": "azarita",
+      "name_en": "El Azarita",
+      "name_ar": "محطة الأزاريطة",
+      "osm_node_ids": [1263172984],
+      "segment_id": "seg_02_qaed_ibrahim_to_azarita",
+      "platform_length_m": 48.0,
+      "platform_side": "ISLAND",
+      "stop_index": 2
+    }
+  ],
+  "traffic_officer_crossings": [
+    {
+      "crossing_id": "xing_safeya_zaghloul",
+      "name_en": "Safeya Zaghloul Street Crossing",
+      "name_ar": "تقاطع شارع صفية زغلول",
+      "segment_id": "seg_00_raml_terminus",
+      "highway_way_id": 42316059,
+      "approx_s_m": -75.0
+    },
+    {
+      "crossing_id": "xing_qaed_ibrahim_plaza",
+      "name_en": "El Qaed Ibrahim West Plaza Crossing",
+      "name_ar": "تقاطع ميدان القائد إبراهيم",
+      "segment_id": "seg_01_raml_to_qaed_ibrahim",
+      "highway_way_id": 178125335,
+      "approx_s_m": 211.0
+    },
+    {
+      "crossing_id": "xing_champollion",
+      "name_en": "Champollion Street Crossing",
+      "name_ar": "تقاطع شارع شامبليون",
+      "segment_id": "seg_02_qaed_ibrahim_to_azarita",
+      "highway_way_id": 251315237,
+      "approx_s_m": 608.8
+    }
+  ],
+  "segments": [
+    {
+      "segment_id": "seg_00_raml_terminus",
+      "display_name": "Mahatet El Raml Terminus & Saad Zaghloul Sq",
+      "order_index": 0,
+      "s_min_m": -320.0,
+      "s_max_m": 165.0,
+      "district": "raml_belle_epoque",
+      "boundary_in": null,
+      "boundary_out": {
+        "cut_plane_s_m": 165.0,
+        "inherit_to_segment": "seg_01_raml_to_qaed_ibrahim"
+      },
+      "active": true
+    },
+    {
+      "segment_id": "seg_01_raml_to_qaed_ibrahim",
+      "display_name": "Raml Throat to El Qaed Ibrahim Mosque & Loop",
+      "order_index": 1,
+      "s_min_m": 165.0,
+      "s_max_m": 410.0,
+      "district": "qaed_ibrahim_plaza",
+      "boundary_in": {
+        "cut_plane_s_m": 165.0,
+        "inherit_from_segment": "seg_00_raml_terminus"
+      },
+      "boundary_out": {
+        "cut_plane_s_m": 410.0,
+        "inherit_to_segment": "seg_02_qaed_ibrahim_to_azarita"
+      },
+      "active": true
+    },
+    {
+      "segment_id": "seg_02_qaed_ibrahim_to_azarita",
+      "display_name": "El Qaed Ibrahim Corridor to El Azarita & Champollion",
+      "order_index": 2,
+      "s_min_m": 410.0,
+      "s_max_m": 710.0,
+      "district": "azarita_mixed",
+      "boundary_in": {
+        "cut_plane_s_m": 410.0,
+        "inherit_from_segment": "seg_01_raml_to_qaed_ibrahim"
+      },
+      "boundary_out": {
+        "cut_plane_s_m": 710.0,
+        "inherit_to_segment": "seg_03_azarita_to_el_shatby"
+      },
+      "active": true
+    }
+  ],
+  "planned_expansion": {
+    "seg_03_azarita_to_el_shatby": {
+      "stops": ["mustafa_zayan", "shoban", "el_shatby"],
+      "boundary_in": {
+        "cut_plane_s_m": 710.0,
+        "inherit_from_segment": "seg_02_qaed_ibrahim_to_azarita"
+      },
+      "active": false
+    }
+  }
+}

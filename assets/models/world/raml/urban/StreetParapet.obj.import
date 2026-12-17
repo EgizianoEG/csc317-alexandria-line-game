@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://ddu7r6hu7kwyr"
+path="res://.godot/imported/StreetParapet.obj-fb80a28c53228f47eeb32a192f93ed3c.mesh"
+
+[deps]
+
+files=["res://.godot/imported/StreetParapet.obj-fb80a28c53228f47eeb32a192f93ed3c.mesh"]
+
+source_file="res://assets/models/world/raml/urban/StreetParapet.obj"
+dest_files=["res://.godot/imported/StreetParapet.obj-fb80a28c53228f47eeb32a192f93ed3c.mesh", "res://.godot/imported/StreetParapet.obj-fb80a28c53228f47eeb32a192f93ed3c.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

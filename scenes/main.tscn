@@ -1,28 +1,36 @@
 [gd_scene format=3 uid="uid://bagxuopntnboe"]
 
 [ext_resource type="Script" uid="uid://bjpnmne3mm45t" path="res://scripts/main.gd" id="1_main"]
+[ext_resource type="PackedScene" path="res://scenes/world/alexandria_world.tscn" id="2_world"]
+[ext_resource type="PackedScene" uid="uid://cinu3bi04agqa" path="res://assets/models/world/hero_glb/blue_raml_tram.glb" id="3_tram"]
 
-[sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_sky"]
-sky_horizon_color = Color(0.64625, 0.65575, 0.67075, 1)
-ground_horizon_color = Color(0.64625, 0.65575, 0.67075, 1)
-
-[sub_resource type="Sky" id="Sky_env"]
-sky_material = SubResource("ProceduralSkyMaterial_sky")
-
-[sub_resource type="Environment" id="Environment_world"]
-background_mode = 2
-sky = SubResource("Sky_env")
-tonemap_mode = 2
-
-[node name="Main" type="Node3D" unique_id=199171267]
+[node name="Main" type="Node3D"]
 script = ExtResource("1_main")
 
-[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=1457631864]
-environment = SubResource("Environment_world")
+[node name="AlexandriaWorld" parent="." instance=ExtResource("2_world")]
 
-[node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=1738060863]
-transform = Transform3D(-0.866025, -0.433013, 0.25, 0, 0.5, 0.866025, -0.5, 0.75, -0.433013, 0, 10, 0)
-shadow_enabled = true
+[node name="PreviewRig" type="Node3D" parent="."]
 
-[node name="Camera3D" type="Camera3D" parent="." unique_id=613784150]
-transform = Transform3D(1, 0, 0, 0, 0.965926, 0.258819, 0, -0.258819, 0.965926, 0, 3, 8)
+[node name="BlueRamlTram" parent="PreviewRig" instance=ExtResource("3_tram")]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+
+[node name="CabCamera" type="Camera3D" parent="PreviewRig"]
+current = true
+fov = 68.0
+far = 1400.0
+
+[node name="ChasePivot" type="Node3D" parent="PreviewRig"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.8, 0)
+
+[node name="ChaseSpringArm" type="SpringArm3D" parent="PreviewRig/ChasePivot"]
+collision_mask = 16
+spring_length = 14.0
+margin = 0.35
+
+[node name="ChaseCamera" type="Camera3D" parent="PreviewRig/ChasePivot/ChaseSpringArm"]
+fov = 65.0
+far = 1400.0
+
+[node name="OrbitCamera" type="Camera3D" parent="PreviewRig"]
+fov = 60.0
+far = 1600.0

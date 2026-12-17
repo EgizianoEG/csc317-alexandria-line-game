@@ -1,0 +1,12 @@
+{
+  "schema_version": "1.0.0",
+  "segment_id": "seg_01_raml_to_qaed_ibrahim",
+  "adjustment_count": 1,
+  "adjustments": [
+    {
+      "osm_way_id": 385725357,
+      "action": "suppressed_by_osm_way_id",
+      "reason": "Hero landmark override"
+    }
+  ]
+}

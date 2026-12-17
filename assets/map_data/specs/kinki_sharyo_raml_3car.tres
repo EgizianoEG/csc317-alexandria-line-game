@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="TramSpec" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/data/tram_spec.gd" id="1_spec"]
+
+[resource]
+script = ExtResource("1_spec")
+model_id = "kinki_sharyo_raml_3car"
+display_name = "Kinki Sharyo 3-Car (Raml Blue)"
+scene_path = "res://scenes/tram/kinki_sharyo_raml_3car.tscn"
+line_type = "RAML"
+car_lengths_m = PackedFloat32Array(16.5, 16.5, 16.5)
+bogie_spacings_m = PackedFloat32Array(9.2, 9.2, 9.2)
+carbody_width_m = 2.5
+carbody_height_m = 4.3
+pantograph_height_m = 5.7
+door_offsets_m = PackedFloat32Array(-5.2, 0.0, 5.2)
+max_speed_mps = 16.6
+accel_mps2 = 1.0
+brake_mps2 = 1.35

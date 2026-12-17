@@ -1,0 +1,39 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://assets/models/world/hero_glb/el_qaed_ibrahim_mosque.glb" id="1_2rmtf"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_w6m8i"]
+size = Vector3(24.2, 17, 24.2)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_njpja"]
+size = Vector3(7.8, 9.6, 3.2)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_ggu0s"]
+size = Vector3(7.8, 9.6, 3.2)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_lj4ar"]
+size = Vector3(4.8, 58, 4.8)
+
+[node name="ElQaedIbrahimMosque" type="Node3D" unique_id=419365534]
+
+[node name="StaticBody3D" type="StaticBody3D" parent="." unique_id=758323257]
+collision_layer = 17
+collision_mask = 0
+
+[node name="PrayerHallCol" type="CollisionShape3D" parent="StaticBody3D" unique_id=1977031758]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 8.5, 0)
+shape = SubResource("BoxShape3D_w6m8i")
+
+[node name="PorticoCol_0" type="CollisionShape3D" parent="StaticBody3D" unique_id=59158992]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 4.8, 13.4)
+shape = SubResource("BoxShape3D_njpja")
+
+[node name="PorticoCol_-90" type="CollisionShape3D" parent="StaticBody3D" unique_id=1235497616]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -13.4, 4.8, 8.2048625e-16)
+shape = SubResource("BoxShape3D_ggu0s")
+
+[node name="MinaretCol" type="CollisionShape3D" parent="StaticBody3D" unique_id=1502383604]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 13.2, 29, 9.6)
+shape = SubResource("BoxShape3D_lj4ar")
+
+[node name="VisualModel" type="Node3D" parent="." unique_id=2136897007 instance=ExtResource("1_2rmtf")]

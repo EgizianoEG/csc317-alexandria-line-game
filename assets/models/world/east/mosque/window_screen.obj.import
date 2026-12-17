@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://b8iowqd57qbju"
+path="res://.godot/imported/window_screen.obj-d0283b7a99108ce471adef1b5143d1bd.mesh"
+
+[deps]
+
+files=["res://.godot/imported/window_screen.obj-d0283b7a99108ce471adef1b5143d1bd.mesh"]
+
+source_file="res://assets/models/world/east/mosque/window_screen.obj"
+dest_files=["res://.godot/imported/window_screen.obj-d0283b7a99108ce471adef1b5143d1bd.mesh", "res://.godot/imported/window_screen.obj-d0283b7a99108ce471adef1b5143d1bd.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

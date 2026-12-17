@@ -1,0 +1,109 @@
+{
+  "schema_version": "1.0.0",
+  "landmarks": [
+    {
+      "landmark_id": "raml_station_terminal",
+      "name": "Mahatet El Raml Station Terminal & Canopies",
+      "segment_id": "seg_00_raml_terminus",
+      "scene_path": "res://scenes/world/landmarks/raml_station_terminal.tscn",
+      "osm_way_id": 614224641,
+      "extra_suppress_way_ids": [614224646, 614224647, 614226967],
+      "origin_xz": [0.0, 0.0],
+      "rotation_y_deg": 29.8,
+      "suppress_polygon_xz": [
+        [-22.0, 12.0],
+        [4.0, -24.0],
+        [42.0, -32.0],
+        [42.0, -4.0],
+        [10.0, 22.0],
+        [-18.0, 22.0]
+      ],
+      "notes": "Curved single-story headhouse with Arabic mural, twin cream U-canopies, central terracotta clock pylon, and outer blue shelters"
+    },
+    {
+      "landmark_id": "cecil_hotel_arcade",
+      "name": "Steigenberger Cecil Hotel Alexandria",
+      "segment_id": "seg_00_raml_terminus",
+      "scene_path": "res://scenes/world/landmarks/cecil_hotel_arcade.tscn",
+      "osm_way_id": 110658142,
+      "extra_suppress_way_ids": [],
+      "origin_xz": [-254.16, 80.32],
+      "rotation_y_deg": 20.0,
+      "suppress_polygon_xz": [
+        [-277.0, 67.0],
+        [-263.0, 105.0],
+        [-231.0, 94.0],
+        [-245.0, 56.0]
+      ],
+      "notes": "6-floor Italianate ochre/cream landmark with ground-floor arched colonnade and corner turrets"
+    },
+    {
+      "landmark_id": "little_venice_corner",
+      "name": "Farah & Salem Building (Little Venice)",
+      "segment_id": "seg_00_raml_terminus",
+      "scene_path": "res://scenes/world/landmarks/little_venice_corner.tscn",
+      "osm_way_id": 263558344,
+      "extra_suppress_way_ids": [],
+      "origin_xz": [45.8, -86.2],
+      "rotation_y_deg": 38.0,
+      "suppress_polygon_xz": [
+        [40.0, -56.0],
+        [15.0, -92.0],
+        [48.0, -116.5],
+        [77.5, -81.0]
+      ],
+      "notes": "Belle Epoque Neo-Venetian corner building overlooking Saad Zaghloul & Raml throat"
+    },
+    {
+      "landmark_id": "cinema_radio_facade",
+      "name": "Cinema Radio Building",
+      "segment_id": "seg_00_raml_terminus",
+      "scene_path": "res://scenes/world/landmarks/cinema_radio_facade.tscn",
+      "osm_way_id": 916734844,
+      "extra_suppress_way_ids": [],
+      "origin_xz": [134.0, -53.0],
+      "rotation_y_deg": 24.0,
+      "suppress_polygon_xz": [
+        [105.5, -69.5],
+        [127.5, -20.0],
+        [163.0, -35.5],
+        [139.5, -86.5]
+      ],
+      "notes": "Art Deco / Belle Epoque Cinema Radio corner block south of Raml eastern throat"
+    },
+    {
+      "landmark_id": "el_qaed_ibrahim_mosque",
+      "name": "El Qaed Ibrahim Mosque (Mario Rossi, 1948)",
+      "segment_id": "seg_01_raml_to_qaed_ibrahim",
+      "scene_path": "res://scenes/world/landmarks/el_qaed_ibrahim_mosque.tscn",
+      "osm_way_id": 385725357,
+      "extra_suppress_way_ids": [],
+      "origin_xz": [267.5, -203.5],
+      "rotation_y_deg": 29.8,
+      "suppress_polygon_xz": [
+        [248.0, -224.0],
+        [287.0, -224.0],
+        [287.0, -183.0],
+        [248.0, -183.0]
+      ],
+      "notes": "Neo-Mamluk buff sandstone masonry, ~24 m octagonal shakhsheekha lantern roof, slender minaret with 4-sided clock face & egg pavilion"
+    },
+    {
+      "landmark_id": "azarita_station_shelter",
+      "name": "El Azarita Station Waiting Shelter",
+      "segment_id": "seg_02_qaed_ibrahim_to_azarita",
+      "scene_path": "res://scenes/world/landmarks/azarita_station_shelter.tscn",
+      "osm_way_id": null,
+      "extra_suppress_way_ids": [],
+      "origin_xz": [491.2, -281.2],
+      "rotation_y_deg": 29.8,
+      "suppress_polygon_xz": [
+        [478.0, -289.0],
+        [504.0, -289.0],
+        [504.0, -273.0],
+        [478.0, -273.0]
+      ],
+      "notes": "Cream and Raml-blue station shelter with bilingual Arabic/English Azarita signage"
+    }
+  ]
+}

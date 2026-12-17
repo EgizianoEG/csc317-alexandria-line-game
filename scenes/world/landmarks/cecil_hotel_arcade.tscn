@@ -1,0 +1,26 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/world/landmarks/cecil_hotel_emissive.res" id="1_r4vb2"]
+[ext_resource type="ArrayMesh" path="res://assets/models/world/landmarks/cecil_hotel_main.res" id="2_jr71k"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_e6jnw"]
+size = Vector3(30.4, 23.6, 37.4)
+
+[node name="CecilHotelArcade" type="Node3D" unique_id=1115828610]
+
+[node name="StaticBody3D" type="StaticBody3D" parent="." unique_id=751687315]
+collision_layer = 17
+collision_mask = 0
+
+[node name="HotelMassCol" type="CollisionShape3D" parent="StaticBody3D" unique_id=93830054]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 11.8, 0)
+shape = SubResource("BoxShape3D_e6jnw")
+
+[node name="NightEmissiveSurfaces" type="Node3D" parent="." unique_id=250661099 groups=["night_emissive_surfaces"]]
+
+[node name="EmissiveMesh" type="MeshInstance3D" parent="NightEmissiveSurfaces" unique_id=806403726 groups=["night_emissive_surfaces"]]
+cast_shadow = 0
+mesh = ExtResource("1_r4vb2")
+
+[node name="StructureMesh" type="MeshInstance3D" parent="." unique_id=1221542655]
+mesh = ExtResource("2_jr71k")

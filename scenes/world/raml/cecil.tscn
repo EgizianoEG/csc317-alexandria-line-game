@@ -1,0 +1,5322 @@
+[gd_scene format=3]
+
+[ext_resource type="Texture2D" path="res://assets/textures/pbr/plaster/albedo.jpg" id="1"]
+
+[ext_resource type="Texture2D" path="res://assets/textures/pbr/plaster/rough.jpg" id="2"]
+
+[ext_resource type="Texture2D" path="res://assets/textures/pbr/plaster/normal_gl.jpg" id="3"]
+
+[ext_resource type="Texture2D" path="res://assets/textures/pbr/limestone/albedo.jpg" id="4"]
+
+[ext_resource type="Texture2D" path="res://assets/textures/pbr/limestone/rough.jpg" id="5"]
+
+[ext_resource type="Texture2D" path="res://assets/textures/pbr/limestone/normal_gl.jpg" id="6"]
+
+[ext_resource type="Texture2D" path="res://assets/models/world/raml/urban/sign0.png" id="7"]
+
+[ext_resource type="Texture2D" path="res://assets/models/world/raml/urban/sign1.png" id="8"]
+
+[ext_resource type="Texture2D" path="res://assets/models/world/raml/urban/sign2.png" id="9"]
+
+[ext_resource type="Texture2D" path="res://assets/models/world/raml/urban/sign3.png" id="10"]
+
+[ext_resource type="Texture2D" path="res://assets/models/world/raml/urban/sign4.png" id="11"]
+
+[ext_resource type="Texture2D" path="res://assets/models/world/raml/urban/sign5.png" id="12"]
+
+[ext_resource type="Texture2D" path="res://assets/models/world/raml/urban/sign6.png" id="13"]
+
+[ext_resource type="Texture2D" path="res://assets/models/world/raml/urban/books0.png" id="14"]
+
+[ext_resource type="Texture2D" path="res://assets/models/world/raml/urban/books1.png" id="15"]
+
+[ext_resource type="Texture2D" path="res://assets/models/world/raml/urban/books2.png" id="16"]
+
+[ext_resource type="Texture2D" path="res://assets/models/world/raml/urban/window0.png" id="17"]
+
+[ext_resource type="Texture2D" path="res://assets/models/world/raml/urban/window1.png" id="18"]
+
+[ext_resource type="Texture2D" path="res://assets/models/world/raml/urban/window2.png" id="19"]
+
+[ext_resource type="Texture2D" path="res://assets/models/world/raml/urban/window3.png" id="20"]
+
+[ext_resource type="Texture2D" path="res://assets/models/world/raml/urban/harbour.jpg" id="21"]
+
+[ext_resource type="Texture2D" path="res://assets/models/world/raml/urban/harbour_normal.png" id="22"]
+
+[ext_resource type="Texture2D" path="res://assets/models/world/raml/urban/grille.png" id="23"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_1"]
+resource_name = "IvoryStucco"
+albedo_color = Color(1.00000, 0.99216, 0.97255, 1)
+roughness = 0.8
+metallic = 0
+albedo_texture = ExtResource("1")
+roughness_texture = ExtResource("2")
+normal_texture = ExtResource("3")
+normal_enabled = true
+normal_scale = 0.68
+uv1_triplanar = true
+uv1_scale = Vector3(0.3125, 0.3125, 0.3125)
+texture_filter = 5
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_2"]
+resource_name = "ChalkTrim"
+albedo_color = Color(0.93333, 0.90196, 0.84706, 1)
+roughness = 0.82
+metallic = 0
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_3"]
+resource_name = "Coping"
+albedo_color = Color(0.83529, 0.76471, 0.64706, 1)
+roughness = 0.73
+metallic = 0
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_4"]
+resource_name = "Ashlar"
+albedo_color = Color(1.00000, 0.97647, 0.93333, 1)
+roughness = 0.8
+metallic = 0
+albedo_texture = ExtResource("4")
+roughness_texture = ExtResource("5")
+normal_texture = ExtResource("6")
+normal_enabled = true
+normal_scale = 0.68
+uv1_triplanar = true
+uv1_scale = Vector3(0.47619048, 0.47619048, 0.47619048)
+texture_filter = 5
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_5"]
+resource_name = "DoorReveal"
+albedo_color = Color(0.18824, 0.17647, 0.15686, 1)
+roughness = 0.8
+metallic = 0
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_6"]
+resource_name = "Shutter"
+albedo_color = Color(0.50588, 0.49412, 0.45882, 1)
+roughness = 0.47
+metallic = 0.35
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_7"]
+resource_name = "Graphite"
+albedo_color = Color(0.21569, 0.23529, 0.24314, 1)
+roughness = 0.47
+metallic = 0.53
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_8"]
+resource_name = "Glass"
+albedo_color = Color(0.14902, 0.24706, 0.27451, 1)
+roughness = 0.22
+metallic = 0.32
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_9"]
+resource_name = "TrimGold"
+albedo_color = Color(0.70980, 0.55686, 0.28235, 1)
+roughness = 0.42
+metallic = 0.55
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_10"]
+resource_name = "Fluorescent"
+albedo_color = Color(1.00000, 0.94118, 0.80784, 1)
+roughness = 0.8
+metallic = 0
+emission_enabled = true
+emission = Color(1.00000, 0.94118, 0.80784, 1)
+emission_energy_multiplier = 1.15
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_11"]
+resource_name = "CanvasRed"
+albedo_color = Color(0.68627, 0.26275, 0.20784, 1)
+roughness = 0.8
+metallic = 0
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_12"]
+resource_name = "CanvasGreen"
+albedo_color = Color(0.18431, 0.38039, 0.36078, 1)
+roughness = 0.8
+metallic = 0
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_13"]
+resource_name = "CanvasBlue"
+albedo_color = Color(0.13725, 0.30588, 0.47059, 1)
+roughness = 0.8
+metallic = 0
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_14"]
+resource_name = "Facade0"
+albedo_color = Color(1.00000, 1.00000, 0.98824, 1)
+roughness = 0.8
+metallic = 0
+albedo_texture = ExtResource("1")
+roughness_texture = ExtResource("2")
+normal_texture = ExtResource("3")
+normal_enabled = true
+normal_scale = 0.68
+uv1_triplanar = true
+uv1_scale = Vector3(0.17857143, 0.17857143, 0.17857143)
+texture_filter = 5
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_15"]
+resource_name = "Facade1"
+albedo_color = Color(1.00000, 0.89804, 0.78039, 1)
+roughness = 0.8
+metallic = 0
+albedo_texture = ExtResource("1")
+roughness_texture = ExtResource("2")
+normal_texture = ExtResource("3")
+normal_enabled = true
+normal_scale = 0.68
+uv1_triplanar = true
+uv1_scale = Vector3(0.17857143, 0.17857143, 0.17857143)
+texture_filter = 5
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_16"]
+resource_name = "Facade2"
+albedo_color = Color(0.87843, 0.82353, 0.73725, 1)
+roughness = 0.8
+metallic = 0
+albedo_texture = ExtResource("1")
+roughness_texture = ExtResource("2")
+normal_texture = ExtResource("3")
+normal_enabled = true
+normal_scale = 0.68
+uv1_triplanar = true
+uv1_scale = Vector3(0.17857143, 0.17857143, 0.17857143)
+texture_filter = 5
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_17"]
+resource_name = "Facade3"
+albedo_color = Color(0.92549, 0.92941, 0.87451, 1)
+roughness = 0.8
+metallic = 0
+albedo_texture = ExtResource("1")
+roughness_texture = ExtResource("2")
+normal_texture = ExtResource("3")
+normal_enabled = true
+normal_scale = 0.68
+uv1_triplanar = true
+uv1_scale = Vector3(0.17857143, 0.17857143, 0.17857143)
+texture_filter = 5
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_18"]
+resource_name = "Facade4"
+albedo_color = Color(0.94118, 0.81961, 0.73333, 1)
+roughness = 0.8
+metallic = 0
+albedo_texture = ExtResource("1")
+roughness_texture = ExtResource("2")
+normal_texture = ExtResource("3")
+normal_enabled = true
+normal_scale = 0.68
+uv1_triplanar = true
+uv1_scale = Vector3(0.17857143, 0.17857143, 0.17857143)
+texture_filter = 5
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_19"]
+resource_name = "sign0"
+albedo_color = Color(1.00000, 1.00000, 1.00000, 1)
+roughness = 0.8
+metallic = 0
+albedo_texture = ExtResource("7")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_20"]
+resource_name = "sign1"
+albedo_color = Color(1.00000, 1.00000, 1.00000, 1)
+roughness = 0.8
+metallic = 0
+albedo_texture = ExtResource("8")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_21"]
+resource_name = "sign2"
+albedo_color = Color(1.00000, 1.00000, 1.00000, 1)
+roughness = 0.8
+metallic = 0
+albedo_texture = ExtResource("9")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_22"]
+resource_name = "sign3"
+albedo_color = Color(1.00000, 1.00000, 1.00000, 1)
+roughness = 0.8
+metallic = 0
+albedo_texture = ExtResource("10")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_23"]
+resource_name = "sign4"
+albedo_color = Color(1.00000, 1.00000, 1.00000, 1)
+roughness = 0.8
+metallic = 0
+albedo_texture = ExtResource("11")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_24"]
+resource_name = "sign5"
+albedo_color = Color(1.00000, 1.00000, 1.00000, 1)
+roughness = 0.8
+metallic = 0
+albedo_texture = ExtResource("12")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_25"]
+resource_name = "sign6"
+albedo_color = Color(1.00000, 1.00000, 1.00000, 1)
+roughness = 0.8
+metallic = 0
+albedo_texture = ExtResource("13")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_26"]
+resource_name = "books0"
+albedo_color = Color(1.00000, 1.00000, 1.00000, 1)
+roughness = 0.8
+metallic = 0
+albedo_texture = ExtResource("14")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_27"]
+resource_name = "books1"
+albedo_color = Color(1.00000, 1.00000, 1.00000, 1)
+roughness = 0.8
+metallic = 0
+albedo_texture = ExtResource("15")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_28"]
+resource_name = "books2"
+albedo_color = Color(1.00000, 1.00000, 1.00000, 1)
+roughness = 0.8
+metallic = 0
+albedo_texture = ExtResource("16")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_29"]
+resource_name = "window0"
+albedo_color = Color(1.00000, 1.00000, 1.00000, 1)
+roughness = 0.6
+metallic = 0
+albedo_texture = ExtResource("17")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_30"]
+resource_name = "window1"
+albedo_color = Color(1.00000, 1.00000, 1.00000, 1)
+roughness = 0.6
+metallic = 0
+albedo_texture = ExtResource("18")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_31"]
+resource_name = "window2"
+albedo_color = Color(1.00000, 1.00000, 1.00000, 1)
+roughness = 0.6
+metallic = 0
+albedo_texture = ExtResource("19")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_32"]
+resource_name = "window3"
+albedo_color = Color(1.00000, 1.00000, 1.00000, 1)
+roughness = 0.6
+metallic = 0
+albedo_texture = ExtResource("20")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_33"]
+resource_name = "Glazed ceramic mosaic"
+albedo_texture = ExtResource("21")
+normal_enabled = true
+normal_scale = 0.8
+normal_texture = ExtResource("22")
+roughness = 0.49
+texture_filter = 5
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_34"]
+resource_name = "Cast iron balcony grille"
+albedo_texture = ExtResource("23")
+metallic = 0.45
+roughness = 0.53
+transparency = 2
+alpha_scissor_threshold = 0.42
+cull_mode = 2
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_35"]
+resource_name = "TerraCotta"
+albedo_color = Color(0.65098, 0.28627, 0.19608, 1)
+roughness = 0.8
+metallic = 0
+albedo_texture = ExtResource("1")
+roughness_texture = ExtResource("2")
+normal_texture = ExtResource("3")
+normal_enabled = true
+normal_scale = 0.68
+uv1_triplanar = true
+uv1_scale = Vector3(0.5, 0.5, 0.5)
+texture_filter = 5
+
+[sub_resource type="BoxMesh" id="BoxMesh_36"]
+size = Vector3(29.8, 23.1, 36.8)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_37"]
+size = Vector3(29.8, 23.1, 36.8)
+
+[sub_resource type="BoxMesh" id="BoxMesh_38"]
+size = Vector3(30.55, 0.55, 37.55)
+
+[sub_resource type="BoxMesh" id="BoxMesh_39"]
+size = Vector3(30.33, 0.19, 37.33)
+
+[sub_resource type="BoxMesh" id="BoxMesh_40"]
+size = Vector3(19, 2.2, 13)
+
+[sub_resource type="BoxMesh" id="BoxMesh_41"]
+size = Vector3(3.2, 1.65, 3.2)
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_42"]
+bottom_radius = 2.5
+height = 0.72
+top_radius = 0.28
+radial_segments = 4
+rings = 1
+
+[sub_resource type="BoxMesh" id="BoxMesh_43"]
+size = Vector3(29.8, 0.86, 0.38)
+
+[sub_resource type="BoxMesh" id="BoxMesh_44"]
+size = Vector3(29.8, 0.25, 0.33)
+
+[sub_resource type="BoxMesh" id="BoxMesh_45"]
+size = Vector3(14.304, 0.182, 0.92)
+
+[sub_resource type="QuadMesh" id="QuadMesh_46"]
+size = Vector2(14.154, 0.917)
+
+[sub_resource type="BoxMesh" id="BoxMesh_47"]
+size = Vector3(14.249, 0.046, 0.065)
+
+[sub_resource type="QuadMesh" id="QuadMesh_48"]
+size = Vector2(0.83, 0.917)
+
+[sub_resource type="BoxMesh" id="BoxMesh_49"]
+size = Vector3(3.7042857, 4.44, 0.06)
+
+[sub_resource type="BoxMesh" id="BoxMesh_50"]
+size = Vector3(0.095, 3.84, 0.15)
+
+[sub_resource type="BoxMesh" id="BoxMesh_51"]
+size = Vector3(3.7842857, 0.12, 0.15)
+
+[sub_resource type="BoxMesh" id="BoxMesh_52"]
+size = Vector3(0.29, 4.6, 0.62)
+
+[sub_resource type="BoxMesh" id="BoxMesh_53"]
+size = Vector3(0.31, 0.48, 0.35)
+
+[sub_resource type="QuadMesh" id="QuadMesh_54"]
+size = Vector2(1.61, 2.52)
+
+[sub_resource type="BoxMesh" id="BoxMesh_55"]
+size = Vector3(1.88, 0.15, 0.36)
+
+[sub_resource type="BoxMesh" id="BoxMesh_56"]
+size = Vector3(2.04, 0.182, 0.92)
+
+[sub_resource type="QuadMesh" id="QuadMesh_57"]
+size = Vector2(1.8900000000000001, 0.917)
+
+[sub_resource type="BoxMesh" id="BoxMesh_58"]
+size = Vector3(1.985, 0.046, 0.065)
+
+[sub_resource type="BoxMesh" id="BoxMesh_59"]
+size = Vector3(11, 0.77, 0.3)
+
+[sub_resource type="BoxMesh" id="BoxMesh_60"]
+size = Vector3(36.8, 0.86, 0.38)
+
+[sub_resource type="BoxMesh" id="BoxMesh_61"]
+size = Vector3(36.8, 0.25, 0.33)
+
+[sub_resource type="BoxMesh" id="BoxMesh_62"]
+size = Vector3(17.664, 0.182, 0.92)
+
+[sub_resource type="QuadMesh" id="QuadMesh_63"]
+size = Vector2(17.514, 0.917)
+
+[sub_resource type="BoxMesh" id="BoxMesh_64"]
+size = Vector3(17.609, 0.046, 0.065)
+
+[sub_resource type="BoxMesh" id="BoxMesh_65"]
+size = Vector3(3.5677778, 4.44, 0.06)
+
+[sub_resource type="BoxMesh" id="BoxMesh_66"]
+size = Vector3(3.6477778, 0.12, 0.15)
+
+[node name="Cecil" type="Node3D"]
+
+[node name="Masonry" parent="." type="MeshInstance3D"]
+position = Vector3(0, 11.55, 0)
+material_override = SubResource("StandardMaterial3D_15")
+mesh = SubResource("BoxMesh_36")
+
+[node name="Body" parent="Masonry" type="StaticBody3D"]
+collision_layer = 25
+collision_mask = 0
+
+[node name="Shape" parent="Masonry/Body" type="CollisionShape3D"]
+shape = SubResource("BoxShape3D_37")
+
+[node name="Cornice" parent="." type="MeshInstance3D"]
+position = Vector3(0, 22.85, 0)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_38")
+
+[node name="RoofBand" parent="." type="MeshInstance3D"]
+position = Vector3(0, 22.55, 0)
+material_override = SubResource("StandardMaterial3D_35")
+mesh = SubResource("BoxMesh_39")
+
+[node name="Penthouse" parent="." type="MeshInstance3D"]
+position = Vector3(-1, 24.1, -3)
+material_override = SubResource("StandardMaterial3D_1")
+mesh = SubResource("BoxMesh_40")
+
+[node name="Turrets" parent="." type="Node3D"]
+
+[node name="Corner-1_-1" parent="Turrets" type="Node3D"]
+position = Vector3(-13.35, 23, -16.85)
+
+[node name="Pier" parent="Turrets/Corner-1_-1" type="MeshInstance3D"]
+position = Vector3(0, 0.81, 0)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_41")
+
+[node name="Cap" parent="Turrets/Corner-1_-1" type="MeshInstance3D"]
+position = Vector3(0, 1.96, 0)
+rotation = Vector3(0, 0.78539816, 0)
+material_override = SubResource("StandardMaterial3D_35")
+mesh = SubResource("CylinderMesh_42")
+
+[node name="Corner-1_1" parent="Turrets" type="Node3D"]
+position = Vector3(-13.35, 23, 16.85)
+
+[node name="Pier" parent="Turrets/Corner-1_1" type="MeshInstance3D"]
+position = Vector3(0, 0.81, 0)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_41")
+
+[node name="Cap" parent="Turrets/Corner-1_1" type="MeshInstance3D"]
+position = Vector3(0, 1.96, 0)
+rotation = Vector3(0, 0.78539816, 0)
+material_override = SubResource("StandardMaterial3D_35")
+mesh = SubResource("CylinderMesh_42")
+
+[node name="Corner1_-1" parent="Turrets" type="Node3D"]
+position = Vector3(13.35, 23, -16.85)
+
+[node name="Pier" parent="Turrets/Corner1_-1" type="MeshInstance3D"]
+position = Vector3(0, 0.81, 0)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_41")
+
+[node name="Cap" parent="Turrets/Corner1_-1" type="MeshInstance3D"]
+position = Vector3(0, 1.96, 0)
+rotation = Vector3(0, 0.78539816, 0)
+material_override = SubResource("StandardMaterial3D_35")
+mesh = SubResource("CylinderMesh_42")
+
+[node name="Corner1_1" parent="Turrets" type="Node3D"]
+position = Vector3(13.35, 23, 16.85)
+
+[node name="Pier" parent="Turrets/Corner1_1" type="MeshInstance3D"]
+position = Vector3(0, 0.81, 0)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_41")
+
+[node name="Cap" parent="Turrets/Corner1_1" type="MeshInstance3D"]
+position = Vector3(0, 1.96, 0)
+rotation = Vector3(0, 0.78539816, 0)
+material_override = SubResource("StandardMaterial3D_35")
+mesh = SubResource("CylinderMesh_42")
+
+[node name="Trams" parent="." type="Node3D"]
+position = Vector3(0, 0, 18.4)
+
+[node name="Crown" parent="Trams" type="MeshInstance3D"]
+position = Vector3(0, 23.44, 0)
+material_override = SubResource("StandardMaterial3D_1")
+mesh = SubResource("BoxMesh_43")
+
+[node name="Band0" parent="Trams" type="MeshInstance3D"]
+position = Vector3(0, 4.85, 0.095)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_44")
+
+[node name="Band1" parent="Trams" type="MeshInstance3D"]
+position = Vector3(0, 8.4, 0.095)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_44")
+
+[node name="Loggia1" parent="Trams" type="Node3D"]
+position = Vector3(0, 8.6, 0)
+
+[node name="Slab" parent="Trams/Loggia1" type="MeshInstance3D"]
+position = Vector3(0, 0, 0.43)
+material_override = SubResource("StandardMaterial3D_3")
+mesh = SubResource("BoxMesh_45")
+
+[node name="Grille" parent="Trams/Loggia1" type="MeshInstance3D"]
+position = Vector3(0, 0.535, 0.831)
+material_override = SubResource("StandardMaterial3D_34")
+mesh = SubResource("QuadMesh_46")
+
+[node name="Rail" parent="Trams/Loggia1" type="MeshInstance3D"]
+position = Vector3(0, 1.02, 0.834)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("BoxMesh_47")
+
+[node name="Return0" parent="Trams/Loggia1" type="MeshInstance3D"]
+position = Vector3(-7.077, 0.535, 0.415)
+rotation = Vector3(0, -1.5707963, 0)
+material_override = SubResource("StandardMaterial3D_34")
+mesh = SubResource("QuadMesh_48")
+
+[node name="Return1" parent="Trams/Loggia1" type="MeshInstance3D"]
+position = Vector3(7.077, 0.535, 0.415)
+rotation = Vector3(0, 1.5707963, 0)
+material_override = SubResource("StandardMaterial3D_34")
+mesh = SubResource("QuadMesh_48")
+
+[node name="Band2" parent="Trams" type="MeshInstance3D"]
+position = Vector3(0, 11.95, 0.095)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_44")
+
+[node name="Band3" parent="Trams" type="MeshInstance3D"]
+position = Vector3(0, 15.5, 0.095)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_44")
+
+[node name="Band4" parent="Trams" type="MeshInstance3D"]
+position = Vector3(0, 19.05, 0.095)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_44")
+
+[node name="Loggia4" parent="Trams" type="Node3D"]
+position = Vector3(0, 19.25, 0)
+
+[node name="Slab" parent="Trams/Loggia4" type="MeshInstance3D"]
+position = Vector3(0, 0, 0.43)
+material_override = SubResource("StandardMaterial3D_3")
+mesh = SubResource("BoxMesh_45")
+
+[node name="Grille" parent="Trams/Loggia4" type="MeshInstance3D"]
+position = Vector3(0, 0.535, 0.831)
+material_override = SubResource("StandardMaterial3D_34")
+mesh = SubResource("QuadMesh_46")
+
+[node name="Rail" parent="Trams/Loggia4" type="MeshInstance3D"]
+position = Vector3(0, 1.02, 0.834)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("BoxMesh_47")
+
+[node name="Return0" parent="Trams/Loggia4" type="MeshInstance3D"]
+position = Vector3(-7.077, 0.535, 0.415)
+rotation = Vector3(0, -1.5707963, 0)
+material_override = SubResource("StandardMaterial3D_34")
+mesh = SubResource("QuadMesh_48")
+
+[node name="Return1" parent="Trams/Loggia4" type="MeshInstance3D"]
+position = Vector3(7.077, 0.535, 0.415)
+rotation = Vector3(0, 1.5707963, 0)
+material_override = SubResource("StandardMaterial3D_34")
+mesh = SubResource("QuadMesh_48")
+
+[node name="Bay0" parent="Trams" type="Node3D"]
+position = Vector3(-12.342857, 0, 0)
+
+[node name="Glazing" parent="Trams/Bay0" type="MeshInstance3D"]
+position = Vector3(0, 2.22, 0.035)
+material_override = SubResource("StandardMaterial3D_8")
+mesh = SubResource("BoxMesh_49")
+
+[node name="Mullion" parent="Trams/Bay0" type="MeshInstance3D"]
+position = Vector3(0, 1.92, 0.104)
+material_override = SubResource("StandardMaterial3D_9")
+mesh = SubResource("BoxMesh_50")
+
+[node name="Transom" parent="Trams/Bay0" type="MeshInstance3D"]
+position = Vector3(0, 3.05, 0.104)
+material_override = SubResource("StandardMaterial3D_9")
+mesh = SubResource("BoxMesh_51")
+
+[node name="Pier-1" parent="Trams/Bay0" type="MeshInstance3D"]
+position = Vector3(-1.9471429, 2.3, 0.21)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_52")
+
+[node name="Pier1" parent="Trams/Bay0" type="MeshInstance3D"]
+position = Vector3(1.9471429, 2.3, 0.21)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_52")
+
+[node name="Voussoir0" parent="Trams/Bay0" type="MeshInstance3D"]
+position = Vector3(1.75, 2.96, 0.31)
+material_override = SubResource("StandardMaterial3D_2")
+mesh = SubResource("BoxMesh_53")
+
+[node name="Voussoir1" parent="Trams/Bay0" type="MeshInstance3D"]
+position = Vector3(1.6903702, 3.4129333, 0.31)
+rotation = Vector3(0, 0, 0.26179939)
+material_override = SubResource("StandardMaterial3D_2")
+mesh = SubResource("BoxMesh_53")
+
+[node name="Voussoir2" parent="Trams/Bay0" type="MeshInstance3D"]
+position = Vector3(1.5155445, 3.835, 0.31)
+rotation = Vector3(0, 0, 0.52359878)
+material_override = SubResource("StandardMaterial3D_2")
+mesh = SubResource("BoxMesh_53")
+
+[node name="Voussoir3" parent="Trams/Bay0" type="MeshInstance3D"]
+position = Vector3(1.2374369, 4.1974369, 0.31)
+rotation = Vector3(0, 0, 0.78539816)
+material_override = SubResource("StandardMaterial3D_2")
+mesh = SubResource("BoxMesh_53")
+
+[node name="Voussoir4" parent="Trams/Bay0" type="MeshInstance3D"]
+position = Vector3(0.875, 4.4755445, 0.31)
+rotation = Vector3(0, 0, 1.0471976)
+material_override = SubResource("StandardMaterial3D_2")
+mesh = SubResource("BoxMesh_53")
+
+[node name="Voussoir5" parent="Trams/Bay0" type="MeshInstance3D"]
+position = Vector3(0.45293333, 4.6503702, 0.31)
+rotation = Vector3(0, 0, 1.3089969)
+material_override = SubResource("StandardMaterial3D_2")
+mesh = SubResource("BoxMesh_53")
+
+[node name="Voussoir6" parent="Trams/Bay0" type="MeshInstance3D"]
+position = Vector3(1.0715306e-16, 4.71, 0.31)
+rotation = Vector3(0, 0, 1.5707963)
+material_override = SubResource("StandardMaterial3D_2")
+mesh = SubResource("BoxMesh_53")
+
+[node name="Voussoir7" parent="Trams/Bay0" type="MeshInstance3D"]
+position = Vector3(-0.45293333, 4.6503702, 0.31)
+rotation = Vector3(0, 0, 1.8325957)
+material_override = SubResource("StandardMaterial3D_2")
+mesh = SubResource("BoxMesh_53")
+
+[node name="Voussoir8" parent="Trams/Bay0" type="MeshInstance3D"]
+position = Vector3(-0.875, 4.4755445, 0.31)
+rotation = Vector3(0, 0, 2.0943951)
+material_override = SubResource("StandardMaterial3D_2")
+mesh = SubResource("BoxMesh_53")
+
+[node name="Voussoir9" parent="Trams/Bay0" type="MeshInstance3D"]
+position = Vector3(-1.2374369, 4.1974369, 0.31)
+rotation = Vector3(0, 0, 2.3561945)
+material_override = SubResource("StandardMaterial3D_2")
+mesh = SubResource("BoxMesh_53")
+
+[node name="Voussoir10" parent="Trams/Bay0" type="MeshInstance3D"]
+position = Vector3(-1.5155445, 3.835, 0.31)
+rotation = Vector3(0, 0, 2.6179939)
+material_override = SubResource("StandardMaterial3D_2")
+mesh = SubResource("BoxMesh_53")
+
+[node name="Voussoir11" parent="Trams/Bay0" type="MeshInstance3D"]
+position = Vector3(-1.6903702, 3.4129333, 0.31)
+rotation = Vector3(0, 0, 2.8797933)
+material_override = SubResource("StandardMaterial3D_2")
+mesh = SubResource("BoxMesh_53")
+
+[node name="Voussoir12" parent="Trams/Bay0" type="MeshInstance3D"]
+position = Vector3(-1.75, 2.96, 0.31)
+rotation = Vector3(0, 0, 3.1415927)
+material_override = SubResource("StandardMaterial3D_2")
+mesh = SubResource("BoxMesh_53")
+
+[node name="Window0" parent="Trams/Bay0" type="MeshInstance3D"]
+position = Vector3(0, 6.78, 0.04)
+material_override = SubResource("StandardMaterial3D_29")
+mesh = SubResource("QuadMesh_54")
+
+[node name="Sill0" parent="Trams/Bay0" type="MeshInstance3D"]
+position = Vector3(0, 5.51, 0.12)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_55")
+
+[node name="Window1" parent="Trams/Bay0" type="MeshInstance3D"]
+position = Vector3(0, 10.33, 0.04)
+material_override = SubResource("StandardMaterial3D_30")
+mesh = SubResource("QuadMesh_54")
+
+[node name="Sill1" parent="Trams/Bay0" type="MeshInstance3D"]
+position = Vector3(0, 9.06, 0.12)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_55")
+
+[node name="Balcony1" parent="Trams/Bay0" type="Node3D"]
+position = Vector3(0, 9.05, 0)
+
+[node name="Slab" parent="Trams/Bay0/Balcony1" type="MeshInstance3D"]
+position = Vector3(0, 0, 0.43)
+material_override = SubResource("StandardMaterial3D_3")
+mesh = SubResource("BoxMesh_56")
+
+[node name="Grille" parent="Trams/Bay0/Balcony1" type="MeshInstance3D"]
+position = Vector3(0, 0.535, 0.831)
+material_override = SubResource("StandardMaterial3D_34")
+mesh = SubResource("QuadMesh_57")
+
+[node name="Rail" parent="Trams/Bay0/Balcony1" type="MeshInstance3D"]
+position = Vector3(0, 1.02, 0.834)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("BoxMesh_58")
+
+[node name="Return0" parent="Trams/Bay0/Balcony1" type="MeshInstance3D"]
+position = Vector3(-0.945, 0.535, 0.415)
+rotation = Vector3(0, -1.5707963, 0)
+material_override = SubResource("StandardMaterial3D_34")
+mesh = SubResource("QuadMesh_48")
+
+[node name="Return1" parent="Trams/Bay0/Balcony1" type="MeshInstance3D"]
+position = Vector3(0.945, 0.535, 0.415)
+rotation = Vector3(0, 1.5707963, 0)
+material_override = SubResource("StandardMaterial3D_34")
+mesh = SubResource("QuadMesh_48")
+
+[node name="Window2" parent="Trams/Bay0" type="MeshInstance3D"]
+position = Vector3(0, 13.88, 0.04)
+material_override = SubResource("StandardMaterial3D_31")
+mesh = SubResource("QuadMesh_54")
+
+[node name="Sill2" parent="Trams/Bay0" type="MeshInstance3D"]
+position = Vector3(0, 12.61, 0.12)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_55")
+
+[node name="Balcony2" parent="Trams/Bay0" type="Node3D"]
+position = Vector3(0, 12.6, 0)
+
+[node name="Slab" parent="Trams/Bay0/Balcony2" type="MeshInstance3D"]
+position = Vector3(0, 0, 0.43)
+material_override = SubResource("StandardMaterial3D_3")
+mesh = SubResource("BoxMesh_56")
+
+[node name="Grille" parent="Trams/Bay0/Balcony2" type="MeshInstance3D"]
+position = Vector3(0, 0.535, 0.831)
+material_override = SubResource("StandardMaterial3D_34")
+mesh = SubResource("QuadMesh_57")
+
+[node name="Rail" parent="Trams/Bay0/Balcony2" type="MeshInstance3D"]
+position = Vector3(0, 1.02, 0.834)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("BoxMesh_58")
+
+[node name="Return0" parent="Trams/Bay0/Balcony2" type="MeshInstance3D"]
+position = Vector3(-0.945, 0.535, 0.415)
+rotation = Vector3(0, -1.5707963, 0)
+material_override = SubResource("StandardMaterial3D_34")
+mesh = SubResource("QuadMesh_48")
+
+[node name="Return1" parent="Trams/Bay0/Balcony2" type="MeshInstance3D"]
+position = Vector3(0.945, 0.535, 0.415)
+rotation = Vector3(0, 1.5707963, 0)
+material_override = SubResource("StandardMaterial3D_34")
+mesh = SubResource("QuadMesh_48")
+
+[node name="Window3" parent="Trams/Bay0" type="MeshInstance3D"]
+position = Vector3(0, 17.43, 0.04)
+material_override = SubResource("StandardMaterial3D_32")
+mesh = SubResource("QuadMesh_54")
+
+[node name="Sill3" parent="Trams/Bay0" type="MeshInstance3D"]
+position = Vector3(0, 16.16, 0.12)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_55")
+
+[node name="Balcony3" parent="Trams/Bay0" type="Node3D"]
+position = Vector3(0, 16.15, 0)
+
+[node name="Slab" parent="Trams/Bay0/Balcony3" type="MeshInstance3D"]
+position = Vector3(0, 0, 0.43)
+material_override = SubResource("StandardMaterial3D_3")
+mesh = SubResource("BoxMesh_56")
+
+[node name="Grille" parent="Trams/Bay0/Balcony3" type="MeshInstance3D"]
+position = Vector3(0, 0.535, 0.831)
+material_override = SubResource("StandardMaterial3D_34")
+mesh = SubResource("QuadMesh_57")
+
+[node name="Rail" parent="Trams/Bay0/Balcony3" type="MeshInstance3D"]
+position = Vector3(0, 1.02, 0.834)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("BoxMesh_58")
+
+[node name="Return0" parent="Trams/Bay0/Balcony3" type="MeshInstance3D"]
+position = Vector3(-0.945, 0.535, 0.415)
+rotation = Vector3(0, -1.5707963, 0)
+material_override = SubResource("StandardMaterial3D_34")
+mesh = SubResource("QuadMesh_48")
+
+[node name="Return1" parent="Trams/Bay0/Balcony3" type="MeshInstance3D"]
+position = Vector3(0.945, 0.535, 0.415)
+rotation = Vector3(0, 1.5707963, 0)
+material_override = SubResource("StandardMaterial3D_34")
+mesh = SubResource("QuadMesh_48")
+
+[node name="Window4" parent="Trams/Bay0" type="MeshInstance3D"]
+position = Vector3(0, 20.98, 0.04)
+material_override = SubResource("StandardMaterial3D_29")
+mesh = SubResource("QuadMesh_54")
+
+[node name="Sill4" parent="Trams/Bay0" type="MeshInstance3D"]
+position = Vector3(0, 19.71, 0.12)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_55")
+
+[node name="Balcony4" parent="Trams/Bay0" type="Node3D"]
+position = Vector3(0, 19.7, 0)
+
+[node name="Slab" parent="Trams/Bay0/Balcony4" type="MeshInstance3D"]
+position = Vector3(0, 0, 0.43)
+material_override = SubResource("StandardMaterial3D_3")
+mesh = SubResource("BoxMesh_56")
+
+[node name="Grille" parent="Trams/Bay0/Balcony4" type="MeshInstance3D"]
+position = Vector3(0, 0.535, 0.831)
+material_override = SubResource("StandardMaterial3D_34")
+mesh = SubResource("QuadMesh_57")
+
+[node name="Rail" parent="Trams/Bay0/Balcony4" type="MeshInstance3D"]
+position = Vector3(0, 1.02, 0.834)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("BoxMesh_58")
+
+[node name="Return0" parent="Trams/Bay0/Balcony4" type="MeshInstance3D"]
+position = Vector3(-0.945, 0.535, 0.415)
+rotation = Vector3(0, -1.5707963, 0)
+material_override = SubResource("StandardMaterial3D_34")
+mesh = SubResource("QuadMesh_48")
+
+[node name="Return1" parent="Trams/Bay0/Balcony4" type="MeshInstance3D"]
+position = Vector3(0.945, 0.535, 0.415)
+rotation = Vector3(0, 1.5707963, 0)
+material_override = SubResource("StandardMaterial3D_34")
+mesh = SubResource("QuadMesh_48")
+
+[node name="Bay1" parent="Trams" type="Node3D"]
+position = Vector3(-8.2285714, 0, 0)
+
+[node name="Glazing" parent="Trams/Bay1" type="MeshInstance3D"]
+position = Vector3(0, 2.22, 0.035)
+material_override = SubResource("StandardMaterial3D_8")
+mesh = SubResource("BoxMesh_49")
+
+[node name="Mullion" parent="Trams/Bay1" type="MeshInstance3D"]
+position = Vector3(0, 1.92, 0.104)
+material_override = SubResource("StandardMaterial3D_9")
+mesh = SubResource("BoxMesh_50")
+
+[node name="Transom" parent="Trams/Bay1" type="MeshInstance3D"]
+position = Vector3(0, 3.05, 0.104)
+material_override = SubResource("StandardMaterial3D_9")
+mesh = SubResource("BoxMesh_51")
+
+[node name="Pier-1" parent="Trams/Bay1" type="MeshInstance3D"]
+position = Vector3(-1.9471429, 2.3, 0.21)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_52")
+
+[node name="Pier1" parent="Trams/Bay1" type="MeshInstance3D"]
+position = Vector3(1.9471429, 2.3, 0.21)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_52")
+
+[node name="Voussoir0" parent="Trams/Bay1" type="MeshInstance3D"]
+position = Vector3(1.75, 2.96, 0.31)
+material_override = SubResource("StandardMaterial3D_2")
+mesh = SubResource("BoxMesh_53")
+
+[node name="Voussoir1" parent="Trams/Bay1" type="MeshInstance3D"]
+position = Vector3(1.6903702, 3.4129333, 0.31)
+rotation = Vector3(0, 0, 0.26179939)
+material_override = SubResource("StandardMaterial3D_2")
+mesh = SubResource("BoxMesh_53")
+
+[node name="Voussoir2" parent="Trams/Bay1" type="MeshInstance3D"]
+position = Vector3(1.5155445, 3.835, 0.31)
+rotation = Vector3(0, 0, 0.52359878)
+material_override = SubResource("StandardMaterial3D_2")
+mesh = SubResource("BoxMesh_53")
+
+[node name="Voussoir3" parent="Trams/Bay1" type="MeshInstance3D"]
+position = Vector3(1.2374369, 4.1974369, 0.31)
+rotation = Vector3(0, 0, 0.78539816)
+material_override = SubResource("StandardMaterial3D_2")
+mesh = SubResource("BoxMesh_53")
+
+[node name="Voussoir4" parent="Trams/Bay1" type="MeshInstance3D"]
+position = Vector3(0.875, 4.4755445, 0.31)
+rotation = Vector3(0, 0, 1.0471976)
+material_override = SubResource("StandardMaterial3D_2")
+mesh = SubResource("BoxMesh_53")
+
+[node name="Voussoir5" parent="Trams/Bay1" type="MeshInstance3D"]
+position = Vector3(0.45293333, 4.6503702, 0.31)
+rotation = Vector3(0, 0, 1.3089969)
+material_override = SubResource("StandardMaterial3D_2")
+mesh = SubResource("BoxMesh_53")
+
+[node name="Voussoir6" parent="Trams/Bay1" type="MeshInstance3D"]
+position = Vector3(1.0715306e-16, 4.71, 0.31)
+rotation = Vector3(0, 0, 1.5707963)
+material_override = SubResource("StandardMaterial3D_2")
+mesh = SubResource("BoxMesh_53")
+
+[node name="Voussoir7" parent="Trams/Bay1" type="MeshInstance3D"]
+position = Vector3(-0.45293333, 4.6503702, 0.31)
+rotation = Vector3(0, 0, 1.8325957)
+material_override = SubResource("StandardMaterial3D_2")
+mesh = SubResource("BoxMesh_53")
+
+[node name="Voussoir8" parent="Trams/Bay1" type="MeshInstance3D"]
+position = Vector3(-0.875, 4.4755445, 0.31)
+rotation = Vector3(0, 0, 2.0943951)
+material_override = SubResource("StandardMaterial3D_2")
+mesh = SubResource("BoxMesh_53")
+
+[node name="Voussoir9" parent="Trams/Bay1" type="MeshInstance3D"]
+position = Vector3(-1.2374369, 4.1974369, 0.31)
+rotation = Vector3(0, 0, 2.3561945)
+material_override = SubResource("StandardMaterial3D_2")
+mesh = SubResource("BoxMesh_53")
+
+[node name="Voussoir10" parent="Trams/Bay1" type="MeshInstance3D"]
+position = Vector3(-1.5155445, 3.835, 0.31)
+rotation = Vector3(0, 0, 2.6179939)
+material_override = SubResource("StandardMaterial3D_2")
+mesh = SubResource("BoxMesh_53")
+
+[node name="Voussoir11" parent="Trams/Bay1" type="MeshInstance3D"]
+position = Vector3(-1.6903702, 3.4129333, 0.31)
+rotation = Vector3(0, 0, 2.8797933)
+material_override = SubResource("StandardMaterial3D_2")
+mesh = SubResource("BoxMesh_53")
+
+[node name="Voussoir12" parent="Trams/Bay1" type="MeshInstance3D"]
+position = Vector3(-1.75, 2.96, 0.31)
+rotation = Vector3(0, 0, 3.1415927)
+material_override = SubResource("StandardMaterial3D_2")
+mesh = SubResource("BoxMesh_53")
+
+[node name="Window0" parent="Trams/Bay1" type="MeshInstance3D"]
+position = Vector3(0, 6.78, 0.04)
+material_override = SubResource("StandardMaterial3D_30")
+mesh = SubResource("QuadMesh_54")
+
+[node name="Sill0" parent="Trams/Bay1" type="MeshInstance3D"]
+position = Vector3(0, 5.51, 0.12)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_55")
+
+[node name="Window1" parent="Trams/Bay1" type="MeshInstance3D"]
+position = Vector3(0, 10.33, 0.04)
+material_override = SubResource("StandardMaterial3D_31")
+mesh = SubResource("QuadMesh_54")
+
+[node name="Sill1" parent="Trams/Bay1" type="MeshInstance3D"]
+position = Vector3(0, 9.06, 0.12)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_55")
+
+[node name="Window2" parent="Trams/Bay1" type="MeshInstance3D"]
+position = Vector3(0, 13.88, 0.04)
+material_override = SubResource("StandardMaterial3D_32")
+mesh = SubResource("QuadMesh_54")
+
+[node name="Sill2" parent="Trams/Bay1" type="MeshInstance3D"]
+position = Vector3(0, 12.61, 0.12)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_55")
+
+[node name="Window3" parent="Trams/Bay1" type="MeshInstance3D"]
+position = Vector3(0, 17.43, 0.04)
+material_override = SubResource("StandardMaterial3D_29")
+mesh = SubResource("QuadMesh_54")
+
+[node name="Sill3" parent="Trams/Bay1" type="MeshInstance3D"]
+position = Vector3(0, 16.16, 0.12)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_55")
+
+[node name="Window4" parent="Trams/Bay1" type="MeshInstance3D"]
+position = Vector3(0, 20.98, 0.04)
+material_override = SubResource("StandardMaterial3D_30")
+mesh = SubResource("QuadMesh_54")
+
+[node name="Sill4" parent="Trams/Bay1" type="MeshInstance3D"]
+position = Vector3(0, 19.71, 0.12)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_55")
+
+[node name="Bay2" parent="Trams" type="Node3D"]
+position = Vector3(-4.1142857, 0, 0)
+
+[node name="Glazing" parent="Trams/Bay2" type="MeshInstance3D"]
+position = Vector3(0, 2.22, 0.035)
+material_override = SubResource("StandardMaterial3D_8")
+mesh = SubResource("BoxMesh_49")
+
+[node name="Mullion" parent="Trams/Bay2" type="MeshInstance3D"]
+position = Vector3(0, 1.92, 0.104)
+material_override = SubResource("StandardMaterial3D_9")
+mesh = SubResource("BoxMesh_50")
+
+[node name="Transom" parent="Trams/Bay2" type="MeshInstance3D"]
+position = Vector3(0, 3.05, 0.104)
+material_override = SubResource("StandardMaterial3D_9")
+mesh = SubResource("BoxMesh_51")
+
+[node name="Pier-1" parent="Trams/Bay2" type="MeshInstance3D"]
+position = Vector3(-1.9471429, 2.3, 0.21)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_52")
+
+[node name="Pier1" parent="Trams/Bay2" type="MeshInstance3D"]
+position = Vector3(1.9471429, 2.3, 0.21)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_52")
+
+[node name="Voussoir0" parent="Trams/Bay2" type="MeshInstance3D"]
+position = Vector3(1.75, 2.96, 0.31)
+material_override = SubResource("StandardMaterial3D_2")
+mesh = SubResource("BoxMesh_53")
+
+[node name="Voussoir1" parent="Trams/Bay2" type="MeshInstance3D"]
+position = Vector3(1.6903702, 3.4129333, 0.31)
+rotation = Vector3(0, 0, 0.26179939)
+material_override = SubResource("StandardMaterial3D_2")
+mesh = SubResource("BoxMesh_53")
+
+[node name="Voussoir2" parent="Trams/Bay2" type="MeshInstance3D"]
+position = Vector3(1.5155445, 3.835, 0.31)
+rotation = Vector3(0, 0, 0.52359878)
+material_override = SubResource("StandardMaterial3D_2")
+mesh = SubResource("BoxMesh_53")
+
+[node name="Voussoir3" parent="Trams/Bay2" type="MeshInstance3D"]
+position = Vector3(1.2374369, 4.1974369, 0.31)
+rotation = Vector3(0, 0, 0.78539816)
+material_override = SubResource("StandardMaterial3D_2")
+mesh = SubResource("BoxMesh_53")
+
+[node name="Voussoir4" parent="Trams/Bay2" type="MeshInstance3D"]
+position = Vector3(0.875, 4.4755445, 0.31)
+rotation = Vector3(0, 0, 1.0471976)
+material_override = SubResource("StandardMaterial3D_2")
+mesh = SubResource("BoxMesh_53")
+
+[node name="Voussoir5" parent="Trams/Bay2" type="MeshInstance3D"]
+position = Vector3(0.45293333, 4.6503702, 0.31)
+rotation = Vector3(0, 0, 1.3089969)
+material_override = SubResource("StandardMaterial3D_2")
+mesh = SubResource("BoxMesh_53")
+
+[node name="Voussoir6" parent="Trams/Bay2" type="MeshInstance3D"]
+position = Vector3(1.0715306e-16, 4.71, 0.31)
+rotation = Vector3(0, 0, 1.5707963)
+material_override = SubResource("StandardMaterial3D_2")
+mesh = SubResource("BoxMesh_53")
+
+[node name="Voussoir7" parent="Trams/Bay2" type="MeshInstance3D"]
+position = Vector3(-0.45293333, 4.6503702, 0.31)
+rotation = Vector3(0, 0, 1.8325957)
+material_override = SubResource("StandardMaterial3D_2")
+mesh = SubResource("BoxMesh_53")
+
+[node name="Voussoir8" parent="Trams/Bay2" type="MeshInstance3D"]
+position = Vector3(-0.875, 4.4755445, 0.31)
+rotation = Vector3(0, 0, 2.0943951)
+material_override = SubResource("StandardMaterial3D_2")
+mesh = SubResource("BoxMesh_53")
+
+[node name="Voussoir9" parent="Trams/Bay2" type="MeshInstance3D"]
+position = Vector3(-1.2374369, 4.1974369, 0.31)
+rotation = Vector3(0, 0, 2.3561945)
+material_override = SubResource("StandardMaterial3D_2")
+mesh = SubResource("BoxMesh_53")
+
+[node name="Voussoir10" parent="Trams/Bay2" type="MeshInstance3D"]
+position = Vector3(-1.5155445, 3.835, 0.31)
+rotation = Vector3(0, 0, 2.6179939)
+material_override = SubResource("StandardMaterial3D_2")
+mesh = SubResource("BoxMesh_53")
+
+[node name="Voussoir11" parent="Trams/Bay2" type="MeshInstance3D"]
+position = Vector3(-1.6903702, 3.4129333, 0.31)
+rotation = Vector3(0, 0, 2.8797933)
+material_override = SubResource("StandardMaterial3D_2")
+mesh = SubResource("BoxMesh_53")
+
+[node name="Voussoir12" parent="Trams/Bay2" type="MeshInstance3D"]
+position = Vector3(-1.75, 2.96, 0.31)
+rotation = Vector3(0, 0, 3.1415927)
+material_override = SubResource("StandardMaterial3D_2")
+mesh = SubResource("BoxMesh_53")
+
+[node name="Window0" parent="Trams/Bay2" type="MeshInstance3D"]
+position = Vector3(0, 6.78, 0.04)
+material_override = SubResource("StandardMaterial3D_31")
+mesh = SubResource("QuadMesh_54")
+
+[node name="Sill0" parent="Trams/Bay2" type="MeshInstance3D"]
+position = Vector3(0, 5.51, 0.12)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_55")
+
+[node name="Window1" parent="Trams/Bay2" type="MeshInstance3D"]
+position = Vector3(0, 10.33, 0.04)
+material_override = SubResource("StandardMaterial3D_32")
+mesh = SubResource("QuadMesh_54")
+
+[node name="Sill1" parent="Trams/Bay2" type="MeshInstance3D"]
+position = Vector3(0, 9.06, 0.12)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_55")
+
+[node name="Window2" parent="Trams/Bay2" type="MeshInstance3D"]
+position = Vector3(0, 13.88, 0.04)
+material_override = SubResource("StandardMaterial3D_29")
+mesh = SubResource("QuadMesh_54")
+
+[node name="Sill2" parent="Trams/Bay2" type="MeshInstance3D"]
+position = Vector3(0, 12.61, 0.12)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_55")
+
+[node name="Window3" parent="Trams/Bay2" type="MeshInstance3D"]
+position = Vector3(0, 17.43, 0.04)
+material_override = SubResource("StandardMaterial3D_30")
+mesh = SubResource("QuadMesh_54")
+
+[node name="Sill3" parent="Trams/Bay2" type="MeshInstance3D"]
+position = Vector3(0, 16.16, 0.12)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_55")
+
+[node name="Window4" parent="Trams/Bay2" type="MeshInstance3D"]
+position = Vector3(0, 20.98, 0.04)
+material_override = SubResource("StandardMaterial3D_31")
+mesh = SubResource("QuadMesh_54")
+
+[node name="Sill4" parent="Trams/Bay2" type="MeshInstance3D"]
+position = Vector3(0, 19.71, 0.12)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_55")
+
+[node name="Bay3" parent="Trams" type="Node3D"]
+
+[node name="Glazing" parent="Trams/Bay3" type="MeshInstance3D"]
+position = Vector3(0, 2.22, 0.035)
+material_override = SubResource("StandardMaterial3D_8")
+mesh = SubResource("BoxMesh_49")
+
+[node name="Mullion" parent="Trams/Bay3" type="MeshInstance3D"]
+position = Vector3(0, 1.92, 0.104)
+material_override = SubResource("StandardMaterial3D_9")
+mesh = SubResource("BoxMesh_50")
+
+[node name="Transom" parent="Trams/Bay3" type="MeshInstance3D"]
+position = Vector3(0, 3.05, 0.104)
+material_override = SubResource("StandardMaterial3D_9")
+mesh = SubResource("BoxMesh_51")
+
+[node name="Pier-1" parent="Trams/Bay3" type="MeshInstance3D"]
+position = Vector3(-1.9471429, 2.3, 0.21)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_52")
+
+[node name="Pier1" parent="Trams/Bay3" type="MeshInstance3D"]
+position = Vector3(1.9471429, 2.3, 0.21)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_52")
+
+[node name="Voussoir0" parent="Trams/Bay3" type="MeshInstance3D"]
+position = Vector3(1.75, 2.96, 0.31)
+material_override = SubResource("StandardMaterial3D_2")
+mesh = SubResource("BoxMesh_53")
+
+[node name="Voussoir1" parent="Trams/Bay3" type="MeshInstance3D"]
+position = Vector3(1.6903702, 3.4129333, 0.31)
+rotation = Vector3(0, 0, 0.26179939)
+material_override = SubResource("StandardMaterial3D_2")
+mesh = SubResource("BoxMesh_53")
+
+[node name="Voussoir2" parent="Trams/Bay3" type="MeshInstance3D"]
+position = Vector3(1.5155445, 3.835, 0.31)
+rotation = Vector3(0, 0, 0.52359878)
+material_override = SubResource("StandardMaterial3D_2")
+mesh = SubResource("BoxMesh_53")
+
+[node name="Voussoir3" parent="Trams/Bay3" type="MeshInstance3D"]
+position = Vector3(1.2374369, 4.1974369, 0.31)
+rotation = Vector3(0, 0, 0.78539816)
+material_override = SubResource("StandardMaterial3D_2")
+mesh = SubResource("BoxMesh_53")
+
+[node name="Voussoir4" parent="Trams/Bay3" type="MeshInstance3D"]
+position = Vector3(0.875, 4.4755445, 0.31)
+rotation = Vector3(0, 0, 1.0471976)
+material_override = SubResource("StandardMaterial3D_2")
+mesh = SubResource("BoxMesh_53")
+
+[node name="Voussoir5" parent="Trams/Bay3" type="MeshInstance3D"]
+position = Vector3(0.45293333, 4.6503702, 0.31)
+rotation = Vector3(0, 0, 1.3089969)
+material_override = SubResource("StandardMaterial3D_2")
+mesh = SubResource("BoxMesh_53")
+
+[node name="Voussoir6" parent="Trams/Bay3" type="MeshInstance3D"]
+position = Vector3(1.0715306e-16, 4.71, 0.31)
+rotation = Vector3(0, 0, 1.5707963)
+material_override = SubResource("StandardMaterial3D_2")
+mesh = SubResource("BoxMesh_53")
+
+[node name="Voussoir7" parent="Trams/Bay3" type="MeshInstance3D"]
+position = Vector3(-0.45293333, 4.6503702, 0.31)
+rotation = Vector3(0, 0, 1.8325957)
+material_override = SubResource("StandardMaterial3D_2")
+mesh = SubResource("BoxMesh_53")
+
+[node name="Voussoir8" parent="Trams/Bay3" type="MeshInstance3D"]
+position = Vector3(-0.875, 4.4755445, 0.31)
+rotation = Vector3(0, 0, 2.0943951)
+material_override = SubResource("StandardMaterial3D_2")
+mesh = SubResource("BoxMesh_53")
+
+[node name="Voussoir9" parent="Trams/Bay3" type="MeshInstance3D"]
+position = Vector3(-1.2374369, 4.1974369, 0.31)
+rotation = Vector3(0, 0, 2.3561945)
+material_override = SubResource("StandardMaterial3D_2")
+mesh = SubResource("BoxMesh_53")
+
+[node name="Voussoir10" parent="Trams/Bay3" type="MeshInstance3D"]
+position = Vector3(-1.5155445, 3.835, 0.31)
+rotation = Vector3(0, 0, 2.6179939)
+material_override = SubResource("StandardMaterial3D_2")
+mesh = SubResource("BoxMesh_53")
+
+[node name="Voussoir11" parent="Trams/Bay3" type="MeshInstance3D"]
+position = Vector3(-1.6903702, 3.4129333, 0.31)
+rotation = Vector3(0, 0, 2.8797933)
+material_override = SubResource("StandardMaterial3D_2")
+mesh = SubResource("BoxMesh_53")
+
+[node name="Voussoir12" parent="Trams/Bay3" type="MeshInstance3D"]
+position = Vector3(-1.75, 2.96, 0.31)
+rotation = Vector3(0, 0, 3.1415927)
+material_override = SubResource("StandardMaterial3D_2")
+mesh = SubResource("BoxMesh_53")
+
+[node name="Window0" parent="Trams/Bay3" type="MeshInstance3D"]
+position = Vector3(0, 6.78, 0.04)
+material_override = SubResource("StandardMaterial3D_32")
+mesh = SubResource("QuadMesh_54")
+
+[node name="Sill0" parent="Trams/Bay3" type="MeshInstance3D"]
+position = Vector3(0, 5.51, 0.12)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_55")
+
+[node name="Window1" parent="Trams/Bay3" type="MeshInstance3D"]
+position = Vector3(0, 10.33, 0.04)
+material_override = SubResource("StandardMaterial3D_29")
+mesh = SubResource("QuadMesh_54")
+
+[node name="Sill1" parent="Trams/Bay3" type="MeshInstance3D"]
+position = Vector3(0, 9.06, 0.12)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_55")
+
+[node name="Window2" parent="Trams/Bay3" type="MeshInstance3D"]
+position = Vector3(0, 13.88, 0.04)
+material_override = SubResource("StandardMaterial3D_30")
+mesh = SubResource("QuadMesh_54")
+
+[node name="Sill2" parent="Trams/Bay3" type="MeshInstance3D"]
+position = Vector3(0, 12.61, 0.12)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_55")
+
+[node name="Window3" parent="Trams/Bay3" type="MeshInstance3D"]
+position = Vector3(0, 17.43, 0.04)
+material_override = SubResource("StandardMaterial3D_31")
+mesh = SubResource("QuadMesh_54")
+
+[node name="Sill3" parent="Trams/Bay3" type="MeshInstance3D"]
+position = Vector3(0, 16.16, 0.12)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_55")
+
+[node name="Window4" parent="Trams/Bay3" type="MeshInstance3D"]
+position = Vector3(0, 20.98, 0.04)
+material_override = SubResource("StandardMaterial3D_32")
+mesh = SubResource("QuadMesh_54")
+
+[node name="Sill4" parent="Trams/Bay3" type="MeshInstance3D"]
+position = Vector3(0, 19.71, 0.12)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_55")
+
+[node name="Bay4" parent="Trams" type="Node3D"]
+position = Vector3(4.1142857, 0, 0)
+
+[node name="Glazing" parent="Trams/Bay4" type="MeshInstance3D"]
+position = Vector3(0, 2.22, 0.035)
+material_override = SubResource("StandardMaterial3D_8")
+mesh = SubResource("BoxMesh_49")
+
+[node name="Mullion" parent="Trams/Bay4" type="MeshInstance3D"]
+position = Vector3(0, 1.92, 0.104)
+material_override = SubResource("StandardMaterial3D_9")
+mesh = SubResource("BoxMesh_50")
+
+[node name="Transom" parent="Trams/Bay4" type="MeshInstance3D"]
+position = Vector3(0, 3.05, 0.104)
+material_override = SubResource("StandardMaterial3D_9")
+mesh = SubResource("BoxMesh_51")
+
+[node name="Pier-1" parent="Trams/Bay4" type="MeshInstance3D"]
+position = Vector3(-1.9471429, 2.3, 0.21)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_52")
+
+[node name="Pier1" parent="Trams/Bay4" type="MeshInstance3D"]
+position = Vector3(1.9471429, 2.3, 0.21)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_52")
+
+[node name="Voussoir0" parent="Trams/Bay4" type="MeshInstance3D"]
+position = Vector3(1.75, 2.96, 0.31)
+material_override = SubResource("StandardMaterial3D_2")
+mesh = SubResource("BoxMesh_53")
+
+[node name="Voussoir1" parent="Trams/Bay4" type="MeshInstance3D"]
+position = Vector3(1.6903702, 3.4129333, 0.31)
+rotation = Vector3(0, 0, 0.26179939)
+material_override = SubResource("StandardMaterial3D_2")
+mesh = SubResource("BoxMesh_53")
+
+[node name="Voussoir2" parent="Trams/Bay4" type="MeshInstance3D"]
+position = Vector3(1.5155445, 3.835, 0.31)
+rotation = Vector3(0, 0, 0.52359878)
+material_override = SubResource("StandardMaterial3D_2")
+mesh = SubResource("BoxMesh_53")
+
+[node name="Voussoir3" parent="Trams/Bay4" type="MeshInstance3D"]
+position = Vector3(1.2374369, 4.1974369, 0.31)
+rotation = Vector3(0, 0, 0.78539816)
+material_override = SubResource("StandardMaterial3D_2")
+mesh = SubResource("BoxMesh_53")
+
+[node name="Voussoir4" parent="Trams/Bay4" type="MeshInstance3D"]
+position = Vector3(0.875, 4.4755445, 0.31)
+rotation = Vector3(0, 0, 1.0471976)
+material_override = SubResource("StandardMaterial3D_2")
+mesh = SubResource("BoxMesh_53")
+
+[node name="Voussoir5" parent="Trams/Bay4" type="MeshInstance3D"]
+position = Vector3(0.45293333, 4.6503702, 0.31)
+rotation = Vector3(0, 0, 1.3089969)
+material_override = SubResource("StandardMaterial3D_2")
+mesh = SubResource("BoxMesh_53")
+
+[node name="Voussoir6" parent="Trams/Bay4" type="MeshInstance3D"]
+position = Vector3(1.0715306e-16, 4.71, 0.31)
+rotation = Vector3(0, 0, 1.5707963)
+material_override = SubResource("StandardMaterial3D_2")
+mesh = SubResource("BoxMesh_53")
+
+[node name="Voussoir7" parent="Trams/Bay4" type="MeshInstance3D"]
+position = Vector3(-0.45293333, 4.6503702, 0.31)
+rotation = Vector3(0, 0, 1.8325957)
+material_override = SubResource("StandardMaterial3D_2")
+mesh = SubResource("BoxMesh_53")
+
+[node name="Voussoir8" parent="Trams/Bay4" type="MeshInstance3D"]
+position = Vector3(-0.875, 4.4755445, 0.31)
+rotation = Vector3(0, 0, 2.0943951)
+material_override = SubResource("StandardMaterial3D_2")
+mesh = SubResource("BoxMesh_53")
+
+[node name="Voussoir9" parent="Trams/Bay4" type="MeshInstance3D"]
+position = Vector3(-1.2374369, 4.1974369, 0.31)
+rotation = Vector3(0, 0, 2.3561945)
+material_override = SubResource("StandardMaterial3D_2")
+mesh = SubResource("BoxMesh_53")
+
+[node name="Voussoir10" parent="Trams/Bay4" type="MeshInstance3D"]
+position = Vector3(-1.5155445, 3.835, 0.31)
+rotation = Vector3(0, 0, 2.6179939)
+material_override = SubResource("StandardMaterial3D_2")
+mesh = SubResource("BoxMesh_53")
+
+[node name="Voussoir11" parent="Trams/Bay4" type="MeshInstance3D"]
+position = Vector3(-1.6903702, 3.4129333, 0.31)
+rotation = Vector3(0, 0, 2.8797933)
+material_override = SubResource("StandardMaterial3D_2")
+mesh = SubResource("BoxMesh_53")
+
+[node name="Voussoir12" parent="Trams/Bay4" type="MeshInstance3D"]
+position = Vector3(-1.75, 2.96, 0.31)
+rotation = Vector3(0, 0, 3.1415927)
+material_override = SubResource("StandardMaterial3D_2")
+mesh = SubResource("BoxMesh_53")
+
+[node name="Window0" parent="Trams/Bay4" type="MeshInstance3D"]
+position = Vector3(0, 6.78, 0.04)
+material_override = SubResource("StandardMaterial3D_29")
+mesh = SubResource("QuadMesh_54")
+
+[node name="Sill0" parent="Trams/Bay4" type="MeshInstance3D"]
+position = Vector3(0, 5.51, 0.12)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_55")
+
+[node name="Window1" parent="Trams/Bay4" type="MeshInstance3D"]
+position = Vector3(0, 10.33, 0.04)
+material_override = SubResource("StandardMaterial3D_30")
+mesh = SubResource("QuadMesh_54")
+
+[node name="Sill1" parent="Trams/Bay4" type="MeshInstance3D"]
+position = Vector3(0, 9.06, 0.12)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_55")
+
+[node name="Window2" parent="Trams/Bay4" type="MeshInstance3D"]
+position = Vector3(0, 13.88, 0.04)
+material_override = SubResource("StandardMaterial3D_31")
+mesh = SubResource("QuadMesh_54")
+
+[node name="Sill2" parent="Trams/Bay4" type="MeshInstance3D"]
+position = Vector3(0, 12.61, 0.12)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_55")
+
+[node name="Window3" parent="Trams/Bay4" type="MeshInstance3D"]
+position = Vector3(0, 17.43, 0.04)
+material_override = SubResource("StandardMaterial3D_32")
+mesh = SubResource("QuadMesh_54")
+
+[node name="Sill3" parent="Trams/Bay4" type="MeshInstance3D"]
+position = Vector3(0, 16.16, 0.12)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_55")
+
+[node name="Window4" parent="Trams/Bay4" type="MeshInstance3D"]
+position = Vector3(0, 20.98, 0.04)
+material_override = SubResource("StandardMaterial3D_29")
+mesh = SubResource("QuadMesh_54")
+
+[node name="Sill4" parent="Trams/Bay4" type="MeshInstance3D"]
+position = Vector3(0, 19.71, 0.12)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_55")
+
+[node name="Bay5" parent="Trams" type="Node3D"]
+position = Vector3(8.2285714, 0, 0)
+
+[node name="Glazing" parent="Trams/Bay5" type="MeshInstance3D"]
+position = Vector3(0, 2.22, 0.035)
+material_override = SubResource("StandardMaterial3D_8")
+mesh = SubResource("BoxMesh_49")
+
+[node name="Mullion" parent="Trams/Bay5" type="MeshInstance3D"]
+position = Vector3(0, 1.92, 0.104)
+material_override = SubResource("StandardMaterial3D_9")
+mesh = SubResource("BoxMesh_50")
+
+[node name="Transom" parent="Trams/Bay5" type="MeshInstance3D"]
+position = Vector3(0, 3.05, 0.104)
+material_override = SubResource("StandardMaterial3D_9")
+mesh = SubResource("BoxMesh_51")
+
+[node name="Pier-1" parent="Trams/Bay5" type="MeshInstance3D"]
+position = Vector3(-1.9471429, 2.3, 0.21)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_52")
+
+[node name="Pier1" parent="Trams/Bay5" type="MeshInstance3D"]
+position = Vector3(1.9471429, 2.3, 0.21)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_52")
+
+[node name="Voussoir0" parent="Trams/Bay5" type="MeshInstance3D"]
+position = Vector3(1.75, 2.96, 0.31)
+material_override = SubResource("StandardMaterial3D_2")
+mesh = SubResource("BoxMesh_53")
+
+[node name="Voussoir1" parent="Trams/Bay5" type="MeshInstance3D"]
+position = Vector3(1.6903702, 3.4129333, 0.31)
+rotation = Vector3(0, 0, 0.26179939)
+material_override = SubResource("StandardMaterial3D_2")
+mesh = SubResource("BoxMesh_53")
+
+[node name="Voussoir2" parent="Trams/Bay5" type="MeshInstance3D"]
+position = Vector3(1.5155445, 3.835, 0.31)
+rotation = Vector3(0, 0, 0.52359878)
+material_override = SubResource("StandardMaterial3D_2")
+mesh = SubResource("BoxMesh_53")
+
+[node name="Voussoir3" parent="Trams/Bay5" type="MeshInstance3D"]
+position = Vector3(1.2374369, 4.1974369, 0.31)
+rotation = Vector3(0, 0, 0.78539816)
+material_override = SubResource("StandardMaterial3D_2")
+mesh = SubResource("BoxMesh_53")
+
+[node name="Voussoir4" parent="Trams/Bay5" type="MeshInstance3D"]
+position = Vector3(0.875, 4.4755445, 0.31)
+rotation = Vector3(0, 0, 1.0471976)
+material_override = SubResource("StandardMaterial3D_2")
+mesh = SubResource("BoxMesh_53")
+
+[node name="Voussoir5" parent="Trams/Bay5" type="MeshInstance3D"]
+position = Vector3(0.45293333, 4.6503702, 0.31)
+rotation = Vector3(0, 0, 1.3089969)
+material_override = SubResource("StandardMaterial3D_2")
+mesh = SubResource("BoxMesh_53")
+
+[node name="Voussoir6" parent="Trams/Bay5" type="MeshInstance3D"]
+position = Vector3(1.0715306e-16, 4.71, 0.31)
+rotation = Vector3(0, 0, 1.5707963)
+material_override = SubResource("StandardMaterial3D_2")
+mesh = SubResource("BoxMesh_53")
+
+[node name="Voussoir7" parent="Trams/Bay5" type="MeshInstance3D"]
+position = Vector3(-0.45293333, 4.6503702, 0.31)
+rotation = Vector3(0, 0, 1.8325957)
+material_override = SubResource("StandardMaterial3D_2")
+mesh = SubResource("BoxMesh_53")
+
+[node name="Voussoir8" parent="Trams/Bay5" type="MeshInstance3D"]
+position = Vector3(-0.875, 4.4755445, 0.31)
+rotation = Vector3(0, 0, 2.0943951)
+material_override = SubResource("StandardMaterial3D_2")
+mesh = SubResource("BoxMesh_53")
+
+[node name="Voussoir9" parent="Trams/Bay5" type="MeshInstance3D"]
+position = Vector3(-1.2374369, 4.1974369, 0.31)
+rotation = Vector3(0, 0, 2.3561945)
+material_override = SubResource("StandardMaterial3D_2")
+mesh = SubResource("BoxMesh_53")
+
+[node name="Voussoir10" parent="Trams/Bay5" type="MeshInstance3D"]
+position = Vector3(-1.5155445, 3.835, 0.31)
+rotation = Vector3(0, 0, 2.6179939)
+material_override = SubResource("StandardMaterial3D_2")
+mesh = SubResource("BoxMesh_53")
+
+[node name="Voussoir11" parent="Trams/Bay5" type="MeshInstance3D"]
+position = Vector3(-1.6903702, 3.4129333, 0.31)
+rotation = Vector3(0, 0, 2.8797933)
+material_override = SubResource("StandardMaterial3D_2")
+mesh = SubResource("BoxMesh_53")
+
+[node name="Voussoir12" parent="Trams/Bay5" type="MeshInstance3D"]
+position = Vector3(-1.75, 2.96, 0.31)
+rotation = Vector3(0, 0, 3.1415927)
+material_override = SubResource("StandardMaterial3D_2")
+mesh = SubResource("BoxMesh_53")
+
+[node name="Window0" parent="Trams/Bay5" type="MeshInstance3D"]
+position = Vector3(0, 6.78, 0.04)
+material_override = SubResource("StandardMaterial3D_30")
+mesh = SubResource("QuadMesh_54")
+
+[node name="Sill0" parent="Trams/Bay5" type="MeshInstance3D"]
+position = Vector3(0, 5.51, 0.12)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_55")
+
+[node name="Window1" parent="Trams/Bay5" type="MeshInstance3D"]
+position = Vector3(0, 10.33, 0.04)
+material_override = SubResource("StandardMaterial3D_31")
+mesh = SubResource("QuadMesh_54")
+
+[node name="Sill1" parent="Trams/Bay5" type="MeshInstance3D"]
+position = Vector3(0, 9.06, 0.12)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_55")
+
+[node name="Window2" parent="Trams/Bay5" type="MeshInstance3D"]
+position = Vector3(0, 13.88, 0.04)
+material_override = SubResource("StandardMaterial3D_32")
+mesh = SubResource("QuadMesh_54")
+
+[node name="Sill2" parent="Trams/Bay5" type="MeshInstance3D"]
+position = Vector3(0, 12.61, 0.12)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_55")
+
+[node name="Window3" parent="Trams/Bay5" type="MeshInstance3D"]
+position = Vector3(0, 17.43, 0.04)
+material_override = SubResource("StandardMaterial3D_29")
+mesh = SubResource("QuadMesh_54")
+
+[node name="Sill3" parent="Trams/Bay5" type="MeshInstance3D"]
+position = Vector3(0, 16.16, 0.12)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_55")
+
+[node name="Window4" parent="Trams/Bay5" type="MeshInstance3D"]
+position = Vector3(0, 20.98, 0.04)
+material_override = SubResource("StandardMaterial3D_30")
+mesh = SubResource("QuadMesh_54")
+
+[node name="Sill4" parent="Trams/Bay5" type="MeshInstance3D"]
+position = Vector3(0, 19.71, 0.12)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_55")
+
+[node name="Bay6" parent="Trams" type="Node3D"]
+position = Vector3(12.342857, 0, 0)
+
+[node name="Glazing" parent="Trams/Bay6" type="MeshInstance3D"]
+position = Vector3(0, 2.22, 0.035)
+material_override = SubResource("StandardMaterial3D_8")
+mesh = SubResource("BoxMesh_49")
+
+[node name="Mullion" parent="Trams/Bay6" type="MeshInstance3D"]
+position = Vector3(0, 1.92, 0.104)
+material_override = SubResource("StandardMaterial3D_9")
+mesh = SubResource("BoxMesh_50")
+
+[node name="Transom" parent="Trams/Bay6" type="MeshInstance3D"]
+position = Vector3(0, 3.05, 0.104)
+material_override = SubResource("StandardMaterial3D_9")
+mesh = SubResource("BoxMesh_51")
+
+[node name="Pier-1" parent="Trams/Bay6" type="MeshInstance3D"]
+position = Vector3(-1.9471429, 2.3, 0.21)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_52")
+
+[node name="Pier1" parent="Trams/Bay6" type="MeshInstance3D"]
+position = Vector3(1.9471429, 2.3, 0.21)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_52")
+
+[node name="Voussoir0" parent="Trams/Bay6" type="MeshInstance3D"]
+position = Vector3(1.75, 2.96, 0.31)
+material_override = SubResource("StandardMaterial3D_2")
+mesh = SubResource("BoxMesh_53")
+
+[node name="Voussoir1" parent="Trams/Bay6" type="MeshInstance3D"]
+position = Vector3(1.6903702, 3.4129333, 0.31)
+rotation = Vector3(0, 0, 0.26179939)
+material_override = SubResource("StandardMaterial3D_2")
+mesh = SubResource("BoxMesh_53")
+
+[node name="Voussoir2" parent="Trams/Bay6" type="MeshInstance3D"]
+position = Vector3(1.5155445, 3.835, 0.31)
+rotation = Vector3(0, 0, 0.52359878)
+material_override = SubResource("StandardMaterial3D_2")
+mesh = SubResource("BoxMesh_53")
+
+[node name="Voussoir3" parent="Trams/Bay6" type="MeshInstance3D"]
+position = Vector3(1.2374369, 4.1974369, 0.31)
+rotation = Vector3(0, 0, 0.78539816)
+material_override = SubResource("StandardMaterial3D_2")
+mesh = SubResource("BoxMesh_53")
+
+[node name="Voussoir4" parent="Trams/Bay6" type="MeshInstance3D"]
+position = Vector3(0.875, 4.4755445, 0.31)
+rotation = Vector3(0, 0, 1.0471976)
+material_override = SubResource("StandardMaterial3D_2")
+mesh = SubResource("BoxMesh_53")
+
+[node name="Voussoir5" parent="Trams/Bay6" type="MeshInstance3D"]
+position = Vector3(0.45293333, 4.6503702, 0.31)
+rotation = Vector3(0, 0, 1.3089969)
+material_override = SubResource("StandardMaterial3D_2")
+mesh = SubResource("BoxMesh_53")
+
+[node name="Voussoir6" parent="Trams/Bay6" type="MeshInstance3D"]
+position = Vector3(1.0715306e-16, 4.71, 0.31)
+rotation = Vector3(0, 0, 1.5707963)
+material_override = SubResource("StandardMaterial3D_2")
+mesh = SubResource("BoxMesh_53")
+
+[node name="Voussoir7" parent="Trams/Bay6" type="MeshInstance3D"]
+position = Vector3(-0.45293333, 4.6503702, 0.31)
+rotation = Vector3(0, 0, 1.8325957)
+material_override = SubResource("StandardMaterial3D_2")
+mesh = SubResource("BoxMesh_53")
+
+[node name="Voussoir8" parent="Trams/Bay6" type="MeshInstance3D"]
+position = Vector3(-0.875, 4.4755445, 0.31)
+rotation = Vector3(0, 0, 2.0943951)
+material_override = SubResource("StandardMaterial3D_2")
+mesh = SubResource("BoxMesh_53")
+
+[node name="Voussoir9" parent="Trams/Bay6" type="MeshInstance3D"]
+position = Vector3(-1.2374369, 4.1974369, 0.31)
+rotation = Vector3(0, 0, 2.3561945)
+material_override = SubResource("StandardMaterial3D_2")
+mesh = SubResource("BoxMesh_53")
+
+[node name="Voussoir10" parent="Trams/Bay6" type="MeshInstance3D"]
+position = Vector3(-1.5155445, 3.835, 0.31)
+rotation = Vector3(0, 0, 2.6179939)
+material_override = SubResource("StandardMaterial3D_2")
+mesh = SubResource("BoxMesh_53")
+
+[node name="Voussoir11" parent="Trams/Bay6" type="MeshInstance3D"]
+position = Vector3(-1.6903702, 3.4129333, 0.31)
+rotation = Vector3(0, 0, 2.8797933)
+material_override = SubResource("StandardMaterial3D_2")
+mesh = SubResource("BoxMesh_53")
+
+[node name="Voussoir12" parent="Trams/Bay6" type="MeshInstance3D"]
+position = Vector3(-1.75, 2.96, 0.31)
+rotation = Vector3(0, 0, 3.1415927)
+material_override = SubResource("StandardMaterial3D_2")
+mesh = SubResource("BoxMesh_53")
+
+[node name="Window0" parent="Trams/Bay6" type="MeshInstance3D"]
+position = Vector3(0, 6.78, 0.04)
+material_override = SubResource("StandardMaterial3D_31")
+mesh = SubResource("QuadMesh_54")
+
+[node name="Sill0" parent="Trams/Bay6" type="MeshInstance3D"]
+position = Vector3(0, 5.51, 0.12)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_55")
+
+[node name="Window1" parent="Trams/Bay6" type="MeshInstance3D"]
+position = Vector3(0, 10.33, 0.04)
+material_override = SubResource("StandardMaterial3D_32")
+mesh = SubResource("QuadMesh_54")
+
+[node name="Sill1" parent="Trams/Bay6" type="MeshInstance3D"]
+position = Vector3(0, 9.06, 0.12)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_55")
+
+[node name="Balcony1" parent="Trams/Bay6" type="Node3D"]
+position = Vector3(0, 9.05, 0)
+
+[node name="Slab" parent="Trams/Bay6/Balcony1" type="MeshInstance3D"]
+position = Vector3(0, 0, 0.43)
+material_override = SubResource("StandardMaterial3D_3")
+mesh = SubResource("BoxMesh_56")
+
+[node name="Grille" parent="Trams/Bay6/Balcony1" type="MeshInstance3D"]
+position = Vector3(0, 0.535, 0.831)
+material_override = SubResource("StandardMaterial3D_34")
+mesh = SubResource("QuadMesh_57")
+
+[node name="Rail" parent="Trams/Bay6/Balcony1" type="MeshInstance3D"]
+position = Vector3(0, 1.02, 0.834)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("BoxMesh_58")
+
+[node name="Return0" parent="Trams/Bay6/Balcony1" type="MeshInstance3D"]
+position = Vector3(-0.945, 0.535, 0.415)
+rotation = Vector3(0, -1.5707963, 0)
+material_override = SubResource("StandardMaterial3D_34")
+mesh = SubResource("QuadMesh_48")
+
+[node name="Return1" parent="Trams/Bay6/Balcony1" type="MeshInstance3D"]
+position = Vector3(0.945, 0.535, 0.415)
+rotation = Vector3(0, 1.5707963, 0)
+material_override = SubResource("StandardMaterial3D_34")
+mesh = SubResource("QuadMesh_48")
+
+[node name="Window2" parent="Trams/Bay6" type="MeshInstance3D"]
+position = Vector3(0, 13.88, 0.04)
+material_override = SubResource("StandardMaterial3D_29")
+mesh = SubResource("QuadMesh_54")
+
+[node name="Sill2" parent="Trams/Bay6" type="MeshInstance3D"]
+position = Vector3(0, 12.61, 0.12)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_55")
+
+[node name="Balcony2" parent="Trams/Bay6" type="Node3D"]
+position = Vector3(0, 12.6, 0)
+
+[node name="Slab" parent="Trams/Bay6/Balcony2" type="MeshInstance3D"]
+position = Vector3(0, 0, 0.43)
+material_override = SubResource("StandardMaterial3D_3")
+mesh = SubResource("BoxMesh_56")
+
+[node name="Grille" parent="Trams/Bay6/Balcony2" type="MeshInstance3D"]
+position = Vector3(0, 0.535, 0.831)
+material_override = SubResource("StandardMaterial3D_34")
+mesh = SubResource("QuadMesh_57")
+
+[node name="Rail" parent="Trams/Bay6/Balcony2" type="MeshInstance3D"]
+position = Vector3(0, 1.02, 0.834)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("BoxMesh_58")
+
+[node name="Return0" parent="Trams/Bay6/Balcony2" type="MeshInstance3D"]
+position = Vector3(-0.945, 0.535, 0.415)
+rotation = Vector3(0, -1.5707963, 0)
+material_override = SubResource("StandardMaterial3D_34")
+mesh = SubResource("QuadMesh_48")
+
+[node name="Return1" parent="Trams/Bay6/Balcony2" type="MeshInstance3D"]
+position = Vector3(0.945, 0.535, 0.415)
+rotation = Vector3(0, 1.5707963, 0)
+material_override = SubResource("StandardMaterial3D_34")
+mesh = SubResource("QuadMesh_48")
+
+[node name="Window3" parent="Trams/Bay6" type="MeshInstance3D"]
+position = Vector3(0, 17.43, 0.04)
+material_override = SubResource("StandardMaterial3D_30")
+mesh = SubResource("QuadMesh_54")
+
+[node name="Sill3" parent="Trams/Bay6" type="MeshInstance3D"]
+position = Vector3(0, 16.16, 0.12)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_55")
+
+[node name="Balcony3" parent="Trams/Bay6" type="Node3D"]
+position = Vector3(0, 16.15, 0)
+
+[node name="Slab" parent="Trams/Bay6/Balcony3" type="MeshInstance3D"]
+position = Vector3(0, 0, 0.43)
+material_override = SubResource("StandardMaterial3D_3")
+mesh = SubResource("BoxMesh_56")
+
+[node name="Grille" parent="Trams/Bay6/Balcony3" type="MeshInstance3D"]
+position = Vector3(0, 0.535, 0.831)
+material_override = SubResource("StandardMaterial3D_34")
+mesh = SubResource("QuadMesh_57")
+
+[node name="Rail" parent="Trams/Bay6/Balcony3" type="MeshInstance3D"]
+position = Vector3(0, 1.02, 0.834)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("BoxMesh_58")
+
+[node name="Return0" parent="Trams/Bay6/Balcony3" type="MeshInstance3D"]
+position = Vector3(-0.945, 0.535, 0.415)
+rotation = Vector3(0, -1.5707963, 0)
+material_override = SubResource("StandardMaterial3D_34")
+mesh = SubResource("QuadMesh_48")
+
+[node name="Return1" parent="Trams/Bay6/Balcony3" type="MeshInstance3D"]
+position = Vector3(0.945, 0.535, 0.415)
+rotation = Vector3(0, 1.5707963, 0)
+material_override = SubResource("StandardMaterial3D_34")
+mesh = SubResource("QuadMesh_48")
+
+[node name="Window4" parent="Trams/Bay6" type="MeshInstance3D"]
+position = Vector3(0, 20.98, 0.04)
+material_override = SubResource("StandardMaterial3D_31")
+mesh = SubResource("QuadMesh_54")
+
+[node name="Sill4" parent="Trams/Bay6" type="MeshInstance3D"]
+position = Vector3(0, 19.71, 0.12)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_55")
+
+[node name="Balcony4" parent="Trams/Bay6" type="Node3D"]
+position = Vector3(0, 19.7, 0)
+
+[node name="Slab" parent="Trams/Bay6/Balcony4" type="MeshInstance3D"]
+position = Vector3(0, 0, 0.43)
+material_override = SubResource("StandardMaterial3D_3")
+mesh = SubResource("BoxMesh_56")
+
+[node name="Grille" parent="Trams/Bay6/Balcony4" type="MeshInstance3D"]
+position = Vector3(0, 0.535, 0.831)
+material_override = SubResource("StandardMaterial3D_34")
+mesh = SubResource("QuadMesh_57")
+
+[node name="Rail" parent="Trams/Bay6/Balcony4" type="MeshInstance3D"]
+position = Vector3(0, 1.02, 0.834)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("BoxMesh_58")
+
+[node name="Return0" parent="Trams/Bay6/Balcony4" type="MeshInstance3D"]
+position = Vector3(-0.945, 0.535, 0.415)
+rotation = Vector3(0, -1.5707963, 0)
+material_override = SubResource("StandardMaterial3D_34")
+mesh = SubResource("QuadMesh_48")
+
+[node name="Return1" parent="Trams/Bay6/Balcony4" type="MeshInstance3D"]
+position = Vector3(0.945, 0.535, 0.415)
+rotation = Vector3(0, 1.5707963, 0)
+material_override = SubResource("StandardMaterial3D_34")
+mesh = SubResource("QuadMesh_48")
+
+[node name="Sign" parent="Trams" type="MeshInstance3D"]
+position = Vector3(0, 5, 0.46)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("BoxMesh_59")
+
+[node name="Name" parent="Trams" type="Label3D"]
+position = Vector3(0, 5, 0.63)
+text = "S T E I G E N B E R G E R    C E C I L"
+pixel_size = 0.006
+font_size = 74
+outline_size = 0
+modulate = Color(1, 0.91, 0.63, 1)
+
+[node name="Safiya" parent="." type="Node3D"]
+position = Vector3(14.9, 0, 9.1233173e-16)
+rotation = Vector3(0, 1.5707963, 0)
+
+[node name="Crown" parent="Safiya" type="MeshInstance3D"]
+position = Vector3(0, 23.44, 0)
+material_override = SubResource("StandardMaterial3D_1")
+mesh = SubResource("BoxMesh_60")
+cast_shadow = 0
+
+[node name="Band0" parent="Safiya" type="MeshInstance3D"]
+position = Vector3(0, 4.85, 0.095)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_61")
+cast_shadow = 0
+
+[node name="Band1" parent="Safiya" type="MeshInstance3D"]
+position = Vector3(0, 8.4, 0.095)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_61")
+cast_shadow = 0
+
+[node name="Loggia1" parent="Safiya" type="Node3D"]
+position = Vector3(0, 8.6, 0)
+
+[node name="Slab" parent="Safiya/Loggia1" type="MeshInstance3D"]
+position = Vector3(0, 0, 0.43)
+material_override = SubResource("StandardMaterial3D_3")
+mesh = SubResource("BoxMesh_62")
+cast_shadow = 0
+
+[node name="Grille" parent="Safiya/Loggia1" type="MeshInstance3D"]
+position = Vector3(0, 0.535, 0.831)
+material_override = SubResource("StandardMaterial3D_34")
+mesh = SubResource("QuadMesh_63")
+cast_shadow = 0
+
+[node name="Rail" parent="Safiya/Loggia1" type="MeshInstance3D"]
+position = Vector3(0, 1.02, 0.834)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("BoxMesh_64")
+cast_shadow = 0
+
+[node name="Return0" parent="Safiya/Loggia1" type="MeshInstance3D"]
+position = Vector3(-8.757, 0.535, 0.415)
+rotation = Vector3(0, -1.5707963, 0)
+material_override = SubResource("StandardMaterial3D_34")
+mesh = SubResource("QuadMesh_48")
+cast_shadow = 0
+
+[node name="Return1" parent="Safiya/Loggia1" type="MeshInstance3D"]
+position = Vector3(8.757, 0.535, 0.415)
+rotation = Vector3(0, 1.5707963, 0)
+material_override = SubResource("StandardMaterial3D_34")
+mesh = SubResource("QuadMesh_48")
+cast_shadow = 0
+
+[node name="Band2" parent="Safiya" type="MeshInstance3D"]
+position = Vector3(0, 11.95, 0.095)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_61")
+cast_shadow = 0
+
+[node name="Band3" parent="Safiya" type="MeshInstance3D"]
+position = Vector3(0, 15.5, 0.095)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_61")
+cast_shadow = 0
+
+[node name="Band4" parent="Safiya" type="MeshInstance3D"]
+position = Vector3(0, 19.05, 0.095)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_61")
+cast_shadow = 0
+
+[node name="Loggia4" parent="Safiya" type="Node3D"]
+position = Vector3(0, 19.25, 0)
+
+[node name="Slab" parent="Safiya/Loggia4" type="MeshInstance3D"]
+position = Vector3(0, 0, 0.43)
+material_override = SubResource("StandardMaterial3D_3")
+mesh = SubResource("BoxMesh_62")
+cast_shadow = 0
+
+[node name="Grille" parent="Safiya/Loggia4" type="MeshInstance3D"]
+position = Vector3(0, 0.535, 0.831)
+material_override = SubResource("StandardMaterial3D_34")
+mesh = SubResource("QuadMesh_63")
+cast_shadow = 0
+
+[node name="Rail" parent="Safiya/Loggia4" type="MeshInstance3D"]
+position = Vector3(0, 1.02, 0.834)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("BoxMesh_64")
+cast_shadow = 0
+
+[node name="Return0" parent="Safiya/Loggia4" type="MeshInstance3D"]
+position = Vector3(-8.757, 0.535, 0.415)
+rotation = Vector3(0, -1.5707963, 0)
+material_override = SubResource("StandardMaterial3D_34")
+mesh = SubResource("QuadMesh_48")
+cast_shadow = 0
+
+[node name="Return1" parent="Safiya/Loggia4" type="MeshInstance3D"]
+position = Vector3(8.757, 0.535, 0.415)
+rotation = Vector3(0, 1.5707963, 0)
+material_override = SubResource("StandardMaterial3D_34")
+mesh = SubResource("QuadMesh_48")
+cast_shadow = 0
+
+[node name="Bay0" parent="Safiya" type="Node3D"]
+position = Vector3(-15.911111, 0, 0)
+
+[node name="Glazing" parent="Safiya/Bay0" type="MeshInstance3D"]
+position = Vector3(0, 2.22, 0.035)
+material_override = SubResource("StandardMaterial3D_8")
+mesh = SubResource("BoxMesh_65")
+cast_shadow = 0
+
+[node name="Mullion" parent="Safiya/Bay0" type="MeshInstance3D"]
+position = Vector3(0, 1.92, 0.104)
+material_override = SubResource("StandardMaterial3D_9")
+mesh = SubResource("BoxMesh_50")
+cast_shadow = 0
+
+[node name="Transom" parent="Safiya/Bay0" type="MeshInstance3D"]
+position = Vector3(0, 3.05, 0.104)
+material_override = SubResource("StandardMaterial3D_9")
+mesh = SubResource("BoxMesh_66")
+cast_shadow = 0
+
+[node name="Pier-1" parent="Safiya/Bay0" type="MeshInstance3D"]
+position = Vector3(-1.8788889, 2.3, 0.21)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_52")
+cast_shadow = 0
+
+[node name="Pier1" parent="Safiya/Bay0" type="MeshInstance3D"]
+position = Vector3(1.8788889, 2.3, 0.21)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_52")
+cast_shadow = 0
+
+[node name="Voussoir0" parent="Safiya/Bay0" type="MeshInstance3D"]
+position = Vector3(1.75, 2.96, 0.31)
+material_override = SubResource("StandardMaterial3D_2")
+mesh = SubResource("BoxMesh_53")
+cast_shadow = 0
+
+[node name="Voussoir1" parent="Safiya/Bay0" type="MeshInstance3D"]
+position = Vector3(1.6903702, 3.4129333, 0.31)
+rotation = Vector3(0, 0, 0.26179939)
+material_override = SubResource("StandardMaterial3D_2")
+mesh = SubResource("BoxMesh_53")
+cast_shadow = 0
+
+[node name="Voussoir2" parent="Safiya/Bay0" type="MeshInstance3D"]
+position = Vector3(1.5155445, 3.835, 0.31)
+rotation = Vector3(0, 0, 0.52359878)
+material_override = SubResource("StandardMaterial3D_2")
+mesh = SubResource("BoxMesh_53")
+cast_shadow = 0
+
+[node name="Voussoir3" parent="Safiya/Bay0" type="MeshInstance3D"]
+position = Vector3(1.2374369, 4.1974369, 0.31)
+rotation = Vector3(0, 0, 0.78539816)
+material_override = SubResource("StandardMaterial3D_2")
+mesh = SubResource("BoxMesh_53")
+cast_shadow = 0
+
+[node name="Voussoir4" parent="Safiya/Bay0" type="MeshInstance3D"]
+position = Vector3(0.875, 4.4755445, 0.31)
+rotation = Vector3(0, 0, 1.0471976)
+material_override = SubResource("StandardMaterial3D_2")
+mesh = SubResource("BoxMesh_53")
+cast_shadow = 0
+
+[node name="Voussoir5" parent="Safiya/Bay0" type="MeshInstance3D"]
+position = Vector3(0.45293333, 4.6503702, 0.31)
+rotation = Vector3(0, 0, 1.3089969)
+material_override = SubResource("StandardMaterial3D_2")
+mesh = SubResource("BoxMesh_53")
+cast_shadow = 0
+
+[node name="Voussoir6" parent="Safiya/Bay0" type="MeshInstance3D"]
+position = Vector3(1.0715306e-16, 4.71, 0.31)
+rotation = Vector3(0, 0, 1.5707963)
+material_override = SubResource("StandardMaterial3D_2")
+mesh = SubResource("BoxMesh_53")
+cast_shadow = 0
+
+[node name="Voussoir7" parent="Safiya/Bay0" type="MeshInstance3D"]
+position = Vector3(-0.45293333, 4.6503702, 0.31)
+rotation = Vector3(0, 0, 1.8325957)
+material_override = SubResource("StandardMaterial3D_2")
+mesh = SubResource("BoxMesh_53")
+cast_shadow = 0
+
+[node name="Voussoir8" parent="Safiya/Bay0" type="MeshInstance3D"]
+position = Vector3(-0.875, 4.4755445, 0.31)
+rotation = Vector3(0, 0, 2.0943951)
+material_override = SubResource("StandardMaterial3D_2")
+mesh = SubResource("BoxMesh_53")
+cast_shadow = 0
+
+[node name="Voussoir9" parent="Safiya/Bay0" type="MeshInstance3D"]
+position = Vector3(-1.2374369, 4.1974369, 0.31)
+rotation = Vector3(0, 0, 2.3561945)
+material_override = SubResource("StandardMaterial3D_2")
+mesh = SubResource("BoxMesh_53")
+cast_shadow = 0
+
+[node name="Voussoir10" parent="Safiya/Bay0" type="MeshInstance3D"]
+position = Vector3(-1.5155445, 3.835, 0.31)
+rotation = Vector3(0, 0, 2.6179939)
+material_override = SubResource("StandardMaterial3D_2")
+mesh = SubResource("BoxMesh_53")
+cast_shadow = 0
+
+[node name="Voussoir11" parent="Safiya/Bay0" type="MeshInstance3D"]
+position = Vector3(-1.6903702, 3.4129333, 0.31)
+rotation = Vector3(0, 0, 2.8797933)
+material_override = SubResource("StandardMaterial3D_2")
+mesh = SubResource("BoxMesh_53")
+cast_shadow = 0
+
+[node name="Voussoir12" parent="Safiya/Bay0" type="MeshInstance3D"]
+position = Vector3(-1.75, 2.96, 0.31)
+rotation = Vector3(0, 0, 3.1415927)
+material_override = SubResource("StandardMaterial3D_2")
+mesh = SubResource("BoxMesh_53")
+cast_shadow = 0
+
+[node name="Window0" parent="Safiya/Bay0" type="MeshInstance3D"]
+position = Vector3(0, 6.78, 0.04)
+material_override = SubResource("StandardMaterial3D_29")
+mesh = SubResource("QuadMesh_54")
+cast_shadow = 0
+
+[node name="Sill0" parent="Safiya/Bay0" type="MeshInstance3D"]
+position = Vector3(0, 5.51, 0.12)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_55")
+cast_shadow = 0
+
+[node name="Window1" parent="Safiya/Bay0" type="MeshInstance3D"]
+position = Vector3(0, 10.33, 0.04)
+material_override = SubResource("StandardMaterial3D_30")
+mesh = SubResource("QuadMesh_54")
+cast_shadow = 0
+
+[node name="Sill1" parent="Safiya/Bay0" type="MeshInstance3D"]
+position = Vector3(0, 9.06, 0.12)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_55")
+cast_shadow = 0
+
+[node name="Balcony1" parent="Safiya/Bay0" type="Node3D"]
+position = Vector3(0, 9.05, 0)
+
+[node name="Slab" parent="Safiya/Bay0/Balcony1" type="MeshInstance3D"]
+position = Vector3(0, 0, 0.43)
+material_override = SubResource("StandardMaterial3D_3")
+mesh = SubResource("BoxMesh_56")
+cast_shadow = 0
+
+[node name="Grille" parent="Safiya/Bay0/Balcony1" type="MeshInstance3D"]
+position = Vector3(0, 0.535, 0.831)
+material_override = SubResource("StandardMaterial3D_34")
+mesh = SubResource("QuadMesh_57")
+cast_shadow = 0
+
+[node name="Rail" parent="Safiya/Bay0/Balcony1" type="MeshInstance3D"]
+position = Vector3(0, 1.02, 0.834)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("BoxMesh_58")
+cast_shadow = 0
+
+[node name="Return0" parent="Safiya/Bay0/Balcony1" type="MeshInstance3D"]
+position = Vector3(-0.945, 0.535, 0.415)
+rotation = Vector3(0, -1.5707963, 0)
+material_override = SubResource("StandardMaterial3D_34")
+mesh = SubResource("QuadMesh_48")
+cast_shadow = 0
+
+[node name="Return1" parent="Safiya/Bay0/Balcony1" type="MeshInstance3D"]
+position = Vector3(0.945, 0.535, 0.415)
+rotation = Vector3(0, 1.5707963, 0)
+material_override = SubResource("StandardMaterial3D_34")
+mesh = SubResource("QuadMesh_48")
+cast_shadow = 0
+
+[node name="Window2" parent="Safiya/Bay0" type="MeshInstance3D"]
+position = Vector3(0, 13.88, 0.04)
+material_override = SubResource("StandardMaterial3D_31")
+mesh = SubResource("QuadMesh_54")
+cast_shadow = 0
+
+[node name="Sill2" parent="Safiya/Bay0" type="MeshInstance3D"]
+position = Vector3(0, 12.61, 0.12)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_55")
+cast_shadow = 0
+
+[node name="Balcony2" parent="Safiya/Bay0" type="Node3D"]
+position = Vector3(0, 12.6, 0)
+
+[node name="Slab" parent="Safiya/Bay0/Balcony2" type="MeshInstance3D"]
+position = Vector3(0, 0, 0.43)
+material_override = SubResource("StandardMaterial3D_3")
+mesh = SubResource("BoxMesh_56")
+cast_shadow = 0
+
+[node name="Grille" parent="Safiya/Bay0/Balcony2" type="MeshInstance3D"]
+position = Vector3(0, 0.535, 0.831)
+material_override = SubResource("StandardMaterial3D_34")
+mesh = SubResource("QuadMesh_57")
+cast_shadow = 0
+
+[node name="Rail" parent="Safiya/Bay0/Balcony2" type="MeshInstance3D"]
+position = Vector3(0, 1.02, 0.834)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("BoxMesh_58")
+cast_shadow = 0
+
+[node name="Return0" parent="Safiya/Bay0/Balcony2" type="MeshInstance3D"]
+position = Vector3(-0.945, 0.535, 0.415)
+rotation = Vector3(0, -1.5707963, 0)
+material_override = SubResource("StandardMaterial3D_34")
+mesh = SubResource("QuadMesh_48")
+cast_shadow = 0
+
+[node name="Return1" parent="Safiya/Bay0/Balcony2" type="MeshInstance3D"]
+position = Vector3(0.945, 0.535, 0.415)
+rotation = Vector3(0, 1.5707963, 0)
+material_override = SubResource("StandardMaterial3D_34")
+mesh = SubResource("QuadMesh_48")
+cast_shadow = 0
+
+[node name="Window3" parent="Safiya/Bay0" type="MeshInstance3D"]
+position = Vector3(0, 17.43, 0.04)
+material_override = SubResource("StandardMaterial3D_32")
+mesh = SubResource("QuadMesh_54")
+cast_shadow = 0
+
+[node name="Sill3" parent="Safiya/Bay0" type="MeshInstance3D"]
+position = Vector3(0, 16.16, 0.12)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_55")
+cast_shadow = 0
+
+[node name="Balcony3" parent="Safiya/Bay0" type="Node3D"]
+position = Vector3(0, 16.15, 0)
+
+[node name="Slab" parent="Safiya/Bay0/Balcony3" type="MeshInstance3D"]
+position = Vector3(0, 0, 0.43)
+material_override = SubResource("StandardMaterial3D_3")
+mesh = SubResource("BoxMesh_56")
+cast_shadow = 0
+
+[node name="Grille" parent="Safiya/Bay0/Balcony3" type="MeshInstance3D"]
+position = Vector3(0, 0.535, 0.831)
+material_override = SubResource("StandardMaterial3D_34")
+mesh = SubResource("QuadMesh_57")
+cast_shadow = 0
+
+[node name="Rail" parent="Safiya/Bay0/Balcony3" type="MeshInstance3D"]
+position = Vector3(0, 1.02, 0.834)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("BoxMesh_58")
+cast_shadow = 0
+
+[node name="Return0" parent="Safiya/Bay0/Balcony3" type="MeshInstance3D"]
+position = Vector3(-0.945, 0.535, 0.415)
+rotation = Vector3(0, -1.5707963, 0)
+material_override = SubResource("StandardMaterial3D_34")
+mesh = SubResource("QuadMesh_48")
+cast_shadow = 0
+
+[node name="Return1" parent="Safiya/Bay0/Balcony3" type="MeshInstance3D"]
+position = Vector3(0.945, 0.535, 0.415)
+rotation = Vector3(0, 1.5707963, 0)
+material_override = SubResource("StandardMaterial3D_34")
+mesh = SubResource("QuadMesh_48")
+cast_shadow = 0
+
+[node name="Window4" parent="Safiya/Bay0" type="MeshInstance3D"]
+position = Vector3(0, 20.98, 0.04)
+material_override = SubResource("StandardMaterial3D_29")
+mesh = SubResource("QuadMesh_54")
+cast_shadow = 0
+
+[node name="Sill4" parent="Safiya/Bay0" type="MeshInstance3D"]
+position = Vector3(0, 19.71, 0.12)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_55")
+cast_shadow = 0
+
+[node name="Balcony4" parent="Safiya/Bay0" type="Node3D"]
+position = Vector3(0, 19.7, 0)
+
+[node name="Slab" parent="Safiya/Bay0/Balcony4" type="MeshInstance3D"]
+position = Vector3(0, 0, 0.43)
+material_override = SubResource("StandardMaterial3D_3")
+mesh = SubResource("BoxMesh_56")
+cast_shadow = 0
+
+[node name="Grille" parent="Safiya/Bay0/Balcony4" type="MeshInstance3D"]
+position = Vector3(0, 0.535, 0.831)
+material_override = SubResource("StandardMaterial3D_34")
+mesh = SubResource("QuadMesh_57")
+cast_shadow = 0
+
+[node name="Rail" parent="Safiya/Bay0/Balcony4" type="MeshInstance3D"]
+position = Vector3(0, 1.02, 0.834)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("BoxMesh_58")
+cast_shadow = 0
+
+[node name="Return0" parent="Safiya/Bay0/Balcony4" type="MeshInstance3D"]
+position = Vector3(-0.945, 0.535, 0.415)
+rotation = Vector3(0, -1.5707963, 0)
+material_override = SubResource("StandardMaterial3D_34")
+mesh = SubResource("QuadMesh_48")
+cast_shadow = 0
+
+[node name="Return1" parent="Safiya/Bay0/Balcony4" type="MeshInstance3D"]
+position = Vector3(0.945, 0.535, 0.415)
+rotation = Vector3(0, 1.5707963, 0)
+material_override = SubResource("StandardMaterial3D_34")
+mesh = SubResource("QuadMesh_48")
+cast_shadow = 0
+
+[node name="Bay1" parent="Safiya" type="Node3D"]
+position = Vector3(-11.933333, 0, 0)
+
+[node name="Glazing" parent="Safiya/Bay1" type="MeshInstance3D"]
+position = Vector3(0, 2.22, 0.035)
+material_override = SubResource("StandardMaterial3D_8")
+mesh = SubResource("BoxMesh_65")
+cast_shadow = 0
+
+[node name="Mullion" parent="Safiya/Bay1" type="MeshInstance3D"]
+position = Vector3(0, 1.92, 0.104)
+material_override = SubResource("StandardMaterial3D_9")
+mesh = SubResource("BoxMesh_50")
+cast_shadow = 0
+
+[node name="Transom" parent="Safiya/Bay1" type="MeshInstance3D"]
+position = Vector3(0, 3.05, 0.104)
+material_override = SubResource("StandardMaterial3D_9")
+mesh = SubResource("BoxMesh_66")
+cast_shadow = 0
+
+[node name="Pier-1" parent="Safiya/Bay1" type="MeshInstance3D"]
+position = Vector3(-1.8788889, 2.3, 0.21)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_52")
+cast_shadow = 0
+
+[node name="Pier1" parent="Safiya/Bay1" type="MeshInstance3D"]
+position = Vector3(1.8788889, 2.3, 0.21)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_52")
+cast_shadow = 0
+
+[node name="Voussoir0" parent="Safiya/Bay1" type="MeshInstance3D"]
+position = Vector3(1.75, 2.96, 0.31)
+material_override = SubResource("StandardMaterial3D_2")
+mesh = SubResource("BoxMesh_53")
+cast_shadow = 0
+
+[node name="Voussoir1" parent="Safiya/Bay1" type="MeshInstance3D"]
+position = Vector3(1.6903702, 3.4129333, 0.31)
+rotation = Vector3(0, 0, 0.26179939)
+material_override = SubResource("StandardMaterial3D_2")
+mesh = SubResource("BoxMesh_53")
+cast_shadow = 0
+
+[node name="Voussoir2" parent="Safiya/Bay1" type="MeshInstance3D"]
+position = Vector3(1.5155445, 3.835, 0.31)
+rotation = Vector3(0, 0, 0.52359878)
+material_override = SubResource("StandardMaterial3D_2")
+mesh = SubResource("BoxMesh_53")
+cast_shadow = 0
+
+[node name="Voussoir3" parent="Safiya/Bay1" type="MeshInstance3D"]
+position = Vector3(1.2374369, 4.1974369, 0.31)
+rotation = Vector3(0, 0, 0.78539816)
+material_override = SubResource("StandardMaterial3D_2")
+mesh = SubResource("BoxMesh_53")
+cast_shadow = 0
+
+[node name="Voussoir4" parent="Safiya/Bay1" type="MeshInstance3D"]
+position = Vector3(0.875, 4.4755445, 0.31)
+rotation = Vector3(0, 0, 1.0471976)
+material_override = SubResource("StandardMaterial3D_2")
+mesh = SubResource("BoxMesh_53")
+cast_shadow = 0
+
+[node name="Voussoir5" parent="Safiya/Bay1" type="MeshInstance3D"]
+position = Vector3(0.45293333, 4.6503702, 0.31)
+rotation = Vector3(0, 0, 1.3089969)
+material_override = SubResource("StandardMaterial3D_2")
+mesh = SubResource("BoxMesh_53")
+cast_shadow = 0
+
+[node name="Voussoir6" parent="Safiya/Bay1" type="MeshInstance3D"]
+position = Vector3(1.0715306e-16, 4.71, 0.31)
+rotation = Vector3(0, 0, 1.5707963)
+material_override = SubResource("StandardMaterial3D_2")
+mesh = SubResource("BoxMesh_53")
+cast_shadow = 0
+
+[node name="Voussoir7" parent="Safiya/Bay1" type="MeshInstance3D"]
+position = Vector3(-0.45293333, 4.6503702, 0.31)
+rotation = Vector3(0, 0, 1.8325957)
+material_override = SubResource("StandardMaterial3D_2")
+mesh = SubResource("BoxMesh_53")
+cast_shadow = 0
+
+[node name="Voussoir8" parent="Safiya/Bay1" type="MeshInstance3D"]
+position = Vector3(-0.875, 4.4755445, 0.31)
+rotation = Vector3(0, 0, 2.0943951)
+material_override = SubResource("StandardMaterial3D_2")
+mesh = SubResource("BoxMesh_53")
+cast_shadow = 0
+
+[node name="Voussoir9" parent="Safiya/Bay1" type="MeshInstance3D"]
+position = Vector3(-1.2374369, 4.1974369, 0.31)
+rotation = Vector3(0, 0, 2.3561945)
+material_override = SubResource("StandardMaterial3D_2")
+mesh = SubResource("BoxMesh_53")
+cast_shadow = 0
+
+[node name="Voussoir10" parent="Safiya/Bay1" type="MeshInstance3D"]
+position = Vector3(-1.5155445, 3.835, 0.31)
+rotation = Vector3(0, 0, 2.6179939)
+material_override = SubResource("StandardMaterial3D_2")
+mesh = SubResource("BoxMesh_53")
+cast_shadow = 0
+
+[node name="Voussoir11" parent="Safiya/Bay1" type="MeshInstance3D"]
+position = Vector3(-1.6903702, 3.4129333, 0.31)
+rotation = Vector3(0, 0, 2.8797933)
+material_override = SubResource("StandardMaterial3D_2")
+mesh = SubResource("BoxMesh_53")
+cast_shadow = 0
+
+[node name="Voussoir12" parent="Safiya/Bay1" type="MeshInstance3D"]
+position = Vector3(-1.75, 2.96, 0.31)
+rotation = Vector3(0, 0, 3.1415927)
+material_override = SubResource("StandardMaterial3D_2")
+mesh = SubResource("BoxMesh_53")
+cast_shadow = 0
+
+[node name="Window0" parent="Safiya/Bay1" type="MeshInstance3D"]
+position = Vector3(0, 6.78, 0.04)
+material_override = SubResource("StandardMaterial3D_30")
+mesh = SubResource("QuadMesh_54")
+cast_shadow = 0
+
+[node name="Sill0" parent="Safiya/Bay1" type="MeshInstance3D"]
+position = Vector3(0, 5.51, 0.12)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_55")
+cast_shadow = 0
+
+[node name="Window1" parent="Safiya/Bay1" type="MeshInstance3D"]
+position = Vector3(0, 10.33, 0.04)
+material_override = SubResource("StandardMaterial3D_31")
+mesh = SubResource("QuadMesh_54")
+cast_shadow = 0
+
+[node name="Sill1" parent="Safiya/Bay1" type="MeshInstance3D"]
+position = Vector3(0, 9.06, 0.12)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_55")
+cast_shadow = 0
+
+[node name="Window2" parent="Safiya/Bay1" type="MeshInstance3D"]
+position = Vector3(0, 13.88, 0.04)
+material_override = SubResource("StandardMaterial3D_32")
+mesh = SubResource("QuadMesh_54")
+cast_shadow = 0
+
+[node name="Sill2" parent="Safiya/Bay1" type="MeshInstance3D"]
+position = Vector3(0, 12.61, 0.12)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_55")
+cast_shadow = 0
+
+[node name="Window3" parent="Safiya/Bay1" type="MeshInstance3D"]
+position = Vector3(0, 17.43, 0.04)
+material_override = SubResource("StandardMaterial3D_29")
+mesh = SubResource("QuadMesh_54")
+cast_shadow = 0
+
+[node name="Sill3" parent="Safiya/Bay1" type="MeshInstance3D"]
+position = Vector3(0, 16.16, 0.12)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_55")
+cast_shadow = 0
+
+[node name="Window4" parent="Safiya/Bay1" type="MeshInstance3D"]
+position = Vector3(0, 20.98, 0.04)
+material_override = SubResource("StandardMaterial3D_30")
+mesh = SubResource("QuadMesh_54")
+cast_shadow = 0
+
+[node name="Sill4" parent="Safiya/Bay1" type="MeshInstance3D"]
+position = Vector3(0, 19.71, 0.12)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_55")
+cast_shadow = 0
+
+[node name="Bay2" parent="Safiya" type="Node3D"]
+position = Vector3(-7.9555556, 0, 0)
+
+[node name="Glazing" parent="Safiya/Bay2" type="MeshInstance3D"]
+position = Vector3(0, 2.22, 0.035)
+material_override = SubResource("StandardMaterial3D_8")
+mesh = SubResource("BoxMesh_65")
+cast_shadow = 0
+
+[node name="Mullion" parent="Safiya/Bay2" type="MeshInstance3D"]
+position = Vector3(0, 1.92, 0.104)
+material_override = SubResource("StandardMaterial3D_9")
+mesh = SubResource("BoxMesh_50")
+cast_shadow = 0
+
+[node name="Transom" parent="Safiya/Bay2" type="MeshInstance3D"]
+position = Vector3(0, 3.05, 0.104)
+material_override = SubResource("StandardMaterial3D_9")
+mesh = SubResource("BoxMesh_66")
+cast_shadow = 0
+
+[node name="Pier-1" parent="Safiya/Bay2" type="MeshInstance3D"]
+position = Vector3(-1.8788889, 2.3, 0.21)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_52")
+cast_shadow = 0
+
+[node name="Pier1" parent="Safiya/Bay2" type="MeshInstance3D"]
+position = Vector3(1.8788889, 2.3, 0.21)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_52")
+cast_shadow = 0
+
+[node name="Voussoir0" parent="Safiya/Bay2" type="MeshInstance3D"]
+position = Vector3(1.75, 2.96, 0.31)
+material_override = SubResource("StandardMaterial3D_2")
+mesh = SubResource("BoxMesh_53")
+cast_shadow = 0
+
+[node name="Voussoir1" parent="Safiya/Bay2" type="MeshInstance3D"]
+position = Vector3(1.6903702, 3.4129333, 0.31)
+rotation = Vector3(0, 0, 0.26179939)
+material_override = SubResource("StandardMaterial3D_2")
+mesh = SubResource("BoxMesh_53")
+cast_shadow = 0
+
+[node name="Voussoir2" parent="Safiya/Bay2" type="MeshInstance3D"]
+position = Vector3(1.5155445, 3.835, 0.31)
+rotation = Vector3(0, 0, 0.52359878)
+material_override = SubResource("StandardMaterial3D_2")
+mesh = SubResource("BoxMesh_53")
+cast_shadow = 0
+
+[node name="Voussoir3" parent="Safiya/Bay2" type="MeshInstance3D"]
+position = Vector3(1.2374369, 4.1974369, 0.31)
+rotation = Vector3(0, 0, 0.78539816)
+material_override = SubResource("StandardMaterial3D_2")
+mesh = SubResource("BoxMesh_53")
+cast_shadow = 0
+
+[node name="Voussoir4" parent="Safiya/Bay2" type="MeshInstance3D"]
+position = Vector3(0.875, 4.4755445, 0.31)
+rotation = Vector3(0, 0, 1.0471976)
+material_override = SubResource("StandardMaterial3D_2")
+mesh = SubResource("BoxMesh_53")
+cast_shadow = 0
+
+[node name="Voussoir5" parent="Safiya/Bay2" type="MeshInstance3D"]
+position = Vector3(0.45293333, 4.6503702, 0.31)
+rotation = Vector3(0, 0, 1.3089969)
+material_override = SubResource("StandardMaterial3D_2")
+mesh = SubResource("BoxMesh_53")
+cast_shadow = 0
+
+[node name="Voussoir6" parent="Safiya/Bay2" type="MeshInstance3D"]
+position = Vector3(1.0715306e-16, 4.71, 0.31)
+rotation = Vector3(0, 0, 1.5707963)
+material_override = SubResource("StandardMaterial3D_2")
+mesh = SubResource("BoxMesh_53")
+cast_shadow = 0
+
+[node name="Voussoir7" parent="Safiya/Bay2" type="MeshInstance3D"]
+position = Vector3(-0.45293333, 4.6503702, 0.31)
+rotation = Vector3(0, 0, 1.8325957)
+material_override = SubResource("StandardMaterial3D_2")
+mesh = SubResource("BoxMesh_53")
+cast_shadow = 0
+
+[node name="Voussoir8" parent="Safiya/Bay2" type="MeshInstance3D"]
+position = Vector3(-0.875, 4.4755445, 0.31)
+rotation = Vector3(0, 0, 2.0943951)
+material_override = SubResource("StandardMaterial3D_2")
+mesh = SubResource("BoxMesh_53")
+cast_shadow = 0
+
+[node name="Voussoir9" parent="Safiya/Bay2" type="MeshInstance3D"]
+position = Vector3(-1.2374369, 4.1974369, 0.31)
+rotation = Vector3(0, 0, 2.3561945)
+material_override = SubResource("StandardMaterial3D_2")
+mesh = SubResource("BoxMesh_53")
+cast_shadow = 0
+
+[node name="Voussoir10" parent="Safiya/Bay2" type="MeshInstance3D"]
+position = Vector3(-1.5155445, 3.835, 0.31)
+rotation = Vector3(0, 0, 2.6179939)
+material_override = SubResource("StandardMaterial3D_2")
+mesh = SubResource("BoxMesh_53")
+cast_shadow = 0
+
+[node name="Voussoir11" parent="Safiya/Bay2" type="MeshInstance3D"]
+position = Vector3(-1.6903702, 3.4129333, 0.31)
+rotation = Vector3(0, 0, 2.8797933)
+material_override = SubResource("StandardMaterial3D_2")
+mesh = SubResource("BoxMesh_53")
+cast_shadow = 0
+
+[node name="Voussoir12" parent="Safiya/Bay2" type="MeshInstance3D"]
+position = Vector3(-1.75, 2.96, 0.31)
+rotation = Vector3(0, 0, 3.1415927)
+material_override = SubResource("StandardMaterial3D_2")
+mesh = SubResource("BoxMesh_53")
+cast_shadow = 0
+
+[node name="Window0" parent="Safiya/Bay2" type="MeshInstance3D"]
+position = Vector3(0, 6.78, 0.04)
+material_override = SubResource("StandardMaterial3D_31")
+mesh = SubResource("QuadMesh_54")
+cast_shadow = 0
+
+[node name="Sill0" parent="Safiya/Bay2" type="MeshInstance3D"]
+position = Vector3(0, 5.51, 0.12)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_55")
+cast_shadow = 0
+
+[node name="Window1" parent="Safiya/Bay2" type="MeshInstance3D"]
+position = Vector3(0, 10.33, 0.04)
+material_override = SubResource("StandardMaterial3D_32")
+mesh = SubResource("QuadMesh_54")
+cast_shadow = 0
+
+[node name="Sill1" parent="Safiya/Bay2" type="MeshInstance3D"]
+position = Vector3(0, 9.06, 0.12)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_55")
+cast_shadow = 0
+
+[node name="Window2" parent="Safiya/Bay2" type="MeshInstance3D"]
+position = Vector3(0, 13.88, 0.04)
+material_override = SubResource("StandardMaterial3D_29")
+mesh = SubResource("QuadMesh_54")
+cast_shadow = 0
+
+[node name="Sill2" parent="Safiya/Bay2" type="MeshInstance3D"]
+position = Vector3(0, 12.61, 0.12)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_55")
+cast_shadow = 0
+
+[node name="Window3" parent="Safiya/Bay2" type="MeshInstance3D"]
+position = Vector3(0, 17.43, 0.04)
+material_override = SubResource("StandardMaterial3D_30")
+mesh = SubResource("QuadMesh_54")
+cast_shadow = 0
+
+[node name="Sill3" parent="Safiya/Bay2" type="MeshInstance3D"]
+position = Vector3(0, 16.16, 0.12)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_55")
+cast_shadow = 0
+
+[node name="Window4" parent="Safiya/Bay2" type="MeshInstance3D"]
+position = Vector3(0, 20.98, 0.04)
+material_override = SubResource("StandardMaterial3D_31")
+mesh = SubResource("QuadMesh_54")
+cast_shadow = 0
+
+[node name="Sill4" parent="Safiya/Bay2" type="MeshInstance3D"]
+position = Vector3(0, 19.71, 0.12)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_55")
+cast_shadow = 0
+
+[node name="Bay3" parent="Safiya" type="Node3D"]
+position = Vector3(-3.9777778, 0, 0)
+
+[node name="Glazing" parent="Safiya/Bay3" type="MeshInstance3D"]
+position = Vector3(0, 2.22, 0.035)
+material_override = SubResource("StandardMaterial3D_8")
+mesh = SubResource("BoxMesh_65")
+cast_shadow = 0
+
+[node name="Mullion" parent="Safiya/Bay3" type="MeshInstance3D"]
+position = Vector3(0, 1.92, 0.104)
+material_override = SubResource("StandardMaterial3D_9")
+mesh = SubResource("BoxMesh_50")
+cast_shadow = 0
+
+[node name="Transom" parent="Safiya/Bay3" type="MeshInstance3D"]
+position = Vector3(0, 3.05, 0.104)
+material_override = SubResource("StandardMaterial3D_9")
+mesh = SubResource("BoxMesh_66")
+cast_shadow = 0
+
+[node name="Pier-1" parent="Safiya/Bay3" type="MeshInstance3D"]
+position = Vector3(-1.8788889, 2.3, 0.21)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_52")
+cast_shadow = 0
+
+[node name="Pier1" parent="Safiya/Bay3" type="MeshInstance3D"]
+position = Vector3(1.8788889, 2.3, 0.21)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_52")
+cast_shadow = 0
+
+[node name="Voussoir0" parent="Safiya/Bay3" type="MeshInstance3D"]
+position = Vector3(1.75, 2.96, 0.31)
+material_override = SubResource("StandardMaterial3D_2")
+mesh = SubResource("BoxMesh_53")
+cast_shadow = 0
+
+[node name="Voussoir1" parent="Safiya/Bay3" type="MeshInstance3D"]
+position = Vector3(1.6903702, 3.4129333, 0.31)
+rotation = Vector3(0, 0, 0.26179939)
+material_override = SubResource("StandardMaterial3D_2")
+mesh = SubResource("BoxMesh_53")
+cast_shadow = 0
+
+[node name="Voussoir2" parent="Safiya/Bay3" type="MeshInstance3D"]
+position = Vector3(1.5155445, 3.835, 0.31)
+rotation = Vector3(0, 0, 0.52359878)
+material_override = SubResource("StandardMaterial3D_2")
+mesh = SubResource("BoxMesh_53")
+cast_shadow = 0
+
+[node name="Voussoir3" parent="Safiya/Bay3" type="MeshInstance3D"]
+position = Vector3(1.2374369, 4.1974369, 0.31)
+rotation = Vector3(0, 0, 0.78539816)
+material_override = SubResource("StandardMaterial3D_2")
+mesh = SubResource("BoxMesh_53")
+cast_shadow = 0
+
+[node name="Voussoir4" parent="Safiya/Bay3" type="MeshInstance3D"]
+position = Vector3(0.875, 4.4755445, 0.31)
+rotation = Vector3(0, 0, 1.0471976)
+material_override = SubResource("StandardMaterial3D_2")
+mesh = SubResource("BoxMesh_53")
+cast_shadow = 0
+
+[node name="Voussoir5" parent="Safiya/Bay3" type="MeshInstance3D"]
+position = Vector3(0.45293333, 4.6503702, 0.31)
+rotation = Vector3(0, 0, 1.3089969)
+material_override = SubResource("StandardMaterial3D_2")
+mesh = SubResource("BoxMesh_53")
+cast_shadow = 0
+
+[node name="Voussoir6" parent="Safiya/Bay3" type="MeshInstance3D"]
+position = Vector3(1.0715306e-16, 4.71, 0.31)
+rotation = Vector3(0, 0, 1.5707963)
+material_override = SubResource("StandardMaterial3D_2")
+mesh = SubResource("BoxMesh_53")
+cast_shadow = 0
+
+[node name="Voussoir7" parent="Safiya/Bay3" type="MeshInstance3D"]
+position = Vector3(-0.45293333, 4.6503702, 0.31)
+rotation = Vector3(0, 0, 1.8325957)
+material_override = SubResource("StandardMaterial3D_2")
+mesh = SubResource("BoxMesh_53")
+cast_shadow = 0
+
+[node name="Voussoir8" parent="Safiya/Bay3" type="MeshInstance3D"]
+position = Vector3(-0.875, 4.4755445, 0.31)
+rotation = Vector3(0, 0, 2.0943951)
+material_override = SubResource("StandardMaterial3D_2")
+mesh = SubResource("BoxMesh_53")
+cast_shadow = 0
+
+[node name="Voussoir9" parent="Safiya/Bay3" type="MeshInstance3D"]
+position = Vector3(-1.2374369, 4.1974369, 0.31)
+rotation = Vector3(0, 0, 2.3561945)
+material_override = SubResource("StandardMaterial3D_2")
+mesh = SubResource("BoxMesh_53")
+cast_shadow = 0
+
+[node name="Voussoir10" parent="Safiya/Bay3" type="MeshInstance3D"]
+position = Vector3(-1.5155445, 3.835, 0.31)
+rotation = Vector3(0, 0, 2.6179939)
+material_override = SubResource("StandardMaterial3D_2")
+mesh = SubResource("BoxMesh_53")
+cast_shadow = 0
+
+[node name="Voussoir11" parent="Safiya/Bay3" type="MeshInstance3D"]
+position = Vector3(-1.6903702, 3.4129333, 0.31)
+rotation = Vector3(0, 0, 2.8797933)
+material_override = SubResource("StandardMaterial3D_2")
+mesh = SubResource("BoxMesh_53")
+cast_shadow = 0
+
+[node name="Voussoir12" parent="Safiya/Bay3" type="MeshInstance3D"]
+position = Vector3(-1.75, 2.96, 0.31)
+rotation = Vector3(0, 0, 3.1415927)
+material_override = SubResource("StandardMaterial3D_2")
+mesh = SubResource("BoxMesh_53")
+cast_shadow = 0
+
+[node name="Window0" parent="Safiya/Bay3" type="MeshInstance3D"]
+position = Vector3(0, 6.78, 0.04)
+material_override = SubResource("StandardMaterial3D_32")
+mesh = SubResource("QuadMesh_54")
+cast_shadow = 0
+
+[node name="Sill0" parent="Safiya/Bay3" type="MeshInstance3D"]
+position = Vector3(0, 5.51, 0.12)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_55")
+cast_shadow = 0
+
+[node name="Window1" parent="Safiya/Bay3" type="MeshInstance3D"]
+position = Vector3(0, 10.33, 0.04)
+material_override = SubResource("StandardMaterial3D_29")
+mesh = SubResource("QuadMesh_54")
+cast_shadow = 0
+
+[node name="Sill1" parent="Safiya/Bay3" type="MeshInstance3D"]
+position = Vector3(0, 9.06, 0.12)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_55")
+cast_shadow = 0
+
+[node name="Window2" parent="Safiya/Bay3" type="MeshInstance3D"]
+position = Vector3(0, 13.88, 0.04)
+material_override = SubResource("StandardMaterial3D_30")
+mesh = SubResource("QuadMesh_54")
+cast_shadow = 0
+
+[node name="Sill2" parent="Safiya/Bay3" type="MeshInstance3D"]
+position = Vector3(0, 12.61, 0.12)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_55")
+cast_shadow = 0
+
+[node name="Window3" parent="Safiya/Bay3" type="MeshInstance3D"]
+position = Vector3(0, 17.43, 0.04)
+material_override = SubResource("StandardMaterial3D_31")
+mesh = SubResource("QuadMesh_54")
+cast_shadow = 0
+
+[node name="Sill3" parent="Safiya/Bay3" type="MeshInstance3D"]
+position = Vector3(0, 16.16, 0.12)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_55")
+cast_shadow = 0
+
+[node name="Window4" parent="Safiya/Bay3" type="MeshInstance3D"]
+position = Vector3(0, 20.98, 0.04)
+material_override = SubResource("StandardMaterial3D_32")
+mesh = SubResource("QuadMesh_54")
+cast_shadow = 0
+
+[node name="Sill4" parent="Safiya/Bay3" type="MeshInstance3D"]
+position = Vector3(0, 19.71, 0.12)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_55")
+cast_shadow = 0
+
+[node name="Bay4" parent="Safiya" type="Node3D"]
+
+[node name="Glazing" parent="Safiya/Bay4" type="MeshInstance3D"]
+position = Vector3(0, 2.22, 0.035)
+material_override = SubResource("StandardMaterial3D_8")
+mesh = SubResource("BoxMesh_65")
+cast_shadow = 0
+
+[node name="Mullion" parent="Safiya/Bay4" type="MeshInstance3D"]
+position = Vector3(0, 1.92, 0.104)
+material_override = SubResource("StandardMaterial3D_9")
+mesh = SubResource("BoxMesh_50")
+cast_shadow = 0
+
+[node name="Transom" parent="Safiya/Bay4" type="MeshInstance3D"]
+position = Vector3(0, 3.05, 0.104)
+material_override = SubResource("StandardMaterial3D_9")
+mesh = SubResource("BoxMesh_66")
+cast_shadow = 0
+
+[node name="Pier-1" parent="Safiya/Bay4" type="MeshInstance3D"]
+position = Vector3(-1.8788889, 2.3, 0.21)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_52")
+cast_shadow = 0
+
+[node name="Pier1" parent="Safiya/Bay4" type="MeshInstance3D"]
+position = Vector3(1.8788889, 2.3, 0.21)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_52")
+cast_shadow = 0
+
+[node name="Voussoir0" parent="Safiya/Bay4" type="MeshInstance3D"]
+position = Vector3(1.75, 2.96, 0.31)
+material_override = SubResource("StandardMaterial3D_2")
+mesh = SubResource("BoxMesh_53")
+cast_shadow = 0
+
+[node name="Voussoir1" parent="Safiya/Bay4" type="MeshInstance3D"]
+position = Vector3(1.6903702, 3.4129333, 0.31)
+rotation = Vector3(0, 0, 0.26179939)
+material_override = SubResource("StandardMaterial3D_2")
+mesh = SubResource("BoxMesh_53")
+cast_shadow = 0
+
+[node name="Voussoir2" parent="Safiya/Bay4" type="MeshInstance3D"]
+position = Vector3(1.5155445, 3.835, 0.31)
+rotation = Vector3(0, 0, 0.52359878)
+material_override = SubResource("StandardMaterial3D_2")
+mesh = SubResource("BoxMesh_53")
+cast_shadow = 0
+
+[node name="Voussoir3" parent="Safiya/Bay4" type="MeshInstance3D"]
+position = Vector3(1.2374369, 4.1974369, 0.31)
+rotation = Vector3(0, 0, 0.78539816)
+material_override = SubResource("StandardMaterial3D_2")
+mesh = SubResource("BoxMesh_53")
+cast_shadow = 0
+
+[node name="Voussoir4" parent="Safiya/Bay4" type="MeshInstance3D"]
+position = Vector3(0.875, 4.4755445, 0.31)
+rotation = Vector3(0, 0, 1.0471976)
+material_override = SubResource("StandardMaterial3D_2")
+mesh = SubResource("BoxMesh_53")
+cast_shadow = 0
+
+[node name="Voussoir5" parent="Safiya/Bay4" type="MeshInstance3D"]
+position = Vector3(0.45293333, 4.6503702, 0.31)
+rotation = Vector3(0, 0, 1.3089969)
+material_override = SubResource("StandardMaterial3D_2")
+mesh = SubResource("BoxMesh_53")
+cast_shadow = 0
+
+[node name="Voussoir6" parent="Safiya/Bay4" type="MeshInstance3D"]
+position = Vector3(1.0715306e-16, 4.71, 0.31)
+rotation = Vector3(0, 0, 1.5707963)
+material_override = SubResource("StandardMaterial3D_2")
+mesh = SubResource("BoxMesh_53")
+cast_shadow = 0
+
+[node name="Voussoir7" parent="Safiya/Bay4" type="MeshInstance3D"]
+position = Vector3(-0.45293333, 4.6503702, 0.31)
+rotation = Vector3(0, 0, 1.8325957)
+material_override = SubResource("StandardMaterial3D_2")
+mesh = SubResource("BoxMesh_53")
+cast_shadow = 0
+
+[node name="Voussoir8" parent="Safiya/Bay4" type="MeshInstance3D"]
+position = Vector3(-0.875, 4.4755445, 0.31)
+rotation = Vector3(0, 0, 2.0943951)
+material_override = SubResource("StandardMaterial3D_2")
+mesh = SubResource("BoxMesh_53")
+cast_shadow = 0
+
+[node name="Voussoir9" parent="Safiya/Bay4" type="MeshInstance3D"]
+position = Vector3(-1.2374369, 4.1974369, 0.31)
+rotation = Vector3(0, 0, 2.3561945)
+material_override = SubResource("StandardMaterial3D_2")
+mesh = SubResource("BoxMesh_53")
+cast_shadow = 0
+
+[node name="Voussoir10" parent="Safiya/Bay4" type="MeshInstance3D"]
+position = Vector3(-1.5155445, 3.835, 0.31)
+rotation = Vector3(0, 0, 2.6179939)
+material_override = SubResource("StandardMaterial3D_2")
+mesh = SubResource("BoxMesh_53")
+cast_shadow = 0
+
+[node name="Voussoir11" parent="Safiya/Bay4" type="MeshInstance3D"]
+position = Vector3(-1.6903702, 3.4129333, 0.31)
+rotation = Vector3(0, 0, 2.8797933)
+material_override = SubResource("StandardMaterial3D_2")
+mesh = SubResource("BoxMesh_53")
+cast_shadow = 0
+
+[node name="Voussoir12" parent="Safiya/Bay4" type="MeshInstance3D"]
+position = Vector3(-1.75, 2.96, 0.31)
+rotation = Vector3(0, 0, 3.1415927)
+material_override = SubResource("StandardMaterial3D_2")
+mesh = SubResource("BoxMesh_53")
+cast_shadow = 0
+
+[node name="Window0" parent="Safiya/Bay4" type="MeshInstance3D"]
+position = Vector3(0, 6.78, 0.04)
+material_override = SubResource("StandardMaterial3D_29")
+mesh = SubResource("QuadMesh_54")
+cast_shadow = 0
+
+[node name="Sill0" parent="Safiya/Bay4" type="MeshInstance3D"]
+position = Vector3(0, 5.51, 0.12)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_55")
+cast_shadow = 0
+
+[node name="Window1" parent="Safiya/Bay4" type="MeshInstance3D"]
+position = Vector3(0, 10.33, 0.04)
+material_override = SubResource("StandardMaterial3D_30")
+mesh = SubResource("QuadMesh_54")
+cast_shadow = 0
+
+[node name="Sill1" parent="Safiya/Bay4" type="MeshInstance3D"]
+position = Vector3(0, 9.06, 0.12)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_55")
+cast_shadow = 0
+
+[node name="Window2" parent="Safiya/Bay4" type="MeshInstance3D"]
+position = Vector3(0, 13.88, 0.04)
+material_override = SubResource("StandardMaterial3D_31")
+mesh = SubResource("QuadMesh_54")
+cast_shadow = 0
+
+[node name="Sill2" parent="Safiya/Bay4" type="MeshInstance3D"]
+position = Vector3(0, 12.61, 0.12)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_55")
+cast_shadow = 0
+
+[node name="Window3" parent="Safiya/Bay4" type="MeshInstance3D"]
+position = Vector3(0, 17.43, 0.04)
+material_override = SubResource("StandardMaterial3D_32")
+mesh = SubResource("QuadMesh_54")
+cast_shadow = 0
+
+[node name="Sill3" parent="Safiya/Bay4" type="MeshInstance3D"]
+position = Vector3(0, 16.16, 0.12)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_55")
+cast_shadow = 0
+
+[node name="Window4" parent="Safiya/Bay4" type="MeshInstance3D"]
+position = Vector3(0, 20.98, 0.04)
+material_override = SubResource("StandardMaterial3D_29")
+mesh = SubResource("QuadMesh_54")
+cast_shadow = 0
+
+[node name="Sill4" parent="Safiya/Bay4" type="MeshInstance3D"]
+position = Vector3(0, 19.71, 0.12)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_55")
+cast_shadow = 0
+
+[node name="Bay5" parent="Safiya" type="Node3D"]
+position = Vector3(3.9777778, 0, 0)
+
+[node name="Glazing" parent="Safiya/Bay5" type="MeshInstance3D"]
+position = Vector3(0, 2.22, 0.035)
+material_override = SubResource("StandardMaterial3D_8")
+mesh = SubResource("BoxMesh_65")
+cast_shadow = 0
+
+[node name="Mullion" parent="Safiya/Bay5" type="MeshInstance3D"]
+position = Vector3(0, 1.92, 0.104)
+material_override = SubResource("StandardMaterial3D_9")
+mesh = SubResource("BoxMesh_50")
+cast_shadow = 0
+
+[node name="Transom" parent="Safiya/Bay5" type="MeshInstance3D"]
+position = Vector3(0, 3.05, 0.104)
+material_override = SubResource("StandardMaterial3D_9")
+mesh = SubResource("BoxMesh_66")
+cast_shadow = 0
+
+[node name="Pier-1" parent="Safiya/Bay5" type="MeshInstance3D"]
+position = Vector3(-1.8788889, 2.3, 0.21)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_52")
+cast_shadow = 0
+
+[node name="Pier1" parent="Safiya/Bay5" type="MeshInstance3D"]
+position = Vector3(1.8788889, 2.3, 0.21)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_52")
+cast_shadow = 0
+
+[node name="Voussoir0" parent="Safiya/Bay5" type="MeshInstance3D"]
+position = Vector3(1.75, 2.96, 0.31)
+material_override = SubResource("StandardMaterial3D_2")
+mesh = SubResource("BoxMesh_53")
+cast_shadow = 0
+
+[node name="Voussoir1" parent="Safiya/Bay5" type="MeshInstance3D"]
+position = Vector3(1.6903702, 3.4129333, 0.31)
+rotation = Vector3(0, 0, 0.26179939)
+material_override = SubResource("StandardMaterial3D_2")
+mesh = SubResource("BoxMesh_53")
+cast_shadow = 0
+
+[node name="Voussoir2" parent="Safiya/Bay5" type="MeshInstance3D"]
+position = Vector3(1.5155445, 3.835, 0.31)
+rotation = Vector3(0, 0, 0.52359878)
+material_override = SubResource("StandardMaterial3D_2")
+mesh = SubResource("BoxMesh_53")
+cast_shadow = 0
+
+[node name="Voussoir3" parent="Safiya/Bay5" type="MeshInstance3D"]
+position = Vector3(1.2374369, 4.1974369, 0.31)
+rotation = Vector3(0, 0, 0.78539816)
+material_override = SubResource("StandardMaterial3D_2")
+mesh = SubResource("BoxMesh_53")
+cast_shadow = 0
+
+[node name="Voussoir4" parent="Safiya/Bay5" type="MeshInstance3D"]
+position = Vector3(0.875, 4.4755445, 0.31)
+rotation = Vector3(0, 0, 1.0471976)
+material_override = SubResource("StandardMaterial3D_2")
+mesh = SubResource("BoxMesh_53")
+cast_shadow = 0
+
+[node name="Voussoir5" parent="Safiya/Bay5" type="MeshInstance3D"]
+position = Vector3(0.45293333, 4.6503702, 0.31)
+rotation = Vector3(0, 0, 1.3089969)
+material_override = SubResource("StandardMaterial3D_2")
+mesh = SubResource("BoxMesh_53")
+cast_shadow = 0
+
+[node name="Voussoir6" parent="Safiya/Bay5" type="MeshInstance3D"]
+position = Vector3(1.0715306e-16, 4.71, 0.31)
+rotation = Vector3(0, 0, 1.5707963)
+material_override = SubResource("StandardMaterial3D_2")
+mesh = SubResource("BoxMesh_53")
+cast_shadow = 0
+
+[node name="Voussoir7" parent="Safiya/Bay5" type="MeshInstance3D"]
+position = Vector3(-0.45293333, 4.6503702, 0.31)
+rotation = Vector3(0, 0, 1.8325957)
+material_override = SubResource("StandardMaterial3D_2")
+mesh = SubResource("BoxMesh_53")
+cast_shadow = 0
+
+[node name="Voussoir8" parent="Safiya/Bay5" type="MeshInstance3D"]
+position = Vector3(-0.875, 4.4755445, 0.31)
+rotation = Vector3(0, 0, 2.0943951)
+material_override = SubResource("StandardMaterial3D_2")
+mesh = SubResource("BoxMesh_53")
+cast_shadow = 0
+
+[node name="Voussoir9" parent="Safiya/Bay5" type="MeshInstance3D"]
+position = Vector3(-1.2374369, 4.1974369, 0.31)
+rotation = Vector3(0, 0, 2.3561945)
+material_override = SubResource("StandardMaterial3D_2")
+mesh = SubResource("BoxMesh_53")
+cast_shadow = 0
+
+[node name="Voussoir10" parent="Safiya/Bay5" type="MeshInstance3D"]
+position = Vector3(-1.5155445, 3.835, 0.31)
+rotation = Vector3(0, 0, 2.6179939)
+material_override = SubResource("StandardMaterial3D_2")
+mesh = SubResource("BoxMesh_53")
+cast_shadow = 0
+
+[node name="Voussoir11" parent="Safiya/Bay5" type="MeshInstance3D"]
+position = Vector3(-1.6903702, 3.4129333, 0.31)
+rotation = Vector3(0, 0, 2.8797933)
+material_override = SubResource("StandardMaterial3D_2")
+mesh = SubResource("BoxMesh_53")
+cast_shadow = 0
+
+[node name="Voussoir12" parent="Safiya/Bay5" type="MeshInstance3D"]
+position = Vector3(-1.75, 2.96, 0.31)
+rotation = Vector3(0, 0, 3.1415927)
+material_override = SubResource("StandardMaterial3D_2")
+mesh = SubResource("BoxMesh_53")
+cast_shadow = 0
+
+[node name="Window0" parent="Safiya/Bay5" type="MeshInstance3D"]
+position = Vector3(0, 6.78, 0.04)
+material_override = SubResource("StandardMaterial3D_30")
+mesh = SubResource("QuadMesh_54")
+cast_shadow = 0
+
+[node name="Sill0" parent="Safiya/Bay5" type="MeshInstance3D"]
+position = Vector3(0, 5.51, 0.12)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_55")
+cast_shadow = 0
+
+[node name="Window1" parent="Safiya/Bay5" type="MeshInstance3D"]
+position = Vector3(0, 10.33, 0.04)
+material_override = SubResource("StandardMaterial3D_31")
+mesh = SubResource("QuadMesh_54")
+cast_shadow = 0
+
+[node name="Sill1" parent="Safiya/Bay5" type="MeshInstance3D"]
+position = Vector3(0, 9.06, 0.12)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_55")
+cast_shadow = 0
+
+[node name="Window2" parent="Safiya/Bay5" type="MeshInstance3D"]
+position = Vector3(0, 13.88, 0.04)
+material_override = SubResource("StandardMaterial3D_32")
+mesh = SubResource("QuadMesh_54")
+cast_shadow = 0
+
+[node name="Sill2" parent="Safiya/Bay5" type="MeshInstance3D"]
+position = Vector3(0, 12.61, 0.12)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_55")
+cast_shadow = 0
+
+[node name="Window3" parent="Safiya/Bay5" type="MeshInstance3D"]
+position = Vector3(0, 17.43, 0.04)
+material_override = SubResource("StandardMaterial3D_29")
+mesh = SubResource("QuadMesh_54")
+cast_shadow = 0
+
+[node name="Sill3" parent="Safiya/Bay5" type="MeshInstance3D"]
+position = Vector3(0, 16.16, 0.12)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_55")
+cast_shadow = 0
+
+[node name="Window4" parent="Safiya/Bay5" type="MeshInstance3D"]
+position = Vector3(0, 20.98, 0.04)
+material_override = SubResource("StandardMaterial3D_30")
+mesh = SubResource("QuadMesh_54")
+cast_shadow = 0
+
+[node name="Sill4" parent="Safiya/Bay5" type="MeshInstance3D"]
+position = Vector3(0, 19.71, 0.12)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_55")
+cast_shadow = 0
+
+[node name="Bay6" parent="Safiya" type="Node3D"]
+position = Vector3(7.9555556, 0, 0)
+
+[node name="Glazing" parent="Safiya/Bay6" type="MeshInstance3D"]
+position = Vector3(0, 2.22, 0.035)
+material_override = SubResource("StandardMaterial3D_8")
+mesh = SubResource("BoxMesh_65")
+cast_shadow = 0
+
+[node name="Mullion" parent="Safiya/Bay6" type="MeshInstance3D"]
+position = Vector3(0, 1.92, 0.104)
+material_override = SubResource("StandardMaterial3D_9")
+mesh = SubResource("BoxMesh_50")
+cast_shadow = 0
+
+[node name="Transom" parent="Safiya/Bay6" type="MeshInstance3D"]
+position = Vector3(0, 3.05, 0.104)
+material_override = SubResource("StandardMaterial3D_9")
+mesh = SubResource("BoxMesh_66")
+cast_shadow = 0
+
+[node name="Pier-1" parent="Safiya/Bay6" type="MeshInstance3D"]
+position = Vector3(-1.8788889, 2.3, 0.21)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_52")
+cast_shadow = 0
+
+[node name="Pier1" parent="Safiya/Bay6" type="MeshInstance3D"]
+position = Vector3(1.8788889, 2.3, 0.21)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_52")
+cast_shadow = 0
+
+[node name="Voussoir0" parent="Safiya/Bay6" type="MeshInstance3D"]
+position = Vector3(1.75, 2.96, 0.31)
+material_override = SubResource("StandardMaterial3D_2")
+mesh = SubResource("BoxMesh_53")
+cast_shadow = 0
+
+[node name="Voussoir1" parent="Safiya/Bay6" type="MeshInstance3D"]
+position = Vector3(1.6903702, 3.4129333, 0.31)
+rotation = Vector3(0, 0, 0.26179939)
+material_override = SubResource("StandardMaterial3D_2")
+mesh = SubResource("BoxMesh_53")
+cast_shadow = 0
+
+[node name="Voussoir2" parent="Safiya/Bay6" type="MeshInstance3D"]
+position = Vector3(1.5155445, 3.835, 0.31)
+rotation = Vector3(0, 0, 0.52359878)
+material_override = SubResource("StandardMaterial3D_2")
+mesh = SubResource("BoxMesh_53")
+cast_shadow = 0
+
+[node name="Voussoir3" parent="Safiya/Bay6" type="MeshInstance3D"]
+position = Vector3(1.2374369, 4.1974369, 0.31)
+rotation = Vector3(0, 0, 0.78539816)
+material_override = SubResource("StandardMaterial3D_2")
+mesh = SubResource("BoxMesh_53")
+cast_shadow = 0
+
+[node name="Voussoir4" parent="Safiya/Bay6" type="MeshInstance3D"]
+position = Vector3(0.875, 4.4755445, 0.31)
+rotation = Vector3(0, 0, 1.0471976)
+material_override = SubResource("StandardMaterial3D_2")
+mesh = SubResource("BoxMesh_53")
+cast_shadow = 0
+
+[node name="Voussoir5" parent="Safiya/Bay6" type="MeshInstance3D"]
+position = Vector3(0.45293333, 4.6503702, 0.31)
+rotation = Vector3(0, 0, 1.3089969)
+material_override = SubResource("StandardMaterial3D_2")
+mesh = SubResource("BoxMesh_53")
+cast_shadow = 0
+
+[node name="Voussoir6" parent="Safiya/Bay6" type="MeshInstance3D"]
+position = Vector3(1.0715306e-16, 4.71, 0.31)
+rotation = Vector3(0, 0, 1.5707963)
+material_override = SubResource("StandardMaterial3D_2")
+mesh = SubResource("BoxMesh_53")
+cast_shadow = 0
+
+[node name="Voussoir7" parent="Safiya/Bay6" type="MeshInstance3D"]
+position = Vector3(-0.45293333, 4.6503702, 0.31)
+rotation = Vector3(0, 0, 1.8325957)
+material_override = SubResource("StandardMaterial3D_2")
+mesh = SubResource("BoxMesh_53")
+cast_shadow = 0
+
+[node name="Voussoir8" parent="Safiya/Bay6" type="MeshInstance3D"]
+position = Vector3(-0.875, 4.4755445, 0.31)
+rotation = Vector3(0, 0, 2.0943951)
+material_override = SubResource("StandardMaterial3D_2")
+mesh = SubResource("BoxMesh_53")
+cast_shadow = 0
+
+[node name="Voussoir9" parent="Safiya/Bay6" type="MeshInstance3D"]
+position = Vector3(-1.2374369, 4.1974369, 0.31)
+rotation = Vector3(0, 0, 2.3561945)
+material_override = SubResource("StandardMaterial3D_2")
+mesh = SubResource("BoxMesh_53")
+cast_shadow = 0
+
+[node name="Voussoir10" parent="Safiya/Bay6" type="MeshInstance3D"]
+position = Vector3(-1.5155445, 3.835, 0.31)
+rotation = Vector3(0, 0, 2.6179939)
+material_override = SubResource("StandardMaterial3D_2")
+mesh = SubResource("BoxMesh_53")
+cast_shadow = 0
+
+[node name="Voussoir11" parent="Safiya/Bay6" type="MeshInstance3D"]
+position = Vector3(-1.6903702, 3.4129333, 0.31)
+rotation = Vector3(0, 0, 2.8797933)
+material_override = SubResource("StandardMaterial3D_2")
+mesh = SubResource("BoxMesh_53")
+cast_shadow = 0
+
+[node name="Voussoir12" parent="Safiya/Bay6" type="MeshInstance3D"]
+position = Vector3(-1.75, 2.96, 0.31)
+rotation = Vector3(0, 0, 3.1415927)
+material_override = SubResource("StandardMaterial3D_2")
+mesh = SubResource("BoxMesh_53")
+cast_shadow = 0
+
+[node name="Window0" parent="Safiya/Bay6" type="MeshInstance3D"]
+position = Vector3(0, 6.78, 0.04)
+material_override = SubResource("StandardMaterial3D_31")
+mesh = SubResource("QuadMesh_54")
+cast_shadow = 0
+
+[node name="Sill0" parent="Safiya/Bay6" type="MeshInstance3D"]
+position = Vector3(0, 5.51, 0.12)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_55")
+cast_shadow = 0
+
+[node name="Window1" parent="Safiya/Bay6" type="MeshInstance3D"]
+position = Vector3(0, 10.33, 0.04)
+material_override = SubResource("StandardMaterial3D_32")
+mesh = SubResource("QuadMesh_54")
+cast_shadow = 0
+
+[node name="Sill1" parent="Safiya/Bay6" type="MeshInstance3D"]
+position = Vector3(0, 9.06, 0.12)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_55")
+cast_shadow = 0
+
+[node name="Window2" parent="Safiya/Bay6" type="MeshInstance3D"]
+position = Vector3(0, 13.88, 0.04)
+material_override = SubResource("StandardMaterial3D_29")
+mesh = SubResource("QuadMesh_54")
+cast_shadow = 0
+
+[node name="Sill2" parent="Safiya/Bay6" type="MeshInstance3D"]
+position = Vector3(0, 12.61, 0.12)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_55")
+cast_shadow = 0
+
+[node name="Window3" parent="Safiya/Bay6" type="MeshInstance3D"]
+position = Vector3(0, 17.43, 0.04)
+material_override = SubResource("StandardMaterial3D_30")
+mesh = SubResource("QuadMesh_54")
+cast_shadow = 0
+
+[node name="Sill3" parent="Safiya/Bay6" type="MeshInstance3D"]
+position = Vector3(0, 16.16, 0.12)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_55")
+cast_shadow = 0
+
+[node name="Window4" parent="Safiya/Bay6" type="MeshInstance3D"]
+position = Vector3(0, 20.98, 0.04)
+material_override = SubResource("StandardMaterial3D_31")
+mesh = SubResource("QuadMesh_54")
+cast_shadow = 0
+
+[node name="Sill4" parent="Safiya/Bay6" type="MeshInstance3D"]
+position = Vector3(0, 19.71, 0.12)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_55")
+cast_shadow = 0
+
+[node name="Bay7" parent="Safiya" type="Node3D"]
+position = Vector3(11.933333, 0, 0)
+
+[node name="Glazing" parent="Safiya/Bay7" type="MeshInstance3D"]
+position = Vector3(0, 2.22, 0.035)
+material_override = SubResource("StandardMaterial3D_8")
+mesh = SubResource("BoxMesh_65")
+cast_shadow = 0
+
+[node name="Mullion" parent="Safiya/Bay7" type="MeshInstance3D"]
+position = Vector3(0, 1.92, 0.104)
+material_override = SubResource("StandardMaterial3D_9")
+mesh = SubResource("BoxMesh_50")
+cast_shadow = 0
+
+[node name="Transom" parent="Safiya/Bay7" type="MeshInstance3D"]
+position = Vector3(0, 3.05, 0.104)
+material_override = SubResource("StandardMaterial3D_9")
+mesh = SubResource("BoxMesh_66")
+cast_shadow = 0
+
+[node name="Pier-1" parent="Safiya/Bay7" type="MeshInstance3D"]
+position = Vector3(-1.8788889, 2.3, 0.21)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_52")
+cast_shadow = 0
+
+[node name="Pier1" parent="Safiya/Bay7" type="MeshInstance3D"]
+position = Vector3(1.8788889, 2.3, 0.21)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_52")
+cast_shadow = 0
+
+[node name="Voussoir0" parent="Safiya/Bay7" type="MeshInstance3D"]
+position = Vector3(1.75, 2.96, 0.31)
+material_override = SubResource("StandardMaterial3D_2")
+mesh = SubResource("BoxMesh_53")
+cast_shadow = 0
+
+[node name="Voussoir1" parent="Safiya/Bay7" type="MeshInstance3D"]
+position = Vector3(1.6903702, 3.4129333, 0.31)
+rotation = Vector3(0, 0, 0.26179939)
+material_override = SubResource("StandardMaterial3D_2")
+mesh = SubResource("BoxMesh_53")
+cast_shadow = 0
+
+[node name="Voussoir2" parent="Safiya/Bay7" type="MeshInstance3D"]
+position = Vector3(1.5155445, 3.835, 0.31)
+rotation = Vector3(0, 0, 0.52359878)
+material_override = SubResource("StandardMaterial3D_2")
+mesh = SubResource("BoxMesh_53")
+cast_shadow = 0
+
+[node name="Voussoir3" parent="Safiya/Bay7" type="MeshInstance3D"]
+position = Vector3(1.2374369, 4.1974369, 0.31)
+rotation = Vector3(0, 0, 0.78539816)
+material_override = SubResource("StandardMaterial3D_2")
+mesh = SubResource("BoxMesh_53")
+cast_shadow = 0
+
+[node name="Voussoir4" parent="Safiya/Bay7" type="MeshInstance3D"]
+position = Vector3(0.875, 4.4755445, 0.31)
+rotation = Vector3(0, 0, 1.0471976)
+material_override = SubResource("StandardMaterial3D_2")
+mesh = SubResource("BoxMesh_53")
+cast_shadow = 0
+
+[node name="Voussoir5" parent="Safiya/Bay7" type="MeshInstance3D"]
+position = Vector3(0.45293333, 4.6503702, 0.31)
+rotation = Vector3(0, 0, 1.3089969)
+material_override = SubResource("StandardMaterial3D_2")
+mesh = SubResource("BoxMesh_53")
+cast_shadow = 0
+
+[node name="Voussoir6" parent="Safiya/Bay7" type="MeshInstance3D"]
+position = Vector3(1.0715306e-16, 4.71, 0.31)
+rotation = Vector3(0, 0, 1.5707963)
+material_override = SubResource("StandardMaterial3D_2")
+mesh = SubResource("BoxMesh_53")
+cast_shadow = 0
+
+[node name="Voussoir7" parent="Safiya/Bay7" type="MeshInstance3D"]
+position = Vector3(-0.45293333, 4.6503702, 0.31)
+rotation = Vector3(0, 0, 1.8325957)
+material_override = SubResource("StandardMaterial3D_2")
+mesh = SubResource("BoxMesh_53")
+cast_shadow = 0
+
+[node name="Voussoir8" parent="Safiya/Bay7" type="MeshInstance3D"]
+position = Vector3(-0.875, 4.4755445, 0.31)
+rotation = Vector3(0, 0, 2.0943951)
+material_override = SubResource("StandardMaterial3D_2")
+mesh = SubResource("BoxMesh_53")
+cast_shadow = 0
+
+[node name="Voussoir9" parent="Safiya/Bay7" type="MeshInstance3D"]
+position = Vector3(-1.2374369, 4.1974369, 0.31)
+rotation = Vector3(0, 0, 2.3561945)
+material_override = SubResource("StandardMaterial3D_2")
+mesh = SubResource("BoxMesh_53")
+cast_shadow = 0
+
+[node name="Voussoir10" parent="Safiya/Bay7" type="MeshInstance3D"]
+position = Vector3(-1.5155445, 3.835, 0.31)
+rotation = Vector3(0, 0, 2.6179939)
+material_override = SubResource("StandardMaterial3D_2")
+mesh = SubResource("BoxMesh_53")
+cast_shadow = 0
+
+[node name="Voussoir11" parent="Safiya/Bay7" type="MeshInstance3D"]
+position = Vector3(-1.6903702, 3.4129333, 0.31)
+rotation = Vector3(0, 0, 2.8797933)
+material_override = SubResource("StandardMaterial3D_2")
+mesh = SubResource("BoxMesh_53")
+cast_shadow = 0
+
+[node name="Voussoir12" parent="Safiya/Bay7" type="MeshInstance3D"]
+position = Vector3(-1.75, 2.96, 0.31)
+rotation = Vector3(0, 0, 3.1415927)
+material_override = SubResource("StandardMaterial3D_2")
+mesh = SubResource("BoxMesh_53")
+cast_shadow = 0
+
+[node name="Window0" parent="Safiya/Bay7" type="MeshInstance3D"]
+position = Vector3(0, 6.78, 0.04)
+material_override = SubResource("StandardMaterial3D_32")
+mesh = SubResource("QuadMesh_54")
+cast_shadow = 0
+
+[node name="Sill0" parent="Safiya/Bay7" type="MeshInstance3D"]
+position = Vector3(0, 5.51, 0.12)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_55")
+cast_shadow = 0
+
+[node name="Window1" parent="Safiya/Bay7" type="MeshInstance3D"]
+position = Vector3(0, 10.33, 0.04)
+material_override = SubResource("StandardMaterial3D_29")
+mesh = SubResource("QuadMesh_54")
+cast_shadow = 0
+
+[node name="Sill1" parent="Safiya/Bay7" type="MeshInstance3D"]
+position = Vector3(0, 9.06, 0.12)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_55")
+cast_shadow = 0
+
+[node name="Window2" parent="Safiya/Bay7" type="MeshInstance3D"]
+position = Vector3(0, 13.88, 0.04)
+material_override = SubResource("StandardMaterial3D_30")
+mesh = SubResource("QuadMesh_54")
+cast_shadow = 0
+
+[node name="Sill2" parent="Safiya/Bay7" type="MeshInstance3D"]
+position = Vector3(0, 12.61, 0.12)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_55")
+cast_shadow = 0
+
+[node name="Window3" parent="Safiya/Bay7" type="MeshInstance3D"]
+position = Vector3(0, 17.43, 0.04)
+material_override = SubResource("StandardMaterial3D_31")
+mesh = SubResource("QuadMesh_54")
+cast_shadow = 0
+
+[node name="Sill3" parent="Safiya/Bay7" type="MeshInstance3D"]
+position = Vector3(0, 16.16, 0.12)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_55")
+cast_shadow = 0
+
+[node name="Window4" parent="Safiya/Bay7" type="MeshInstance3D"]
+position = Vector3(0, 20.98, 0.04)
+material_override = SubResource("StandardMaterial3D_32")
+mesh = SubResource("QuadMesh_54")
+cast_shadow = 0
+
+[node name="Sill4" parent="Safiya/Bay7" type="MeshInstance3D"]
+position = Vector3(0, 19.71, 0.12)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_55")
+cast_shadow = 0
+
+[node name="Bay8" parent="Safiya" type="Node3D"]
+position = Vector3(15.911111, 0, 0)
+
+[node name="Glazing" parent="Safiya/Bay8" type="MeshInstance3D"]
+position = Vector3(0, 2.22, 0.035)
+material_override = SubResource("StandardMaterial3D_8")
+mesh = SubResource("BoxMesh_65")
+cast_shadow = 0
+
+[node name="Mullion" parent="Safiya/Bay8" type="MeshInstance3D"]
+position = Vector3(0, 1.92, 0.104)
+material_override = SubResource("StandardMaterial3D_9")
+mesh = SubResource("BoxMesh_50")
+cast_shadow = 0
+
+[node name="Transom" parent="Safiya/Bay8" type="MeshInstance3D"]
+position = Vector3(0, 3.05, 0.104)
+material_override = SubResource("StandardMaterial3D_9")
+mesh = SubResource("BoxMesh_66")
+cast_shadow = 0
+
+[node name="Pier-1" parent="Safiya/Bay8" type="MeshInstance3D"]
+position = Vector3(-1.8788889, 2.3, 0.21)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_52")
+cast_shadow = 0
+
+[node name="Pier1" parent="Safiya/Bay8" type="MeshInstance3D"]
+position = Vector3(1.8788889, 2.3, 0.21)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_52")
+cast_shadow = 0
+
+[node name="Voussoir0" parent="Safiya/Bay8" type="MeshInstance3D"]
+position = Vector3(1.75, 2.96, 0.31)
+material_override = SubResource("StandardMaterial3D_2")
+mesh = SubResource("BoxMesh_53")
+cast_shadow = 0
+
+[node name="Voussoir1" parent="Safiya/Bay8" type="MeshInstance3D"]
+position = Vector3(1.6903702, 3.4129333, 0.31)
+rotation = Vector3(0, 0, 0.26179939)
+material_override = SubResource("StandardMaterial3D_2")
+mesh = SubResource("BoxMesh_53")
+cast_shadow = 0
+
+[node name="Voussoir2" parent="Safiya/Bay8" type="MeshInstance3D"]
+position = Vector3(1.5155445, 3.835, 0.31)
+rotation = Vector3(0, 0, 0.52359878)
+material_override = SubResource("StandardMaterial3D_2")
+mesh = SubResource("BoxMesh_53")
+cast_shadow = 0
+
+[node name="Voussoir3" parent="Safiya/Bay8" type="MeshInstance3D"]
+position = Vector3(1.2374369, 4.1974369, 0.31)
+rotation = Vector3(0, 0, 0.78539816)
+material_override = SubResource("StandardMaterial3D_2")
+mesh = SubResource("BoxMesh_53")
+cast_shadow = 0
+
+[node name="Voussoir4" parent="Safiya/Bay8" type="MeshInstance3D"]
+position = Vector3(0.875, 4.4755445, 0.31)
+rotation = Vector3(0, 0, 1.0471976)
+material_override = SubResource("StandardMaterial3D_2")
+mesh = SubResource("BoxMesh_53")
+cast_shadow = 0
+
+[node name="Voussoir5" parent="Safiya/Bay8" type="MeshInstance3D"]
+position = Vector3(0.45293333, 4.6503702, 0.31)
+rotation = Vector3(0, 0, 1.3089969)
+material_override = SubResource("StandardMaterial3D_2")
+mesh = SubResource("BoxMesh_53")
+cast_shadow = 0
+
+[node name="Voussoir6" parent="Safiya/Bay8" type="MeshInstance3D"]
+position = Vector3(1.0715306e-16, 4.71, 0.31)
+rotation = Vector3(0, 0, 1.5707963)
+material_override = SubResource("StandardMaterial3D_2")
+mesh = SubResource("BoxMesh_53")
+cast_shadow = 0
+
+[node name="Voussoir7" parent="Safiya/Bay8" type="MeshInstance3D"]
+position = Vector3(-0.45293333, 4.6503702, 0.31)
+rotation = Vector3(0, 0, 1.8325957)
+material_override = SubResource("StandardMaterial3D_2")
+mesh = SubResource("BoxMesh_53")
+cast_shadow = 0
+
+[node name="Voussoir8" parent="Safiya/Bay8" type="MeshInstance3D"]
+position = Vector3(-0.875, 4.4755445, 0.31)
+rotation = Vector3(0, 0, 2.0943951)
+material_override = SubResource("StandardMaterial3D_2")
+mesh = SubResource("BoxMesh_53")
+cast_shadow = 0
+
+[node name="Voussoir9" parent="Safiya/Bay8" type="MeshInstance3D"]
+position = Vector3(-1.2374369, 4.1974369, 0.31)
+rotation = Vector3(0, 0, 2.3561945)
+material_override = SubResource("StandardMaterial3D_2")
+mesh = SubResource("BoxMesh_53")
+cast_shadow = 0
+
+[node name="Voussoir10" parent="Safiya/Bay8" type="MeshInstance3D"]
+position = Vector3(-1.5155445, 3.835, 0.31)
+rotation = Vector3(0, 0, 2.6179939)
+material_override = SubResource("StandardMaterial3D_2")
+mesh = SubResource("BoxMesh_53")
+cast_shadow = 0
+
+[node name="Voussoir11" parent="Safiya/Bay8" type="MeshInstance3D"]
+position = Vector3(-1.6903702, 3.4129333, 0.31)
+rotation = Vector3(0, 0, 2.8797933)
+material_override = SubResource("StandardMaterial3D_2")
+mesh = SubResource("BoxMesh_53")
+cast_shadow = 0
+
+[node name="Voussoir12" parent="Safiya/Bay8" type="MeshInstance3D"]
+position = Vector3(-1.75, 2.96, 0.31)
+rotation = Vector3(0, 0, 3.1415927)
+material_override = SubResource("StandardMaterial3D_2")
+mesh = SubResource("BoxMesh_53")
+cast_shadow = 0
+
+[node name="Window0" parent="Safiya/Bay8" type="MeshInstance3D"]
+position = Vector3(0, 6.78, 0.04)
+material_override = SubResource("StandardMaterial3D_29")
+mesh = SubResource("QuadMesh_54")
+cast_shadow = 0
+
+[node name="Sill0" parent="Safiya/Bay8" type="MeshInstance3D"]
+position = Vector3(0, 5.51, 0.12)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_55")
+cast_shadow = 0
+
+[node name="Window1" parent="Safiya/Bay8" type="MeshInstance3D"]
+position = Vector3(0, 10.33, 0.04)
+material_override = SubResource("StandardMaterial3D_30")
+mesh = SubResource("QuadMesh_54")
+cast_shadow = 0
+
+[node name="Sill1" parent="Safiya/Bay8" type="MeshInstance3D"]
+position = Vector3(0, 9.06, 0.12)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_55")
+cast_shadow = 0
+
+[node name="Balcony1" parent="Safiya/Bay8" type="Node3D"]
+position = Vector3(0, 9.05, 0)
+
+[node name="Slab" parent="Safiya/Bay8/Balcony1" type="MeshInstance3D"]
+position = Vector3(0, 0, 0.43)
+material_override = SubResource("StandardMaterial3D_3")
+mesh = SubResource("BoxMesh_56")
+cast_shadow = 0
+
+[node name="Grille" parent="Safiya/Bay8/Balcony1" type="MeshInstance3D"]
+position = Vector3(0, 0.535, 0.831)
+material_override = SubResource("StandardMaterial3D_34")
+mesh = SubResource("QuadMesh_57")
+cast_shadow = 0
+
+[node name="Rail" parent="Safiya/Bay8/Balcony1" type="MeshInstance3D"]
+position = Vector3(0, 1.02, 0.834)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("BoxMesh_58")
+cast_shadow = 0
+
+[node name="Return0" parent="Safiya/Bay8/Balcony1" type="MeshInstance3D"]
+position = Vector3(-0.945, 0.535, 0.415)
+rotation = Vector3(0, -1.5707963, 0)
+material_override = SubResource("StandardMaterial3D_34")
+mesh = SubResource("QuadMesh_48")
+cast_shadow = 0
+
+[node name="Return1" parent="Safiya/Bay8/Balcony1" type="MeshInstance3D"]
+position = Vector3(0.945, 0.535, 0.415)
+rotation = Vector3(0, 1.5707963, 0)
+material_override = SubResource("StandardMaterial3D_34")
+mesh = SubResource("QuadMesh_48")
+cast_shadow = 0
+
+[node name="Window2" parent="Safiya/Bay8" type="MeshInstance3D"]
+position = Vector3(0, 13.88, 0.04)
+material_override = SubResource("StandardMaterial3D_31")
+mesh = SubResource("QuadMesh_54")
+cast_shadow = 0
+
+[node name="Sill2" parent="Safiya/Bay8" type="MeshInstance3D"]
+position = Vector3(0, 12.61, 0.12)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_55")
+cast_shadow = 0
+
+[node name="Balcony2" parent="Safiya/Bay8" type="Node3D"]
+position = Vector3(0, 12.6, 0)
+
+[node name="Slab" parent="Safiya/Bay8/Balcony2" type="MeshInstance3D"]
+position = Vector3(0, 0, 0.43)
+material_override = SubResource("StandardMaterial3D_3")
+mesh = SubResource("BoxMesh_56")
+cast_shadow = 0
+
+[node name="Grille" parent="Safiya/Bay8/Balcony2" type="MeshInstance3D"]
+position = Vector3(0, 0.535, 0.831)
+material_override = SubResource("StandardMaterial3D_34")
+mesh = SubResource("QuadMesh_57")
+cast_shadow = 0
+
+[node name="Rail" parent="Safiya/Bay8/Balcony2" type="MeshInstance3D"]
+position = Vector3(0, 1.02, 0.834)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("BoxMesh_58")
+cast_shadow = 0
+
+[node name="Return0" parent="Safiya/Bay8/Balcony2" type="MeshInstance3D"]
+position = Vector3(-0.945, 0.535, 0.415)
+rotation = Vector3(0, -1.5707963, 0)
+material_override = SubResource("StandardMaterial3D_34")
+mesh = SubResource("QuadMesh_48")
+cast_shadow = 0
+
+[node name="Return1" parent="Safiya/Bay8/Balcony2" type="MeshInstance3D"]
+position = Vector3(0.945, 0.535, 0.415)
+rotation = Vector3(0, 1.5707963, 0)
+material_override = SubResource("StandardMaterial3D_34")
+mesh = SubResource("QuadMesh_48")
+cast_shadow = 0
+
+[node name="Window3" parent="Safiya/Bay8" type="MeshInstance3D"]
+position = Vector3(0, 17.43, 0.04)
+material_override = SubResource("StandardMaterial3D_32")
+mesh = SubResource("QuadMesh_54")
+cast_shadow = 0
+
+[node name="Sill3" parent="Safiya/Bay8" type="MeshInstance3D"]
+position = Vector3(0, 16.16, 0.12)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_55")
+cast_shadow = 0
+
+[node name="Balcony3" parent="Safiya/Bay8" type="Node3D"]
+position = Vector3(0, 16.15, 0)
+
+[node name="Slab" parent="Safiya/Bay8/Balcony3" type="MeshInstance3D"]
+position = Vector3(0, 0, 0.43)
+material_override = SubResource("StandardMaterial3D_3")
+mesh = SubResource("BoxMesh_56")
+cast_shadow = 0
+
+[node name="Grille" parent="Safiya/Bay8/Balcony3" type="MeshInstance3D"]
+position = Vector3(0, 0.535, 0.831)
+material_override = SubResource("StandardMaterial3D_34")
+mesh = SubResource("QuadMesh_57")
+cast_shadow = 0
+
+[node name="Rail" parent="Safiya/Bay8/Balcony3" type="MeshInstance3D"]
+position = Vector3(0, 1.02, 0.834)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("BoxMesh_58")
+cast_shadow = 0
+
+[node name="Return0" parent="Safiya/Bay8/Balcony3" type="MeshInstance3D"]
+position = Vector3(-0.945, 0.535, 0.415)
+rotation = Vector3(0, -1.5707963, 0)
+material_override = SubResource("StandardMaterial3D_34")
+mesh = SubResource("QuadMesh_48")
+cast_shadow = 0
+
+[node name="Return1" parent="Safiya/Bay8/Balcony3" type="MeshInstance3D"]
+position = Vector3(0.945, 0.535, 0.415)
+rotation = Vector3(0, 1.5707963, 0)
+material_override = SubResource("StandardMaterial3D_34")
+mesh = SubResource("QuadMesh_48")
+cast_shadow = 0
+
+[node name="Window4" parent="Safiya/Bay8" type="MeshInstance3D"]
+position = Vector3(0, 20.98, 0.04)
+material_override = SubResource("StandardMaterial3D_29")
+mesh = SubResource("QuadMesh_54")
+cast_shadow = 0
+
+[node name="Sill4" parent="Safiya/Bay8" type="MeshInstance3D"]
+position = Vector3(0, 19.71, 0.12)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_55")
+cast_shadow = 0
+
+[node name="Balcony4" parent="Safiya/Bay8" type="Node3D"]
+position = Vector3(0, 19.7, 0)
+
+[node name="Slab" parent="Safiya/Bay8/Balcony4" type="MeshInstance3D"]
+position = Vector3(0, 0, 0.43)
+material_override = SubResource("StandardMaterial3D_3")
+mesh = SubResource("BoxMesh_56")
+cast_shadow = 0
+
+[node name="Grille" parent="Safiya/Bay8/Balcony4" type="MeshInstance3D"]
+position = Vector3(0, 0.535, 0.831)
+material_override = SubResource("StandardMaterial3D_34")
+mesh = SubResource("QuadMesh_57")
+cast_shadow = 0
+
+[node name="Rail" parent="Safiya/Bay8/Balcony4" type="MeshInstance3D"]
+position = Vector3(0, 1.02, 0.834)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("BoxMesh_58")
+cast_shadow = 0
+
+[node name="Return0" parent="Safiya/Bay8/Balcony4" type="MeshInstance3D"]
+position = Vector3(-0.945, 0.535, 0.415)
+rotation = Vector3(0, -1.5707963, 0)
+material_override = SubResource("StandardMaterial3D_34")
+mesh = SubResource("QuadMesh_48")
+cast_shadow = 0
+
+[node name="Return1" parent="Safiya/Bay8/Balcony4" type="MeshInstance3D"]
+position = Vector3(0.945, 0.535, 0.415)
+rotation = Vector3(0, 1.5707963, 0)
+material_override = SubResource("StandardMaterial3D_34")
+mesh = SubResource("QuadMesh_48")
+cast_shadow = 0
+
+[node name="Sign" parent="Safiya" type="MeshInstance3D"]
+position = Vector3(0, 5, 0.46)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("BoxMesh_59")
+cast_shadow = 0
+
+[node name="Name" parent="Safiya" type="Label3D"]
+position = Vector3(0, 5, 0.63)
+text = "S T E I G E N B E R G E R    C E C I L"
+pixel_size = 0.006
+font_size = 74
+outline_size = 0
+modulate = Color(1, 0.91, 0.63, 1)
+
+[node name="North" parent="." type="Node3D"]
+position = Vector3(2.2532757e-15, 0, -18.4)
+rotation = Vector3(0, 3.1415927, 0)
+
+[node name="Crown" parent="North" type="MeshInstance3D"]
+position = Vector3(0, 23.44, 0)
+material_override = SubResource("StandardMaterial3D_1")
+mesh = SubResource("BoxMesh_43")
+
+[node name="Band0" parent="North" type="MeshInstance3D"]
+position = Vector3(0, 4.85, 0.095)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_44")
+
+[node name="Band1" parent="North" type="MeshInstance3D"]
+position = Vector3(0, 8.4, 0.095)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_44")
+
+[node name="Band2" parent="North" type="MeshInstance3D"]
+position = Vector3(0, 11.95, 0.095)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_44")
+
+[node name="Band3" parent="North" type="MeshInstance3D"]
+position = Vector3(0, 15.5, 0.095)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_44")
+
+[node name="Band4" parent="North" type="MeshInstance3D"]
+position = Vector3(0, 19.05, 0.095)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_44")
+
+[node name="Bay0" parent="North" type="Node3D"]
+position = Vector3(-12.342857, 0, 0)
+
+[node name="Glazing" parent="North/Bay0" type="MeshInstance3D"]
+position = Vector3(0, 2.22, 0.035)
+material_override = SubResource("StandardMaterial3D_8")
+mesh = SubResource("BoxMesh_49")
+
+[node name="Mullion" parent="North/Bay0" type="MeshInstance3D"]
+position = Vector3(0, 1.92, 0.104)
+material_override = SubResource("StandardMaterial3D_9")
+mesh = SubResource("BoxMesh_50")
+
+[node name="Transom" parent="North/Bay0" type="MeshInstance3D"]
+position = Vector3(0, 3.05, 0.104)
+material_override = SubResource("StandardMaterial3D_9")
+mesh = SubResource("BoxMesh_51")
+
+[node name="Pier-1" parent="North/Bay0" type="MeshInstance3D"]
+position = Vector3(-1.9471429, 2.3, 0.21)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_52")
+
+[node name="Pier1" parent="North/Bay0" type="MeshInstance3D"]
+position = Vector3(1.9471429, 2.3, 0.21)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_52")
+
+[node name="Window0" parent="North/Bay0" type="MeshInstance3D"]
+position = Vector3(0, 6.78, 0.04)
+material_override = SubResource("StandardMaterial3D_29")
+mesh = SubResource("QuadMesh_54")
+
+[node name="Sill0" parent="North/Bay0" type="MeshInstance3D"]
+position = Vector3(0, 5.51, 0.12)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_55")
+
+[node name="Window1" parent="North/Bay0" type="MeshInstance3D"]
+position = Vector3(0, 10.33, 0.04)
+material_override = SubResource("StandardMaterial3D_30")
+mesh = SubResource("QuadMesh_54")
+
+[node name="Sill1" parent="North/Bay0" type="MeshInstance3D"]
+position = Vector3(0, 9.06, 0.12)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_55")
+
+[node name="Window2" parent="North/Bay0" type="MeshInstance3D"]
+position = Vector3(0, 13.88, 0.04)
+material_override = SubResource("StandardMaterial3D_31")
+mesh = SubResource("QuadMesh_54")
+
+[node name="Sill2" parent="North/Bay0" type="MeshInstance3D"]
+position = Vector3(0, 12.61, 0.12)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_55")
+
+[node name="Window3" parent="North/Bay0" type="MeshInstance3D"]
+position = Vector3(0, 17.43, 0.04)
+material_override = SubResource("StandardMaterial3D_32")
+mesh = SubResource("QuadMesh_54")
+
+[node name="Sill3" parent="North/Bay0" type="MeshInstance3D"]
+position = Vector3(0, 16.16, 0.12)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_55")
+
+[node name="Window4" parent="North/Bay0" type="MeshInstance3D"]
+position = Vector3(0, 20.98, 0.04)
+material_override = SubResource("StandardMaterial3D_29")
+mesh = SubResource("QuadMesh_54")
+
+[node name="Sill4" parent="North/Bay0" type="MeshInstance3D"]
+position = Vector3(0, 19.71, 0.12)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_55")
+
+[node name="Bay1" parent="North" type="Node3D"]
+position = Vector3(-8.2285714, 0, 0)
+
+[node name="Glazing" parent="North/Bay1" type="MeshInstance3D"]
+position = Vector3(0, 2.22, 0.035)
+material_override = SubResource("StandardMaterial3D_8")
+mesh = SubResource("BoxMesh_49")
+
+[node name="Mullion" parent="North/Bay1" type="MeshInstance3D"]
+position = Vector3(0, 1.92, 0.104)
+material_override = SubResource("StandardMaterial3D_9")
+mesh = SubResource("BoxMesh_50")
+
+[node name="Transom" parent="North/Bay1" type="MeshInstance3D"]
+position = Vector3(0, 3.05, 0.104)
+material_override = SubResource("StandardMaterial3D_9")
+mesh = SubResource("BoxMesh_51")
+
+[node name="Pier-1" parent="North/Bay1" type="MeshInstance3D"]
+position = Vector3(-1.9471429, 2.3, 0.21)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_52")
+
+[node name="Pier1" parent="North/Bay1" type="MeshInstance3D"]
+position = Vector3(1.9471429, 2.3, 0.21)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_52")
+
+[node name="Window0" parent="North/Bay1" type="MeshInstance3D"]
+position = Vector3(0, 6.78, 0.04)
+material_override = SubResource("StandardMaterial3D_30")
+mesh = SubResource("QuadMesh_54")
+
+[node name="Sill0" parent="North/Bay1" type="MeshInstance3D"]
+position = Vector3(0, 5.51, 0.12)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_55")
+
+[node name="Window1" parent="North/Bay1" type="MeshInstance3D"]
+position = Vector3(0, 10.33, 0.04)
+material_override = SubResource("StandardMaterial3D_31")
+mesh = SubResource("QuadMesh_54")
+
+[node name="Sill1" parent="North/Bay1" type="MeshInstance3D"]
+position = Vector3(0, 9.06, 0.12)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_55")
+
+[node name="Window2" parent="North/Bay1" type="MeshInstance3D"]
+position = Vector3(0, 13.88, 0.04)
+material_override = SubResource("StandardMaterial3D_32")
+mesh = SubResource("QuadMesh_54")
+
+[node name="Sill2" parent="North/Bay1" type="MeshInstance3D"]
+position = Vector3(0, 12.61, 0.12)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_55")
+
+[node name="Window3" parent="North/Bay1" type="MeshInstance3D"]
+position = Vector3(0, 17.43, 0.04)
+material_override = SubResource("StandardMaterial3D_29")
+mesh = SubResource("QuadMesh_54")
+
+[node name="Sill3" parent="North/Bay1" type="MeshInstance3D"]
+position = Vector3(0, 16.16, 0.12)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_55")
+
+[node name="Window4" parent="North/Bay1" type="MeshInstance3D"]
+position = Vector3(0, 20.98, 0.04)
+material_override = SubResource("StandardMaterial3D_30")
+mesh = SubResource("QuadMesh_54")
+
+[node name="Sill4" parent="North/Bay1" type="MeshInstance3D"]
+position = Vector3(0, 19.71, 0.12)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_55")
+
+[node name="Bay2" parent="North" type="Node3D"]
+position = Vector3(-4.1142857, 0, 0)
+
+[node name="Glazing" parent="North/Bay2" type="MeshInstance3D"]
+position = Vector3(0, 2.22, 0.035)
+material_override = SubResource("StandardMaterial3D_8")
+mesh = SubResource("BoxMesh_49")
+
+[node name="Mullion" parent="North/Bay2" type="MeshInstance3D"]
+position = Vector3(0, 1.92, 0.104)
+material_override = SubResource("StandardMaterial3D_9")
+mesh = SubResource("BoxMesh_50")
+
+[node name="Transom" parent="North/Bay2" type="MeshInstance3D"]
+position = Vector3(0, 3.05, 0.104)
+material_override = SubResource("StandardMaterial3D_9")
+mesh = SubResource("BoxMesh_51")
+
+[node name="Pier-1" parent="North/Bay2" type="MeshInstance3D"]
+position = Vector3(-1.9471429, 2.3, 0.21)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_52")
+
+[node name="Pier1" parent="North/Bay2" type="MeshInstance3D"]
+position = Vector3(1.9471429, 2.3, 0.21)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_52")
+
+[node name="Window0" parent="North/Bay2" type="MeshInstance3D"]
+position = Vector3(0, 6.78, 0.04)
+material_override = SubResource("StandardMaterial3D_31")
+mesh = SubResource("QuadMesh_54")
+
+[node name="Sill0" parent="North/Bay2" type="MeshInstance3D"]
+position = Vector3(0, 5.51, 0.12)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_55")
+
+[node name="Window1" parent="North/Bay2" type="MeshInstance3D"]
+position = Vector3(0, 10.33, 0.04)
+material_override = SubResource("StandardMaterial3D_32")
+mesh = SubResource("QuadMesh_54")
+
+[node name="Sill1" parent="North/Bay2" type="MeshInstance3D"]
+position = Vector3(0, 9.06, 0.12)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_55")
+
+[node name="Window2" parent="North/Bay2" type="MeshInstance3D"]
+position = Vector3(0, 13.88, 0.04)
+material_override = SubResource("StandardMaterial3D_29")
+mesh = SubResource("QuadMesh_54")
+
+[node name="Sill2" parent="North/Bay2" type="MeshInstance3D"]
+position = Vector3(0, 12.61, 0.12)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_55")
+
+[node name="Window3" parent="North/Bay2" type="MeshInstance3D"]
+position = Vector3(0, 17.43, 0.04)
+material_override = SubResource("StandardMaterial3D_30")
+mesh = SubResource("QuadMesh_54")
+
+[node name="Sill3" parent="North/Bay2" type="MeshInstance3D"]
+position = Vector3(0, 16.16, 0.12)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_55")
+
+[node name="Window4" parent="North/Bay2" type="MeshInstance3D"]
+position = Vector3(0, 20.98, 0.04)
+material_override = SubResource("StandardMaterial3D_31")
+mesh = SubResource("QuadMesh_54")
+
+[node name="Sill4" parent="North/Bay2" type="MeshInstance3D"]
+position = Vector3(0, 19.71, 0.12)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_55")
+
+[node name="Bay3" parent="North" type="Node3D"]
+
+[node name="Glazing" parent="North/Bay3" type="MeshInstance3D"]
+position = Vector3(0, 2.22, 0.035)
+material_override = SubResource("StandardMaterial3D_8")
+mesh = SubResource("BoxMesh_49")
+
+[node name="Mullion" parent="North/Bay3" type="MeshInstance3D"]
+position = Vector3(0, 1.92, 0.104)
+material_override = SubResource("StandardMaterial3D_9")
+mesh = SubResource("BoxMesh_50")
+
+[node name="Transom" parent="North/Bay3" type="MeshInstance3D"]
+position = Vector3(0, 3.05, 0.104)
+material_override = SubResource("StandardMaterial3D_9")
+mesh = SubResource("BoxMesh_51")
+
+[node name="Pier-1" parent="North/Bay3" type="MeshInstance3D"]
+position = Vector3(-1.9471429, 2.3, 0.21)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_52")
+
+[node name="Pier1" parent="North/Bay3" type="MeshInstance3D"]
+position = Vector3(1.9471429, 2.3, 0.21)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_52")
+
+[node name="Window0" parent="North/Bay3" type="MeshInstance3D"]
+position = Vector3(0, 6.78, 0.04)
+material_override = SubResource("StandardMaterial3D_32")
+mesh = SubResource("QuadMesh_54")
+
+[node name="Sill0" parent="North/Bay3" type="MeshInstance3D"]
+position = Vector3(0, 5.51, 0.12)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_55")
+
+[node name="Window1" parent="North/Bay3" type="MeshInstance3D"]
+position = Vector3(0, 10.33, 0.04)
+material_override = SubResource("StandardMaterial3D_29")
+mesh = SubResource("QuadMesh_54")
+
+[node name="Sill1" parent="North/Bay3" type="MeshInstance3D"]
+position = Vector3(0, 9.06, 0.12)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_55")
+
+[node name="Window2" parent="North/Bay3" type="MeshInstance3D"]
+position = Vector3(0, 13.88, 0.04)
+material_override = SubResource("StandardMaterial3D_30")
+mesh = SubResource("QuadMesh_54")
+
+[node name="Sill2" parent="North/Bay3" type="MeshInstance3D"]
+position = Vector3(0, 12.61, 0.12)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_55")
+
+[node name="Window3" parent="North/Bay3" type="MeshInstance3D"]
+position = Vector3(0, 17.43, 0.04)
+material_override = SubResource("StandardMaterial3D_31")
+mesh = SubResource("QuadMesh_54")
+
+[node name="Sill3" parent="North/Bay3" type="MeshInstance3D"]
+position = Vector3(0, 16.16, 0.12)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_55")
+
+[node name="Window4" parent="North/Bay3" type="MeshInstance3D"]
+position = Vector3(0, 20.98, 0.04)
+material_override = SubResource("StandardMaterial3D_32")
+mesh = SubResource("QuadMesh_54")
+
+[node name="Sill4" parent="North/Bay3" type="MeshInstance3D"]
+position = Vector3(0, 19.71, 0.12)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_55")
+
+[node name="Bay4" parent="North" type="Node3D"]
+position = Vector3(4.1142857, 0, 0)
+
+[node name="Glazing" parent="North/Bay4" type="MeshInstance3D"]
+position = Vector3(0, 2.22, 0.035)
+material_override = SubResource("StandardMaterial3D_8")
+mesh = SubResource("BoxMesh_49")
+
+[node name="Mullion" parent="North/Bay4" type="MeshInstance3D"]
+position = Vector3(0, 1.92, 0.104)
+material_override = SubResource("StandardMaterial3D_9")
+mesh = SubResource("BoxMesh_50")
+
+[node name="Transom" parent="North/Bay4" type="MeshInstance3D"]
+position = Vector3(0, 3.05, 0.104)
+material_override = SubResource("StandardMaterial3D_9")
+mesh = SubResource("BoxMesh_51")
+
+[node name="Pier-1" parent="North/Bay4" type="MeshInstance3D"]
+position = Vector3(-1.9471429, 2.3, 0.21)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_52")
+
+[node name="Pier1" parent="North/Bay4" type="MeshInstance3D"]
+position = Vector3(1.9471429, 2.3, 0.21)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_52")
+
+[node name="Window0" parent="North/Bay4" type="MeshInstance3D"]
+position = Vector3(0, 6.78, 0.04)
+material_override = SubResource("StandardMaterial3D_29")
+mesh = SubResource("QuadMesh_54")
+
+[node name="Sill0" parent="North/Bay4" type="MeshInstance3D"]
+position = Vector3(0, 5.51, 0.12)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_55")
+
+[node name="Window1" parent="North/Bay4" type="MeshInstance3D"]
+position = Vector3(0, 10.33, 0.04)
+material_override = SubResource("StandardMaterial3D_30")
+mesh = SubResource("QuadMesh_54")
+
+[node name="Sill1" parent="North/Bay4" type="MeshInstance3D"]
+position = Vector3(0, 9.06, 0.12)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_55")
+
+[node name="Window2" parent="North/Bay4" type="MeshInstance3D"]
+position = Vector3(0, 13.88, 0.04)
+material_override = SubResource("StandardMaterial3D_31")
+mesh = SubResource("QuadMesh_54")
+
+[node name="Sill2" parent="North/Bay4" type="MeshInstance3D"]
+position = Vector3(0, 12.61, 0.12)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_55")
+
+[node name="Window3" parent="North/Bay4" type="MeshInstance3D"]
+position = Vector3(0, 17.43, 0.04)
+material_override = SubResource("StandardMaterial3D_32")
+mesh = SubResource("QuadMesh_54")
+
+[node name="Sill3" parent="North/Bay4" type="MeshInstance3D"]
+position = Vector3(0, 16.16, 0.12)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_55")
+
+[node name="Window4" parent="North/Bay4" type="MeshInstance3D"]
+position = Vector3(0, 20.98, 0.04)
+material_override = SubResource("StandardMaterial3D_29")
+mesh = SubResource("QuadMesh_54")
+
+[node name="Sill4" parent="North/Bay4" type="MeshInstance3D"]
+position = Vector3(0, 19.71, 0.12)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_55")
+
+[node name="Bay5" parent="North" type="Node3D"]
+position = Vector3(8.2285714, 0, 0)
+
+[node name="Glazing" parent="North/Bay5" type="MeshInstance3D"]
+position = Vector3(0, 2.22, 0.035)
+material_override = SubResource("StandardMaterial3D_8")
+mesh = SubResource("BoxMesh_49")
+
+[node name="Mullion" parent="North/Bay5" type="MeshInstance3D"]
+position = Vector3(0, 1.92, 0.104)
+material_override = SubResource("StandardMaterial3D_9")
+mesh = SubResource("BoxMesh_50")
+
+[node name="Transom" parent="North/Bay5" type="MeshInstance3D"]
+position = Vector3(0, 3.05, 0.104)
+material_override = SubResource("StandardMaterial3D_9")
+mesh = SubResource("BoxMesh_51")
+
+[node name="Pier-1" parent="North/Bay5" type="MeshInstance3D"]
+position = Vector3(-1.9471429, 2.3, 0.21)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_52")
+
+[node name="Pier1" parent="North/Bay5" type="MeshInstance3D"]
+position = Vector3(1.9471429, 2.3, 0.21)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_52")
+
+[node name="Window0" parent="North/Bay5" type="MeshInstance3D"]
+position = Vector3(0, 6.78, 0.04)
+material_override = SubResource("StandardMaterial3D_30")
+mesh = SubResource("QuadMesh_54")
+
+[node name="Sill0" parent="North/Bay5" type="MeshInstance3D"]
+position = Vector3(0, 5.51, 0.12)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_55")
+
+[node name="Window1" parent="North/Bay5" type="MeshInstance3D"]
+position = Vector3(0, 10.33, 0.04)
+material_override = SubResource("StandardMaterial3D_31")
+mesh = SubResource("QuadMesh_54")
+
+[node name="Sill1" parent="North/Bay5" type="MeshInstance3D"]
+position = Vector3(0, 9.06, 0.12)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_55")
+
+[node name="Window2" parent="North/Bay5" type="MeshInstance3D"]
+position = Vector3(0, 13.88, 0.04)
+material_override = SubResource("StandardMaterial3D_32")
+mesh = SubResource("QuadMesh_54")
+
+[node name="Sill2" parent="North/Bay5" type="MeshInstance3D"]
+position = Vector3(0, 12.61, 0.12)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_55")
+
+[node name="Window3" parent="North/Bay5" type="MeshInstance3D"]
+position = Vector3(0, 17.43, 0.04)
+material_override = SubResource("StandardMaterial3D_29")
+mesh = SubResource("QuadMesh_54")
+
+[node name="Sill3" parent="North/Bay5" type="MeshInstance3D"]
+position = Vector3(0, 16.16, 0.12)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_55")
+
+[node name="Window4" parent="North/Bay5" type="MeshInstance3D"]
+position = Vector3(0, 20.98, 0.04)
+material_override = SubResource("StandardMaterial3D_30")
+mesh = SubResource("QuadMesh_54")
+
+[node name="Sill4" parent="North/Bay5" type="MeshInstance3D"]
+position = Vector3(0, 19.71, 0.12)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_55")
+
+[node name="Bay6" parent="North" type="Node3D"]
+position = Vector3(12.342857, 0, 0)
+
+[node name="Glazing" parent="North/Bay6" type="MeshInstance3D"]
+position = Vector3(0, 2.22, 0.035)
+material_override = SubResource("StandardMaterial3D_8")
+mesh = SubResource("BoxMesh_49")
+
+[node name="Mullion" parent="North/Bay6" type="MeshInstance3D"]
+position = Vector3(0, 1.92, 0.104)
+material_override = SubResource("StandardMaterial3D_9")
+mesh = SubResource("BoxMesh_50")
+
+[node name="Transom" parent="North/Bay6" type="MeshInstance3D"]
+position = Vector3(0, 3.05, 0.104)
+material_override = SubResource("StandardMaterial3D_9")
+mesh = SubResource("BoxMesh_51")
+
+[node name="Pier-1" parent="North/Bay6" type="MeshInstance3D"]
+position = Vector3(-1.9471429, 2.3, 0.21)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_52")
+
+[node name="Pier1" parent="North/Bay6" type="MeshInstance3D"]
+position = Vector3(1.9471429, 2.3, 0.21)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_52")
+
+[node name="Window0" parent="North/Bay6" type="MeshInstance3D"]
+position = Vector3(0, 6.78, 0.04)
+material_override = SubResource("StandardMaterial3D_31")
+mesh = SubResource("QuadMesh_54")
+
+[node name="Sill0" parent="North/Bay6" type="MeshInstance3D"]
+position = Vector3(0, 5.51, 0.12)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_55")
+
+[node name="Window1" parent="North/Bay6" type="MeshInstance3D"]
+position = Vector3(0, 10.33, 0.04)
+material_override = SubResource("StandardMaterial3D_32")
+mesh = SubResource("QuadMesh_54")
+
+[node name="Sill1" parent="North/Bay6" type="MeshInstance3D"]
+position = Vector3(0, 9.06, 0.12)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_55")
+
+[node name="Window2" parent="North/Bay6" type="MeshInstance3D"]
+position = Vector3(0, 13.88, 0.04)
+material_override = SubResource("StandardMaterial3D_29")
+mesh = SubResource("QuadMesh_54")
+
+[node name="Sill2" parent="North/Bay6" type="MeshInstance3D"]
+position = Vector3(0, 12.61, 0.12)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_55")
+
+[node name="Window3" parent="North/Bay6" type="MeshInstance3D"]
+position = Vector3(0, 17.43, 0.04)
+material_override = SubResource("StandardMaterial3D_30")
+mesh = SubResource("QuadMesh_54")
+
+[node name="Sill3" parent="North/Bay6" type="MeshInstance3D"]
+position = Vector3(0, 16.16, 0.12)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_55")
+
+[node name="Window4" parent="North/Bay6" type="MeshInstance3D"]
+position = Vector3(0, 20.98, 0.04)
+material_override = SubResource("StandardMaterial3D_31")
+mesh = SubResource("QuadMesh_54")
+
+[node name="Sill4" parent="North/Bay6" type="MeshInstance3D"]
+position = Vector3(0, 19.71, 0.12)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_55")
+
+[node name="West" parent="." type="Node3D"]
+position = Vector3(-14.9, 0, 9.1233173e-16)
+rotation = Vector3(0, -1.5707963, 0)
+
+[node name="Crown" parent="West" type="MeshInstance3D"]
+position = Vector3(0, 23.44, 0)
+material_override = SubResource("StandardMaterial3D_1")
+mesh = SubResource("BoxMesh_60")
+
+[node name="Band0" parent="West" type="MeshInstance3D"]
+position = Vector3(0, 4.85, 0.095)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_61")
+
+[node name="Band1" parent="West" type="MeshInstance3D"]
+position = Vector3(0, 8.4, 0.095)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_61")
+
+[node name="Band2" parent="West" type="MeshInstance3D"]
+position = Vector3(0, 11.95, 0.095)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_61")
+
+[node name="Band3" parent="West" type="MeshInstance3D"]
+position = Vector3(0, 15.5, 0.095)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_61")
+
+[node name="Band4" parent="West" type="MeshInstance3D"]
+position = Vector3(0, 19.05, 0.095)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_61")
+
+[node name="Bay0" parent="West" type="Node3D"]
+position = Vector3(-15.911111, 0, 0)
+
+[node name="Glazing" parent="West/Bay0" type="MeshInstance3D"]
+position = Vector3(0, 2.22, 0.035)
+material_override = SubResource("StandardMaterial3D_8")
+mesh = SubResource("BoxMesh_65")
+
+[node name="Mullion" parent="West/Bay0" type="MeshInstance3D"]
+position = Vector3(0, 1.92, 0.104)
+material_override = SubResource("StandardMaterial3D_9")
+mesh = SubResource("BoxMesh_50")
+
+[node name="Transom" parent="West/Bay0" type="MeshInstance3D"]
+position = Vector3(0, 3.05, 0.104)
+material_override = SubResource("StandardMaterial3D_9")
+mesh = SubResource("BoxMesh_66")
+
+[node name="Pier-1" parent="West/Bay0" type="MeshInstance3D"]
+position = Vector3(-1.8788889, 2.3, 0.21)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_52")
+
+[node name="Pier1" parent="West/Bay0" type="MeshInstance3D"]
+position = Vector3(1.8788889, 2.3, 0.21)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_52")
+
+[node name="Window0" parent="West/Bay0" type="MeshInstance3D"]
+position = Vector3(0, 6.78, 0.04)
+material_override = SubResource("StandardMaterial3D_29")
+mesh = SubResource("QuadMesh_54")
+
+[node name="Sill0" parent="West/Bay0" type="MeshInstance3D"]
+position = Vector3(0, 5.51, 0.12)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_55")
+
+[node name="Window1" parent="West/Bay0" type="MeshInstance3D"]
+position = Vector3(0, 10.33, 0.04)
+material_override = SubResource("StandardMaterial3D_30")
+mesh = SubResource("QuadMesh_54")
+
+[node name="Sill1" parent="West/Bay0" type="MeshInstance3D"]
+position = Vector3(0, 9.06, 0.12)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_55")
+
+[node name="Window2" parent="West/Bay0" type="MeshInstance3D"]
+position = Vector3(0, 13.88, 0.04)
+material_override = SubResource("StandardMaterial3D_31")
+mesh = SubResource("QuadMesh_54")
+
+[node name="Sill2" parent="West/Bay0" type="MeshInstance3D"]
+position = Vector3(0, 12.61, 0.12)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_55")
+
+[node name="Window3" parent="West/Bay0" type="MeshInstance3D"]
+position = Vector3(0, 17.43, 0.04)
+material_override = SubResource("StandardMaterial3D_32")
+mesh = SubResource("QuadMesh_54")
+
+[node name="Sill3" parent="West/Bay0" type="MeshInstance3D"]
+position = Vector3(0, 16.16, 0.12)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_55")
+
+[node name="Window4" parent="West/Bay0" type="MeshInstance3D"]
+position = Vector3(0, 20.98, 0.04)
+material_override = SubResource("StandardMaterial3D_29")
+mesh = SubResource("QuadMesh_54")
+
+[node name="Sill4" parent="West/Bay0" type="MeshInstance3D"]
+position = Vector3(0, 19.71, 0.12)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_55")
+
+[node name="Bay1" parent="West" type="Node3D"]
+position = Vector3(-11.933333, 0, 0)
+
+[node name="Glazing" parent="West/Bay1" type="MeshInstance3D"]
+position = Vector3(0, 2.22, 0.035)
+material_override = SubResource("StandardMaterial3D_8")
+mesh = SubResource("BoxMesh_65")
+
+[node name="Mullion" parent="West/Bay1" type="MeshInstance3D"]
+position = Vector3(0, 1.92, 0.104)
+material_override = SubResource("StandardMaterial3D_9")
+mesh = SubResource("BoxMesh_50")
+
+[node name="Transom" parent="West/Bay1" type="MeshInstance3D"]
+position = Vector3(0, 3.05, 0.104)
+material_override = SubResource("StandardMaterial3D_9")
+mesh = SubResource("BoxMesh_66")
+
+[node name="Pier-1" parent="West/Bay1" type="MeshInstance3D"]
+position = Vector3(-1.8788889, 2.3, 0.21)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_52")
+
+[node name="Pier1" parent="West/Bay1" type="MeshInstance3D"]
+position = Vector3(1.8788889, 2.3, 0.21)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_52")
+
+[node name="Window0" parent="West/Bay1" type="MeshInstance3D"]
+position = Vector3(0, 6.78, 0.04)
+material_override = SubResource("StandardMaterial3D_30")
+mesh = SubResource("QuadMesh_54")
+
+[node name="Sill0" parent="West/Bay1" type="MeshInstance3D"]
+position = Vector3(0, 5.51, 0.12)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_55")
+
+[node name="Window1" parent="West/Bay1" type="MeshInstance3D"]
+position = Vector3(0, 10.33, 0.04)
+material_override = SubResource("StandardMaterial3D_31")
+mesh = SubResource("QuadMesh_54")
+
+[node name="Sill1" parent="West/Bay1" type="MeshInstance3D"]
+position = Vector3(0, 9.06, 0.12)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_55")
+
+[node name="Window2" parent="West/Bay1" type="MeshInstance3D"]
+position = Vector3(0, 13.88, 0.04)
+material_override = SubResource("StandardMaterial3D_32")
+mesh = SubResource("QuadMesh_54")
+
+[node name="Sill2" parent="West/Bay1" type="MeshInstance3D"]
+position = Vector3(0, 12.61, 0.12)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_55")
+
+[node name="Window3" parent="West/Bay1" type="MeshInstance3D"]
+position = Vector3(0, 17.43, 0.04)
+material_override = SubResource("StandardMaterial3D_29")
+mesh = SubResource("QuadMesh_54")
+
+[node name="Sill3" parent="West/Bay1" type="MeshInstance3D"]
+position = Vector3(0, 16.16, 0.12)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_55")
+
+[node name="Window4" parent="West/Bay1" type="MeshInstance3D"]
+position = Vector3(0, 20.98, 0.04)
+material_override = SubResource("StandardMaterial3D_30")
+mesh = SubResource("QuadMesh_54")
+
+[node name="Sill4" parent="West/Bay1" type="MeshInstance3D"]
+position = Vector3(0, 19.71, 0.12)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_55")
+
+[node name="Bay2" parent="West" type="Node3D"]
+position = Vector3(-7.9555556, 0, 0)
+
+[node name="Glazing" parent="West/Bay2" type="MeshInstance3D"]
+position = Vector3(0, 2.22, 0.035)
+material_override = SubResource("StandardMaterial3D_8")
+mesh = SubResource("BoxMesh_65")
+
+[node name="Mullion" parent="West/Bay2" type="MeshInstance3D"]
+position = Vector3(0, 1.92, 0.104)
+material_override = SubResource("StandardMaterial3D_9")
+mesh = SubResource("BoxMesh_50")
+
+[node name="Transom" parent="West/Bay2" type="MeshInstance3D"]
+position = Vector3(0, 3.05, 0.104)
+material_override = SubResource("StandardMaterial3D_9")
+mesh = SubResource("BoxMesh_66")
+
+[node name="Pier-1" parent="West/Bay2" type="MeshInstance3D"]
+position = Vector3(-1.8788889, 2.3, 0.21)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_52")
+
+[node name="Pier1" parent="West/Bay2" type="MeshInstance3D"]
+position = Vector3(1.8788889, 2.3, 0.21)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_52")
+
+[node name="Window0" parent="West/Bay2" type="MeshInstance3D"]
+position = Vector3(0, 6.78, 0.04)
+material_override = SubResource("StandardMaterial3D_31")
+mesh = SubResource("QuadMesh_54")
+
+[node name="Sill0" parent="West/Bay2" type="MeshInstance3D"]
+position = Vector3(0, 5.51, 0.12)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_55")
+
+[node name="Window1" parent="West/Bay2" type="MeshInstance3D"]
+position = Vector3(0, 10.33, 0.04)
+material_override = SubResource("StandardMaterial3D_32")
+mesh = SubResource("QuadMesh_54")
+
+[node name="Sill1" parent="West/Bay2" type="MeshInstance3D"]
+position = Vector3(0, 9.06, 0.12)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_55")
+
+[node name="Window2" parent="West/Bay2" type="MeshInstance3D"]
+position = Vector3(0, 13.88, 0.04)
+material_override = SubResource("StandardMaterial3D_29")
+mesh = SubResource("QuadMesh_54")
+
+[node name="Sill2" parent="West/Bay2" type="MeshInstance3D"]
+position = Vector3(0, 12.61, 0.12)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_55")
+
+[node name="Window3" parent="West/Bay2" type="MeshInstance3D"]
+position = Vector3(0, 17.43, 0.04)
+material_override = SubResource("StandardMaterial3D_30")
+mesh = SubResource("QuadMesh_54")
+
+[node name="Sill3" parent="West/Bay2" type="MeshInstance3D"]
+position = Vector3(0, 16.16, 0.12)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_55")
+
+[node name="Window4" parent="West/Bay2" type="MeshInstance3D"]
+position = Vector3(0, 20.98, 0.04)
+material_override = SubResource("StandardMaterial3D_31")
+mesh = SubResource("QuadMesh_54")
+
+[node name="Sill4" parent="West/Bay2" type="MeshInstance3D"]
+position = Vector3(0, 19.71, 0.12)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_55")
+
+[node name="Bay3" parent="West" type="Node3D"]
+position = Vector3(-3.9777778, 0, 0)
+
+[node name="Glazing" parent="West/Bay3" type="MeshInstance3D"]
+position = Vector3(0, 2.22, 0.035)
+material_override = SubResource("StandardMaterial3D_8")
+mesh = SubResource("BoxMesh_65")
+
+[node name="Mullion" parent="West/Bay3" type="MeshInstance3D"]
+position = Vector3(0, 1.92, 0.104)
+material_override = SubResource("StandardMaterial3D_9")
+mesh = SubResource("BoxMesh_50")
+
+[node name="Transom" parent="West/Bay3" type="MeshInstance3D"]
+position = Vector3(0, 3.05, 0.104)
+material_override = SubResource("StandardMaterial3D_9")
+mesh = SubResource("BoxMesh_66")
+
+[node name="Pier-1" parent="West/Bay3" type="MeshInstance3D"]
+position = Vector3(-1.8788889, 2.3, 0.21)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_52")
+
+[node name="Pier1" parent="West/Bay3" type="MeshInstance3D"]
+position = Vector3(1.8788889, 2.3, 0.21)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_52")
+
+[node name="Window0" parent="West/Bay3" type="MeshInstance3D"]
+position = Vector3(0, 6.78, 0.04)
+material_override = SubResource("StandardMaterial3D_32")
+mesh = SubResource("QuadMesh_54")
+
+[node name="Sill0" parent="West/Bay3" type="MeshInstance3D"]
+position = Vector3(0, 5.51, 0.12)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_55")
+
+[node name="Window1" parent="West/Bay3" type="MeshInstance3D"]
+position = Vector3(0, 10.33, 0.04)
+material_override = SubResource("StandardMaterial3D_29")
+mesh = SubResource("QuadMesh_54")
+
+[node name="Sill1" parent="West/Bay3" type="MeshInstance3D"]
+position = Vector3(0, 9.06, 0.12)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_55")
+
+[node name="Window2" parent="West/Bay3" type="MeshInstance3D"]
+position = Vector3(0, 13.88, 0.04)
+material_override = SubResource("StandardMaterial3D_30")
+mesh = SubResource("QuadMesh_54")
+
+[node name="Sill2" parent="West/Bay3" type="MeshInstance3D"]
+position = Vector3(0, 12.61, 0.12)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_55")
+
+[node name="Window3" parent="West/Bay3" type="MeshInstance3D"]
+position = Vector3(0, 17.43, 0.04)
+material_override = SubResource("StandardMaterial3D_31")
+mesh = SubResource("QuadMesh_54")
+
+[node name="Sill3" parent="West/Bay3" type="MeshInstance3D"]
+position = Vector3(0, 16.16, 0.12)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_55")
+
+[node name="Window4" parent="West/Bay3" type="MeshInstance3D"]
+position = Vector3(0, 20.98, 0.04)
+material_override = SubResource("StandardMaterial3D_32")
+mesh = SubResource("QuadMesh_54")
+
+[node name="Sill4" parent="West/Bay3" type="MeshInstance3D"]
+position = Vector3(0, 19.71, 0.12)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_55")
+
+[node name="Bay4" parent="West" type="Node3D"]
+
+[node name="Glazing" parent="West/Bay4" type="MeshInstance3D"]
+position = Vector3(0, 2.22, 0.035)
+material_override = SubResource("StandardMaterial3D_8")
+mesh = SubResource("BoxMesh_65")
+
+[node name="Mullion" parent="West/Bay4" type="MeshInstance3D"]
+position = Vector3(0, 1.92, 0.104)
+material_override = SubResource("StandardMaterial3D_9")
+mesh = SubResource("BoxMesh_50")
+
+[node name="Transom" parent="West/Bay4" type="MeshInstance3D"]
+position = Vector3(0, 3.05, 0.104)
+material_override = SubResource("StandardMaterial3D_9")
+mesh = SubResource("BoxMesh_66")
+
+[node name="Pier-1" parent="West/Bay4" type="MeshInstance3D"]
+position = Vector3(-1.8788889, 2.3, 0.21)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_52")
+
+[node name="Pier1" parent="West/Bay4" type="MeshInstance3D"]
+position = Vector3(1.8788889, 2.3, 0.21)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_52")
+
+[node name="Window0" parent="West/Bay4" type="MeshInstance3D"]
+position = Vector3(0, 6.78, 0.04)
+material_override = SubResource("StandardMaterial3D_29")
+mesh = SubResource("QuadMesh_54")
+
+[node name="Sill0" parent="West/Bay4" type="MeshInstance3D"]
+position = Vector3(0, 5.51, 0.12)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_55")
+
+[node name="Window1" parent="West/Bay4" type="MeshInstance3D"]
+position = Vector3(0, 10.33, 0.04)
+material_override = SubResource("StandardMaterial3D_30")
+mesh = SubResource("QuadMesh_54")
+
+[node name="Sill1" parent="West/Bay4" type="MeshInstance3D"]
+position = Vector3(0, 9.06, 0.12)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_55")
+
+[node name="Window2" parent="West/Bay4" type="MeshInstance3D"]
+position = Vector3(0, 13.88, 0.04)
+material_override = SubResource("StandardMaterial3D_31")
+mesh = SubResource("QuadMesh_54")
+
+[node name="Sill2" parent="West/Bay4" type="MeshInstance3D"]
+position = Vector3(0, 12.61, 0.12)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_55")
+
+[node name="Window3" parent="West/Bay4" type="MeshInstance3D"]
+position = Vector3(0, 17.43, 0.04)
+material_override = SubResource("StandardMaterial3D_32")
+mesh = SubResource("QuadMesh_54")
+
+[node name="Sill3" parent="West/Bay4" type="MeshInstance3D"]
+position = Vector3(0, 16.16, 0.12)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_55")
+
+[node name="Window4" parent="West/Bay4" type="MeshInstance3D"]
+position = Vector3(0, 20.98, 0.04)
+material_override = SubResource("StandardMaterial3D_29")
+mesh = SubResource("QuadMesh_54")
+
+[node name="Sill4" parent="West/Bay4" type="MeshInstance3D"]
+position = Vector3(0, 19.71, 0.12)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_55")
+
+[node name="Bay5" parent="West" type="Node3D"]
+position = Vector3(3.9777778, 0, 0)
+
+[node name="Glazing" parent="West/Bay5" type="MeshInstance3D"]
+position = Vector3(0, 2.22, 0.035)
+material_override = SubResource("StandardMaterial3D_8")
+mesh = SubResource("BoxMesh_65")
+
+[node name="Mullion" parent="West/Bay5" type="MeshInstance3D"]
+position = Vector3(0, 1.92, 0.104)
+material_override = SubResource("StandardMaterial3D_9")
+mesh = SubResource("BoxMesh_50")
+
+[node name="Transom" parent="West/Bay5" type="MeshInstance3D"]
+position = Vector3(0, 3.05, 0.104)
+material_override = SubResource("StandardMaterial3D_9")
+mesh = SubResource("BoxMesh_66")
+
+[node name="Pier-1" parent="West/Bay5" type="MeshInstance3D"]
+position = Vector3(-1.8788889, 2.3, 0.21)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_52")
+
+[node name="Pier1" parent="West/Bay5" type="MeshInstance3D"]
+position = Vector3(1.8788889, 2.3, 0.21)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_52")
+
+[node name="Window0" parent="West/Bay5" type="MeshInstance3D"]
+position = Vector3(0, 6.78, 0.04)
+material_override = SubResource("StandardMaterial3D_30")
+mesh = SubResource("QuadMesh_54")
+
+[node name="Sill0" parent="West/Bay5" type="MeshInstance3D"]
+position = Vector3(0, 5.51, 0.12)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_55")
+
+[node name="Window1" parent="West/Bay5" type="MeshInstance3D"]
+position = Vector3(0, 10.33, 0.04)
+material_override = SubResource("StandardMaterial3D_31")
+mesh = SubResource("QuadMesh_54")
+
+[node name="Sill1" parent="West/Bay5" type="MeshInstance3D"]
+position = Vector3(0, 9.06, 0.12)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_55")
+
+[node name="Window2" parent="West/Bay5" type="MeshInstance3D"]
+position = Vector3(0, 13.88, 0.04)
+material_override = SubResource("StandardMaterial3D_32")
+mesh = SubResource("QuadMesh_54")
+
+[node name="Sill2" parent="West/Bay5" type="MeshInstance3D"]
+position = Vector3(0, 12.61, 0.12)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_55")
+
+[node name="Window3" parent="West/Bay5" type="MeshInstance3D"]
+position = Vector3(0, 17.43, 0.04)
+material_override = SubResource("StandardMaterial3D_29")
+mesh = SubResource("QuadMesh_54")
+
+[node name="Sill3" parent="West/Bay5" type="MeshInstance3D"]
+position = Vector3(0, 16.16, 0.12)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_55")
+
+[node name="Window4" parent="West/Bay5" type="MeshInstance3D"]
+position = Vector3(0, 20.98, 0.04)
+material_override = SubResource("StandardMaterial3D_30")
+mesh = SubResource("QuadMesh_54")
+
+[node name="Sill4" parent="West/Bay5" type="MeshInstance3D"]
+position = Vector3(0, 19.71, 0.12)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_55")
+
+[node name="Bay6" parent="West" type="Node3D"]
+position = Vector3(7.9555556, 0, 0)
+
+[node name="Glazing" parent="West/Bay6" type="MeshInstance3D"]
+position = Vector3(0, 2.22, 0.035)
+material_override = SubResource("StandardMaterial3D_8")
+mesh = SubResource("BoxMesh_65")
+
+[node name="Mullion" parent="West/Bay6" type="MeshInstance3D"]
+position = Vector3(0, 1.92, 0.104)
+material_override = SubResource("StandardMaterial3D_9")
+mesh = SubResource("BoxMesh_50")
+
+[node name="Transom" parent="West/Bay6" type="MeshInstance3D"]
+position = Vector3(0, 3.05, 0.104)
+material_override = SubResource("StandardMaterial3D_9")
+mesh = SubResource("BoxMesh_66")
+
+[node name="Pier-1" parent="West/Bay6" type="MeshInstance3D"]
+position = Vector3(-1.8788889, 2.3, 0.21)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_52")
+
+[node name="Pier1" parent="West/Bay6" type="MeshInstance3D"]
+position = Vector3(1.8788889, 2.3, 0.21)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_52")
+
+[node name="Window0" parent="West/Bay6" type="MeshInstance3D"]
+position = Vector3(0, 6.78, 0.04)
+material_override = SubResource("StandardMaterial3D_31")
+mesh = SubResource("QuadMesh_54")
+
+[node name="Sill0" parent="West/Bay6" type="MeshInstance3D"]
+position = Vector3(0, 5.51, 0.12)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_55")
+
+[node name="Window1" parent="West/Bay6" type="MeshInstance3D"]
+position = Vector3(0, 10.33, 0.04)
+material_override = SubResource("StandardMaterial3D_32")
+mesh = SubResource("QuadMesh_54")
+
+[node name="Sill1" parent="West/Bay6" type="MeshInstance3D"]
+position = Vector3(0, 9.06, 0.12)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_55")
+
+[node name="Window2" parent="West/Bay6" type="MeshInstance3D"]
+position = Vector3(0, 13.88, 0.04)
+material_override = SubResource("StandardMaterial3D_29")
+mesh = SubResource("QuadMesh_54")
+
+[node name="Sill2" parent="West/Bay6" type="MeshInstance3D"]
+position = Vector3(0, 12.61, 0.12)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_55")
+
+[node name="Window3" parent="West/Bay6" type="MeshInstance3D"]
+position = Vector3(0, 17.43, 0.04)
+material_override = SubResource("StandardMaterial3D_30")
+mesh = SubResource("QuadMesh_54")
+
+[node name="Sill3" parent="West/Bay6" type="MeshInstance3D"]
+position = Vector3(0, 16.16, 0.12)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_55")
+
+[node name="Window4" parent="West/Bay6" type="MeshInstance3D"]
+position = Vector3(0, 20.98, 0.04)
+material_override = SubResource("StandardMaterial3D_31")
+mesh = SubResource("QuadMesh_54")
+
+[node name="Sill4" parent="West/Bay6" type="MeshInstance3D"]
+position = Vector3(0, 19.71, 0.12)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_55")
+
+[node name="Bay7" parent="West" type="Node3D"]
+position = Vector3(11.933333, 0, 0)
+
+[node name="Glazing" parent="West/Bay7" type="MeshInstance3D"]
+position = Vector3(0, 2.22, 0.035)
+material_override = SubResource("StandardMaterial3D_8")
+mesh = SubResource("BoxMesh_65")
+
+[node name="Mullion" parent="West/Bay7" type="MeshInstance3D"]
+position = Vector3(0, 1.92, 0.104)
+material_override = SubResource("StandardMaterial3D_9")
+mesh = SubResource("BoxMesh_50")
+
+[node name="Transom" parent="West/Bay7" type="MeshInstance3D"]
+position = Vector3(0, 3.05, 0.104)
+material_override = SubResource("StandardMaterial3D_9")
+mesh = SubResource("BoxMesh_66")
+
+[node name="Pier-1" parent="West/Bay7" type="MeshInstance3D"]
+position = Vector3(-1.8788889, 2.3, 0.21)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_52")
+
+[node name="Pier1" parent="West/Bay7" type="MeshInstance3D"]
+position = Vector3(1.8788889, 2.3, 0.21)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_52")
+
+[node name="Window0" parent="West/Bay7" type="MeshInstance3D"]
+position = Vector3(0, 6.78, 0.04)
+material_override = SubResource("StandardMaterial3D_32")
+mesh = SubResource("QuadMesh_54")
+
+[node name="Sill0" parent="West/Bay7" type="MeshInstance3D"]
+position = Vector3(0, 5.51, 0.12)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_55")
+
+[node name="Window1" parent="West/Bay7" type="MeshInstance3D"]
+position = Vector3(0, 10.33, 0.04)
+material_override = SubResource("StandardMaterial3D_29")
+mesh = SubResource("QuadMesh_54")
+
+[node name="Sill1" parent="West/Bay7" type="MeshInstance3D"]
+position = Vector3(0, 9.06, 0.12)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_55")
+
+[node name="Window2" parent="West/Bay7" type="MeshInstance3D"]
+position = Vector3(0, 13.88, 0.04)
+material_override = SubResource("StandardMaterial3D_30")
+mesh = SubResource("QuadMesh_54")
+
+[node name="Sill2" parent="West/Bay7" type="MeshInstance3D"]
+position = Vector3(0, 12.61, 0.12)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_55")
+
+[node name="Window3" parent="West/Bay7" type="MeshInstance3D"]
+position = Vector3(0, 17.43, 0.04)
+material_override = SubResource("StandardMaterial3D_31")
+mesh = SubResource("QuadMesh_54")
+
+[node name="Sill3" parent="West/Bay7" type="MeshInstance3D"]
+position = Vector3(0, 16.16, 0.12)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_55")
+
+[node name="Window4" parent="West/Bay7" type="MeshInstance3D"]
+position = Vector3(0, 20.98, 0.04)
+material_override = SubResource("StandardMaterial3D_32")
+mesh = SubResource("QuadMesh_54")
+
+[node name="Sill4" parent="West/Bay7" type="MeshInstance3D"]
+position = Vector3(0, 19.71, 0.12)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_55")
+
+[node name="Bay8" parent="West" type="Node3D"]
+position = Vector3(15.911111, 0, 0)
+
+[node name="Glazing" parent="West/Bay8" type="MeshInstance3D"]
+position = Vector3(0, 2.22, 0.035)
+material_override = SubResource("StandardMaterial3D_8")
+mesh = SubResource("BoxMesh_65")
+
+[node name="Mullion" parent="West/Bay8" type="MeshInstance3D"]
+position = Vector3(0, 1.92, 0.104)
+material_override = SubResource("StandardMaterial3D_9")
+mesh = SubResource("BoxMesh_50")
+
+[node name="Transom" parent="West/Bay8" type="MeshInstance3D"]
+position = Vector3(0, 3.05, 0.104)
+material_override = SubResource("StandardMaterial3D_9")
+mesh = SubResource("BoxMesh_66")
+
+[node name="Pier-1" parent="West/Bay8" type="MeshInstance3D"]
+position = Vector3(-1.8788889, 2.3, 0.21)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_52")
+
+[node name="Pier1" parent="West/Bay8" type="MeshInstance3D"]
+position = Vector3(1.8788889, 2.3, 0.21)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_52")
+
+[node name="Window0" parent="West/Bay8" type="MeshInstance3D"]
+position = Vector3(0, 6.78, 0.04)
+material_override = SubResource("StandardMaterial3D_29")
+mesh = SubResource("QuadMesh_54")
+
+[node name="Sill0" parent="West/Bay8" type="MeshInstance3D"]
+position = Vector3(0, 5.51, 0.12)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_55")
+
+[node name="Window1" parent="West/Bay8" type="MeshInstance3D"]
+position = Vector3(0, 10.33, 0.04)
+material_override = SubResource("StandardMaterial3D_30")
+mesh = SubResource("QuadMesh_54")
+
+[node name="Sill1" parent="West/Bay8" type="MeshInstance3D"]
+position = Vector3(0, 9.06, 0.12)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_55")
+
+[node name="Window2" parent="West/Bay8" type="MeshInstance3D"]
+position = Vector3(0, 13.88, 0.04)
+material_override = SubResource("StandardMaterial3D_31")
+mesh = SubResource("QuadMesh_54")
+
+[node name="Sill2" parent="West/Bay8" type="MeshInstance3D"]
+position = Vector3(0, 12.61, 0.12)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_55")
+
+[node name="Window3" parent="West/Bay8" type="MeshInstance3D"]
+position = Vector3(0, 17.43, 0.04)
+material_override = SubResource("StandardMaterial3D_32")
+mesh = SubResource("QuadMesh_54")
+
+[node name="Sill3" parent="West/Bay8" type="MeshInstance3D"]
+position = Vector3(0, 16.16, 0.12)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_55")
+
+[node name="Window4" parent="West/Bay8" type="MeshInstance3D"]
+position = Vector3(0, 20.98, 0.04)
+material_override = SubResource("StandardMaterial3D_29")
+mesh = SubResource("QuadMesh_54")
+
+[node name="Sill4" parent="West/Bay8" type="MeshInstance3D"]
+position = Vector3(0, 19.71, 0.12)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_55")

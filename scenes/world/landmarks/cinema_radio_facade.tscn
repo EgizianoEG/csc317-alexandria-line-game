@@ -1,0 +1,26 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/world/landmarks/cinema_radio_emissive.res" id="1_5yk10"]
+[ext_resource type="ArrayMesh" path="res://assets/models/world/landmarks/cinema_radio_main.res" id="2_3vovs"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_xfnc1"]
+size = Vector3(35.6, 19, 52.6)
+
+[node name="CinemaRadioFacade" type="Node3D" unique_id=716446632]
+
+[node name="StaticBody3D" type="StaticBody3D" parent="." unique_id=2139116935]
+collision_layer = 17
+collision_mask = 0
+
+[node name="CinemaMassCol" type="CollisionShape3D" parent="StaticBody3D" unique_id=1861907740]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 9.5, 0)
+shape = SubResource("BoxShape3D_xfnc1")
+
+[node name="NightEmissiveSurfaces" type="Node3D" parent="." unique_id=600207791 groups=["night_emissive_surfaces"]]
+
+[node name="EmissiveMesh" type="MeshInstance3D" parent="NightEmissiveSurfaces" unique_id=1180810502 groups=["night_emissive_surfaces"]]
+cast_shadow = 0
+mesh = ExtResource("1_5yk10")
+
+[node name="StructureMesh" type="MeshInstance3D" parent="." unique_id=1479582132]
+mesh = ExtResource("2_3vovs")

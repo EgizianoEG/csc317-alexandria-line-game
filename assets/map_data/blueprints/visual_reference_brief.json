@@ -1,0 +1,308 @@
+{
+  "metadata": {
+    "date": "2026-12-12",
+    "project": "Alexandria Line (Godot 4.8)",
+    "purpose": "Phase 0 empirical visual ground truth extracted from 10 reference photographs in docs/references/",
+    "source_photos": [
+      {
+        "filename": "2000s_ramleh_perspective_view_three_trams_lined.jpg",
+        "resolution": [677, 453],
+        "era_lighting": "2000s bright hazy daylight",
+        "observations": "Elevated view looking east/southeast over Mahatet El Raml stub bays. Three coupled blue-and-cream Raml trams parked side-by-side beneath twin curved/pitched cream canopies flanking the central clock tower. Six-floor cream Italianate facade (Cecil Hotel block) and 7-8 floor ochre residential blocks rise behind the station. Yellow-and-black taxis, metal street guardrails, tubular catenary masts with span wires, and a yellow Madina tram exiting eastward."
+      },
+      {
+        "filename": "el_ramleh_at_night_2020s.jpg",
+        "resolution": [3024, 4032],
+        "era_lighting": "2020s clear night",
+        "observations": "High-angle frontal view looking east from behind the western terminal headhouse. Curved single-story cream/sandstone headhouse facade displays carved Arabic stone signage 'محطة الرمل' above an illuminated polychrome mosaic mural of Alexandrian cultural scenes; horse-drawn caleches wait along the curb. Sweeping U-shaped concrete canopy and central clock tower glow under intense warm sodium-amber floodlights, contrasting with cool/warm-white ground-floor shopfront LEDs and sparse warm upper residential windows."
+      },
+      {
+        "filename": "el_raml_incoming_601_tram.jpg",
+        "resolution": [1536, 2048],
+        "era_lighting": "Modern overcast/wet daytime",
+        "observations": "Street-level perspective along curved double-track grooved rail in glossy wet asphalt approaching Mahatet El Raml. Single-car heritage red-and-cream tram #601 ('601' / '٦٠١') with Arabic 'محطة الرمل' destination board, centered single headlight, and roof pantograph. Dark wrought-iron scrollwork pedestrian fences on yellow-and-black painted curbs, heavy gray tubular steel catenary poles with horizontal span wires and pull-offs, and 5-7 story Neo-Moorish/Venetian facades on the right."
+      },
+      {
+        "filename": "el_raml_tram_station_above_rainy_day.jpg",
+        "resolution": [554, 554],
+        "era_lighting": "Modern overcast rainy day",
+        "observations": "Elevated rear-to-front view looking east across the wet reddish-brown/gray stone plaza toward Qaed Ibrahim Mosque minaret in the distance. Clearly shows the curved U-shaped cream concrete deck canopy wrapping the central brick/terracotta-clad clock pylon, plus separate cobalt-blue/cyan-trimmed pitched canopies over the northern stub tracks. Flanking 5-story classical corner block with red arcade awning on left and ~12-story weathered ochre slab tower with faded rooftop billboard on right."
+      },
+      {
+        "filename": "qaed_ibrahim_station_aerial_footage.jpg",
+        "resolution": [1080, 1080],
+        "era_lighting": "Modern overcast daylight (letterboxed 1:1)",
+        "observations": "Aerial view looking north/northwest over Qaed Ibrahim Plaza, the Mosque, the limestone Corniche seawall, and the Mediterranean Sea (pale turquoise-slate shallow harbor grading to muted teal offshore). El Qaed Ibrahim Mosque shows warm sandstone Neo-Mamluk masonry, pitched terracotta octagonal shakhsheekha lantern roof, and tall slender minaret with 4-sided clock face, ringed by tall mature date palms. Left side shows a 3-story neoclassical pedimented portico building; right side shows 6-10 story ochre/sandstone corridor apartments and ballasted dual tramway."
+      },
+      {
+        "filename": "qaed_ibrahim_station_aerial_footage_night.jpg",
+        "resolution": [1536, 2048],
+        "era_lighting": "Modern night",
+        "observations": "Night aerial view matching the daytime Qaed Ibrahim framing. Mosque masonry and tiered minaret are washed in warm gold uplighting mixed with cool-white plaza kiosk floodlights. Two articulated golden-yellow Madina trams curve around the palm-ringed balloon loop with glowing interior cabin windows and bright headlights. Left waterfront cafes emit vivid amber/cyan/red neon and LED spill; right corridor shows sodium-amber streetlights and vehicle light trails."
+      },
+      {
+        "filename": "RamlehStation_Alexandria_1950.jpg",
+        "resolution": [330, 201],
+        "era_lighting": "1950s grayscale archival daylight",
+        "observations": "Historic elevated view from the southwest showing the modernist curved concrete canopy with radial roof ribs and tall central clock pylon surmounted by a finial crest. Left foreground displays a 4-story Belle Epoque corner building with bracketed stone balconies, balustrade parapet, rooftop billboard steel frames, and striped canvas shop awnings; Qaed Ibrahim Mosque minaret rises along the eastern axis."
+      },
+      {
+        "filename": "RamlehStation_Alexandria_1950_2.jpg",
+        "resolution": [482, 636],
+        "era_lighting": "1950s hand-colorized archival daylight",
+        "observations": "Elevated view looking west-northwest from the eastern throat back toward Saad Zaghloul Square. Clearly documents the 4-track stub bay layout (two pairs of double-deck/single-deck trams parked side-by-side under twin curved wing canopies flanking the central clock pylon) backed by the transverse single-story arcade headhouse. Behind rises the symmetrical 6-floor cream Italianate block (Cecil Hotel facade) and Saad Zaghloul Square's monument/obelisk and palm garden."
+      },
+      {
+        "filename": "towards_qaed_ibrahim_station_above.jpg",
+        "resolution": [387, 516],
+        "era_lighting": "Modern overcast dusk",
+        "observations": "Elevated corridor view looking east toward Qaed Ibrahim Plaza. Foreground features a coupled cobalt-blue-and-yellow Raml tram on ballasted/curbed median tracks while a solid yellow Madina tram rounds the Qaed Ibrahim loop ahead. Left side displays classical colonnades above glowing waterfront cafe terraces; right/center highlights the slender sandstone minaret towering above surrounding 6-8 story blocks and dense perimeter palm ring."
+      },
+      {
+        "filename": "vintage_ramleh_station_above.jpg",
+        "resolution": [717, 428],
+        "era_lighting": "1950s sepia archival daylight",
+        "observations": "Wide elevated view from the north/northwest across Ramleh Station plaza (labeled 'RAMLEH STATION ALEXANDRIA'). Shows the circular sunken plaza feature in front of the curved modernist canopy and ribbed central clock pylon, double-deck/single-deck trams curving out onto street trackage, and 4-7 story Belle Epoque perimeter facades with ground awnings, protruding balconies, and rooftop sign frames."
+      }
+    ]
+  },
+  "color_palette": {
+    "stucco_cream": {
+      "hex": "#EDE3D2",
+      "srgb": [0.9294, 0.8902, 0.8235],
+      "linear": [0.8468, 0.7682, 0.6444],
+      "rgb_255": [237, 227, 210],
+      "notes": "Warm sunlit Belle Epoque cream stucco (Cecil Hotel & Saad Zaghloul facades)"
+    },
+    "stucco_ochre": {
+      "hex": "#C59B6D",
+      "srgb": [0.7725, 0.6078, 0.4275],
+      "linear": [0.5583, 0.3277, 0.153],
+      "rgb_255": [197, 155, 109],
+      "notes": "Alexandrian golden-ochre stucco seen on mid-century & Belle Epoque apartments"
+    },
+    "stucco_sandstone": {
+      "hex": "#C6A488",
+      "srgb": [0.7765, 0.6431, 0.5333],
+      "linear": [0.5648, 0.3712, 0.2462],
+      "rgb_255": [198, 164, 136],
+      "notes": "Warm buff sandstone ashlar masonry (El Qaed Ibrahim Mosque & Corniche civic buildings)"
+    },
+    "stucco_warm_terracotta": {
+      "hex": "#D69A80",
+      "srgb": [0.8392, 0.6039, 0.502],
+      "linear": [0.6724, 0.3231, 0.2159],
+      "rgb_255": [214, 154, 128],
+      "notes": "Sun-baked warm terracotta/salmon stucco accent on flanking Ramleh blocks"
+    },
+    "stucco_weathered_gray": {
+      "hex": "#8E8A84",
+      "srgb": [0.5569, 0.5412, 0.5176],
+      "linear": [0.2705, 0.2542, 0.2307],
+      "rgb_255": [142, 138, 132],
+      "notes": "Salt-air weathered concrete & soot-patinated gray stucco"
+    },
+    "shutter_mediterranean_green": {
+      "hex": "#3F5E4D",
+      "srgb": [0.2471, 0.3686, 0.302],
+      "linear": [0.0497, 0.1119, 0.0742],
+      "rgb_255": [63, 94, 77],
+      "notes": "Muted Mediterranean louvered timber window shutters"
+    },
+    "shutter_dark_brown": {
+      "hex": "#4A382E",
+      "srgb": [0.2902, 0.2196, 0.1804],
+      "linear": [0.0685, 0.0395, 0.0273],
+      "rgb_255": [74, 56, 46],
+      "notes": "Dark weathered mahogany/walnut timber shutters & shop trim"
+    },
+    "wrought_iron_dark": {
+      "hex": "#232528",
+      "srgb": [0.1373, 0.1451, 0.1569],
+      "linear": [0.0168, 0.0185, 0.0212],
+      "rgb_255": [35, 37, 40],
+      "notes": "Matte charcoal-black wrought-iron balcony railings, tramway barriers & lantern posts"
+    },
+    "tram_raml_cobalt_blue": {
+      "hex": "#1F3A6D",
+      "srgb": [0.1216, 0.2275, 0.4275],
+      "linear": [0.0137, 0.0423, 0.153],
+      "rgb_255": [31, 58, 109],
+      "notes": "Classic Raml line lower-body & skirt cobalt blue livery"
+    },
+    "tram_raml_cream": {
+      "hex": "#E3DDD3",
+      "srgb": [0.8902, 0.8667, 0.8275],
+      "linear": [0.7682, 0.7231, 0.6515],
+      "rgb_255": [227, 221, 211],
+      "notes": "Classic Raml line upper-body & roof cream livery"
+    },
+    "tram_madina_yellow": {
+      "hex": "#E2A41E",
+      "srgb": [0.8863, 0.6431, 0.1176],
+      "linear": [0.7606, 0.3712, 0.013],
+      "rgb_255": [226, 164, 30],
+      "notes": "Madina line / modern articulated tram saturated golden-yellow livery"
+    },
+    "canopy_cream": {
+      "hex": "#ECE3D3",
+      "srgb": [0.9255, 0.8902, 0.8275],
+      "linear": [0.8388, 0.7682, 0.6515],
+      "rgb_255": [236, 227, 211],
+      "notes": "Mahatet El Raml curved concrete canopy deck & soffit cream"
+    },
+    "canopy_raml_blue_trim": {
+      "hex": "#3D85B2",
+      "srgb": [0.2392, 0.5216, 0.698],
+      "linear": [0.0467, 0.2346, 0.4451],
+      "rgb_255": [61, 133, 178],
+      "notes": "Raml station outer pitched shelter fascia & trim sky-cobalt blue"
+    },
+    "platform_concrete": {
+      "hex": "#9C978E",
+      "srgb": [0.6118, 0.5922, 0.5569],
+      "linear": [0.3325, 0.3095, 0.2705],
+      "rgb_255": [156, 151, 142],
+      "notes": "Weathered poured concrete station platform deck"
+    },
+    "platform_tactile_yellow": {
+      "hex": "#E0AD2B",
+      "srgb": [0.8784, 0.6784, 0.1686],
+      "linear": [0.7453, 0.4178, 0.0242],
+      "rgb_255": [224, 173, 43],
+      "notes": "Safety curb hazard yellow & tactile platform edge strip"
+    },
+    "asphalt_weathered": {
+      "hex": "#525254",
+      "srgb": [0.3216, 0.3216, 0.3294],
+      "linear": [0.0844, 0.0844, 0.0886],
+      "rgb_255": [82, 82, 84],
+      "notes": "Sun-bleached dusty street asphalt (wet darkens to ~#2C2E32)"
+    },
+    "granite_sett_paving": {
+      "hex": "#6E625C",
+      "srgb": [0.4314, 0.3843, 0.3608],
+      "linear": [0.1559, 0.1221, 0.107],
+      "rgb_255": [110, 98, 92],
+      "notes": "Warm gray-brown granite sett / stone paving in station plaza & railbed"
+    },
+    "corniche_limestone": {
+      "hex": "#B5A492",
+      "srgb": [0.7098, 0.6431, 0.5725],
+      "linear": [0.4621, 0.3712, 0.2874],
+      "rgb_255": [181, 164, 146],
+      "notes": "Mediterranean Corniche seawall & promenade carved limestone"
+    },
+    "mediterranean_sea_shallow": {
+      "hex": "#7CA3A3",
+      "srgb": [0.4863, 0.6392, 0.6392],
+      "linear": [0.2016, 0.3662, 0.3662],
+      "rgb_255": [124, 163, 163],
+      "notes": "Nearshore Mediterranean harbor water (pale turquoise-slate)"
+    },
+    "mediterranean_sea_deep": {
+      "hex": "#487A82",
+      "srgb": [0.2824, 0.4784, 0.5098],
+      "linear": [0.0648, 0.1946, 0.2232],
+      "rgb_255": [72, 122, 130],
+      "notes": "Offshore deeper Mediterranean teal-blue water"
+    },
+    "night_sodium_amber": {
+      "hex": "#F2A83B",
+      "srgb": [0.949, 0.6588, 0.2314],
+      "linear": [0.8879, 0.3915, 0.0437],
+      "rgb_255": [242, 168, 59],
+      "notes": "High-pressure sodium streetlamp & Raml canopy warm amber glow"
+    },
+    "night_warm_window_glow": {
+      "hex": "#F9D593",
+      "srgb": [0.9765, 0.8353, 0.5765],
+      "linear": [0.9474, 0.6654, 0.2918],
+      "rgb_255": [249, 213, 147],
+      "notes": "Warm tungsten/incandescent residential window interior glow"
+    },
+    "night_shopfront_warm_white": {
+      "hex": "#F4F6FA",
+      "srgb": [0.9569, 0.9647, 0.9804],
+      "linear": [0.9047, 0.9216, 0.956],
+      "rgb_255": [244, 246, 250],
+      "notes": "Bright cool-to-warm white commercial shopfront & kiosk LED spill"
+    },
+    "night_mosque_uplight_gold": {
+      "hex": "#E6B668",
+      "srgb": [0.902, 0.7137, 0.4078],
+      "linear": [0.7914, 0.4677, 0.1384],
+      "rgb_255": [230, 182, 104],
+      "notes": "Warm architectural floodlight/uplight gold on El Qaed Ibrahim Mosque & minaret"
+    }
+  },
+  "building_observations": {
+    "mahatet_el_raml_saad_zaghloul_sq": {
+      "typical_floor_count": "4 to 6 floors for Belle Epoque perimeter blocks; 1-story curved terminal headhouse; 11 to 12 floors on later southeastern residential tower infill",
+      "estimated_eave_heights_m": [16.0, 24.0, 38.0],
+      "architectural_features": [
+        "Double-height ground-floor arched colonnades and recessed commercial shopfronts with projecting fabric/metal awnings (red, cream, striped)",
+        "Rhythmic protruding balconies supported by scrolled stone brackets with wrought-iron scrollwork or stone baluster railings",
+        "Tall French casement windows fitted with dark Mediterranean green and dark brown louvered timber shutters",
+        "Chamfered street corners crowned with arched gables, rooftop balustrades, and ornamental corner towers",
+        "Cluttered authentic rooflines: concrete parapets, rooftop water tanks, TV/cellular antennas, utility sheds, and steel billboard truss frames"
+      ]
+    },
+    "cecil_hotel_block": {
+      "typical_floor_count": "6 floors (ground arcade + 5 residential/hotel floors + cornice parapet)",
+      "estimated_eave_heights_m": [23.0],
+      "architectural_features": [
+        "Symmetrical Italianate/Neo-Renaissance cream-and-ochre stucco facade facing Saad Zaghloul Square and the harbor",
+        "Continuous arched ground-floor colonnade with warm interior shopfront lighting at night",
+        "Regular vertical window bays with triangular/arched pediments and shallow wrought-iron Juliet & projecting balconies",
+        "Corner pavilion turrets/chamfered bays rising slightly above the main dentiled cornice line"
+      ]
+    },
+    "qaed_ibrahim_plaza": {
+      "typical_floor_count": "3 floors (Corniche neoclassical civic building); 6 to 9 floors (south & east apartment blocks)",
+      "estimated_eave_heights_m": [14.0, 28.0],
+      "architectural_features": [
+        "West/Corniche side: grand 3-story neoclassical sandstone building with Corinthian portico columns, triangular pediment, and rooftop balustrade",
+        "South/east sides: tightly packed 6-9 story ochre, cream, and weathered gray apartment slabs forming a continuous urban wall",
+        "Deep recessed loggias and stacked cantilevered concrete balconies with AC condensers, louvered shutters, and rooftop water tanks/antennas",
+        "Waterfront corner occupied by 1-2 story brightly lit cafe/restaurant terraces spilling onto the pedestrian plaza"
+      ]
+    },
+    "azarita_corridor": {
+      "typical_floor_count": "6 to 10 floors continuous mixed-era streetwall",
+      "estimated_eave_heights_m": [21.0, 32.0],
+      "architectural_features": [
+        "Alternating Belle Epoque ornate stucco facades (Neo-Moorish scalloped arches, Venetian loggias) and mid-century concrete apartment blocks",
+        "Ground-floor retail arcades with dense vertical/horizontal bilingual signage and projecting canopies",
+        "Protruding balconies on upper floors, louvered green/brown shutters, chamfered block corners, and utilitarian rooftop parapets/tanks"
+      ]
+    }
+  },
+  "landmark_proportions": {
+    "raml_station": {
+      "footprint_and_bay_layout": "4 terminal stub-end tracks organized in two pairs flanking a central spine/island platform (~105-120 m long x ~32-38 m wide), closed at the west end by a curved single-story headhouse (~4.5-5.5 m tall)",
+      "canopies": "Twin sweeping curved/cantilevered modernist cream concrete wing canopies (U-shaped concourse roof ~4.5 m clearance with radial soffit ribs and perimeter sodium floodlights) flanking the central tower, supplemented on the northern/outer bays by pitched sky-cobalt blue trimmed platform shelters",
+      "central_clock_tower": "Slender rectangular brick/terracotta-clad pylon with cream vertical trim (~14-16 m tall, ~2.5-3.0x canopy height), narrow vertical central window slot, and circular illuminated clock face near the crown",
+      "overhead_span_wires": "Dense multi-track overhead catenary web suspended by horizontal transverse span wires and diagonal droppers anchored to tall tubular gray steel and lattice masts along platform edges and terminal throat",
+      "bilingual_signage": "Carved/applied Arabic 'محطة الرمل' stone plaque centered on the headhouse parapet above a full-width polychrome cultural mosaic mural; fleet & destination boards carry bilingual/Arabic markings (e.g., '601 / ٦٠١', 'محطة الرمل', historic 'RAMLEH STATION ALEXANDRIA')"
+    },
+    "el_qaed_ibrahim_mosque": {
+      "masonry_and_style": "Neo-Mamluk warm buff sandstone / cream ashlar masonry with dark-and-light ablaq stone banding, crenellated stepped roof parapets (shurfat), and recessed pointed-arch portal bays",
+      "prayer_hall_and_lantern": "Square/octagonal main prayer hall (~24 m span, ~16-18 m parapet height) crowned by a distinctive octagonal raised lantern (shakhsheekha) with terracotta/red-brown pitched tiled roof",
+      "minaret": "Tall slender multi-tiered minaret (~58-64 m total height, ~3.2x prayer hall height) featuring a square base shaft with a 4-sided circular clock face (~18-22 m elevation), vertical arched shaft windows, two cantilevered muqarnas balconies, and a ribbed bulbous egg pavilion pinnacle topped by a bronze finial crescent",
+      "plaza_and_palm_ring": "Set within a triangular/teardrop granite-and-asphalt plaza encircled by a dense perimeter ring of ~28-34 mature tall date palms (12-18 m trunk height) and bordered by a single-track tram balloon loop with small yellow/blue station kiosks"
+    },
+    "cecil_hotel": {
+      "floors_and_height": "6 floors (~22-24 m eave height, ~26 m at corner turrets)",
+      "facade_geometry": "Italianate cream-and-ochre stucco facade with tall ground-floor arched arcade (~5 m high), four upper levels of rhythmic arched/pedimented casement windows with projecting stone & wrought-iron balconies, and chamfered corner turret bays"
+    }
+  },
+  "streetscape_details": {
+    "catenary_masts_and_span_wires": "Tapered tubular steel poles (~8.5-9.5 m tall, weathered gray #7D8287) along outer curbs and median strips, plus occasional lattice towers at terminal throats. Single and paired horizontal cross-span wires with angled tie-back anchor rods bolted into asphalt medians carry insulated contact wires at ~5.3 m railhead clearance.",
+    "corniche_lanterns": "Dark cast-iron/charcoal double-arm vintage Corniche street lanterns (~7-8 m tall fluted posts with twin curved swan-neck brackets and suspended globe/bell luminaires) lining the seawall promenade and station plaza.",
+    "station_platform_curbs": "Raised concrete island and side platforms (~0.28-0.35 m curb height) edged with alternating hazard-yellow and charcoal-black painted curb blocks and yellow tactile warning strips along passenger boarding zones.",
+    "track_switches_and_grooved_rails": "Twin 1435 mm standard-gauge grooved tram rails embedded flush in weathered asphalt and granite sett paving through Mahatet El Raml and the western curves (creating glossy wet-weather mirror reflections), transitioning east of Qaed Ibrahim Plaza onto exposed rails on sleepers in a curbed ballasted median. Spring/lever point switches sit at the 4-bay stub throat and Qaed Ibrahim balloon loop turnout.",
+    "pedestrian_barriers": "Waist-high (~1.05 m) dark wrought-iron scrollwork guardrail panels mounted atop yellow-and-black curbstones separating vehicle lanes from tramway tracks.",
+    "nocturnal_lighting_atmosphere": "High-contrast Mediterranean coastal night palette: intense warm 2200K sodium-amber pools under the Raml canopy and along major avenues, bright cool/warm-white LED shopfront spill from ground colonnades, warm tungsten residential window accents, warm gold architectural uplighting washing El Qaed Ibrahim Mosque and its minaret against a deep navy-black sea and sky, and glowing yellow-and-blue tram interiors."
+  }
+}

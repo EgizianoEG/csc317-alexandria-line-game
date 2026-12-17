@@ -1,0 +1,3728 @@
+[gd_scene format=3 uid="uid://q42kpfy08h4f"]
+
+[ext_resource type="Texture2D" uid="uid://b4eb3rc7rcn3m" path="res://assets/textures/pbr/plaster/albedo.jpg" id="1"]
+[ext_resource type="Texture2D" uid="uid://b3kwoajc7k28t" path="res://assets/textures/pbr/plaster/rough.jpg" id="2"]
+[ext_resource type="Texture2D" uid="uid://c3usrwf5bbbm7" path="res://assets/textures/pbr/plaster/normal_gl.jpg" id="3"]
+[ext_resource type="Texture2D" uid="uid://bw4nw1quud1cr" path="res://assets/textures/pbr/brick/albedo.jpg" id="4"]
+[ext_resource type="Texture2D" uid="uid://bcu8n1rnh1uvn" path="res://assets/textures/pbr/brick/normal_gl.jpg" id="5"]
+[ext_resource type="Texture2D" uid="uid://bpls7a4cx1iuc" path="res://assets/textures/pbr/brick/rough.jpg" id="6"]
+[ext_resource type="ArrayMesh" uid="uid://bnjdls6bo6c33" path="res://assets/models/world/raml/station/shutter_slats.obj" id="7"]
+[ext_resource type="ArrayMesh" uid="uid://cs2d8n774vscs" path="res://assets/models/world/raml/station/window_grille.obj" id="8"]
+[ext_resource type="ArrayMesh" uid="uid://0068wpjappwr" path="res://assets/models/world/raml/station/canopy_head.obj" id="9"]
+[ext_resource type="ArrayMesh" uid="uid://dnwshl0t1n0jy" path="res://assets/models/world/raml/station/canopy_arm.obj" id="10"]
+[ext_resource type="ArrayMesh" uid="uid://cnmai1qjcsbxt" path="res://assets/models/world/raml/station/marble_trestle.obj" id="11"]
+[ext_resource type="ArrayMesh" uid="uid://uhisk07jkwph" path="res://assets/models/world/raml/station/marble_seat.obj" id="12"]
+[ext_resource type="ArrayMesh" uid="uid://dvbe4uivuclek" path="res://assets/models/world/raml/station/marble_ridge.obj" id="13"]
+[ext_resource type="ArrayMesh" uid="uid://dswnj3hhataj8" path="res://assets/models/world/raml/station/glass_blocks.obj" id="14"]
+[ext_resource type="ArrayMesh" uid="uid://g2234fr6jlbb" path="res://assets/models/world/raml/station/tower_fin.obj" id="15"]
+[ext_resource type="ArrayMesh" uid="uid://b0jvw0ptwhgdq" path="res://assets/models/world/raml/station/tower_rungs.obj" id="16"]
+[ext_resource type="ArrayMesh" uid="uid://ct0ku35n6g83i" path="res://assets/models/world/raml/station/minute_dial.obj" id="17"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_10"]
+resource_name = "Shutter reveal"
+albedo_color = Color(0.40784, 0.41176, 0.41569, 1)
+metallic = 0.21
+roughness = 0.78
+
+[sub_resource type="BoxMesh" id="BoxMesh_23"]
+size = Vector3(0.08, 3.8, 2.7)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_24"]
+size = Vector3(0.08, 3.8, 2.7)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_4"]
+resource_name = "Vitrified brick"
+albedo_color = Color(0.96, 0.74, 0.52, 1)
+albedo_texture = ExtResource("4")
+metallic_specular = 0.08
+roughness = 0.95
+roughness_texture = ExtResource("6")
+normal_enabled = true
+normal_scale = 0.35
+normal_texture = ExtResource("5")
+uv1_scale = Vector3(0.678, 0.678, 0.678)
+uv1_triplanar = true
+texture_filter = 5
+
+[sub_resource type="BoxMesh" id="BoxMesh_25"]
+size = Vector3(0.234, 3.8, 1.02)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_26"]
+size = Vector3(0.234, 3.8, 1.02)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_7"]
+resource_name = "Graphite"
+albedo_color = Color(0.19216, 0.2, 0.21569, 1)
+metallic = 0.5
+roughness = 0.56
+
+[sub_resource type="BoxMesh" id="BoxMesh_27"]
+size = Vector3(0.14, 2.74, 0.092)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_8"]
+resource_name = "Oxidised bronze"
+albedo_color = Color(0.34902, 0.23137, 0.17647, 1)
+metallic = 0.6
+roughness = 0.44
+
+[sub_resource type="BoxMesh" id="BoxMesh_28"]
+size = Vector3(0.11, 3.26, 0.115)
+
+[sub_resource type="BoxMesh" id="BoxMesh_29"]
+size = Vector3(0.23, 1.14, 2.66)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_9"]
+resource_name = "Galvanised"
+albedo_color = Color(0.52157, 0.52549, 0.52549, 1)
+metallic = 0.28
+roughness = 0.69
+
+[sub_resource type="BoxMesh" id="BoxMesh_30"]
+size = Vector3(0.052, 0.123, 2.48)
+
+[sub_resource type="BoxMesh" id="BoxMesh_31"]
+size = Vector3(0.07, 0.045, 0.264)
+
+[sub_resource type="BoxMesh" id="BoxMesh_32"]
+size = Vector3(0.048, 0.135, 0.033)
+
+[sub_resource type="BoxMesh" id="BoxMesh_33"]
+size = Vector3(0.158, 0.63, 2.86)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_6"]
+resource_name = "Enamel"
+albedo_color = Color(0.97255, 0.92157, 0.81569, 1)
+metallic = 0.1
+roughness = 0.35
+
+[sub_resource type="BoxMesh" id="BoxMesh_34"]
+size = Vector3(0.018, 0.53, 2.73)
+
+[sub_resource type="SystemFont" id="SystemFont_35"]
+font_names = PackedStringArray("Arial", "Noto Sans Arabic", "DejaVu Sans")
+font_weight = 700
+subpixel_positioning = 0
+
+[sub_resource type="BoxMesh" id="BoxMesh_36"]
+size = Vector3(0.3, 0.051, 0.044)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_16"]
+resource_name = "Opal"
+albedo_color = Color(1, 0.9451, 0.81569, 1)
+roughness = 0.32
+emission_enabled = true
+emission = Color(1, 0.9451, 0.81569, 1)
+emission_energy_multiplier = 2.3
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_37"]
+top_radius = 0.057
+bottom_radius = 0.057
+height = 0.048
+radial_segments = 20
+rings = 1
+
+[sub_resource type="BoxMesh" id="BoxMesh_38"]
+size = Vector3(6.7296805, 3.8, 0.232)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_39"]
+size = Vector3(6.7296805, 3.8, 0.232)
+
+[sub_resource type="BoxMesh" id="BoxMesh_40"]
+size = Vector3(0.288, 3.8, 8.94)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_41"]
+size = Vector3(0.288, 3.8, 8.94)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_5"]
+resource_name = "Weathered plinth"
+albedo_color = Color(0.52157, 0.40392, 0.33725, 1)
+albedo_texture = ExtResource("1")
+roughness = 0.84
+roughness_texture = ExtResource("2")
+normal_enabled = true
+normal_scale = 0.68
+normal_texture = ExtResource("3")
+uv1_scale = Vector3(0.6666667, 0.6666667, 0.6666667)
+uv1_triplanar = true
+texture_filter = 5
+
+[sub_resource type="BoxMesh" id="BoxMesh_42"]
+size = Vector3(0.268, 0.706, 8.94)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_13"]
+resource_name = "Office glass"
+albedo_color = Color(0.23529, 0.32941, 0.38431, 1)
+metallic = 0.56
+roughness = 0.13
+
+[sub_resource type="BoxMesh" id="BoxMesh_43"]
+size = Vector3(0.035, 2.18, 1.8)
+
+[sub_resource type="BoxMesh" id="BoxMesh_44"]
+size = Vector3(0.132, 2.26, 0.078)
+
+[sub_resource type="BoxMesh" id="BoxMesh_45"]
+size = Vector3(0.131, 0.08, 1.76)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_2"]
+resource_name = "Limewash"
+albedo_color = Color(1, 0.97255, 0.91765, 1)
+albedo_texture = ExtResource("1")
+roughness = 0.86
+roughness_texture = ExtResource("2")
+normal_enabled = true
+normal_scale = 0.68
+normal_texture = ExtResource("3")
+uv1_scale = Vector3(0.41666666, 0.41666666, 0.41666666)
+uv1_triplanar = true
+texture_filter = 5
+
+[sub_resource type="BoxMesh" id="BoxMesh_46"]
+size = Vector3(0.25, 0.09, 2.04)
+
+[sub_resource type="BoxMesh" id="BoxMesh_47"]
+size = Vector3(0.077, 2.1, 0.055)
+
+[sub_resource type="BoxMesh" id="BoxMesh_48"]
+size = Vector3(0.081, 0.061, 1.75)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_1"]
+resource_name = "Rose render"
+albedo_color = Color(0.91373, 0.78824, 0.67843, 1)
+albedo_texture = ExtResource("1")
+roughness = 0.96
+roughness_texture = ExtResource("2")
+normal_enabled = true
+normal_scale = 0.68
+normal_texture = ExtResource("3")
+uv1_scale = Vector3(0.22222222, 0.22222222, 0.22222222)
+uv1_triplanar = true
+texture_filter = 5
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_49"]
+points = PackedVector3Array(0, 0, -8.5, 0, -0.8, -8.5, -0.13907, 0, -8.49886, -0.13907, -0.8, -8.49886, -0.27811, 0, -8.49545, -0.27811, -0.8, -8.49545, -0.41708, 0, -8.48976, -0.41708, -0.8, -8.48976, -0.55593, 0, -8.4818, -0.55593, -0.8, -8.4818, -0.69463, 0, -8.47157, -0.69463, -0.8, -8.47157, -0.83315, 0, -8.45907, -0.83315, -0.8, -8.45907, -0.97144, 0, -8.44431, -0.97144, -0.8, -8.44431, -1.10947, 0, -8.42728, -1.10947, -0.8, -8.42728, -1.24721, 0, -8.408, -1.24721, -0.8, -8.408, -1.38461, 0, -8.38647, -1.38461, -0.8, -8.38647, -1.52164, 0, -8.36269, -1.52164, -0.8, -8.36269, -1.65827, 0, -8.33667, -1.65827, -0.8, -8.33667, -1.79445, 0, -8.30843, -1.79445, -0.8, -8.30843, -1.93015, 0, -8.27795, -1.93015, -0.8, -8.27795, -2.06533, 0, -8.24527, -2.06533, -0.8, -8.24527, -2.19996, 0, -8.21037, -2.19996, -0.8, -8.21037, -2.334, 0, -8.17328, -2.334, -0.8, -8.17328, -2.46742, 0, -8.13399, -2.46742, -0.8, -8.13399, -2.60018, 0, -8.09253, -2.60018, -0.8, -8.09253, -2.73224, 0, -8.04891, -2.73224, -0.8, -8.04891, -2.86356, 0, -8.00312, -2.86356, -0.8, -8.00312, -2.99413, 0, -7.9552, -2.99413, -0.8, -7.9552, -3.12389, 0, -7.90515, -3.12389, -0.8, -7.90515, -3.25281, 0, -7.85298, -3.25281, -0.8, -7.85298, -3.38086, 0, -7.7987, -3.38086, -0.8, -7.7987, -3.50801, 0, -7.74234, -3.50801, -0.8, -7.74234, -3.63422, 0, -7.68391, -3.63422, -0.8, -7.68391, -3.75945, 0, -7.62342, -3.75945, -0.8, -7.62342, -3.88368, 0, -7.56089, -3.88368, -0.8, -7.56089, -4.00687, 0, -7.49633, -4.00687, -0.8, -7.49633, -4.12899, 0, -7.42977, -4.12899, -0.8, -7.42977, -4.25, 0, -7.36122, -4.25, -0.8, -7.36122, -4.36987, 0, -7.29069, -4.36987, -0.8, -7.29069, -4.48858, 0, -7.21822, -4.48858, -0.8, -7.21822, -4.60608, 0, -7.14381, -4.60608, -0.8, -7.14381, -4.72235, 0, -7.06749, -4.72235, -0.8, -7.06749, -4.83735, 0, -6.98928, -4.83735, -0.8, -6.98928, -4.95106, 0, -6.9092, -4.95106, -0.8, -6.9092, -5.06344, 0, -6.82726, -5.06344, -0.8, -6.82726, -5.17447, 0, -6.7435, -5.17447, -0.8, -6.7435, -5.28411, 0, -6.65794, -5.28411, -0.8, -6.65794, -5.39234, 0, -6.57059, -5.39234, -0.8, -6.57059, -5.49913, 0, -6.48148, -5.49913, -0.8, -6.48148, -5.60444, 0, -6.39064, -5.60444, -0.8, -6.39064, -5.70825, 0, -6.29808, -5.70825, -0.8, -6.29808, -5.81053, 0, -6.20384, -5.81053, -0.8, -6.20384, -5.91126, 0, -6.10794, -5.91126, -0.8, -6.10794, -6.01041, 0, -6.01041, -6.01041, -0.8, -6.01041, -6.10794, 0, -5.91126, -6.10794, -0.8, -5.91126, -6.20384, 0, -5.81053, -6.20384, -0.8, -5.81053, -6.29808, 0, -5.70825, -6.29808, -0.8, -5.70825, -6.39064, 0, -5.60444, -6.39064, -0.8, -5.60444, -6.48148, 0, -5.49913, -6.48148, -0.8, -5.49913, -6.57059, 0, -5.39234, -6.57059, -0.8, -5.39234, -6.65794, 0, -5.28411, -6.65794, -0.8, -5.28411, -6.7435, 0, -5.17447, -6.7435, -0.8, -5.17447, -6.82726, 0, -5.06344, -6.82726, -0.8, -5.06344, -6.9092, 0, -4.95106, -6.9092, -0.8, -4.95106, -6.98928, 0, -4.83735, -6.98928, -0.8, -4.83735, -7.06749, 0, -4.72235, -7.06749, -0.8, -4.72235, -7.14381, 0, -4.60608, -7.14381, -0.8, -4.60608, -7.21822, 0, -4.48858, -7.21822, -0.8, -4.48858, -7.29069, 0, -4.36987, -7.29069, -0.8, -4.36987, -7.36122, 0, -4.25, -7.36122, -0.8, -4.25, -7.42977, 0, -4.12899, -7.42977, -0.8, -4.12899, -7.49633, 0, -4.00687, -7.49633, -0.8, -4.00687, -7.56089, 0, -3.88368, -7.56089, -0.8, -3.88368, -7.62342, 0, -3.75945, -7.62342, -0.8, -3.75945, -7.68391, 0, -3.63422, -7.68391, -0.8, -3.63422, -7.74234, 0, -3.50801, -7.74234, -0.8, -3.50801, -7.7987, 0, -3.38086, -7.7987, -0.8, -3.38086, -7.85298, 0, -3.25281, -7.85298, -0.8, -3.25281, -7.90515, 0, -3.12389, -7.90515, -0.8, -3.12389, -7.9552, 0, -2.99413, -7.9552, -0.8, -2.99413, -8.00312, 0, -2.86356, -8.00312, -0.8, -2.86356, -8.04891, 0, -2.73224, -8.04891, -0.8, -2.73224, -8.09253, 0, -2.60018, -8.09253, -0.8, -2.60018, -8.13399, 0, -2.46742, -8.13399, -0.8, -2.46742, -8.17328, 0, -2.334, -8.17328, -0.8, -2.334, -8.21037, 0, -2.19996, -8.21037, -0.8, -2.19996, -8.24527, 0, -2.06533, -8.24527, -0.8, -2.06533, -8.27795, 0, -1.93015, -8.27795, -0.8, -1.93015, -8.30843, 0, -1.79445, -8.30843, -0.8, -1.79445, -8.33667, 0, -1.65827, -8.33667, -0.8, -1.65827, -8.36269, 0, -1.52164, -8.36269, -0.8, -1.52164, -8.38647, 0, -1.38461, -8.38647, -0.8, -1.38461, -8.408, 0, -1.24721, -8.408, -0.8, -1.24721, -8.42728, 0, -1.10947, -8.42728, -0.8, -1.10947, -8.44431, 0, -0.97144, -8.44431, -0.8, -0.97144, -8.45907, 0, -0.83315, -8.45907, -0.8, -0.83315, -8.47157, 0, -0.69463, -8.47157, -0.8, -0.69463, -8.4818, 0, -0.55593, -8.4818, -0.8, -0.55593, -8.48976, 0, -0.41708, -8.48976, -0.8, -0.41708, -8.49545, 0, -0.27811, -8.49545, -0.8, -0.27811, -8.49886, 0, -0.13907, -8.49886, -0.8, -0.13907, -8.5, 0, 0, -8.5, -0.8, 0, -8.49886, 0, 0.13907, -8.49886, -0.8, 0.13907, -8.49545, 0, 0.27811, -8.49545, -0.8, 0.27811, -8.48976, 0, 0.41708, -8.48976, -0.8, 0.41708, -8.4818, 0, 0.55593, -8.4818, -0.8, 0.55593, -8.47157, 0, 0.69463, -8.47157, -0.8, 0.69463, -8.45907, 0, 0.83315, -8.45907, -0.8, 0.83315, -8.44431, 0, 0.97144, -8.44431, -0.8, 0.97144, -8.42728, 0, 1.10947, -8.42728, -0.8, 1.10947, -8.408, 0, 1.24721, -8.408, -0.8, 1.24721, -8.38647, 0, 1.38461, -8.38647, -0.8, 1.38461, -8.36269, 0, 1.52164, -8.36269, -0.8, 1.52164, -8.33667, 0, 1.65827, -8.33667, -0.8, 1.65827, -8.30843, 0, 1.79445, -8.30843, -0.8, 1.79445, -8.27795, 0, 1.93015, -8.27795, -0.8, 1.93015, -8.24527, 0, 2.06533, -8.24527, -0.8, 2.06533, -8.21037, 0, 2.19996, -8.21037, -0.8, 2.19996, -8.17328, 0, 2.334, -8.17328, -0.8, 2.334, -8.13399, 0, 2.46742, -8.13399, -0.8, 2.46742, -8.09253, 0, 2.60018, -8.09253, -0.8, 2.60018, -8.04891, 0, 2.73224, -8.04891, -0.8, 2.73224, -8.00312, 0, 2.86356, -8.00312, -0.8, 2.86356, -7.9552, 0, 2.99413, -7.9552, -0.8, 2.99413, -7.90515, 0, 3.12389, -7.90515, -0.8, 3.12389, -7.85298, 0, 3.25281, -7.85298, -0.8, 3.25281, -7.7987, 0, 3.38086, -7.7987, -0.8, 3.38086, -7.74234, 0, 3.50801, -7.74234, -0.8, 3.50801, -7.68391, 0, 3.63422, -7.68391, -0.8, 3.63422, -7.62342, 0, 3.75945, -7.62342, -0.8, 3.75945, -7.56089, 0, 3.88368, -7.56089, -0.8, 3.88368, -7.49633, 0, 4.00687, -7.49633, -0.8, 4.00687, -7.42977, 0, 4.12899, -7.42977, -0.8, 4.12899, -7.36122, 0, 4.25, -7.36122, -0.8, 4.25, -7.29069, 0, 4.36987, -7.29069, -0.8, 4.36987, -7.21822, 0, 4.48858, -7.21822, -0.8, 4.48858, -7.14381, 0, 4.60608, -7.14381, -0.8, 4.60608, -7.06749, 0, 4.72235, -7.06749, -0.8, 4.72235, -6.98928, 0, 4.83735, -6.98928, -0.8, 4.83735, -6.9092, 0, 4.95106, -6.9092, -0.8, 4.95106, -6.82726, 0, 5.06344, -6.82726, -0.8, 5.06344, -6.7435, 0, 5.17447, -6.7435, -0.8, 5.17447, -6.65794, 0, 5.28411, -6.65794, -0.8, 5.28411, -6.57059, 0, 5.39234, -6.57059, -0.8, 5.39234, -6.48148, 0, 5.49913, -6.48148, -0.8, 5.49913, -6.39064, 0, 5.60444, -6.39064, -0.8, 5.60444, -6.29808, 0, 5.70825, -6.29808, -0.8, 5.70825, -6.20384, 0, 5.81053, -6.20384, -0.8, 5.81053, -6.10794, 0, 5.91126, -6.10794, -0.8, 5.91126, -6.01041, 0, 6.01041, -6.01041, -0.8, 6.01041, -5.91126, 0, 6.10794, -5.91126, -0.8, 6.10794, -5.81053, 0, 6.20384, -5.81053, -0.8, 6.20384, -5.70825, 0, 6.29808, -5.70825, -0.8, 6.29808, -5.60444, 0, 6.39064, -5.60444, -0.8, 6.39064, -5.49913, 0, 6.48148, -5.49913, -0.8, 6.48148, -5.39234, 0, 6.57059, -5.39234, -0.8, 6.57059, -5.28411, 0, 6.65794, -5.28411, -0.8, 6.65794, -5.17447, 0, 6.7435, -5.17447, -0.8, 6.7435, -5.06344, 0, 6.82726, -5.06344, -0.8, 6.82726, -4.95106, 0, 6.9092, -4.95106, -0.8, 6.9092, -4.83735, 0, 6.98928, -4.83735, -0.8, 6.98928, -4.72235, 0, 7.06749, -4.72235, -0.8, 7.06749, -4.60608, 0, 7.14381, -4.60608, -0.8, 7.14381, -4.48858, 0, 7.21822, -4.48858, -0.8, 7.21822, -4.36987, 0, 7.29069, -4.36987, -0.8, 7.29069, -4.25, 0, 7.36122, -4.25, -0.8, 7.36122, -4.12899, 0, 7.42977, -4.12899, -0.8, 7.42977, -4.00687, 0, 7.49633, -4.00687, -0.8, 7.49633, -3.88368, 0, 7.56089, -3.88368, -0.8, 7.56089, -3.75945, 0, 7.62342, -3.75945, -0.8, 7.62342, -3.63422, 0, 7.68391, -3.63422, -0.8, 7.68391, -3.50801, 0, 7.74234, -3.50801, -0.8, 7.74234, -3.38086, 0, 7.7987, -3.38086, -0.8, 7.7987, -3.25281, 0, 7.85298, -3.25281, -0.8, 7.85298, -3.12389, 0, 7.90515, -3.12389, -0.8, 7.90515, -2.99413, 0, 7.9552, -2.99413, -0.8, 7.9552, -2.86356, 0, 8.00312, -2.86356, -0.8, 8.00312, -2.73224, 0, 8.04891, -2.73224, -0.8, 8.04891, -2.60018, 0, 8.09253, -2.60018, -0.8, 8.09253, -2.46742, 0, 8.13399, -2.46742, -0.8, 8.13399, -2.334, 0, 8.17328, -2.334, -0.8, 8.17328, -2.19996, 0, 8.21037, -2.19996, -0.8, 8.21037, -2.06533, 0, 8.24527, -2.06533, -0.8, 8.24527, -1.93015, 0, 8.27795, -1.93015, -0.8, 8.27795, -1.79445, 0, 8.30843, -1.79445, -0.8, 8.30843, -1.65827, 0, 8.33667, -1.65827, -0.8, 8.33667, -1.52164, 0, 8.36269, -1.52164, -0.8, 8.36269, -1.38461, 0, 8.38647, -1.38461, -0.8, 8.38647, -1.24721, 0, 8.408, -1.24721, -0.8, 8.408, -1.10947, 0, 8.42728, -1.10947, -0.8, 8.42728, -0.97144, 0, 8.44431, -0.97144, -0.8, 8.44431, -0.83315, 0, 8.45907, -0.83315, -0.8, 8.45907, -0.69463, 0, 8.47157, -0.69463, -0.8, 8.47157, -0.55593, 0, 8.4818, -0.55593, -0.8, 8.4818, -0.41708, 0, 8.48976, -0.41708, -0.8, 8.48976, -0.27811, 0, 8.49545, -0.27811, -0.8, 8.49545, -0.13907, 0, 8.49886, -0.13907, -0.8, 8.49886, 0, 0, 8.5, 0, -0.8, 8.5)
+
+[sub_resource type="BoxMesh" id="BoxMesh_50"]
+size = Vector3(4, 0.8, 17)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_51"]
+size = Vector3(4, 0.8, 17)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_52"]
+size = Vector3(45.7, 0.8, 4.95)
+
+[sub_resource type="BoxMesh" id="BoxMesh_60"]
+size = Vector3(0.17, 0.133, 0.31)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_11"]
+resource_name = "Shadow"
+albedo_color = Color(0.13725, 0.12157, 0.10588, 1)
+roughness = 0.95
+
+[sub_resource type="BoxMesh" id="BoxMesh_61"]
+size = Vector3(0.12, 0.065, 0.008)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_3"]
+resource_name = "Burnt clay"
+albedo_color = Color(0.8, 0.41569, 0.28235, 1)
+albedo_texture = ExtResource("1")
+roughness = 0.87
+roughness_texture = ExtResource("2")
+normal_enabled = true
+normal_scale = 0.68
+normal_texture = ExtResource("3")
+uv1_scale = Vector3(0.33333334, 0.33333334, 0.33333334)
+uv1_triplanar = true
+texture_filter = 5
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_53"]
+top_radius = 0.345
+bottom_radius = 0.345
+height = 3.8
+radial_segments = 36
+rings = 1
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_54"]
+top_radius = 0.353
+bottom_radius = 0.353
+height = 0.15
+radial_segments = 36
+rings = 1
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_55"]
+top_radius = 0.84
+bottom_radius = 0.8
+height = 0.082
+radial_segments = 48
+rings = 1
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_56"]
+height = 3.8
+radius = 0.353
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_57"]
+top_radius = 0.152
+bottom_radius = 0.152
+height = 0.07
+radial_segments = 28
+rings = 1
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_58"]
+top_radius = 0.144
+bottom_radius = 0.121
+height = 0.075
+radial_segments = 28
+rings = 1
+
+[sub_resource type="BoxMesh" id="BoxMesh_62"]
+size = Vector3(0.33, 0.66, 6.35)
+
+[sub_resource type="Gradient" id="Gradient_20"]
+offsets = PackedFloat32Array(0, 0.4, 0.52, 0.68, 0.76, 0.81, 0.85, 0.93, 1)
+colors = PackedColorArray(0.38, 0.17, 0.12, 1, 0.57, 0.29, 0.22, 1, 0.62, 0.34, 0.26, 1, 0.67, 0.39, 0.3, 1, 0.76, 0.46, 0.37, 1, 0.85, 0.62, 0.51, 1, 0.74, 0.44, 0.36, 1, 0.79, 0.49, 0.4, 1, 0.95, 0.82, 0.66, 1)
+
+[sub_resource type="FastNoiseLite" id="FastNoiseLite_19"]
+noise_type = 3
+frequency = 0.017
+fractal_type = 2
+fractal_octaves = 6
+domain_warp_enabled = true
+domain_warp_frequency = 0.024
+
+[sub_resource type="NoiseTexture2D" id="NoiseTexture2D_21"]
+noise = SubResource("FastNoiseLite_19")
+color_ramp = SubResource("Gradient_20")
+seamless = true
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_22"]
+resource_name = "Rose breccia"
+albedo_texture = SubResource("NoiseTexture2D_21")
+roughness = 0.29
+uv1_scale = Vector3(0.54, 0.54, 0.54)
+uv1_triplanar = true
+texture_filter = 5
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_59"]
+size = Vector3(3.1, 0.46, 1.16)
+
+[sub_resource type="BoxMesh" id="BoxMesh_63"]
+size = Vector3(2.3, 8.8, 3)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_64"]
+size = Vector3(2.3, 8.8, 3)
+
+[sub_resource type="BoxMesh" id="BoxMesh_65"]
+size = Vector3(0.06, 4.94, 0.73)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_12"]
+resource_name = "Pressed glass"
+albedo_color = Color(0.29412, 0.38431, 0.43529, 1)
+metallic = 0.24
+roughness = 0.37
+
+[sub_resource type="BoxMesh" id="BoxMesh_66"]
+size = Vector3(0.16, 5.1, 0.12)
+
+[sub_resource type="BoxMesh" id="BoxMesh_67"]
+size = Vector3(0.16, 0.12, 0.7)
+
+[sub_resource type="BoxMesh" id="BoxMesh_68"]
+size = Vector3(0.8, 1.24, 0.86)
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_69"]
+top_radius = 0.022
+bottom_radius = 0.041
+height = 4.38
+radial_segments = 20
+rings = 1
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_70"]
+top_radius = 0.04
+bottom_radius = 0.04
+height = 0.05
+radial_segments = 20
+rings = 1
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_71"]
+top_radius = 0.12
+bottom_radius = 0.12
+height = 0.19
+radial_segments = 20
+rings = 1
+
+[sub_resource type="BoxMesh" id="BoxMesh_72"]
+size = Vector3(0.26, 0.074, 0.118)
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_73"]
+top_radius = 0.52
+bottom_radius = 0.52
+height = 0.18
+rings = 1
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_74"]
+top_radius = 0.495
+bottom_radius = 0.495
+height = 0.032
+rings = 1
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_14"]
+resource_name = "Dial ivory"
+albedo_color = Color(0.8902, 0.86275, 0.78039, 1)
+roughness = 0.75
+emission_enabled = true
+emission = Color(0.8902, 0.86275, 0.78039, 1)
+emission_energy_multiplier = 0.18
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_75"]
+top_radius = 0.474
+bottom_radius = 0.474
+height = 0.012
+rings = 1
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_15"]
+resource_name = "Dial ink"
+albedo_color = Color(0.036, 0.035, 0.045, 1)
+metallic_specular = 0.0
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_76"]
+top_radius = 0.041
+bottom_radius = 0.041
+height = 0.074
+rings = 1
+
+[sub_resource type="BoxMesh" id="BoxMesh_77"]
+size = Vector3(0.014, 0.095, 0.034)
+
+[sub_resource type="BoxMesh" id="BoxMesh_78"]
+size = Vector3(0.014, 0.469, 0.047)
+
+[sub_resource type="BoxMesh" id="BoxMesh_79"]
+size = Vector3(0.014, 0.363, 0.064)
+
+[sub_resource type="BoxMesh" id="BoxMesh_80"]
+size = Vector3(0.14, 0.14, 0.97)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_17"]
+resource_name = "Embankment"
+albedo_color = Color(0.55294, 0.46667, 0.38431, 1)
+albedo_texture = ExtResource("1")
+roughness = 0.9
+roughness_texture = ExtResource("2")
+normal_enabled = true
+normal_scale = 0.68
+normal_texture = ExtResource("3")
+uv1_scale = Vector3(0.6666667, 0.6666667, 0.6666667)
+uv1_triplanar = true
+texture_filter = 5
+
+[sub_resource type="BoxMesh" id="BoxMesh_81"]
+size = Vector3(0.46, 0.36, 2.85)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_82"]
+size = Vector3(0.46, 0.36, 2.85)
+
+[sub_resource type="BoxMesh" id="BoxMesh_83"]
+size = Vector3(0.11, 0.404, 3.1)
+
+[sub_resource type="BoxMesh" id="BoxMesh_84"]
+size = Vector3(0.44, 0.404, 0.12)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_18"]
+resource_name = "Foliage"
+albedo_color = Color(0.43922, 0.51373, 0.24314, 1)
+roughness = 0.9
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_85"]
+top_radius = 0.009
+bottom_radius = 0.058
+height = 0.212
+radial_segments = 5
+rings = 1
+
+[node name="Station" type="Node3D" unique_id=500939098]
+
+[node name="Pavilion" type="Node3D" parent="." unique_id=1741129502]
+
+[node name="CentralShop" type="Node3D" parent="Pavilion" unique_id=232929295]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, -12.4, 0.2, 2)
+
+[node name="Reveal" type="MeshInstance3D" parent="Pavilion/CentralShop" unique_id=39745202]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.19, 1.9, 0)
+material_override = SubResource("StandardMaterial3D_10")
+mesh = SubResource("BoxMesh_23")
+
+[node name="Body" type="StaticBody3D" parent="Pavilion/CentralShop/Reveal" unique_id=887907362]
+collision_layer = 25
+collision_mask = 0
+
+[node name="Shape" type="CollisionShape3D" parent="Pavilion/CentralShop/Reveal/Body" unique_id=521242859]
+shape = SubResource("BoxShape3D_24")
+
+[node name="NorthPier" type="MeshInstance3D" parent="Pavilion/CentralShop" unique_id=2147434876]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.117, 1.9, -1.84)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_25")
+
+[node name="Body" type="StaticBody3D" parent="Pavilion/CentralShop/NorthPier" unique_id=1880781759]
+collision_layer = 25
+collision_mask = 0
+
+[node name="Shape" type="CollisionShape3D" parent="Pavilion/CentralShop/NorthPier/Body" unique_id=246537338]
+shape = SubResource("BoxShape3D_26")
+
+[node name="NorthRunner" type="MeshInstance3D" parent="Pavilion/CentralShop" unique_id=57868187]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.035, 1.37, -1.287)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("BoxMesh_27")
+
+[node name="NorthCasing" type="MeshInstance3D" parent="Pavilion/CentralShop" unique_id=2072084318]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.035, 1.63, -1.36)
+material_override = SubResource("StandardMaterial3D_8")
+mesh = SubResource("BoxMesh_28")
+
+[node name="SouthPier" type="MeshInstance3D" parent="Pavilion/CentralShop" unique_id=1980337661]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.117, 1.9, 1.84)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_25")
+
+[node name="Body" type="StaticBody3D" parent="Pavilion/CentralShop/SouthPier" unique_id=779738105]
+collision_layer = 25
+collision_mask = 0
+
+[node name="Shape" type="CollisionShape3D" parent="Pavilion/CentralShop/SouthPier/Body" unique_id=672968596]
+shape = SubResource("BoxShape3D_26")
+
+[node name="SouthRunner" type="MeshInstance3D" parent="Pavilion/CentralShop" unique_id=922650973]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.035, 1.37, 1.287)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("BoxMesh_27")
+
+[node name="SouthCasing" type="MeshInstance3D" parent="Pavilion/CentralShop" unique_id=1882609561]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.035, 1.63, 1.36)
+material_override = SubResource("StandardMaterial3D_8")
+mesh = SubResource("BoxMesh_28")
+
+[node name="Lintel" type="MeshInstance3D" parent="Pavilion/CentralShop" unique_id=433547205]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.115, 3.23, 0)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_29")
+
+[node name="RollingDoor" type="MeshInstance3D" parent="Pavilion/CentralShop" unique_id=917471965]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.075, 0.012, 0)
+material_override = SubResource("StandardMaterial3D_9")
+mesh = ExtResource("7")
+
+[node name="Kickplate" type="MeshInstance3D" parent="Pavilion/CentralShop" unique_id=693499303]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.022, 0.083, 0)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("BoxMesh_30")
+
+[node name="Pull" type="MeshInstance3D" parent="Pavilion/CentralShop" unique_id=1772543581]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.006, 0.55, 0)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("BoxMesh_31")
+
+[node name="Latch1" type="MeshInstance3D" parent="Pavilion/CentralShop" unique_id=155589660]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.021, 0.47, -0.1)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("BoxMesh_32")
+
+[node name="Latch3" type="MeshInstance3D" parent="Pavilion/CentralShop" unique_id=1203470798]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.021, 0.47, 0.1)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("BoxMesh_32")
+
+[node name="Sign" type="Node3D" parent="Pavilion/CentralShop" unique_id=947723168]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.065, 3.04, 0)
+
+[node name="Casing" type="MeshInstance3D" parent="Pavilion/CentralShop/Sign" unique_id=1361904482]
+material_override = SubResource("StandardMaterial3D_8")
+mesh = SubResource("BoxMesh_33")
+
+[node name="Enamel" type="MeshInstance3D" parent="Pavilion/CentralShop/Sign" unique_id=1247288145]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.083, 0, 0)
+material_override = SubResource("StandardMaterial3D_6")
+mesh = SubResource("BoxMesh_34")
+
+[node name="Title" type="Label3D" parent="Pavilion/CentralShop/Sign" unique_id=1129636979]
+transform = Transform3D(7.54979e-08, 0, 1, 0, 1, 0, -1, 0, 7.54979e-08, 0.1, 0, 0)
+pixel_size = 0.00395
+shaded = true
+double_sided = false
+modulate = Color(0.22, 0.12, 0.1, 1)
+text = "سوبر تايم"
+font = SubResource("SystemFont_35")
+font_size = 96
+outline_size = 0
+
+[node name="Bracket0" type="MeshInstance3D" parent="Pavilion/CentralShop/Sign" unique_id=1781074262]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.1, 0.334, -0.94)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("BoxMesh_36")
+
+[node name="Downlight0" type="MeshInstance3D" parent="Pavilion/CentralShop/Sign" unique_id=336629806]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.23, 0.302, -0.94)
+material_override = SubResource("StandardMaterial3D_16")
+mesh = SubResource("CylinderMesh_37")
+
+[node name="Bracket1" type="MeshInstance3D" parent="Pavilion/CentralShop/Sign" unique_id=849333883]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.1, 0.334, 0.94)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("BoxMesh_36")
+
+[node name="Downlight1" type="MeshInstance3D" parent="Pavilion/CentralShop/Sign" unique_id=571349651]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.23, 0.302, 0.94)
+material_override = SubResource("StandardMaterial3D_16")
+mesh = SubResource("CylinderMesh_37")
+
+[node name="BahriShop" type="Node3D" parent="Pavilion" unique_id=1695697710]
+transform = Transform3D(-0.50000006, 0, 0.8660254, 0, 1, 0, -0.8660254, 0, -0.50000006, -10.36484, 0.2, -1.525)
+
+[node name="Reveal" type="MeshInstance3D" parent="Pavilion/BahriShop" unique_id=1558283954]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.19, 1.9, 0)
+material_override = SubResource("StandardMaterial3D_10")
+mesh = SubResource("BoxMesh_23")
+
+[node name="Body" type="StaticBody3D" parent="Pavilion/BahriShop/Reveal" unique_id=395131667]
+collision_layer = 25
+collision_mask = 0
+
+[node name="Shape" type="CollisionShape3D" parent="Pavilion/BahriShop/Reveal/Body" unique_id=1493194918]
+shape = SubResource("BoxShape3D_24")
+
+[node name="NorthPier" type="MeshInstance3D" parent="Pavilion/BahriShop" unique_id=779323816]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.117, 1.9, -1.84)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_25")
+
+[node name="Body" type="StaticBody3D" parent="Pavilion/BahriShop/NorthPier" unique_id=1752908070]
+collision_layer = 25
+collision_mask = 0
+
+[node name="Shape" type="CollisionShape3D" parent="Pavilion/BahriShop/NorthPier/Body" unique_id=110372712]
+shape = SubResource("BoxShape3D_26")
+
+[node name="NorthRunner" type="MeshInstance3D" parent="Pavilion/BahriShop" unique_id=2122112348]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.035, 1.37, -1.287)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("BoxMesh_27")
+
+[node name="NorthCasing" type="MeshInstance3D" parent="Pavilion/BahriShop" unique_id=526191318]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.035, 1.63, -1.36)
+material_override = SubResource("StandardMaterial3D_8")
+mesh = SubResource("BoxMesh_28")
+
+[node name="SouthPier" type="MeshInstance3D" parent="Pavilion/BahriShop" unique_id=310639419]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.117, 1.9, 1.84)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_25")
+
+[node name="Body" type="StaticBody3D" parent="Pavilion/BahriShop/SouthPier" unique_id=215786981]
+collision_layer = 25
+collision_mask = 0
+
+[node name="Shape" type="CollisionShape3D" parent="Pavilion/BahriShop/SouthPier/Body" unique_id=1053351682]
+shape = SubResource("BoxShape3D_26")
+
+[node name="SouthRunner" type="MeshInstance3D" parent="Pavilion/BahriShop" unique_id=1187612726]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.035, 1.37, 1.287)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("BoxMesh_27")
+
+[node name="SouthCasing" type="MeshInstance3D" parent="Pavilion/BahriShop" unique_id=348651275]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.035, 1.63, 1.36)
+material_override = SubResource("StandardMaterial3D_8")
+mesh = SubResource("BoxMesh_28")
+
+[node name="Lintel" type="MeshInstance3D" parent="Pavilion/BahriShop" unique_id=118337009]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.115, 3.23, 0)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_29")
+
+[node name="RollingDoor" type="MeshInstance3D" parent="Pavilion/BahriShop" unique_id=210877439]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.075, 0.012, 0)
+material_override = SubResource("StandardMaterial3D_9")
+mesh = ExtResource("7")
+
+[node name="Kickplate" type="MeshInstance3D" parent="Pavilion/BahriShop" unique_id=970907296]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.022, 0.083, 0)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("BoxMesh_30")
+
+[node name="Pull" type="MeshInstance3D" parent="Pavilion/BahriShop" unique_id=1850097061]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.006, 0.55, 0)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("BoxMesh_31")
+
+[node name="Latch1" type="MeshInstance3D" parent="Pavilion/BahriShop" unique_id=854337405]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.021, 0.47, -0.1)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("BoxMesh_32")
+
+[node name="Latch3" type="MeshInstance3D" parent="Pavilion/BahriShop" unique_id=512299641]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.021, 0.47, 0.1)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("BoxMesh_32")
+
+[node name="Sign" type="Node3D" parent="Pavilion/BahriShop" unique_id=595210240]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.065, 3.04, 0)
+
+[node name="Casing" type="MeshInstance3D" parent="Pavilion/BahriShop/Sign" unique_id=1127323242]
+material_override = SubResource("StandardMaterial3D_8")
+mesh = SubResource("BoxMesh_33")
+
+[node name="Enamel" type="MeshInstance3D" parent="Pavilion/BahriShop/Sign" unique_id=1570900460]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.083, 0, 0)
+material_override = SubResource("StandardMaterial3D_6")
+mesh = SubResource("BoxMesh_34")
+
+[node name="Title" type="Label3D" parent="Pavilion/BahriShop/Sign" unique_id=1822359480]
+transform = Transform3D(7.54979e-08, 0, 1, 0, 1, 0, -1, 0, 7.54979e-08, 0.1, 0, 0)
+pixel_size = 0.00395
+shaded = true
+double_sided = false
+modulate = Color(0.22, 0.12, 0.1, 1)
+text = "مكتبة"
+font = SubResource("SystemFont_35")
+font_size = 96
+outline_size = 0
+
+[node name="Bracket0" type="MeshInstance3D" parent="Pavilion/BahriShop/Sign" unique_id=1232679682]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.1, 0.334, -0.94)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("BoxMesh_36")
+
+[node name="Downlight0" type="MeshInstance3D" parent="Pavilion/BahriShop/Sign" unique_id=234518973]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.23, 0.302, -0.94)
+material_override = SubResource("StandardMaterial3D_16")
+mesh = SubResource("CylinderMesh_37")
+
+[node name="Bracket1" type="MeshInstance3D" parent="Pavilion/BahriShop/Sign" unique_id=1665450542]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.1, 0.334, 0.94)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("BoxMesh_36")
+
+[node name="Downlight1" type="MeshInstance3D" parent="Pavilion/BahriShop/Sign" unique_id=1300751068]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.23, 0.302, 0.94)
+material_override = SubResource("StandardMaterial3D_16")
+mesh = SubResource("CylinderMesh_37")
+
+[node name="BahriWall" type="MeshInstance3D" parent="Pavilion" unique_id=2093302558]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.9648404, 2.1, -2.584)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_38")
+
+[node name="Body" type="StaticBody3D" parent="Pavilion/BahriWall" unique_id=976153108]
+collision_layer = 25
+collision_mask = 0
+
+[node name="Shape" type="CollisionShape3D" parent="Pavilion/BahriWall/Body" unique_id=1851649953]
+shape = SubResource("BoxShape3D_39")
+
+[node name="SaadShop" type="Node3D" parent="Pavilion" unique_id=176811596]
+transform = Transform3D(-0.50000006, 0, -0.8660254, 0, 1, 0, 0.8660254, 0, -0.50000006, -10.36484, 0.2, 5.525)
+
+[node name="Reveal" type="MeshInstance3D" parent="Pavilion/SaadShop" unique_id=334684704]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.19, 1.9, 0)
+material_override = SubResource("StandardMaterial3D_10")
+mesh = SubResource("BoxMesh_23")
+
+[node name="Body" type="StaticBody3D" parent="Pavilion/SaadShop/Reveal" unique_id=852550562]
+collision_layer = 25
+collision_mask = 0
+
+[node name="Shape" type="CollisionShape3D" parent="Pavilion/SaadShop/Reveal/Body" unique_id=633446238]
+shape = SubResource("BoxShape3D_24")
+
+[node name="NorthPier" type="MeshInstance3D" parent="Pavilion/SaadShop" unique_id=870361057]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.117, 1.9, -1.84)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_25")
+
+[node name="Body" type="StaticBody3D" parent="Pavilion/SaadShop/NorthPier" unique_id=1321340939]
+collision_layer = 25
+collision_mask = 0
+
+[node name="Shape" type="CollisionShape3D" parent="Pavilion/SaadShop/NorthPier/Body" unique_id=484557793]
+shape = SubResource("BoxShape3D_26")
+
+[node name="NorthRunner" type="MeshInstance3D" parent="Pavilion/SaadShop" unique_id=497879267]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.035, 1.37, -1.287)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("BoxMesh_27")
+
+[node name="NorthCasing" type="MeshInstance3D" parent="Pavilion/SaadShop" unique_id=2137176096]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.035, 1.63, -1.36)
+material_override = SubResource("StandardMaterial3D_8")
+mesh = SubResource("BoxMesh_28")
+
+[node name="SouthPier" type="MeshInstance3D" parent="Pavilion/SaadShop" unique_id=1838488307]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.117, 1.9, 1.84)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_25")
+
+[node name="Body" type="StaticBody3D" parent="Pavilion/SaadShop/SouthPier" unique_id=129831722]
+collision_layer = 25
+collision_mask = 0
+
+[node name="Shape" type="CollisionShape3D" parent="Pavilion/SaadShop/SouthPier/Body" unique_id=1363646505]
+shape = SubResource("BoxShape3D_26")
+
+[node name="SouthRunner" type="MeshInstance3D" parent="Pavilion/SaadShop" unique_id=251416240]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.035, 1.37, 1.287)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("BoxMesh_27")
+
+[node name="SouthCasing" type="MeshInstance3D" parent="Pavilion/SaadShop" unique_id=407664101]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.035, 1.63, 1.36)
+material_override = SubResource("StandardMaterial3D_8")
+mesh = SubResource("BoxMesh_28")
+
+[node name="Lintel" type="MeshInstance3D" parent="Pavilion/SaadShop" unique_id=1905920791]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.115, 3.23, 0)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_29")
+
+[node name="RollingDoor" type="MeshInstance3D" parent="Pavilion/SaadShop" unique_id=406067885]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.075, 0.012, 0)
+material_override = SubResource("StandardMaterial3D_9")
+mesh = ExtResource("7")
+
+[node name="Kickplate" type="MeshInstance3D" parent="Pavilion/SaadShop" unique_id=1662899350]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.022, 0.083, 0)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("BoxMesh_30")
+
+[node name="Pull" type="MeshInstance3D" parent="Pavilion/SaadShop" unique_id=166696574]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.006, 0.55, 0)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("BoxMesh_31")
+
+[node name="Latch1" type="MeshInstance3D" parent="Pavilion/SaadShop" unique_id=646076189]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.021, 0.47, -0.1)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("BoxMesh_32")
+
+[node name="Latch3" type="MeshInstance3D" parent="Pavilion/SaadShop" unique_id=526342441]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.021, 0.47, 0.1)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("BoxMesh_32")
+
+[node name="Sign" type="Node3D" parent="Pavilion/SaadShop" unique_id=1564116179]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.065, 3.04, 0)
+
+[node name="Casing" type="MeshInstance3D" parent="Pavilion/SaadShop/Sign" unique_id=1280894466]
+material_override = SubResource("StandardMaterial3D_8")
+mesh = SubResource("BoxMesh_33")
+
+[node name="Enamel" type="MeshInstance3D" parent="Pavilion/SaadShop/Sign" unique_id=1227842015]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.083, 0, 0)
+material_override = SubResource("StandardMaterial3D_6")
+mesh = SubResource("BoxMesh_34")
+
+[node name="Title" type="Label3D" parent="Pavilion/SaadShop/Sign" unique_id=276563461]
+transform = Transform3D(7.54979e-08, 0, 1, 0, 1, 0, -1, 0, 7.54979e-08, 0.1, 0, 0)
+pixel_size = 0.00395
+shaded = true
+double_sided = false
+modulate = Color(0.22, 0.12, 0.1, 1)
+text = "مقهى"
+font = SubResource("SystemFont_35")
+font_size = 96
+outline_size = 0
+
+[node name="Bracket0" type="MeshInstance3D" parent="Pavilion/SaadShop/Sign" unique_id=1468195182]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.1, 0.334, -0.94)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("BoxMesh_36")
+
+[node name="Downlight0" type="MeshInstance3D" parent="Pavilion/SaadShop/Sign" unique_id=1909011064]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.23, 0.302, -0.94)
+material_override = SubResource("StandardMaterial3D_16")
+mesh = SubResource("CylinderMesh_37")
+
+[node name="Bracket1" type="MeshInstance3D" parent="Pavilion/SaadShop/Sign" unique_id=774132523]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.1, 0.334, 0.94)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("BoxMesh_36")
+
+[node name="Downlight1" type="MeshInstance3D" parent="Pavilion/SaadShop/Sign" unique_id=675256887]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.23, 0.302, 0.94)
+material_override = SubResource("StandardMaterial3D_16")
+mesh = SubResource("CylinderMesh_37")
+
+[node name="SaadWall" type="MeshInstance3D" parent="Pavilion" unique_id=243261384]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.9648404, 2.1, 6.584)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_38")
+
+[node name="Body" type="StaticBody3D" parent="Pavilion/SaadWall" unique_id=2107137796]
+collision_layer = 25
+collision_mask = 0
+
+[node name="Shape" type="CollisionShape3D" parent="Pavilion/SaadWall/Body" unique_id=213736132]
+shape = SubResource("BoxShape3D_39")
+
+[node name="Terminals" type="Node3D" parent="Pavilion" unique_id=1928299428]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.6, 0.2, 2)
+
+[node name="Wall" type="MeshInstance3D" parent="Pavilion/Terminals" unique_id=364748110]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.144, 1.9, 0)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_40")
+
+[node name="Body" type="StaticBody3D" parent="Pavilion/Terminals/Wall" unique_id=808498020]
+collision_layer = 25
+collision_mask = 0
+
+[node name="Shape" type="CollisionShape3D" parent="Pavilion/Terminals/Wall/Body" unique_id=175127433]
+shape = SubResource("BoxShape3D_41")
+
+[node name="Dado" type="MeshInstance3D" parent="Pavilion/Terminals" unique_id=1988239131]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.116, 0.353, 0)
+material_override = SubResource("StandardMaterial3D_5")
+mesh = SubResource("BoxMesh_42")
+
+[node name="Window1" type="Node3D" parent="Pavilion/Terminals" unique_id=920591997]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.02, 1.97, -2.95)
+
+[node name="Glazing" type="MeshInstance3D" parent="Pavilion/Terminals/Window1" unique_id=1885034471]
+material_override = SubResource("StandardMaterial3D_13")
+mesh = SubResource("BoxMesh_43")
+
+[node name="NorthJamb" type="MeshInstance3D" parent="Pavilion/Terminals/Window1" unique_id=488064672]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.061, 0, -0.91)
+material_override = SubResource("StandardMaterial3D_6")
+mesh = SubResource("BoxMesh_44")
+
+[node name="NorthRail" type="MeshInstance3D" parent="Pavilion/Terminals/Window1" unique_id=128925458]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.06, -1.09, 0)
+material_override = SubResource("StandardMaterial3D_6")
+mesh = SubResource("BoxMesh_45")
+
+[node name="SouthJamb" type="MeshInstance3D" parent="Pavilion/Terminals/Window1" unique_id=1501238613]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.061, 0, 0.91)
+material_override = SubResource("StandardMaterial3D_6")
+mesh = SubResource("BoxMesh_44")
+
+[node name="SouthRail" type="MeshInstance3D" parent="Pavilion/Terminals/Window1" unique_id=1473940871]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.06, 1.09, 0)
+material_override = SubResource("StandardMaterial3D_6")
+mesh = SubResource("BoxMesh_45")
+
+[node name="Sill" type="MeshInstance3D" parent="Pavilion/Terminals/Window1" unique_id=1935994777]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.095, -1.175, 0)
+material_override = SubResource("StandardMaterial3D_2")
+mesh = SubResource("BoxMesh_46")
+
+[node name="Mullion1" type="MeshInstance3D" parent="Pavilion/Terminals/Window1" unique_id=503110711]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.05, 0, -0.307)
+material_override = SubResource("StandardMaterial3D_6")
+mesh = SubResource("BoxMesh_47")
+
+[node name="Mullion3" type="MeshInstance3D" parent="Pavilion/Terminals/Window1" unique_id=1383273480]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.05, 0, 0.307)
+material_override = SubResource("StandardMaterial3D_6")
+mesh = SubResource("BoxMesh_47")
+
+[node name="Transom" type="MeshInstance3D" parent="Pavilion/Terminals/Window1" unique_id=514209019]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.05, 0.17, 0)
+material_override = SubResource("StandardMaterial3D_6")
+mesh = SubResource("BoxMesh_48")
+
+[node name="Grille" type="MeshInstance3D" parent="Pavilion/Terminals/Window1" unique_id=439765418]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.055028677, 0, 0)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = ExtResource("8")
+
+[node name="Window2" type="Node3D" parent="Pavilion/Terminals" unique_id=1832575554]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.02, 1.97, 0)
+
+[node name="Glazing" type="MeshInstance3D" parent="Pavilion/Terminals/Window2" unique_id=1785545614]
+material_override = SubResource("StandardMaterial3D_13")
+mesh = SubResource("BoxMesh_43")
+
+[node name="NorthJamb" type="MeshInstance3D" parent="Pavilion/Terminals/Window2" unique_id=490815071]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.061, 0, -0.91)
+material_override = SubResource("StandardMaterial3D_6")
+mesh = SubResource("BoxMesh_44")
+
+[node name="NorthRail" type="MeshInstance3D" parent="Pavilion/Terminals/Window2" unique_id=1565065843]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.06, -1.09, 0)
+material_override = SubResource("StandardMaterial3D_6")
+mesh = SubResource("BoxMesh_45")
+
+[node name="SouthJamb" type="MeshInstance3D" parent="Pavilion/Terminals/Window2" unique_id=1565564878]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.061, 0, 0.91)
+material_override = SubResource("StandardMaterial3D_6")
+mesh = SubResource("BoxMesh_44")
+
+[node name="SouthRail" type="MeshInstance3D" parent="Pavilion/Terminals/Window2" unique_id=411082379]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.06, 1.09, 0)
+material_override = SubResource("StandardMaterial3D_6")
+mesh = SubResource("BoxMesh_45")
+
+[node name="Sill" type="MeshInstance3D" parent="Pavilion/Terminals/Window2" unique_id=1592138521]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.095, -1.175, 0)
+material_override = SubResource("StandardMaterial3D_2")
+mesh = SubResource("BoxMesh_46")
+
+[node name="Mullion1" type="MeshInstance3D" parent="Pavilion/Terminals/Window2" unique_id=1915824031]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.05, 0, -0.307)
+material_override = SubResource("StandardMaterial3D_6")
+mesh = SubResource("BoxMesh_47")
+
+[node name="Mullion3" type="MeshInstance3D" parent="Pavilion/Terminals/Window2" unique_id=1922508558]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.05, 0, 0.307)
+material_override = SubResource("StandardMaterial3D_6")
+mesh = SubResource("BoxMesh_47")
+
+[node name="Transom" type="MeshInstance3D" parent="Pavilion/Terminals/Window2" unique_id=806086727]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.05, 0.17, 0)
+material_override = SubResource("StandardMaterial3D_6")
+mesh = SubResource("BoxMesh_48")
+
+[node name="Grille" type="MeshInstance3D" parent="Pavilion/Terminals/Window2" unique_id=1209405880]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.055028677, 0, 0)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = ExtResource("8")
+
+[node name="Window3" type="Node3D" parent="Pavilion/Terminals" unique_id=1512804604]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.02, 1.97, 2.95)
+
+[node name="Glazing" type="MeshInstance3D" parent="Pavilion/Terminals/Window3" unique_id=987379825]
+material_override = SubResource("StandardMaterial3D_13")
+mesh = SubResource("BoxMesh_43")
+
+[node name="NorthJamb" type="MeshInstance3D" parent="Pavilion/Terminals/Window3" unique_id=496630623]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.061, 0, -0.91)
+material_override = SubResource("StandardMaterial3D_6")
+mesh = SubResource("BoxMesh_44")
+
+[node name="NorthRail" type="MeshInstance3D" parent="Pavilion/Terminals/Window3" unique_id=101776897]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.06, -1.09, 0)
+material_override = SubResource("StandardMaterial3D_6")
+mesh = SubResource("BoxMesh_45")
+
+[node name="SouthJamb" type="MeshInstance3D" parent="Pavilion/Terminals/Window3" unique_id=727652216]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.061, 0, 0.91)
+material_override = SubResource("StandardMaterial3D_6")
+mesh = SubResource("BoxMesh_44")
+
+[node name="SouthRail" type="MeshInstance3D" parent="Pavilion/Terminals/Window3" unique_id=1425264897]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.06, 1.09, 0)
+material_override = SubResource("StandardMaterial3D_6")
+mesh = SubResource("BoxMesh_45")
+
+[node name="Sill" type="MeshInstance3D" parent="Pavilion/Terminals/Window3" unique_id=896874173]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.095, -1.175, 0)
+material_override = SubResource("StandardMaterial3D_2")
+mesh = SubResource("BoxMesh_46")
+
+[node name="Mullion1" type="MeshInstance3D" parent="Pavilion/Terminals/Window3" unique_id=169641004]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.05, 0, -0.307)
+material_override = SubResource("StandardMaterial3D_6")
+mesh = SubResource("BoxMesh_47")
+
+[node name="Mullion3" type="MeshInstance3D" parent="Pavilion/Terminals/Window3" unique_id=1094586031]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.05, 0, 0.307)
+material_override = SubResource("StandardMaterial3D_6")
+mesh = SubResource("BoxMesh_47")
+
+[node name="Transom" type="MeshInstance3D" parent="Pavilion/Terminals/Window3" unique_id=650111769]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.05, 0.17, 0)
+material_override = SubResource("StandardMaterial3D_6")
+mesh = SubResource("BoxMesh_48")
+
+[node name="Grille" type="MeshInstance3D" parent="Pavilion/Terminals/Window3" unique_id=191142901]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.055028677, 0, 0)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = ExtResource("8")
+
+[node name="Canopy" type="Node3D" parent="." unique_id=700300818]
+
+[node name="Head" type="MeshInstance3D" parent="Canopy" unique_id=2103417981]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5, 4.8, 2)
+material_override = SubResource("StandardMaterial3D_1")
+mesh = ExtResource("9")
+
+[node name="Body" type="StaticBody3D" parent="Canopy/Head" unique_id=2113883108]
+collision_layer = 25
+collision_mask = 0
+
+[node name="Shape" type="CollisionShape3D" parent="Canopy/Head/Body" unique_id=2130096957]
+shape = SubResource("ConvexPolygonShape3D_49")
+
+[node name="Connector" type="MeshInstance3D" parent="Canopy" unique_id=1909594594]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3, 4.4, 2)
+material_override = SubResource("StandardMaterial3D_1")
+mesh = SubResource("BoxMesh_50")
+
+[node name="Body" type="StaticBody3D" parent="Canopy/Connector" unique_id=877508617]
+collision_layer = 25
+collision_mask = 0
+
+[node name="Shape" type="CollisionShape3D" parent="Canopy/Connector/Body" unique_id=1300595319]
+shape = SubResource("BoxShape3D_51")
+
+[node name="BahriArm" type="MeshInstance3D" parent="Canopy" unique_id=475018999]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1, 4.8, -4.025)
+material_override = SubResource("StandardMaterial3D_1")
+mesh = ExtResource("10")
+
+[node name="Body" type="StaticBody3D" parent="Canopy/BahriArm" unique_id=461863509]
+collision_layer = 25
+collision_mask = 0
+
+[node name="Shape" type="CollisionShape3D" parent="Canopy/BahriArm/Body" unique_id=1359065525]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 22.85, -0.4, 0)
+shape = SubResource("BoxShape3D_52")
+
+[node name="Scupper01_1" type="Node3D" parent="Canopy/BahriArm" unique_id=552300146]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 1.16, -0.5, -2.53)
+
+[node name="Channel" type="MeshInstance3D" parent="Canopy/BahriArm/Scupper01_1" unique_id=418440786]
+material_override = SubResource("StandardMaterial3D_1")
+mesh = SubResource("BoxMesh_60")
+
+[node name="Mouth" type="MeshInstance3D" parent="Canopy/BahriArm/Scupper01_1" unique_id=1437518359]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.014, 0.156)
+material_override = SubResource("StandardMaterial3D_11")
+mesh = SubResource("BoxMesh_61")
+
+[node name="Scupper01_3" type="Node3D" parent="Canopy/BahriArm" unique_id=620302835]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.16, -0.5, 2.53)
+
+[node name="Channel" type="MeshInstance3D" parent="Canopy/BahriArm/Scupper01_3" unique_id=2126428408]
+material_override = SubResource("StandardMaterial3D_1")
+mesh = SubResource("BoxMesh_60")
+
+[node name="Mouth" type="MeshInstance3D" parent="Canopy/BahriArm/Scupper01_3" unique_id=1000826808]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.014, 0.156)
+material_override = SubResource("StandardMaterial3D_11")
+mesh = SubResource("BoxMesh_61")
+
+[node name="Scupper02_1" type="Node3D" parent="Canopy/BahriArm" unique_id=1903242761]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 8.16, -0.5, -2.53)
+
+[node name="Channel" type="MeshInstance3D" parent="Canopy/BahriArm/Scupper02_1" unique_id=1613985447]
+material_override = SubResource("StandardMaterial3D_1")
+mesh = SubResource("BoxMesh_60")
+
+[node name="Mouth" type="MeshInstance3D" parent="Canopy/BahriArm/Scupper02_1" unique_id=617832643]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.014, 0.156)
+material_override = SubResource("StandardMaterial3D_11")
+mesh = SubResource("BoxMesh_61")
+
+[node name="Scupper02_3" type="Node3D" parent="Canopy/BahriArm" unique_id=51511636]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.16, -0.5, 2.53)
+
+[node name="Channel" type="MeshInstance3D" parent="Canopy/BahriArm/Scupper02_3" unique_id=1470399349]
+material_override = SubResource("StandardMaterial3D_1")
+mesh = SubResource("BoxMesh_60")
+
+[node name="Mouth" type="MeshInstance3D" parent="Canopy/BahriArm/Scupper02_3" unique_id=2082867822]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.014, 0.156)
+material_override = SubResource("StandardMaterial3D_11")
+mesh = SubResource("BoxMesh_61")
+
+[node name="Scupper03_1" type="Node3D" parent="Canopy/BahriArm" unique_id=1667632965]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 15.16, -0.5, -2.53)
+
+[node name="Channel" type="MeshInstance3D" parent="Canopy/BahriArm/Scupper03_1" unique_id=96397117]
+material_override = SubResource("StandardMaterial3D_1")
+mesh = SubResource("BoxMesh_60")
+
+[node name="Mouth" type="MeshInstance3D" parent="Canopy/BahriArm/Scupper03_1" unique_id=1988607146]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.014, 0.156)
+material_override = SubResource("StandardMaterial3D_11")
+mesh = SubResource("BoxMesh_61")
+
+[node name="Scupper03_3" type="Node3D" parent="Canopy/BahriArm" unique_id=1718720600]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 15.16, -0.5, 2.53)
+
+[node name="Channel" type="MeshInstance3D" parent="Canopy/BahriArm/Scupper03_3" unique_id=615657242]
+material_override = SubResource("StandardMaterial3D_1")
+mesh = SubResource("BoxMesh_60")
+
+[node name="Mouth" type="MeshInstance3D" parent="Canopy/BahriArm/Scupper03_3" unique_id=1543289845]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.014, 0.156)
+material_override = SubResource("StandardMaterial3D_11")
+mesh = SubResource("BoxMesh_61")
+
+[node name="Scupper04_1" type="Node3D" parent="Canopy/BahriArm" unique_id=793793]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 22.16, -0.5, -2.53)
+
+[node name="Channel" type="MeshInstance3D" parent="Canopy/BahriArm/Scupper04_1" unique_id=2126428205]
+material_override = SubResource("StandardMaterial3D_1")
+mesh = SubResource("BoxMesh_60")
+
+[node name="Mouth" type="MeshInstance3D" parent="Canopy/BahriArm/Scupper04_1" unique_id=1761894309]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.014, 0.156)
+material_override = SubResource("StandardMaterial3D_11")
+mesh = SubResource("BoxMesh_61")
+
+[node name="Scupper04_3" type="Node3D" parent="Canopy/BahriArm" unique_id=1691753359]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 22.16, -0.5, 2.53)
+
+[node name="Channel" type="MeshInstance3D" parent="Canopy/BahriArm/Scupper04_3" unique_id=350356211]
+material_override = SubResource("StandardMaterial3D_1")
+mesh = SubResource("BoxMesh_60")
+
+[node name="Mouth" type="MeshInstance3D" parent="Canopy/BahriArm/Scupper04_3" unique_id=867968637]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.014, 0.156)
+material_override = SubResource("StandardMaterial3D_11")
+mesh = SubResource("BoxMesh_61")
+
+[node name="Scupper05_1" type="Node3D" parent="Canopy/BahriArm" unique_id=252880364]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 29.16, -0.5, -2.53)
+
+[node name="Channel" type="MeshInstance3D" parent="Canopy/BahriArm/Scupper05_1" unique_id=132146071]
+material_override = SubResource("StandardMaterial3D_1")
+mesh = SubResource("BoxMesh_60")
+
+[node name="Mouth" type="MeshInstance3D" parent="Canopy/BahriArm/Scupper05_1" unique_id=72895070]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.014, 0.156)
+material_override = SubResource("StandardMaterial3D_11")
+mesh = SubResource("BoxMesh_61")
+
+[node name="Scupper05_3" type="Node3D" parent="Canopy/BahriArm" unique_id=1519283522]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 29.16, -0.5, 2.53)
+
+[node name="Channel" type="MeshInstance3D" parent="Canopy/BahriArm/Scupper05_3" unique_id=479155369]
+material_override = SubResource("StandardMaterial3D_1")
+mesh = SubResource("BoxMesh_60")
+
+[node name="Mouth" type="MeshInstance3D" parent="Canopy/BahriArm/Scupper05_3" unique_id=149181567]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.014, 0.156)
+material_override = SubResource("StandardMaterial3D_11")
+mesh = SubResource("BoxMesh_61")
+
+[node name="Scupper06_1" type="Node3D" parent="Canopy/BahriArm" unique_id=2024929834]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 36.16, -0.5, -2.53)
+
+[node name="Channel" type="MeshInstance3D" parent="Canopy/BahriArm/Scupper06_1" unique_id=712121513]
+material_override = SubResource("StandardMaterial3D_1")
+mesh = SubResource("BoxMesh_60")
+
+[node name="Mouth" type="MeshInstance3D" parent="Canopy/BahriArm/Scupper06_1" unique_id=1458589789]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.014, 0.156)
+material_override = SubResource("StandardMaterial3D_11")
+mesh = SubResource("BoxMesh_61")
+
+[node name="Scupper06_3" type="Node3D" parent="Canopy/BahriArm" unique_id=2065364555]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 36.16, -0.5, 2.53)
+
+[node name="Channel" type="MeshInstance3D" parent="Canopy/BahriArm/Scupper06_3" unique_id=1850824523]
+material_override = SubResource("StandardMaterial3D_1")
+mesh = SubResource("BoxMesh_60")
+
+[node name="Mouth" type="MeshInstance3D" parent="Canopy/BahriArm/Scupper06_3" unique_id=1064047546]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.014, 0.156)
+material_override = SubResource("StandardMaterial3D_11")
+mesh = SubResource("BoxMesh_61")
+
+[node name="Scupper07_1" type="Node3D" parent="Canopy/BahriArm" unique_id=1718229942]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 43.16, -0.5, -2.53)
+
+[node name="Channel" type="MeshInstance3D" parent="Canopy/BahriArm/Scupper07_1" unique_id=2115013230]
+material_override = SubResource("StandardMaterial3D_1")
+mesh = SubResource("BoxMesh_60")
+
+[node name="Mouth" type="MeshInstance3D" parent="Canopy/BahriArm/Scupper07_1" unique_id=2018491847]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.014, 0.156)
+material_override = SubResource("StandardMaterial3D_11")
+mesh = SubResource("BoxMesh_61")
+
+[node name="Scupper07_3" type="Node3D" parent="Canopy/BahriArm" unique_id=1987359252]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 43.16, -0.5, 2.53)
+
+[node name="Channel" type="MeshInstance3D" parent="Canopy/BahriArm/Scupper07_3" unique_id=1424880815]
+material_override = SubResource("StandardMaterial3D_1")
+mesh = SubResource("BoxMesh_60")
+
+[node name="Mouth" type="MeshInstance3D" parent="Canopy/BahriArm/Scupper07_3" unique_id=523527825]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.014, 0.156)
+material_override = SubResource("StandardMaterial3D_11")
+mesh = SubResource("BoxMesh_61")
+
+[node name="Pillars" type="Node3D" parent="Canopy" unique_id=1072238533]
+
+[node name="BahriPlaza" type="Node3D" parent="Canopy/Pillars" unique_id=263387447]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -10.25, 0.2, -2.94)
+
+[node name="Shaft" type="MeshInstance3D" parent="Canopy/Pillars/BahriPlaza" unique_id=26203345]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.9, 0)
+material_override = SubResource("StandardMaterial3D_3")
+mesh = SubResource("CylinderMesh_53")
+
+[node name="Foot" type="MeshInstance3D" parent="Canopy/Pillars/BahriPlaza" unique_id=1286306080]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.075, 0)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("CylinderMesh_54")
+
+[node name="Collar" type="MeshInstance3D" parent="Canopy/Pillars/BahriPlaza" unique_id=509249228]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.759, 0)
+material_override = SubResource("StandardMaterial3D_1")
+mesh = SubResource("CylinderMesh_55")
+
+[node name="Body" type="StaticBody3D" parent="Canopy/Pillars/BahriPlaza" unique_id=2129421454]
+collision_layer = 25
+collision_mask = 0
+
+[node name="Shape" type="CollisionShape3D" parent="Canopy/Pillars/BahriPlaza/Body" unique_id=459538339]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.9, 0)
+shape = SubResource("CylinderShape3D_56")
+
+[node name="BahriRear" type="Node3D" parent="Canopy/Pillars" unique_id=1559618172]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.3, 0.2, -4.025)
+
+[node name="Shaft" type="MeshInstance3D" parent="Canopy/Pillars/BahriRear" unique_id=731143182]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.9, 0)
+material_override = SubResource("StandardMaterial3D_3")
+mesh = SubResource("CylinderMesh_53")
+
+[node name="Foot" type="MeshInstance3D" parent="Canopy/Pillars/BahriRear" unique_id=1948237261]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.075, 0)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("CylinderMesh_54")
+
+[node name="Collar" type="MeshInstance3D" parent="Canopy/Pillars/BahriRear" unique_id=1255277753]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.759, 0)
+material_override = SubResource("StandardMaterial3D_1")
+mesh = SubResource("CylinderMesh_55")
+
+[node name="Body" type="StaticBody3D" parent="Canopy/Pillars/BahriRear" unique_id=164805716]
+collision_layer = 25
+collision_mask = 0
+
+[node name="Shape" type="CollisionShape3D" parent="Canopy/Pillars/BahriRear/Body" unique_id=1683099743]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.9, 0)
+shape = SubResource("CylinderShape3D_56")
+
+[node name="Bahri01" type="Node3D" parent="Canopy/Pillars" unique_id=1438384963]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.8, 0.2, -4.025)
+
+[node name="Shaft" type="MeshInstance3D" parent="Canopy/Pillars/Bahri01" unique_id=569228262]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.9, 0)
+material_override = SubResource("StandardMaterial3D_3")
+mesh = SubResource("CylinderMesh_53")
+
+[node name="Foot" type="MeshInstance3D" parent="Canopy/Pillars/Bahri01" unique_id=513736501]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.075, 0)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("CylinderMesh_54")
+
+[node name="Collar" type="MeshInstance3D" parent="Canopy/Pillars/Bahri01" unique_id=973333419]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.759, 0)
+material_override = SubResource("StandardMaterial3D_1")
+mesh = SubResource("CylinderMesh_55")
+
+[node name="Body" type="StaticBody3D" parent="Canopy/Pillars/Bahri01" unique_id=1629881736]
+collision_layer = 25
+collision_mask = 0
+
+[node name="Shape" type="CollisionShape3D" parent="Canopy/Pillars/Bahri01/Body" unique_id=401767662]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.9, 0)
+shape = SubResource("CylinderShape3D_56")
+
+[node name="Bahri02" type="Node3D" parent="Canopy/Pillars" unique_id=1594132879]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.8, 0.2, -4.025)
+
+[node name="Shaft" type="MeshInstance3D" parent="Canopy/Pillars/Bahri02" unique_id=238161973]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.9, 0)
+material_override = SubResource("StandardMaterial3D_3")
+mesh = SubResource("CylinderMesh_53")
+
+[node name="Foot" type="MeshInstance3D" parent="Canopy/Pillars/Bahri02" unique_id=81106634]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.075, 0)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("CylinderMesh_54")
+
+[node name="Collar" type="MeshInstance3D" parent="Canopy/Pillars/Bahri02" unique_id=667742465]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.759, 0)
+material_override = SubResource("StandardMaterial3D_1")
+mesh = SubResource("CylinderMesh_55")
+
+[node name="Body" type="StaticBody3D" parent="Canopy/Pillars/Bahri02" unique_id=777753696]
+collision_layer = 25
+collision_mask = 0
+
+[node name="Shape" type="CollisionShape3D" parent="Canopy/Pillars/Bahri02/Body" unique_id=1803586662]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.9, 0)
+shape = SubResource("CylinderShape3D_56")
+
+[node name="Bahri03" type="Node3D" parent="Canopy/Pillars" unique_id=2119333781]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14.8, 0.2, -4.025)
+
+[node name="Shaft" type="MeshInstance3D" parent="Canopy/Pillars/Bahri03" unique_id=1500225563]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.9, 0)
+material_override = SubResource("StandardMaterial3D_3")
+mesh = SubResource("CylinderMesh_53")
+
+[node name="Foot" type="MeshInstance3D" parent="Canopy/Pillars/Bahri03" unique_id=1224047544]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.075, 0)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("CylinderMesh_54")
+
+[node name="Collar" type="MeshInstance3D" parent="Canopy/Pillars/Bahri03" unique_id=1552532859]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.759, 0)
+material_override = SubResource("StandardMaterial3D_1")
+mesh = SubResource("CylinderMesh_55")
+
+[node name="Body" type="StaticBody3D" parent="Canopy/Pillars/Bahri03" unique_id=282301821]
+collision_layer = 25
+collision_mask = 0
+
+[node name="Shape" type="CollisionShape3D" parent="Canopy/Pillars/Bahri03/Body" unique_id=1312140028]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.9, 0)
+shape = SubResource("CylinderShape3D_56")
+
+[node name="Bahri04" type="Node3D" parent="Canopy/Pillars" unique_id=1959205613]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 21.8, 0.2, -4.025)
+
+[node name="Shaft" type="MeshInstance3D" parent="Canopy/Pillars/Bahri04" unique_id=1256044075]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.9, 0)
+material_override = SubResource("StandardMaterial3D_3")
+mesh = SubResource("CylinderMesh_53")
+
+[node name="Foot" type="MeshInstance3D" parent="Canopy/Pillars/Bahri04" unique_id=1921634161]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.075, 0)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("CylinderMesh_54")
+
+[node name="Collar" type="MeshInstance3D" parent="Canopy/Pillars/Bahri04" unique_id=267857208]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.759, 0)
+material_override = SubResource("StandardMaterial3D_1")
+mesh = SubResource("CylinderMesh_55")
+
+[node name="Body" type="StaticBody3D" parent="Canopy/Pillars/Bahri04" unique_id=1352609142]
+collision_layer = 25
+collision_mask = 0
+
+[node name="Shape" type="CollisionShape3D" parent="Canopy/Pillars/Bahri04/Body" unique_id=787226345]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.9, 0)
+shape = SubResource("CylinderShape3D_56")
+
+[node name="Bahri05" type="Node3D" parent="Canopy/Pillars" unique_id=1200121556]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 28.8, 0.2, -4.025)
+
+[node name="Shaft" type="MeshInstance3D" parent="Canopy/Pillars/Bahri05" unique_id=1002933435]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.9, 0)
+material_override = SubResource("StandardMaterial3D_3")
+mesh = SubResource("CylinderMesh_53")
+
+[node name="Foot" type="MeshInstance3D" parent="Canopy/Pillars/Bahri05" unique_id=1627272439]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.075, 0)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("CylinderMesh_54")
+
+[node name="Collar" type="MeshInstance3D" parent="Canopy/Pillars/Bahri05" unique_id=998022127]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.759, 0)
+material_override = SubResource("StandardMaterial3D_1")
+mesh = SubResource("CylinderMesh_55")
+
+[node name="Body" type="StaticBody3D" parent="Canopy/Pillars/Bahri05" unique_id=783464345]
+collision_layer = 25
+collision_mask = 0
+
+[node name="Shape" type="CollisionShape3D" parent="Canopy/Pillars/Bahri05/Body" unique_id=573553124]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.9, 0)
+shape = SubResource("CylinderShape3D_56")
+
+[node name="Bahri06" type="Node3D" parent="Canopy/Pillars" unique_id=1123907455]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 35.8, 0.2, -4.025)
+
+[node name="Shaft" type="MeshInstance3D" parent="Canopy/Pillars/Bahri06" unique_id=1430856647]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.9, 0)
+material_override = SubResource("StandardMaterial3D_3")
+mesh = SubResource("CylinderMesh_53")
+
+[node name="Foot" type="MeshInstance3D" parent="Canopy/Pillars/Bahri06" unique_id=691595832]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.075, 0)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("CylinderMesh_54")
+
+[node name="Collar" type="MeshInstance3D" parent="Canopy/Pillars/Bahri06" unique_id=486439660]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.759, 0)
+material_override = SubResource("StandardMaterial3D_1")
+mesh = SubResource("CylinderMesh_55")
+
+[node name="Body" type="StaticBody3D" parent="Canopy/Pillars/Bahri06" unique_id=1132161637]
+collision_layer = 25
+collision_mask = 0
+
+[node name="Shape" type="CollisionShape3D" parent="Canopy/Pillars/Bahri06/Body" unique_id=1396238474]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.9, 0)
+shape = SubResource("CylinderShape3D_56")
+
+[node name="Bahri07" type="Node3D" parent="Canopy/Pillars" unique_id=1691517725]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 42.8, 0.2, -4.025)
+
+[node name="Shaft" type="MeshInstance3D" parent="Canopy/Pillars/Bahri07" unique_id=775534342]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.9, 0)
+material_override = SubResource("StandardMaterial3D_3")
+mesh = SubResource("CylinderMesh_53")
+
+[node name="Foot" type="MeshInstance3D" parent="Canopy/Pillars/Bahri07" unique_id=238223906]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.075, 0)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("CylinderMesh_54")
+
+[node name="Collar" type="MeshInstance3D" parent="Canopy/Pillars/Bahri07" unique_id=1361531684]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.759, 0)
+material_override = SubResource("StandardMaterial3D_1")
+mesh = SubResource("CylinderMesh_55")
+
+[node name="Body" type="StaticBody3D" parent="Canopy/Pillars/Bahri07" unique_id=357289568]
+collision_layer = 25
+collision_mask = 0
+
+[node name="Shape" type="CollisionShape3D" parent="Canopy/Pillars/Bahri07/Body" unique_id=1503972934]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.9, 0)
+shape = SubResource("CylinderShape3D_56")
+
+[node name="SaadPlaza" type="Node3D" parent="Canopy/Pillars" unique_id=830711700]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -10.25, 0.2, 6.94)
+
+[node name="Shaft" type="MeshInstance3D" parent="Canopy/Pillars/SaadPlaza" unique_id=602846374]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.9, 0)
+material_override = SubResource("StandardMaterial3D_3")
+mesh = SubResource("CylinderMesh_53")
+
+[node name="Foot" type="MeshInstance3D" parent="Canopy/Pillars/SaadPlaza" unique_id=431844672]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.075, 0)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("CylinderMesh_54")
+
+[node name="Collar" type="MeshInstance3D" parent="Canopy/Pillars/SaadPlaza" unique_id=711738495]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.759, 0)
+material_override = SubResource("StandardMaterial3D_1")
+mesh = SubResource("CylinderMesh_55")
+
+[node name="Body" type="StaticBody3D" parent="Canopy/Pillars/SaadPlaza" unique_id=1783030666]
+collision_layer = 25
+collision_mask = 0
+
+[node name="Shape" type="CollisionShape3D" parent="Canopy/Pillars/SaadPlaza/Body" unique_id=618577027]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.9, 0)
+shape = SubResource("CylinderShape3D_56")
+
+[node name="SaadRear" type="Node3D" parent="Canopy/Pillars" unique_id=1271813907]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.3, 0.2, 8.025)
+
+[node name="Shaft" type="MeshInstance3D" parent="Canopy/Pillars/SaadRear" unique_id=1500982101]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.9, 0)
+material_override = SubResource("StandardMaterial3D_3")
+mesh = SubResource("CylinderMesh_53")
+
+[node name="Foot" type="MeshInstance3D" parent="Canopy/Pillars/SaadRear" unique_id=995812328]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.075, 0)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("CylinderMesh_54")
+
+[node name="Collar" type="MeshInstance3D" parent="Canopy/Pillars/SaadRear" unique_id=551435606]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.759, 0)
+material_override = SubResource("StandardMaterial3D_1")
+mesh = SubResource("CylinderMesh_55")
+
+[node name="Body" type="StaticBody3D" parent="Canopy/Pillars/SaadRear" unique_id=2087796070]
+collision_layer = 25
+collision_mask = 0
+
+[node name="Shape" type="CollisionShape3D" parent="Canopy/Pillars/SaadRear/Body" unique_id=1572092561]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.9, 0)
+shape = SubResource("CylinderShape3D_56")
+
+[node name="Saad01" type="Node3D" parent="Canopy/Pillars" unique_id=904105755]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.8, 0.2, 8.025)
+
+[node name="Shaft" type="MeshInstance3D" parent="Canopy/Pillars/Saad01" unique_id=744933724]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.9, 0)
+material_override = SubResource("StandardMaterial3D_3")
+mesh = SubResource("CylinderMesh_53")
+
+[node name="Foot" type="MeshInstance3D" parent="Canopy/Pillars/Saad01" unique_id=1230932376]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.075, 0)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("CylinderMesh_54")
+
+[node name="Collar" type="MeshInstance3D" parent="Canopy/Pillars/Saad01" unique_id=2115088084]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.759, 0)
+material_override = SubResource("StandardMaterial3D_1")
+mesh = SubResource("CylinderMesh_55")
+
+[node name="Body" type="StaticBody3D" parent="Canopy/Pillars/Saad01" unique_id=1311730373]
+collision_layer = 25
+collision_mask = 0
+
+[node name="Shape" type="CollisionShape3D" parent="Canopy/Pillars/Saad01/Body" unique_id=241979678]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.9, 0)
+shape = SubResource("CylinderShape3D_56")
+
+[node name="Saad02" type="Node3D" parent="Canopy/Pillars" unique_id=1765014660]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.8, 0.2, 8.025)
+
+[node name="Shaft" type="MeshInstance3D" parent="Canopy/Pillars/Saad02" unique_id=222808726]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.9, 0)
+material_override = SubResource("StandardMaterial3D_3")
+mesh = SubResource("CylinderMesh_53")
+
+[node name="Foot" type="MeshInstance3D" parent="Canopy/Pillars/Saad02" unique_id=1995208891]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.075, 0)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("CylinderMesh_54")
+
+[node name="Collar" type="MeshInstance3D" parent="Canopy/Pillars/Saad02" unique_id=1774345173]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.759, 0)
+material_override = SubResource("StandardMaterial3D_1")
+mesh = SubResource("CylinderMesh_55")
+
+[node name="Body" type="StaticBody3D" parent="Canopy/Pillars/Saad02" unique_id=735092133]
+collision_layer = 25
+collision_mask = 0
+
+[node name="Shape" type="CollisionShape3D" parent="Canopy/Pillars/Saad02/Body" unique_id=1650154780]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.9, 0)
+shape = SubResource("CylinderShape3D_56")
+
+[node name="Saad03" type="Node3D" parent="Canopy/Pillars" unique_id=150705072]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14.8, 0.2, 8.025)
+
+[node name="Shaft" type="MeshInstance3D" parent="Canopy/Pillars/Saad03" unique_id=1818557257]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.9, 0)
+material_override = SubResource("StandardMaterial3D_3")
+mesh = SubResource("CylinderMesh_53")
+
+[node name="Foot" type="MeshInstance3D" parent="Canopy/Pillars/Saad03" unique_id=777888230]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.075, 0)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("CylinderMesh_54")
+
+[node name="Collar" type="MeshInstance3D" parent="Canopy/Pillars/Saad03" unique_id=740789679]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.759, 0)
+material_override = SubResource("StandardMaterial3D_1")
+mesh = SubResource("CylinderMesh_55")
+
+[node name="Body" type="StaticBody3D" parent="Canopy/Pillars/Saad03" unique_id=278254191]
+collision_layer = 25
+collision_mask = 0
+
+[node name="Shape" type="CollisionShape3D" parent="Canopy/Pillars/Saad03/Body" unique_id=1651311420]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.9, 0)
+shape = SubResource("CylinderShape3D_56")
+
+[node name="Saad04" type="Node3D" parent="Canopy/Pillars" unique_id=2074498774]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 21.8, 0.2, 8.025)
+
+[node name="Shaft" type="MeshInstance3D" parent="Canopy/Pillars/Saad04" unique_id=2143705197]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.9, 0)
+material_override = SubResource("StandardMaterial3D_3")
+mesh = SubResource("CylinderMesh_53")
+
+[node name="Foot" type="MeshInstance3D" parent="Canopy/Pillars/Saad04" unique_id=77261384]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.075, 0)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("CylinderMesh_54")
+
+[node name="Collar" type="MeshInstance3D" parent="Canopy/Pillars/Saad04" unique_id=2072618535]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.759, 0)
+material_override = SubResource("StandardMaterial3D_1")
+mesh = SubResource("CylinderMesh_55")
+
+[node name="Body" type="StaticBody3D" parent="Canopy/Pillars/Saad04" unique_id=1007647512]
+collision_layer = 25
+collision_mask = 0
+
+[node name="Shape" type="CollisionShape3D" parent="Canopy/Pillars/Saad04/Body" unique_id=1513691484]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.9, 0)
+shape = SubResource("CylinderShape3D_56")
+
+[node name="Saad05" type="Node3D" parent="Canopy/Pillars" unique_id=663804131]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 28.8, 0.2, 8.025)
+
+[node name="Shaft" type="MeshInstance3D" parent="Canopy/Pillars/Saad05" unique_id=82254584]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.9, 0)
+material_override = SubResource("StandardMaterial3D_3")
+mesh = SubResource("CylinderMesh_53")
+
+[node name="Foot" type="MeshInstance3D" parent="Canopy/Pillars/Saad05" unique_id=939271319]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.075, 0)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("CylinderMesh_54")
+
+[node name="Collar" type="MeshInstance3D" parent="Canopy/Pillars/Saad05" unique_id=1321219830]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.759, 0)
+material_override = SubResource("StandardMaterial3D_1")
+mesh = SubResource("CylinderMesh_55")
+
+[node name="Body" type="StaticBody3D" parent="Canopy/Pillars/Saad05" unique_id=1552168643]
+collision_layer = 25
+collision_mask = 0
+
+[node name="Shape" type="CollisionShape3D" parent="Canopy/Pillars/Saad05/Body" unique_id=1347288904]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.9, 0)
+shape = SubResource("CylinderShape3D_56")
+
+[node name="Saad06" type="Node3D" parent="Canopy/Pillars" unique_id=948437807]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 35.8, 0.2, 8.025)
+
+[node name="Shaft" type="MeshInstance3D" parent="Canopy/Pillars/Saad06" unique_id=1303264860]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.9, 0)
+material_override = SubResource("StandardMaterial3D_3")
+mesh = SubResource("CylinderMesh_53")
+
+[node name="Foot" type="MeshInstance3D" parent="Canopy/Pillars/Saad06" unique_id=1388425635]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.075, 0)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("CylinderMesh_54")
+
+[node name="Collar" type="MeshInstance3D" parent="Canopy/Pillars/Saad06" unique_id=836386883]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.759, 0)
+material_override = SubResource("StandardMaterial3D_1")
+mesh = SubResource("CylinderMesh_55")
+
+[node name="Body" type="StaticBody3D" parent="Canopy/Pillars/Saad06" unique_id=463580477]
+collision_layer = 25
+collision_mask = 0
+
+[node name="Shape" type="CollisionShape3D" parent="Canopy/Pillars/Saad06/Body" unique_id=1170428788]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.9, 0)
+shape = SubResource("CylinderShape3D_56")
+
+[node name="Saad07" type="Node3D" parent="Canopy/Pillars" unique_id=28840746]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 42.8, 0.2, 8.025)
+
+[node name="Shaft" type="MeshInstance3D" parent="Canopy/Pillars/Saad07" unique_id=2082509492]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.9, 0)
+material_override = SubResource("StandardMaterial3D_3")
+mesh = SubResource("CylinderMesh_53")
+
+[node name="Foot" type="MeshInstance3D" parent="Canopy/Pillars/Saad07" unique_id=1812516805]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.075, 0)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("CylinderMesh_54")
+
+[node name="Collar" type="MeshInstance3D" parent="Canopy/Pillars/Saad07" unique_id=992476656]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.759, 0)
+material_override = SubResource("StandardMaterial3D_1")
+mesh = SubResource("CylinderMesh_55")
+
+[node name="Body" type="StaticBody3D" parent="Canopy/Pillars/Saad07" unique_id=991754584]
+collision_layer = 25
+collision_mask = 0
+
+[node name="Shape" type="CollisionShape3D" parent="Canopy/Pillars/Saad07/Body" unique_id=860551041]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.9, 0)
+shape = SubResource("CylinderShape3D_56")
+
+[node name="Downlights" type="Node3D" parent="Canopy" unique_id=1613282807]
+
+[node name="BahriArc" type="Node3D" parent="Canopy/Downlights" unique_id=1873828501]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11.38, 4, -2.12)
+
+[node name="Bezel" type="MeshInstance3D" parent="Canopy/Downlights/BahriArc" unique_id=955607749]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.035, 0)
+material_override = SubResource("StandardMaterial3D_9")
+mesh = SubResource("CylinderMesh_57")
+
+[node name="Diffuser" type="MeshInstance3D" parent="Canopy/Downlights/BahriArc" unique_id=1376862042]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.1, 0)
+material_override = SubResource("StandardMaterial3D_16")
+mesh = SubResource("CylinderMesh_58")
+
+[node name="BahriOuter" type="Node3D" parent="Canopy/Downlights" unique_id=1535749162]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8, 4, -4.88)
+
+[node name="Bezel" type="MeshInstance3D" parent="Canopy/Downlights/BahriOuter" unique_id=1576141885]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.035, 0)
+material_override = SubResource("StandardMaterial3D_9")
+mesh = SubResource("CylinderMesh_57")
+
+[node name="Diffuser" type="MeshInstance3D" parent="Canopy/Downlights/BahriOuter" unique_id=1488674088]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.1, 0)
+material_override = SubResource("StandardMaterial3D_16")
+mesh = SubResource("CylinderMesh_58")
+
+[node name="BahriPassage" type="Node3D" parent="Canopy/Downlights" unique_id=1104688508]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.3, 4, -4.025)
+
+[node name="Bezel" type="MeshInstance3D" parent="Canopy/Downlights/BahriPassage" unique_id=492840338]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.035, 0)
+material_override = SubResource("StandardMaterial3D_9")
+mesh = SubResource("CylinderMesh_57")
+
+[node name="Diffuser" type="MeshInstance3D" parent="Canopy/Downlights/BahriPassage" unique_id=755673861]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.1, 0)
+material_override = SubResource("StandardMaterial3D_16")
+mesh = SubResource("CylinderMesh_58")
+
+[node name="BahriCorner" type="Node3D" parent="Canopy/Downlights" unique_id=1222913263]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.9, 4, -4.025)
+
+[node name="Bezel" type="MeshInstance3D" parent="Canopy/Downlights/BahriCorner" unique_id=879150460]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.035, 0)
+material_override = SubResource("StandardMaterial3D_9")
+mesh = SubResource("CylinderMesh_57")
+
+[node name="Diffuser" type="MeshInstance3D" parent="Canopy/Downlights/BahriCorner" unique_id=810199258]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.1, 0)
+material_override = SubResource("StandardMaterial3D_16")
+mesh = SubResource("CylinderMesh_58")
+
+[node name="Bahri01_1" type="Node3D" parent="Canopy/Downlights" unique_id=880829198]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.8, 4, -5.665)
+
+[node name="Bezel" type="MeshInstance3D" parent="Canopy/Downlights/Bahri01_1" unique_id=32482798]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.035, 0)
+material_override = SubResource("StandardMaterial3D_9")
+mesh = SubResource("CylinderMesh_57")
+
+[node name="Diffuser" type="MeshInstance3D" parent="Canopy/Downlights/Bahri01_1" unique_id=1036189341]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.1, 0)
+material_override = SubResource("StandardMaterial3D_16")
+mesh = SubResource("CylinderMesh_58")
+
+[node name="Bahri01_3" type="Node3D" parent="Canopy/Downlights" unique_id=340153961]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.8, 4, -2.385)
+
+[node name="Bezel" type="MeshInstance3D" parent="Canopy/Downlights/Bahri01_3" unique_id=1714728398]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.035, 0)
+material_override = SubResource("StandardMaterial3D_9")
+mesh = SubResource("CylinderMesh_57")
+
+[node name="Diffuser" type="MeshInstance3D" parent="Canopy/Downlights/Bahri01_3" unique_id=1192995232]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.1, 0)
+material_override = SubResource("StandardMaterial3D_16")
+mesh = SubResource("CylinderMesh_58")
+
+[node name="Bahri02_1" type="Node3D" parent="Canopy/Downlights" unique_id=97542543]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.3, 4, -5.665)
+
+[node name="Bezel" type="MeshInstance3D" parent="Canopy/Downlights/Bahri02_1" unique_id=121604917]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.035, 0)
+material_override = SubResource("StandardMaterial3D_9")
+mesh = SubResource("CylinderMesh_57")
+
+[node name="Diffuser" type="MeshInstance3D" parent="Canopy/Downlights/Bahri02_1" unique_id=1226758041]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.1, 0)
+material_override = SubResource("StandardMaterial3D_16")
+mesh = SubResource("CylinderMesh_58")
+
+[node name="Bahri02_3" type="Node3D" parent="Canopy/Downlights" unique_id=346627013]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.3, 4, -2.385)
+
+[node name="Bezel" type="MeshInstance3D" parent="Canopy/Downlights/Bahri02_3" unique_id=1673793732]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.035, 0)
+material_override = SubResource("StandardMaterial3D_9")
+mesh = SubResource("CylinderMesh_57")
+
+[node name="Diffuser" type="MeshInstance3D" parent="Canopy/Downlights/Bahri02_3" unique_id=946069073]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.1, 0)
+material_override = SubResource("StandardMaterial3D_16")
+mesh = SubResource("CylinderMesh_58")
+
+[node name="Bahri03_1" type="Node3D" parent="Canopy/Downlights" unique_id=758811329]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.8, 4, -5.665)
+
+[node name="Bezel" type="MeshInstance3D" parent="Canopy/Downlights/Bahri03_1" unique_id=299951423]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.035, 0)
+material_override = SubResource("StandardMaterial3D_9")
+mesh = SubResource("CylinderMesh_57")
+
+[node name="Diffuser" type="MeshInstance3D" parent="Canopy/Downlights/Bahri03_1" unique_id=601815992]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.1, 0)
+material_override = SubResource("StandardMaterial3D_16")
+mesh = SubResource("CylinderMesh_58")
+
+[node name="Bahri03_3" type="Node3D" parent="Canopy/Downlights" unique_id=341638647]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.8, 4, -2.385)
+
+[node name="Bezel" type="MeshInstance3D" parent="Canopy/Downlights/Bahri03_3" unique_id=1987800305]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.035, 0)
+material_override = SubResource("StandardMaterial3D_9")
+mesh = SubResource("CylinderMesh_57")
+
+[node name="Diffuser" type="MeshInstance3D" parent="Canopy/Downlights/Bahri03_3" unique_id=662224487]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.1, 0)
+material_override = SubResource("StandardMaterial3D_16")
+mesh = SubResource("CylinderMesh_58")
+
+[node name="Bahri04_1" type="Node3D" parent="Canopy/Downlights" unique_id=2098534820]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11.3, 4, -5.665)
+
+[node name="Bezel" type="MeshInstance3D" parent="Canopy/Downlights/Bahri04_1" unique_id=1063648524]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.035, 0)
+material_override = SubResource("StandardMaterial3D_9")
+mesh = SubResource("CylinderMesh_57")
+
+[node name="Diffuser" type="MeshInstance3D" parent="Canopy/Downlights/Bahri04_1" unique_id=450881355]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.1, 0)
+material_override = SubResource("StandardMaterial3D_16")
+mesh = SubResource("CylinderMesh_58")
+
+[node name="Bahri04_3" type="Node3D" parent="Canopy/Downlights" unique_id=882408803]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11.3, 4, -2.385)
+
+[node name="Bezel" type="MeshInstance3D" parent="Canopy/Downlights/Bahri04_3" unique_id=1425104081]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.035, 0)
+material_override = SubResource("StandardMaterial3D_9")
+mesh = SubResource("CylinderMesh_57")
+
+[node name="Diffuser" type="MeshInstance3D" parent="Canopy/Downlights/Bahri04_3" unique_id=1243061696]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.1, 0)
+material_override = SubResource("StandardMaterial3D_16")
+mesh = SubResource("CylinderMesh_58")
+
+[node name="Bahri05_1" type="Node3D" parent="Canopy/Downlights" unique_id=1280399615]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14.8, 4, -5.665)
+
+[node name="Bezel" type="MeshInstance3D" parent="Canopy/Downlights/Bahri05_1" unique_id=1478889073]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.035, 0)
+material_override = SubResource("StandardMaterial3D_9")
+mesh = SubResource("CylinderMesh_57")
+
+[node name="Diffuser" type="MeshInstance3D" parent="Canopy/Downlights/Bahri05_1" unique_id=557278027]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.1, 0)
+material_override = SubResource("StandardMaterial3D_16")
+mesh = SubResource("CylinderMesh_58")
+
+[node name="Bahri05_3" type="Node3D" parent="Canopy/Downlights" unique_id=118972731]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14.8, 4, -2.385)
+
+[node name="Bezel" type="MeshInstance3D" parent="Canopy/Downlights/Bahri05_3" unique_id=1245352977]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.035, 0)
+material_override = SubResource("StandardMaterial3D_9")
+mesh = SubResource("CylinderMesh_57")
+
+[node name="Diffuser" type="MeshInstance3D" parent="Canopy/Downlights/Bahri05_3" unique_id=294014822]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.1, 0)
+material_override = SubResource("StandardMaterial3D_16")
+mesh = SubResource("CylinderMesh_58")
+
+[node name="Bahri06_1" type="Node3D" parent="Canopy/Downlights" unique_id=1926492373]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 18.3, 4, -5.665)
+
+[node name="Bezel" type="MeshInstance3D" parent="Canopy/Downlights/Bahri06_1" unique_id=786903773]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.035, 0)
+material_override = SubResource("StandardMaterial3D_9")
+mesh = SubResource("CylinderMesh_57")
+
+[node name="Diffuser" type="MeshInstance3D" parent="Canopy/Downlights/Bahri06_1" unique_id=205712455]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.1, 0)
+material_override = SubResource("StandardMaterial3D_16")
+mesh = SubResource("CylinderMesh_58")
+
+[node name="Bahri06_3" type="Node3D" parent="Canopy/Downlights" unique_id=952524328]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 18.3, 4, -2.385)
+
+[node name="Bezel" type="MeshInstance3D" parent="Canopy/Downlights/Bahri06_3" unique_id=1068691616]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.035, 0)
+material_override = SubResource("StandardMaterial3D_9")
+mesh = SubResource("CylinderMesh_57")
+
+[node name="Diffuser" type="MeshInstance3D" parent="Canopy/Downlights/Bahri06_3" unique_id=81312973]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.1, 0)
+material_override = SubResource("StandardMaterial3D_16")
+mesh = SubResource("CylinderMesh_58")
+
+[node name="Glow" type="OmniLight3D" parent="Canopy/Downlights/Bahri06_3" unique_id=1123727592]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.48, 0)
+light_color = Color(1, 0.87, 0.71, 1)
+light_energy = 0.63
+distance_fade_enabled = true
+distance_fade_begin = 53.0
+distance_fade_length = 14.0
+omni_range = 8.8
+omni_attenuation = 0.91
+
+[node name="Bahri07_1" type="Node3D" parent="Canopy/Downlights" unique_id=457214755]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 21.8, 4, -5.665)
+
+[node name="Bezel" type="MeshInstance3D" parent="Canopy/Downlights/Bahri07_1" unique_id=1522779606]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.035, 0)
+material_override = SubResource("StandardMaterial3D_9")
+mesh = SubResource("CylinderMesh_57")
+
+[node name="Diffuser" type="MeshInstance3D" parent="Canopy/Downlights/Bahri07_1" unique_id=976904819]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.1, 0)
+material_override = SubResource("StandardMaterial3D_16")
+mesh = SubResource("CylinderMesh_58")
+
+[node name="Bahri07_3" type="Node3D" parent="Canopy/Downlights" unique_id=190818041]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 21.8, 4, -2.385)
+
+[node name="Bezel" type="MeshInstance3D" parent="Canopy/Downlights/Bahri07_3" unique_id=1754672470]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.035, 0)
+material_override = SubResource("StandardMaterial3D_9")
+mesh = SubResource("CylinderMesh_57")
+
+[node name="Diffuser" type="MeshInstance3D" parent="Canopy/Downlights/Bahri07_3" unique_id=773303680]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.1, 0)
+material_override = SubResource("StandardMaterial3D_16")
+mesh = SubResource("CylinderMesh_58")
+
+[node name="Bahri08_1" type="Node3D" parent="Canopy/Downlights" unique_id=1906195699]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 25.3, 4, -5.665)
+
+[node name="Bezel" type="MeshInstance3D" parent="Canopy/Downlights/Bahri08_1" unique_id=1734685826]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.035, 0)
+material_override = SubResource("StandardMaterial3D_9")
+mesh = SubResource("CylinderMesh_57")
+
+[node name="Diffuser" type="MeshInstance3D" parent="Canopy/Downlights/Bahri08_1" unique_id=1657508413]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.1, 0)
+material_override = SubResource("StandardMaterial3D_16")
+mesh = SubResource("CylinderMesh_58")
+
+[node name="Bahri08_3" type="Node3D" parent="Canopy/Downlights" unique_id=185879837]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 25.3, 4, -2.385)
+
+[node name="Bezel" type="MeshInstance3D" parent="Canopy/Downlights/Bahri08_3" unique_id=1397277957]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.035, 0)
+material_override = SubResource("StandardMaterial3D_9")
+mesh = SubResource("CylinderMesh_57")
+
+[node name="Diffuser" type="MeshInstance3D" parent="Canopy/Downlights/Bahri08_3" unique_id=2008847125]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.1, 0)
+material_override = SubResource("StandardMaterial3D_16")
+mesh = SubResource("CylinderMesh_58")
+
+[node name="Bahri09_1" type="Node3D" parent="Canopy/Downlights" unique_id=1159274938]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 28.8, 4, -5.665)
+
+[node name="Bezel" type="MeshInstance3D" parent="Canopy/Downlights/Bahri09_1" unique_id=1571799581]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.035, 0)
+material_override = SubResource("StandardMaterial3D_9")
+mesh = SubResource("CylinderMesh_57")
+
+[node name="Diffuser" type="MeshInstance3D" parent="Canopy/Downlights/Bahri09_1" unique_id=1271627977]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.1, 0)
+material_override = SubResource("StandardMaterial3D_16")
+mesh = SubResource("CylinderMesh_58")
+
+[node name="Bahri09_3" type="Node3D" parent="Canopy/Downlights" unique_id=1241483356]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 28.8, 4, -2.385)
+
+[node name="Bezel" type="MeshInstance3D" parent="Canopy/Downlights/Bahri09_3" unique_id=1944105661]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.035, 0)
+material_override = SubResource("StandardMaterial3D_9")
+mesh = SubResource("CylinderMesh_57")
+
+[node name="Diffuser" type="MeshInstance3D" parent="Canopy/Downlights/Bahri09_3" unique_id=1498417650]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.1, 0)
+material_override = SubResource("StandardMaterial3D_16")
+mesh = SubResource("CylinderMesh_58")
+
+[node name="Bahri10_1" type="Node3D" parent="Canopy/Downlights" unique_id=1326378963]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 32.3, 4, -5.665)
+
+[node name="Bezel" type="MeshInstance3D" parent="Canopy/Downlights/Bahri10_1" unique_id=1616707993]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.035, 0)
+material_override = SubResource("StandardMaterial3D_9")
+mesh = SubResource("CylinderMesh_57")
+
+[node name="Diffuser" type="MeshInstance3D" parent="Canopy/Downlights/Bahri10_1" unique_id=1159273293]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.1, 0)
+material_override = SubResource("StandardMaterial3D_16")
+mesh = SubResource("CylinderMesh_58")
+
+[node name="Bahri10_3" type="Node3D" parent="Canopy/Downlights" unique_id=1534238189]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 32.3, 4, -2.385)
+
+[node name="Bezel" type="MeshInstance3D" parent="Canopy/Downlights/Bahri10_3" unique_id=1331666866]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.035, 0)
+material_override = SubResource("StandardMaterial3D_9")
+mesh = SubResource("CylinderMesh_57")
+
+[node name="Diffuser" type="MeshInstance3D" parent="Canopy/Downlights/Bahri10_3" unique_id=1758895821]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.1, 0)
+material_override = SubResource("StandardMaterial3D_16")
+mesh = SubResource("CylinderMesh_58")
+
+[node name="Bahri11_1" type="Node3D" parent="Canopy/Downlights" unique_id=1760611269]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 35.8, 4, -5.665)
+
+[node name="Bezel" type="MeshInstance3D" parent="Canopy/Downlights/Bahri11_1" unique_id=816121004]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.035, 0)
+material_override = SubResource("StandardMaterial3D_9")
+mesh = SubResource("CylinderMesh_57")
+
+[node name="Diffuser" type="MeshInstance3D" parent="Canopy/Downlights/Bahri11_1" unique_id=1595362877]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.1, 0)
+material_override = SubResource("StandardMaterial3D_16")
+mesh = SubResource("CylinderMesh_58")
+
+[node name="Bahri11_3" type="Node3D" parent="Canopy/Downlights" unique_id=799556190]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 35.8, 4, -2.385)
+
+[node name="Bezel" type="MeshInstance3D" parent="Canopy/Downlights/Bahri11_3" unique_id=2035832500]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.035, 0)
+material_override = SubResource("StandardMaterial3D_9")
+mesh = SubResource("CylinderMesh_57")
+
+[node name="Diffuser" type="MeshInstance3D" parent="Canopy/Downlights/Bahri11_3" unique_id=1293069432]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.1, 0)
+material_override = SubResource("StandardMaterial3D_16")
+mesh = SubResource("CylinderMesh_58")
+
+[node name="Bahri12_1" type="Node3D" parent="Canopy/Downlights" unique_id=1804899225]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 39.3, 4, -5.665)
+
+[node name="Bezel" type="MeshInstance3D" parent="Canopy/Downlights/Bahri12_1" unique_id=868054952]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.035, 0)
+material_override = SubResource("StandardMaterial3D_9")
+mesh = SubResource("CylinderMesh_57")
+
+[node name="Diffuser" type="MeshInstance3D" parent="Canopy/Downlights/Bahri12_1" unique_id=428436062]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.1, 0)
+material_override = SubResource("StandardMaterial3D_16")
+mesh = SubResource("CylinderMesh_58")
+
+[node name="Bahri12_3" type="Node3D" parent="Canopy/Downlights" unique_id=1146456460]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 39.3, 4, -2.385)
+
+[node name="Bezel" type="MeshInstance3D" parent="Canopy/Downlights/Bahri12_3" unique_id=1202137037]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.035, 0)
+material_override = SubResource("StandardMaterial3D_9")
+mesh = SubResource("CylinderMesh_57")
+
+[node name="Diffuser" type="MeshInstance3D" parent="Canopy/Downlights/Bahri12_3" unique_id=1411247588]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.1, 0)
+material_override = SubResource("StandardMaterial3D_16")
+mesh = SubResource("CylinderMesh_58")
+
+[node name="Bahri13_1" type="Node3D" parent="Canopy/Downlights" unique_id=1414955264]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 42.8, 4, -5.665)
+
+[node name="Bezel" type="MeshInstance3D" parent="Canopy/Downlights/Bahri13_1" unique_id=1714010622]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.035, 0)
+material_override = SubResource("StandardMaterial3D_9")
+mesh = SubResource("CylinderMesh_57")
+
+[node name="Diffuser" type="MeshInstance3D" parent="Canopy/Downlights/Bahri13_1" unique_id=1947653878]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.1, 0)
+material_override = SubResource("StandardMaterial3D_16")
+mesh = SubResource("CylinderMesh_58")
+
+[node name="Bahri13_3" type="Node3D" parent="Canopy/Downlights" unique_id=1618840696]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 42.8, 4, -2.385)
+
+[node name="Bezel" type="MeshInstance3D" parent="Canopy/Downlights/Bahri13_3" unique_id=1878586266]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.035, 0)
+material_override = SubResource("StandardMaterial3D_9")
+mesh = SubResource("CylinderMesh_57")
+
+[node name="Diffuser" type="MeshInstance3D" parent="Canopy/Downlights/Bahri13_3" unique_id=212017282]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.1, 0)
+material_override = SubResource("StandardMaterial3D_16")
+mesh = SubResource("CylinderMesh_58")
+
+[node name="SaadArc" type="Node3D" parent="Canopy/Downlights" unique_id=580216273]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11.38, 4, 6.12)
+
+[node name="Bezel" type="MeshInstance3D" parent="Canopy/Downlights/SaadArc" unique_id=218285896]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.035, 0)
+material_override = SubResource("StandardMaterial3D_9")
+mesh = SubResource("CylinderMesh_57")
+
+[node name="Diffuser" type="MeshInstance3D" parent="Canopy/Downlights/SaadArc" unique_id=1914898642]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.1, 0)
+material_override = SubResource("StandardMaterial3D_16")
+mesh = SubResource("CylinderMesh_58")
+
+[node name="SaadOuter" type="Node3D" parent="Canopy/Downlights" unique_id=672452206]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8, 4, 8.88)
+
+[node name="Bezel" type="MeshInstance3D" parent="Canopy/Downlights/SaadOuter" unique_id=2124541755]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.035, 0)
+material_override = SubResource("StandardMaterial3D_9")
+mesh = SubResource("CylinderMesh_57")
+
+[node name="Diffuser" type="MeshInstance3D" parent="Canopy/Downlights/SaadOuter" unique_id=1919425292]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.1, 0)
+material_override = SubResource("StandardMaterial3D_16")
+mesh = SubResource("CylinderMesh_58")
+
+[node name="SaadPassage" type="Node3D" parent="Canopy/Downlights" unique_id=728957689]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.3, 4, 8.025)
+
+[node name="Bezel" type="MeshInstance3D" parent="Canopy/Downlights/SaadPassage" unique_id=491564428]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.035, 0)
+material_override = SubResource("StandardMaterial3D_9")
+mesh = SubResource("CylinderMesh_57")
+
+[node name="Diffuser" type="MeshInstance3D" parent="Canopy/Downlights/SaadPassage" unique_id=1695328196]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.1, 0)
+material_override = SubResource("StandardMaterial3D_16")
+mesh = SubResource("CylinderMesh_58")
+
+[node name="SaadCorner" type="Node3D" parent="Canopy/Downlights" unique_id=104224557]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.9, 4, 8.025)
+
+[node name="Bezel" type="MeshInstance3D" parent="Canopy/Downlights/SaadCorner" unique_id=810256573]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.035, 0)
+material_override = SubResource("StandardMaterial3D_9")
+mesh = SubResource("CylinderMesh_57")
+
+[node name="Diffuser" type="MeshInstance3D" parent="Canopy/Downlights/SaadCorner" unique_id=1542996202]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.1, 0)
+material_override = SubResource("StandardMaterial3D_16")
+mesh = SubResource("CylinderMesh_58")
+
+[node name="Saad01_1" type="Node3D" parent="Canopy/Downlights" unique_id=110422629]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.8, 4, 6.385)
+
+[node name="Bezel" type="MeshInstance3D" parent="Canopy/Downlights/Saad01_1" unique_id=1757572262]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.035, 0)
+material_override = SubResource("StandardMaterial3D_9")
+mesh = SubResource("CylinderMesh_57")
+
+[node name="Diffuser" type="MeshInstance3D" parent="Canopy/Downlights/Saad01_1" unique_id=777271606]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.1, 0)
+material_override = SubResource("StandardMaterial3D_16")
+mesh = SubResource("CylinderMesh_58")
+
+[node name="Saad01_3" type="Node3D" parent="Canopy/Downlights" unique_id=935273]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.8, 4, 9.665)
+
+[node name="Bezel" type="MeshInstance3D" parent="Canopy/Downlights/Saad01_3" unique_id=1895769227]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.035, 0)
+material_override = SubResource("StandardMaterial3D_9")
+mesh = SubResource("CylinderMesh_57")
+
+[node name="Diffuser" type="MeshInstance3D" parent="Canopy/Downlights/Saad01_3" unique_id=816012808]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.1, 0)
+material_override = SubResource("StandardMaterial3D_16")
+mesh = SubResource("CylinderMesh_58")
+
+[node name="Saad02_1" type="Node3D" parent="Canopy/Downlights" unique_id=1857529839]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.3, 4, 6.385)
+
+[node name="Bezel" type="MeshInstance3D" parent="Canopy/Downlights/Saad02_1" unique_id=1227693799]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.035, 0)
+material_override = SubResource("StandardMaterial3D_9")
+mesh = SubResource("CylinderMesh_57")
+
+[node name="Diffuser" type="MeshInstance3D" parent="Canopy/Downlights/Saad02_1" unique_id=1681406258]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.1, 0)
+material_override = SubResource("StandardMaterial3D_16")
+mesh = SubResource("CylinderMesh_58")
+
+[node name="Saad02_3" type="Node3D" parent="Canopy/Downlights" unique_id=613392094]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.3, 4, 9.665)
+
+[node name="Bezel" type="MeshInstance3D" parent="Canopy/Downlights/Saad02_3" unique_id=1473465114]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.035, 0)
+material_override = SubResource("StandardMaterial3D_9")
+mesh = SubResource("CylinderMesh_57")
+
+[node name="Diffuser" type="MeshInstance3D" parent="Canopy/Downlights/Saad02_3" unique_id=187862136]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.1, 0)
+material_override = SubResource("StandardMaterial3D_16")
+mesh = SubResource("CylinderMesh_58")
+
+[node name="Saad03_1" type="Node3D" parent="Canopy/Downlights" unique_id=1061835923]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.8, 4, 6.385)
+
+[node name="Bezel" type="MeshInstance3D" parent="Canopy/Downlights/Saad03_1" unique_id=994150496]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.035, 0)
+material_override = SubResource("StandardMaterial3D_9")
+mesh = SubResource("CylinderMesh_57")
+
+[node name="Diffuser" type="MeshInstance3D" parent="Canopy/Downlights/Saad03_1" unique_id=1848352315]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.1, 0)
+material_override = SubResource("StandardMaterial3D_16")
+mesh = SubResource("CylinderMesh_58")
+
+[node name="Saad03_3" type="Node3D" parent="Canopy/Downlights" unique_id=1261127939]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.8, 4, 9.665)
+
+[node name="Bezel" type="MeshInstance3D" parent="Canopy/Downlights/Saad03_3" unique_id=1109008837]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.035, 0)
+material_override = SubResource("StandardMaterial3D_9")
+mesh = SubResource("CylinderMesh_57")
+
+[node name="Diffuser" type="MeshInstance3D" parent="Canopy/Downlights/Saad03_3" unique_id=1014880081]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.1, 0)
+material_override = SubResource("StandardMaterial3D_16")
+mesh = SubResource("CylinderMesh_58")
+
+[node name="Saad04_1" type="Node3D" parent="Canopy/Downlights" unique_id=1324439478]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11.3, 4, 6.385)
+
+[node name="Bezel" type="MeshInstance3D" parent="Canopy/Downlights/Saad04_1" unique_id=261915153]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.035, 0)
+material_override = SubResource("StandardMaterial3D_9")
+mesh = SubResource("CylinderMesh_57")
+
+[node name="Diffuser" type="MeshInstance3D" parent="Canopy/Downlights/Saad04_1" unique_id=306888343]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.1, 0)
+material_override = SubResource("StandardMaterial3D_16")
+mesh = SubResource("CylinderMesh_58")
+
+[node name="Saad04_3" type="Node3D" parent="Canopy/Downlights" unique_id=376831097]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11.3, 4, 9.665)
+
+[node name="Bezel" type="MeshInstance3D" parent="Canopy/Downlights/Saad04_3" unique_id=610059718]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.035, 0)
+material_override = SubResource("StandardMaterial3D_9")
+mesh = SubResource("CylinderMesh_57")
+
+[node name="Diffuser" type="MeshInstance3D" parent="Canopy/Downlights/Saad04_3" unique_id=1423273299]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.1, 0)
+material_override = SubResource("StandardMaterial3D_16")
+mesh = SubResource("CylinderMesh_58")
+
+[node name="Saad05_1" type="Node3D" parent="Canopy/Downlights" unique_id=1115464785]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14.8, 4, 6.385)
+
+[node name="Bezel" type="MeshInstance3D" parent="Canopy/Downlights/Saad05_1" unique_id=2136548106]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.035, 0)
+material_override = SubResource("StandardMaterial3D_9")
+mesh = SubResource("CylinderMesh_57")
+
+[node name="Diffuser" type="MeshInstance3D" parent="Canopy/Downlights/Saad05_1" unique_id=350594995]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.1, 0)
+material_override = SubResource("StandardMaterial3D_16")
+mesh = SubResource("CylinderMesh_58")
+
+[node name="Saad05_3" type="Node3D" parent="Canopy/Downlights" unique_id=547164450]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14.8, 4, 9.665)
+
+[node name="Bezel" type="MeshInstance3D" parent="Canopy/Downlights/Saad05_3" unique_id=296362660]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.035, 0)
+material_override = SubResource("StandardMaterial3D_9")
+mesh = SubResource("CylinderMesh_57")
+
+[node name="Diffuser" type="MeshInstance3D" parent="Canopy/Downlights/Saad05_3" unique_id=575342697]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.1, 0)
+material_override = SubResource("StandardMaterial3D_16")
+mesh = SubResource("CylinderMesh_58")
+
+[node name="Saad06_1" type="Node3D" parent="Canopy/Downlights" unique_id=2064402073]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 18.3, 4, 6.385)
+
+[node name="Bezel" type="MeshInstance3D" parent="Canopy/Downlights/Saad06_1" unique_id=644836200]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.035, 0)
+material_override = SubResource("StandardMaterial3D_9")
+mesh = SubResource("CylinderMesh_57")
+
+[node name="Diffuser" type="MeshInstance3D" parent="Canopy/Downlights/Saad06_1" unique_id=809397]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.1, 0)
+material_override = SubResource("StandardMaterial3D_16")
+mesh = SubResource("CylinderMesh_58")
+
+[node name="Glow" type="OmniLight3D" parent="Canopy/Downlights/Saad06_1" unique_id=1851238816]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.48, 0)
+light_color = Color(1, 0.87, 0.71, 1)
+light_energy = 0.63
+distance_fade_enabled = true
+distance_fade_begin = 53.0
+distance_fade_length = 14.0
+omni_range = 8.8
+omni_attenuation = 0.91
+
+[node name="Saad06_3" type="Node3D" parent="Canopy/Downlights" unique_id=1425764170]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 18.3, 4, 9.665)
+
+[node name="Bezel" type="MeshInstance3D" parent="Canopy/Downlights/Saad06_3" unique_id=1059450189]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.035, 0)
+material_override = SubResource("StandardMaterial3D_9")
+mesh = SubResource("CylinderMesh_57")
+
+[node name="Diffuser" type="MeshInstance3D" parent="Canopy/Downlights/Saad06_3" unique_id=1878158468]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.1, 0)
+material_override = SubResource("StandardMaterial3D_16")
+mesh = SubResource("CylinderMesh_58")
+
+[node name="Saad07_1" type="Node3D" parent="Canopy/Downlights" unique_id=1763455216]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 21.8, 4, 6.385)
+
+[node name="Bezel" type="MeshInstance3D" parent="Canopy/Downlights/Saad07_1" unique_id=1719237129]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.035, 0)
+material_override = SubResource("StandardMaterial3D_9")
+mesh = SubResource("CylinderMesh_57")
+
+[node name="Diffuser" type="MeshInstance3D" parent="Canopy/Downlights/Saad07_1" unique_id=21392105]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.1, 0)
+material_override = SubResource("StandardMaterial3D_16")
+mesh = SubResource("CylinderMesh_58")
+
+[node name="Saad07_3" type="Node3D" parent="Canopy/Downlights" unique_id=851823700]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 21.8, 4, 9.665)
+
+[node name="Bezel" type="MeshInstance3D" parent="Canopy/Downlights/Saad07_3" unique_id=910118620]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.035, 0)
+material_override = SubResource("StandardMaterial3D_9")
+mesh = SubResource("CylinderMesh_57")
+
+[node name="Diffuser" type="MeshInstance3D" parent="Canopy/Downlights/Saad07_3" unique_id=953449375]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.1, 0)
+material_override = SubResource("StandardMaterial3D_16")
+mesh = SubResource("CylinderMesh_58")
+
+[node name="Saad08_1" type="Node3D" parent="Canopy/Downlights" unique_id=28646608]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 25.3, 4, 6.385)
+
+[node name="Bezel" type="MeshInstance3D" parent="Canopy/Downlights/Saad08_1" unique_id=1849058536]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.035, 0)
+material_override = SubResource("StandardMaterial3D_9")
+mesh = SubResource("CylinderMesh_57")
+
+[node name="Diffuser" type="MeshInstance3D" parent="Canopy/Downlights/Saad08_1" unique_id=1576793866]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.1, 0)
+material_override = SubResource("StandardMaterial3D_16")
+mesh = SubResource("CylinderMesh_58")
+
+[node name="Saad08_3" type="Node3D" parent="Canopy/Downlights" unique_id=1132306621]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 25.3, 4, 9.665)
+
+[node name="Bezel" type="MeshInstance3D" parent="Canopy/Downlights/Saad08_3" unique_id=1277248936]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.035, 0)
+material_override = SubResource("StandardMaterial3D_9")
+mesh = SubResource("CylinderMesh_57")
+
+[node name="Diffuser" type="MeshInstance3D" parent="Canopy/Downlights/Saad08_3" unique_id=1794404921]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.1, 0)
+material_override = SubResource("StandardMaterial3D_16")
+mesh = SubResource("CylinderMesh_58")
+
+[node name="Saad09_1" type="Node3D" parent="Canopy/Downlights" unique_id=1976741173]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 28.8, 4, 6.385)
+
+[node name="Bezel" type="MeshInstance3D" parent="Canopy/Downlights/Saad09_1" unique_id=1989890530]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.035, 0)
+material_override = SubResource("StandardMaterial3D_9")
+mesh = SubResource("CylinderMesh_57")
+
+[node name="Diffuser" type="MeshInstance3D" parent="Canopy/Downlights/Saad09_1" unique_id=1322508464]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.1, 0)
+material_override = SubResource("StandardMaterial3D_16")
+mesh = SubResource("CylinderMesh_58")
+
+[node name="Saad09_3" type="Node3D" parent="Canopy/Downlights" unique_id=1498254953]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 28.8, 4, 9.665)
+
+[node name="Bezel" type="MeshInstance3D" parent="Canopy/Downlights/Saad09_3" unique_id=1554819476]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.035, 0)
+material_override = SubResource("StandardMaterial3D_9")
+mesh = SubResource("CylinderMesh_57")
+
+[node name="Diffuser" type="MeshInstance3D" parent="Canopy/Downlights/Saad09_3" unique_id=330221358]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.1, 0)
+material_override = SubResource("StandardMaterial3D_16")
+mesh = SubResource("CylinderMesh_58")
+
+[node name="Saad10_1" type="Node3D" parent="Canopy/Downlights" unique_id=1337391421]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 32.3, 4, 6.385)
+
+[node name="Bezel" type="MeshInstance3D" parent="Canopy/Downlights/Saad10_1" unique_id=372451991]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.035, 0)
+material_override = SubResource("StandardMaterial3D_9")
+mesh = SubResource("CylinderMesh_57")
+
+[node name="Diffuser" type="MeshInstance3D" parent="Canopy/Downlights/Saad10_1" unique_id=214586514]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.1, 0)
+material_override = SubResource("StandardMaterial3D_16")
+mesh = SubResource("CylinderMesh_58")
+
+[node name="Saad10_3" type="Node3D" parent="Canopy/Downlights" unique_id=1078487102]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 32.3, 4, 9.665)
+
+[node name="Bezel" type="MeshInstance3D" parent="Canopy/Downlights/Saad10_3" unique_id=1526167424]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.035, 0)
+material_override = SubResource("StandardMaterial3D_9")
+mesh = SubResource("CylinderMesh_57")
+
+[node name="Diffuser" type="MeshInstance3D" parent="Canopy/Downlights/Saad10_3" unique_id=1054069347]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.1, 0)
+material_override = SubResource("StandardMaterial3D_16")
+mesh = SubResource("CylinderMesh_58")
+
+[node name="Saad11_1" type="Node3D" parent="Canopy/Downlights" unique_id=1369201975]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 35.8, 4, 6.385)
+
+[node name="Bezel" type="MeshInstance3D" parent="Canopy/Downlights/Saad11_1" unique_id=921963206]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.035, 0)
+material_override = SubResource("StandardMaterial3D_9")
+mesh = SubResource("CylinderMesh_57")
+
+[node name="Diffuser" type="MeshInstance3D" parent="Canopy/Downlights/Saad11_1" unique_id=1619288025]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.1, 0)
+material_override = SubResource("StandardMaterial3D_16")
+mesh = SubResource("CylinderMesh_58")
+
+[node name="Saad11_3" type="Node3D" parent="Canopy/Downlights" unique_id=2021677323]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 35.8, 4, 9.665)
+
+[node name="Bezel" type="MeshInstance3D" parent="Canopy/Downlights/Saad11_3" unique_id=2075095974]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.035, 0)
+material_override = SubResource("StandardMaterial3D_9")
+mesh = SubResource("CylinderMesh_57")
+
+[node name="Diffuser" type="MeshInstance3D" parent="Canopy/Downlights/Saad11_3" unique_id=1558785435]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.1, 0)
+material_override = SubResource("StandardMaterial3D_16")
+mesh = SubResource("CylinderMesh_58")
+
+[node name="Saad12_1" type="Node3D" parent="Canopy/Downlights" unique_id=1761678281]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 39.3, 4, 6.385)
+
+[node name="Bezel" type="MeshInstance3D" parent="Canopy/Downlights/Saad12_1" unique_id=1263874546]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.035, 0)
+material_override = SubResource("StandardMaterial3D_9")
+mesh = SubResource("CylinderMesh_57")
+
+[node name="Diffuser" type="MeshInstance3D" parent="Canopy/Downlights/Saad12_1" unique_id=682091590]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.1, 0)
+material_override = SubResource("StandardMaterial3D_16")
+mesh = SubResource("CylinderMesh_58")
+
+[node name="Saad12_3" type="Node3D" parent="Canopy/Downlights" unique_id=666563856]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 39.3, 4, 9.665)
+
+[node name="Bezel" type="MeshInstance3D" parent="Canopy/Downlights/Saad12_3" unique_id=456500644]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.035, 0)
+material_override = SubResource("StandardMaterial3D_9")
+mesh = SubResource("CylinderMesh_57")
+
+[node name="Diffuser" type="MeshInstance3D" parent="Canopy/Downlights/Saad12_3" unique_id=2114282868]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.1, 0)
+material_override = SubResource("StandardMaterial3D_16")
+mesh = SubResource("CylinderMesh_58")
+
+[node name="Saad13_1" type="Node3D" parent="Canopy/Downlights" unique_id=1200379619]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 42.8, 4, 6.385)
+
+[node name="Bezel" type="MeshInstance3D" parent="Canopy/Downlights/Saad13_1" unique_id=788469800]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.035, 0)
+material_override = SubResource("StandardMaterial3D_9")
+mesh = SubResource("CylinderMesh_57")
+
+[node name="Diffuser" type="MeshInstance3D" parent="Canopy/Downlights/Saad13_1" unique_id=1250984368]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.1, 0)
+material_override = SubResource("StandardMaterial3D_16")
+mesh = SubResource("CylinderMesh_58")
+
+[node name="Saad13_3" type="Node3D" parent="Canopy/Downlights" unique_id=1790246777]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 42.8, 4, 9.665)
+
+[node name="Bezel" type="MeshInstance3D" parent="Canopy/Downlights/Saad13_3" unique_id=375087925]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.035, 0)
+material_override = SubResource("StandardMaterial3D_9")
+mesh = SubResource("CylinderMesh_57")
+
+[node name="Diffuser" type="MeshInstance3D" parent="Canopy/Downlights/Saad13_3" unique_id=1630363690]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.1, 0)
+material_override = SubResource("StandardMaterial3D_16")
+mesh = SubResource("CylinderMesh_58")
+
+[node name="Front1" type="Node3D" parent="Canopy/Downlights" unique_id=790978158]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -12.91328, 4, 0.05)
+
+[node name="Bezel" type="MeshInstance3D" parent="Canopy/Downlights/Front1" unique_id=842770203]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.035, 0)
+material_override = SubResource("StandardMaterial3D_9")
+mesh = SubResource("CylinderMesh_57")
+
+[node name="Diffuser" type="MeshInstance3D" parent="Canopy/Downlights/Front1" unique_id=191284503]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.1, 0)
+material_override = SubResource("StandardMaterial3D_16")
+mesh = SubResource("CylinderMesh_58")
+
+[node name="Front2" type="Node3D" parent="Canopy/Downlights" unique_id=807859652]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -13.15, 4, 2)
+
+[node name="Bezel" type="MeshInstance3D" parent="Canopy/Downlights/Front2" unique_id=1475058304]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.035, 0)
+material_override = SubResource("StandardMaterial3D_9")
+mesh = SubResource("CylinderMesh_57")
+
+[node name="Diffuser" type="MeshInstance3D" parent="Canopy/Downlights/Front2" unique_id=522196450]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.1, 0)
+material_override = SubResource("StandardMaterial3D_16")
+mesh = SubResource("CylinderMesh_58")
+
+[node name="Glow" type="OmniLight3D" parent="Canopy/Downlights/Front2" unique_id=894576331]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.48, 0)
+light_color = Color(1, 0.87, 0.71, 1)
+light_energy = 0.63
+distance_fade_enabled = true
+distance_fade_begin = 53.0
+distance_fade_length = 14.0
+omni_range = 8.8
+omni_attenuation = 0.91
+
+[node name="Front3" type="Node3D" parent="Canopy/Downlights" unique_id=2109893678]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -12.91328, 4, 3.95)
+
+[node name="Bezel" type="MeshInstance3D" parent="Canopy/Downlights/Front3" unique_id=964454177]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.035, 0)
+material_override = SubResource("StandardMaterial3D_9")
+mesh = SubResource("CylinderMesh_57")
+
+[node name="Diffuser" type="MeshInstance3D" parent="Canopy/Downlights/Front3" unique_id=1706160640]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.1, 0)
+material_override = SubResource("StandardMaterial3D_16")
+mesh = SubResource("CylinderMesh_58")
+
+[node name="Rear" type="Node3D" parent="Canopy/Downlights" unique_id=408577721]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.238, 4, 2)
+
+[node name="Bezel" type="MeshInstance3D" parent="Canopy/Downlights/Rear" unique_id=1975020393]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.035, 0)
+material_override = SubResource("StandardMaterial3D_9")
+mesh = SubResource("CylinderMesh_57")
+
+[node name="Diffuser" type="MeshInstance3D" parent="Canopy/Downlights/Rear" unique_id=22470268]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.1, 0)
+material_override = SubResource("StandardMaterial3D_16")
+mesh = SubResource("CylinderMesh_58")
+
+[node name="Glow" type="OmniLight3D" parent="Canopy/Downlights/Rear" unique_id=1164643367]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.48, 0)
+light_color = Color(1, 0.87, 0.71, 1)
+light_energy = 0.63
+distance_fade_enabled = true
+distance_fade_begin = 53.0
+distance_fade_length = 14.0
+omni_range = 8.8
+omni_attenuation = 0.91
+
+[node name="SaadArm" type="MeshInstance3D" parent="Canopy" unique_id=2102863696]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1, 4.8, 8.025)
+material_override = SubResource("StandardMaterial3D_1")
+mesh = ExtResource("10")
+
+[node name="Body" type="StaticBody3D" parent="Canopy/SaadArm" unique_id=224422049]
+collision_layer = 25
+collision_mask = 0
+
+[node name="Shape" type="CollisionShape3D" parent="Canopy/SaadArm/Body" unique_id=1062652476]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 22.85, -0.4, 0)
+shape = SubResource("BoxShape3D_52")
+
+[node name="Scupper01_1" type="Node3D" parent="Canopy/SaadArm" unique_id=326260142]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 1.16, -0.5, -2.53)
+
+[node name="Channel" type="MeshInstance3D" parent="Canopy/SaadArm/Scupper01_1" unique_id=1556506664]
+material_override = SubResource("StandardMaterial3D_1")
+mesh = SubResource("BoxMesh_60")
+
+[node name="Mouth" type="MeshInstance3D" parent="Canopy/SaadArm/Scupper01_1" unique_id=2088095894]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.014, 0.156)
+material_override = SubResource("StandardMaterial3D_11")
+mesh = SubResource("BoxMesh_61")
+
+[node name="Scupper01_3" type="Node3D" parent="Canopy/SaadArm" unique_id=1732406185]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.16, -0.5, 2.53)
+
+[node name="Channel" type="MeshInstance3D" parent="Canopy/SaadArm/Scupper01_3" unique_id=26526739]
+material_override = SubResource("StandardMaterial3D_1")
+mesh = SubResource("BoxMesh_60")
+
+[node name="Mouth" type="MeshInstance3D" parent="Canopy/SaadArm/Scupper01_3" unique_id=1329810770]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.014, 0.156)
+material_override = SubResource("StandardMaterial3D_11")
+mesh = SubResource("BoxMesh_61")
+
+[node name="Scupper02_1" type="Node3D" parent="Canopy/SaadArm" unique_id=178631250]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 8.16, -0.5, -2.53)
+
+[node name="Channel" type="MeshInstance3D" parent="Canopy/SaadArm/Scupper02_1" unique_id=640652616]
+material_override = SubResource("StandardMaterial3D_1")
+mesh = SubResource("BoxMesh_60")
+
+[node name="Mouth" type="MeshInstance3D" parent="Canopy/SaadArm/Scupper02_1" unique_id=1543565625]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.014, 0.156)
+material_override = SubResource("StandardMaterial3D_11")
+mesh = SubResource("BoxMesh_61")
+
+[node name="Scupper02_3" type="Node3D" parent="Canopy/SaadArm" unique_id=2003163697]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.16, -0.5, 2.53)
+
+[node name="Channel" type="MeshInstance3D" parent="Canopy/SaadArm/Scupper02_3" unique_id=862301339]
+material_override = SubResource("StandardMaterial3D_1")
+mesh = SubResource("BoxMesh_60")
+
+[node name="Mouth" type="MeshInstance3D" parent="Canopy/SaadArm/Scupper02_3" unique_id=324685190]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.014, 0.156)
+material_override = SubResource("StandardMaterial3D_11")
+mesh = SubResource("BoxMesh_61")
+
+[node name="Scupper03_1" type="Node3D" parent="Canopy/SaadArm" unique_id=1520262111]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 15.16, -0.5, -2.53)
+
+[node name="Channel" type="MeshInstance3D" parent="Canopy/SaadArm/Scupper03_1" unique_id=1104162699]
+material_override = SubResource("StandardMaterial3D_1")
+mesh = SubResource("BoxMesh_60")
+
+[node name="Mouth" type="MeshInstance3D" parent="Canopy/SaadArm/Scupper03_1" unique_id=1632655436]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.014, 0.156)
+material_override = SubResource("StandardMaterial3D_11")
+mesh = SubResource("BoxMesh_61")
+
+[node name="Scupper03_3" type="Node3D" parent="Canopy/SaadArm" unique_id=706525030]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 15.16, -0.5, 2.53)
+
+[node name="Channel" type="MeshInstance3D" parent="Canopy/SaadArm/Scupper03_3" unique_id=1114502264]
+material_override = SubResource("StandardMaterial3D_1")
+mesh = SubResource("BoxMesh_60")
+
+[node name="Mouth" type="MeshInstance3D" parent="Canopy/SaadArm/Scupper03_3" unique_id=292886544]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.014, 0.156)
+material_override = SubResource("StandardMaterial3D_11")
+mesh = SubResource("BoxMesh_61")
+
+[node name="Scupper04_1" type="Node3D" parent="Canopy/SaadArm" unique_id=1531475173]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 22.16, -0.5, -2.53)
+
+[node name="Channel" type="MeshInstance3D" parent="Canopy/SaadArm/Scupper04_1" unique_id=755757431]
+material_override = SubResource("StandardMaterial3D_1")
+mesh = SubResource("BoxMesh_60")
+
+[node name="Mouth" type="MeshInstance3D" parent="Canopy/SaadArm/Scupper04_1" unique_id=562774776]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.014, 0.156)
+material_override = SubResource("StandardMaterial3D_11")
+mesh = SubResource("BoxMesh_61")
+
+[node name="Scupper04_3" type="Node3D" parent="Canopy/SaadArm" unique_id=1500182769]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 22.16, -0.5, 2.53)
+
+[node name="Channel" type="MeshInstance3D" parent="Canopy/SaadArm/Scupper04_3" unique_id=2061190287]
+material_override = SubResource("StandardMaterial3D_1")
+mesh = SubResource("BoxMesh_60")
+
+[node name="Mouth" type="MeshInstance3D" parent="Canopy/SaadArm/Scupper04_3" unique_id=535153152]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.014, 0.156)
+material_override = SubResource("StandardMaterial3D_11")
+mesh = SubResource("BoxMesh_61")
+
+[node name="Scupper05_1" type="Node3D" parent="Canopy/SaadArm" unique_id=1126129800]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 29.16, -0.5, -2.53)
+
+[node name="Channel" type="MeshInstance3D" parent="Canopy/SaadArm/Scupper05_1" unique_id=1953632448]
+material_override = SubResource("StandardMaterial3D_1")
+mesh = SubResource("BoxMesh_60")
+
+[node name="Mouth" type="MeshInstance3D" parent="Canopy/SaadArm/Scupper05_1" unique_id=1436308335]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.014, 0.156)
+material_override = SubResource("StandardMaterial3D_11")
+mesh = SubResource("BoxMesh_61")
+
+[node name="Scupper05_3" type="Node3D" parent="Canopy/SaadArm" unique_id=1635128050]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 29.16, -0.5, 2.53)
+
+[node name="Channel" type="MeshInstance3D" parent="Canopy/SaadArm/Scupper05_3" unique_id=1173480084]
+material_override = SubResource("StandardMaterial3D_1")
+mesh = SubResource("BoxMesh_60")
+
+[node name="Mouth" type="MeshInstance3D" parent="Canopy/SaadArm/Scupper05_3" unique_id=1555501838]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.014, 0.156)
+material_override = SubResource("StandardMaterial3D_11")
+mesh = SubResource("BoxMesh_61")
+
+[node name="Scupper06_1" type="Node3D" parent="Canopy/SaadArm" unique_id=1762715793]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 36.16, -0.5, -2.53)
+
+[node name="Channel" type="MeshInstance3D" parent="Canopy/SaadArm/Scupper06_1" unique_id=1685246435]
+material_override = SubResource("StandardMaterial3D_1")
+mesh = SubResource("BoxMesh_60")
+
+[node name="Mouth" type="MeshInstance3D" parent="Canopy/SaadArm/Scupper06_1" unique_id=1178341273]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.014, 0.156)
+material_override = SubResource("StandardMaterial3D_11")
+mesh = SubResource("BoxMesh_61")
+
+[node name="Scupper06_3" type="Node3D" parent="Canopy/SaadArm" unique_id=119973752]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 36.16, -0.5, 2.53)
+
+[node name="Channel" type="MeshInstance3D" parent="Canopy/SaadArm/Scupper06_3" unique_id=1919334952]
+material_override = SubResource("StandardMaterial3D_1")
+mesh = SubResource("BoxMesh_60")
+
+[node name="Mouth" type="MeshInstance3D" parent="Canopy/SaadArm/Scupper06_3" unique_id=1289442268]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.014, 0.156)
+material_override = SubResource("StandardMaterial3D_11")
+mesh = SubResource("BoxMesh_61")
+
+[node name="Scupper07_1" type="Node3D" parent="Canopy/SaadArm" unique_id=1746138561]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 43.16, -0.5, -2.53)
+
+[node name="Channel" type="MeshInstance3D" parent="Canopy/SaadArm/Scupper07_1" unique_id=481799964]
+material_override = SubResource("StandardMaterial3D_1")
+mesh = SubResource("BoxMesh_60")
+
+[node name="Mouth" type="MeshInstance3D" parent="Canopy/SaadArm/Scupper07_1" unique_id=1636932598]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.014, 0.156)
+material_override = SubResource("StandardMaterial3D_11")
+mesh = SubResource("BoxMesh_61")
+
+[node name="Scupper07_3" type="Node3D" parent="Canopy/SaadArm" unique_id=496860319]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 43.16, -0.5, 2.53)
+
+[node name="Channel" type="MeshInstance3D" parent="Canopy/SaadArm/Scupper07_3" unique_id=790095300]
+material_override = SubResource("StandardMaterial3D_1")
+mesh = SubResource("BoxMesh_60")
+
+[node name="Mouth" type="MeshInstance3D" parent="Canopy/SaadArm/Scupper07_3" unique_id=1741299891]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.014, 0.156)
+material_override = SubResource("StandardMaterial3D_11")
+mesh = SubResource("BoxMesh_61")
+
+[node name="RearUpstand" type="MeshInstance3D" parent="Canopy" unique_id=1634259767]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.21, 5.13, 2)
+material_override = SubResource("StandardMaterial3D_2")
+mesh = SubResource("BoxMesh_62")
+
+[node name="Seating" type="Node3D" parent="." unique_id=646642613]
+
+[node name="Bahri01" type="Node3D" parent="Seating" unique_id=1665320414]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.3, 0.2, -4.025)
+
+[node name="Support1" type="MeshInstance3D" parent="Seating/Bahri01" unique_id=1946293531]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.13, 0.17, 0)
+material_override = SubResource("StandardMaterial3D_22")
+mesh = ExtResource("11")
+
+[node name="Support2" type="MeshInstance3D" parent="Seating/Bahri01" unique_id=464801822]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.17, 0)
+material_override = SubResource("StandardMaterial3D_22")
+mesh = ExtResource("11")
+
+[node name="Support3" type="MeshInstance3D" parent="Seating/Bahri01" unique_id=1214890426]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.13, 0.17, 0)
+material_override = SubResource("StandardMaterial3D_22")
+mesh = ExtResource("11")
+
+[node name="Seat" type="MeshInstance3D" parent="Seating/Bahri01" unique_id=820854014]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.4, 0)
+material_override = SubResource("StandardMaterial3D_22")
+mesh = ExtResource("12")
+
+[node name="LowBack" type="MeshInstance3D" parent="Seating/Bahri01" unique_id=420240121]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.523, 0)
+material_override = SubResource("StandardMaterial3D_22")
+mesh = ExtResource("13")
+
+[node name="Body" type="StaticBody3D" parent="Seating/Bahri01" unique_id=348543106]
+collision_layer = 25
+collision_mask = 0
+
+[node name="Shape" type="CollisionShape3D" parent="Seating/Bahri01/Body" unique_id=1882734585]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.23, 0)
+shape = SubResource("BoxShape3D_59")
+
+[node name="Bahri02" type="Node3D" parent="Seating" unique_id=1233086550]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11.3, 0.2, -4.025)
+
+[node name="Support1" type="MeshInstance3D" parent="Seating/Bahri02" unique_id=610352413]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.13, 0.17, 0)
+material_override = SubResource("StandardMaterial3D_22")
+mesh = ExtResource("11")
+
+[node name="Support2" type="MeshInstance3D" parent="Seating/Bahri02" unique_id=314578409]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.17, 0)
+material_override = SubResource("StandardMaterial3D_22")
+mesh = ExtResource("11")
+
+[node name="Support3" type="MeshInstance3D" parent="Seating/Bahri02" unique_id=963506308]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.13, 0.17, 0)
+material_override = SubResource("StandardMaterial3D_22")
+mesh = ExtResource("11")
+
+[node name="Seat" type="MeshInstance3D" parent="Seating/Bahri02" unique_id=1809561279]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.4, 0)
+material_override = SubResource("StandardMaterial3D_22")
+mesh = ExtResource("12")
+
+[node name="LowBack" type="MeshInstance3D" parent="Seating/Bahri02" unique_id=1982037508]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.523, 0)
+material_override = SubResource("StandardMaterial3D_22")
+mesh = ExtResource("13")
+
+[node name="Body" type="StaticBody3D" parent="Seating/Bahri02" unique_id=2033122449]
+collision_layer = 25
+collision_mask = 0
+
+[node name="Shape" type="CollisionShape3D" parent="Seating/Bahri02/Body" unique_id=1856902583]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.23, 0)
+shape = SubResource("BoxShape3D_59")
+
+[node name="Bahri03" type="Node3D" parent="Seating" unique_id=888489762]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 18.3, 0.2, -4.025)
+
+[node name="Support1" type="MeshInstance3D" parent="Seating/Bahri03" unique_id=979533467]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.13, 0.17, 0)
+material_override = SubResource("StandardMaterial3D_22")
+mesh = ExtResource("11")
+
+[node name="Support2" type="MeshInstance3D" parent="Seating/Bahri03" unique_id=1831407326]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.17, 0)
+material_override = SubResource("StandardMaterial3D_22")
+mesh = ExtResource("11")
+
+[node name="Support3" type="MeshInstance3D" parent="Seating/Bahri03" unique_id=311207511]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.13, 0.17, 0)
+material_override = SubResource("StandardMaterial3D_22")
+mesh = ExtResource("11")
+
+[node name="Seat" type="MeshInstance3D" parent="Seating/Bahri03" unique_id=196840591]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.4, 0)
+material_override = SubResource("StandardMaterial3D_22")
+mesh = ExtResource("12")
+
+[node name="LowBack" type="MeshInstance3D" parent="Seating/Bahri03" unique_id=1511107874]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.523, 0)
+material_override = SubResource("StandardMaterial3D_22")
+mesh = ExtResource("13")
+
+[node name="Body" type="StaticBody3D" parent="Seating/Bahri03" unique_id=1908052183]
+collision_layer = 25
+collision_mask = 0
+
+[node name="Shape" type="CollisionShape3D" parent="Seating/Bahri03/Body" unique_id=329668995]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.23, 0)
+shape = SubResource("BoxShape3D_59")
+
+[node name="Bahri04" type="Node3D" parent="Seating" unique_id=454770820]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 25.3, 0.2, -4.025)
+
+[node name="Support1" type="MeshInstance3D" parent="Seating/Bahri04" unique_id=1658112709]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.13, 0.17, 0)
+material_override = SubResource("StandardMaterial3D_22")
+mesh = ExtResource("11")
+
+[node name="Support2" type="MeshInstance3D" parent="Seating/Bahri04" unique_id=1612502456]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.17, 0)
+material_override = SubResource("StandardMaterial3D_22")
+mesh = ExtResource("11")
+
+[node name="Support3" type="MeshInstance3D" parent="Seating/Bahri04" unique_id=1632586403]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.13, 0.17, 0)
+material_override = SubResource("StandardMaterial3D_22")
+mesh = ExtResource("11")
+
+[node name="Seat" type="MeshInstance3D" parent="Seating/Bahri04" unique_id=483410165]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.4, 0)
+material_override = SubResource("StandardMaterial3D_22")
+mesh = ExtResource("12")
+
+[node name="LowBack" type="MeshInstance3D" parent="Seating/Bahri04" unique_id=648801348]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.523, 0)
+material_override = SubResource("StandardMaterial3D_22")
+mesh = ExtResource("13")
+
+[node name="Body" type="StaticBody3D" parent="Seating/Bahri04" unique_id=1622486205]
+collision_layer = 25
+collision_mask = 0
+
+[node name="Shape" type="CollisionShape3D" parent="Seating/Bahri04/Body" unique_id=570738445]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.23, 0)
+shape = SubResource("BoxShape3D_59")
+
+[node name="Bahri05" type="Node3D" parent="Seating" unique_id=1299841235]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 32.3, 0.2, -4.025)
+
+[node name="Support1" type="MeshInstance3D" parent="Seating/Bahri05" unique_id=816356799]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.13, 0.17, 0)
+material_override = SubResource("StandardMaterial3D_22")
+mesh = ExtResource("11")
+
+[node name="Support2" type="MeshInstance3D" parent="Seating/Bahri05" unique_id=1946868723]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.17, 0)
+material_override = SubResource("StandardMaterial3D_22")
+mesh = ExtResource("11")
+
+[node name="Support3" type="MeshInstance3D" parent="Seating/Bahri05" unique_id=1306827528]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.13, 0.17, 0)
+material_override = SubResource("StandardMaterial3D_22")
+mesh = ExtResource("11")
+
+[node name="Seat" type="MeshInstance3D" parent="Seating/Bahri05" unique_id=1860593507]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.4, 0)
+material_override = SubResource("StandardMaterial3D_22")
+mesh = ExtResource("12")
+
+[node name="LowBack" type="MeshInstance3D" parent="Seating/Bahri05" unique_id=455580454]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.523, 0)
+material_override = SubResource("StandardMaterial3D_22")
+mesh = ExtResource("13")
+
+[node name="Body" type="StaticBody3D" parent="Seating/Bahri05" unique_id=1321141578]
+collision_layer = 25
+collision_mask = 0
+
+[node name="Shape" type="CollisionShape3D" parent="Seating/Bahri05/Body" unique_id=2125697798]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.23, 0)
+shape = SubResource("BoxShape3D_59")
+
+[node name="Bahri06" type="Node3D" parent="Seating" unique_id=1286313495]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 39.3, 0.2, -4.025)
+
+[node name="Support1" type="MeshInstance3D" parent="Seating/Bahri06" unique_id=441080990]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.13, 0.17, 0)
+material_override = SubResource("StandardMaterial3D_22")
+mesh = ExtResource("11")
+
+[node name="Support2" type="MeshInstance3D" parent="Seating/Bahri06" unique_id=541150036]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.17, 0)
+material_override = SubResource("StandardMaterial3D_22")
+mesh = ExtResource("11")
+
+[node name="Support3" type="MeshInstance3D" parent="Seating/Bahri06" unique_id=1838950418]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.13, 0.17, 0)
+material_override = SubResource("StandardMaterial3D_22")
+mesh = ExtResource("11")
+
+[node name="Seat" type="MeshInstance3D" parent="Seating/Bahri06" unique_id=1420737688]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.4, 0)
+material_override = SubResource("StandardMaterial3D_22")
+mesh = ExtResource("12")
+
+[node name="LowBack" type="MeshInstance3D" parent="Seating/Bahri06" unique_id=747915883]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.523, 0)
+material_override = SubResource("StandardMaterial3D_22")
+mesh = ExtResource("13")
+
+[node name="Body" type="StaticBody3D" parent="Seating/Bahri06" unique_id=590970896]
+collision_layer = 25
+collision_mask = 0
+
+[node name="Shape" type="CollisionShape3D" parent="Seating/Bahri06/Body" unique_id=2028516205]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.23, 0)
+shape = SubResource("BoxShape3D_59")
+
+[node name="Saad01" type="Node3D" parent="Seating" unique_id=1939636820]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.3, 0.2, 8.025)
+
+[node name="Support1" type="MeshInstance3D" parent="Seating/Saad01" unique_id=728132841]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.13, 0.17, 0)
+material_override = SubResource("StandardMaterial3D_22")
+mesh = ExtResource("11")
+
+[node name="Support2" type="MeshInstance3D" parent="Seating/Saad01" unique_id=211355430]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.17, 0)
+material_override = SubResource("StandardMaterial3D_22")
+mesh = ExtResource("11")
+
+[node name="Support3" type="MeshInstance3D" parent="Seating/Saad01" unique_id=664474020]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.13, 0.17, 0)
+material_override = SubResource("StandardMaterial3D_22")
+mesh = ExtResource("11")
+
+[node name="Seat" type="MeshInstance3D" parent="Seating/Saad01" unique_id=1254928703]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.4, 0)
+material_override = SubResource("StandardMaterial3D_22")
+mesh = ExtResource("12")
+
+[node name="LowBack" type="MeshInstance3D" parent="Seating/Saad01" unique_id=794156355]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.523, 0)
+material_override = SubResource("StandardMaterial3D_22")
+mesh = ExtResource("13")
+
+[node name="Body" type="StaticBody3D" parent="Seating/Saad01" unique_id=123606586]
+collision_layer = 25
+collision_mask = 0
+
+[node name="Shape" type="CollisionShape3D" parent="Seating/Saad01/Body" unique_id=37731691]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.23, 0)
+shape = SubResource("BoxShape3D_59")
+
+[node name="Saad02" type="Node3D" parent="Seating" unique_id=1459394822]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11.3, 0.2, 8.025)
+
+[node name="Support1" type="MeshInstance3D" parent="Seating/Saad02" unique_id=482006634]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.13, 0.17, 0)
+material_override = SubResource("StandardMaterial3D_22")
+mesh = ExtResource("11")
+
+[node name="Support2" type="MeshInstance3D" parent="Seating/Saad02" unique_id=797394904]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.17, 0)
+material_override = SubResource("StandardMaterial3D_22")
+mesh = ExtResource("11")
+
+[node name="Support3" type="MeshInstance3D" parent="Seating/Saad02" unique_id=267457077]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.13, 0.17, 0)
+material_override = SubResource("StandardMaterial3D_22")
+mesh = ExtResource("11")
+
+[node name="Seat" type="MeshInstance3D" parent="Seating/Saad02" unique_id=1175667638]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.4, 0)
+material_override = SubResource("StandardMaterial3D_22")
+mesh = ExtResource("12")
+
+[node name="LowBack" type="MeshInstance3D" parent="Seating/Saad02" unique_id=488887576]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.523, 0)
+material_override = SubResource("StandardMaterial3D_22")
+mesh = ExtResource("13")
+
+[node name="Body" type="StaticBody3D" parent="Seating/Saad02" unique_id=571349609]
+collision_layer = 25
+collision_mask = 0
+
+[node name="Shape" type="CollisionShape3D" parent="Seating/Saad02/Body" unique_id=2067011910]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.23, 0)
+shape = SubResource("BoxShape3D_59")
+
+[node name="Saad03" type="Node3D" parent="Seating" unique_id=1591755215]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 18.3, 0.2, 8.025)
+
+[node name="Support1" type="MeshInstance3D" parent="Seating/Saad03" unique_id=870659046]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.13, 0.17, 0)
+material_override = SubResource("StandardMaterial3D_22")
+mesh = ExtResource("11")
+
+[node name="Support2" type="MeshInstance3D" parent="Seating/Saad03" unique_id=1969213544]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.17, 0)
+material_override = SubResource("StandardMaterial3D_22")
+mesh = ExtResource("11")
+
+[node name="Support3" type="MeshInstance3D" parent="Seating/Saad03" unique_id=857023466]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.13, 0.17, 0)
+material_override = SubResource("StandardMaterial3D_22")
+mesh = ExtResource("11")
+
+[node name="Seat" type="MeshInstance3D" parent="Seating/Saad03" unique_id=635435564]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.4, 0)
+material_override = SubResource("StandardMaterial3D_22")
+mesh = ExtResource("12")
+
+[node name="LowBack" type="MeshInstance3D" parent="Seating/Saad03" unique_id=681695760]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.523, 0)
+material_override = SubResource("StandardMaterial3D_22")
+mesh = ExtResource("13")
+
+[node name="Body" type="StaticBody3D" parent="Seating/Saad03" unique_id=704547468]
+collision_layer = 25
+collision_mask = 0
+
+[node name="Shape" type="CollisionShape3D" parent="Seating/Saad03/Body" unique_id=31019664]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.23, 0)
+shape = SubResource("BoxShape3D_59")
+
+[node name="Saad04" type="Node3D" parent="Seating" unique_id=192078835]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 25.3, 0.2, 8.025)
+
+[node name="Support1" type="MeshInstance3D" parent="Seating/Saad04" unique_id=472695977]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.13, 0.17, 0)
+material_override = SubResource("StandardMaterial3D_22")
+mesh = ExtResource("11")
+
+[node name="Support2" type="MeshInstance3D" parent="Seating/Saad04" unique_id=116079436]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.17, 0)
+material_override = SubResource("StandardMaterial3D_22")
+mesh = ExtResource("11")
+
+[node name="Support3" type="MeshInstance3D" parent="Seating/Saad04" unique_id=1358927465]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.13, 0.17, 0)
+material_override = SubResource("StandardMaterial3D_22")
+mesh = ExtResource("11")
+
+[node name="Seat" type="MeshInstance3D" parent="Seating/Saad04" unique_id=1538307456]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.4, 0)
+material_override = SubResource("StandardMaterial3D_22")
+mesh = ExtResource("12")
+
+[node name="LowBack" type="MeshInstance3D" parent="Seating/Saad04" unique_id=612354792]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.523, 0)
+material_override = SubResource("StandardMaterial3D_22")
+mesh = ExtResource("13")
+
+[node name="Body" type="StaticBody3D" parent="Seating/Saad04" unique_id=1885992490]
+collision_layer = 25
+collision_mask = 0
+
+[node name="Shape" type="CollisionShape3D" parent="Seating/Saad04/Body" unique_id=1998739543]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.23, 0)
+shape = SubResource("BoxShape3D_59")
+
+[node name="Saad05" type="Node3D" parent="Seating" unique_id=1683403519]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 32.3, 0.2, 8.025)
+
+[node name="Support1" type="MeshInstance3D" parent="Seating/Saad05" unique_id=1513689338]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.13, 0.17, 0)
+material_override = SubResource("StandardMaterial3D_22")
+mesh = ExtResource("11")
+
+[node name="Support2" type="MeshInstance3D" parent="Seating/Saad05" unique_id=1721063686]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.17, 0)
+material_override = SubResource("StandardMaterial3D_22")
+mesh = ExtResource("11")
+
+[node name="Support3" type="MeshInstance3D" parent="Seating/Saad05" unique_id=422016433]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.13, 0.17, 0)
+material_override = SubResource("StandardMaterial3D_22")
+mesh = ExtResource("11")
+
+[node name="Seat" type="MeshInstance3D" parent="Seating/Saad05" unique_id=2066237221]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.4, 0)
+material_override = SubResource("StandardMaterial3D_22")
+mesh = ExtResource("12")
+
+[node name="LowBack" type="MeshInstance3D" parent="Seating/Saad05" unique_id=1068448479]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.523, 0)
+material_override = SubResource("StandardMaterial3D_22")
+mesh = ExtResource("13")
+
+[node name="Body" type="StaticBody3D" parent="Seating/Saad05" unique_id=422244538]
+collision_layer = 25
+collision_mask = 0
+
+[node name="Shape" type="CollisionShape3D" parent="Seating/Saad05/Body" unique_id=1047307444]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.23, 0)
+shape = SubResource("BoxShape3D_59")
+
+[node name="Saad06" type="Node3D" parent="Seating" unique_id=1080327294]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 39.3, 0.2, 8.025)
+
+[node name="Support1" type="MeshInstance3D" parent="Seating/Saad06" unique_id=850693495]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.13, 0.17, 0)
+material_override = SubResource("StandardMaterial3D_22")
+mesh = ExtResource("11")
+
+[node name="Support2" type="MeshInstance3D" parent="Seating/Saad06" unique_id=534316977]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.17, 0)
+material_override = SubResource("StandardMaterial3D_22")
+mesh = ExtResource("11")
+
+[node name="Support3" type="MeshInstance3D" parent="Seating/Saad06" unique_id=55706731]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.13, 0.17, 0)
+material_override = SubResource("StandardMaterial3D_22")
+mesh = ExtResource("11")
+
+[node name="Seat" type="MeshInstance3D" parent="Seating/Saad06" unique_id=1201138940]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.4, 0)
+material_override = SubResource("StandardMaterial3D_22")
+mesh = ExtResource("12")
+
+[node name="LowBack" type="MeshInstance3D" parent="Seating/Saad06" unique_id=1820582031]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.523, 0)
+material_override = SubResource("StandardMaterial3D_22")
+mesh = ExtResource("13")
+
+[node name="Body" type="StaticBody3D" parent="Seating/Saad06" unique_id=1366826973]
+collision_layer = 25
+collision_mask = 0
+
+[node name="Shape" type="CollisionShape3D" parent="Seating/Saad06/Body" unique_id=964869092]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.23, 0)
+shape = SubResource("BoxShape3D_59")
+
+[node name="ClockTower" type="Node3D" parent="." unique_id=582174977]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.35, 4.8, 2)
+
+[node name="Masonry" type="MeshInstance3D" parent="ClockTower" unique_id=54482006]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 4.4, 0)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_63")
+
+[node name="Body" type="StaticBody3D" parent="ClockTower/Masonry" unique_id=313269386]
+collision_layer = 25
+collision_mask = 0
+
+[node name="Shape" type="CollisionShape3D" parent="ClockTower/Masonry/Body" unique_id=462147648]
+shape = SubResource("BoxShape3D_64")
+
+[node name="PlazaReveal" type="Node3D" parent="ClockTower" unique_id=1287019559]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, -1.17, 3.37, 0)
+
+[node name="Mortar" type="MeshInstance3D" parent="ClockTower/PlazaReveal" unique_id=225241008]
+material_override = SubResource("StandardMaterial3D_11")
+mesh = SubResource("BoxMesh_65")
+
+[node name="Blocks" type="MeshInstance3D" parent="ClockTower/PlazaReveal" unique_id=232806879]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.04, 0, 0)
+material_override = SubResource("StandardMaterial3D_12")
+mesh = ExtResource("14")
+
+[node name="RightJamb" type="MeshInstance3D" parent="ClockTower/PlazaReveal" unique_id=1914806935]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.055, 0, 0.41)
+material_override = SubResource("StandardMaterial3D_2")
+mesh = SubResource("BoxMesh_66")
+
+[node name="RightReturn" type="MeshInstance3D" parent="ClockTower/PlazaReveal" unique_id=467297862]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.055, 2.5, 0)
+material_override = SubResource("StandardMaterial3D_2")
+mesh = SubResource("BoxMesh_67")
+
+[node name="LeftJamb" type="MeshInstance3D" parent="ClockTower/PlazaReveal" unique_id=1213452684]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.055, 0, -0.41)
+material_override = SubResource("StandardMaterial3D_2")
+mesh = SubResource("BoxMesh_66")
+
+[node name="LeftReturn" type="MeshInstance3D" parent="ClockTower/PlazaReveal" unique_id=108915154]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.055, -2.5, 0)
+material_override = SubResource("StandardMaterial3D_2")
+mesh = SubResource("BoxMesh_67")
+
+[node name="TracksReveal" type="Node3D" parent="ClockTower" unique_id=62459462]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.17, 3.37, 0)
+
+[node name="Mortar" type="MeshInstance3D" parent="ClockTower/TracksReveal" unique_id=1066346730]
+material_override = SubResource("StandardMaterial3D_11")
+mesh = SubResource("BoxMesh_65")
+
+[node name="Blocks" type="MeshInstance3D" parent="ClockTower/TracksReveal" unique_id=1532698107]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.04, 0, 0)
+material_override = SubResource("StandardMaterial3D_13")
+mesh = ExtResource("14")
+
+[node name="Attic" type="MeshInstance3D" parent="ClockTower" unique_id=61293057]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.73, 9.37, 0)
+material_override = SubResource("StandardMaterial3D_2")
+mesh = SubResource("BoxMesh_68")
+
+[node name="NorthFin" type="MeshInstance3D" parent="ClockTower" unique_id=1986656095]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.85, 0, -0.64)
+material_override = SubResource("StandardMaterial3D_2")
+mesh = ExtResource("15")
+
+[node name="NorthMast" type="Node3D" parent="ClockTower" unique_id=2006993698]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.96, 8.8, -0.64)
+
+[node name="Shaft" type="MeshInstance3D" parent="ClockTower/NorthMast" unique_id=1090104953]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.19, 0)
+material_override = SubResource("StandardMaterial3D_9")
+mesh = SubResource("CylinderMesh_69")
+
+[node name="Cap" type="MeshInstance3D" parent="ClockTower/NorthMast" unique_id=1862424379]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 4.395, 0)
+material_override = SubResource("StandardMaterial3D_8")
+mesh = SubResource("CylinderMesh_70")
+
+[node name="Socket1" type="MeshInstance3D" parent="ClockTower/NorthMast" unique_id=37932378]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.25, 0)
+material_override = SubResource("StandardMaterial3D_6")
+mesh = SubResource("CylinderMesh_71")
+
+[node name="Clamp1" type="MeshInstance3D" parent="ClockTower/NorthMast" unique_id=2122610785]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.125, 0.25, 0)
+material_override = SubResource("StandardMaterial3D_9")
+mesh = SubResource("BoxMesh_72")
+
+[node name="Socket2" type="MeshInstance3D" parent="ClockTower/NorthMast" unique_id=1920624656]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.23, 0)
+material_override = SubResource("StandardMaterial3D_6")
+mesh = SubResource("CylinderMesh_71")
+
+[node name="Clamp2" type="MeshInstance3D" parent="ClockTower/NorthMast" unique_id=1019841435]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.125, 1.23, 0)
+material_override = SubResource("StandardMaterial3D_9")
+mesh = SubResource("BoxMesh_72")
+
+[node name="SouthFin" type="MeshInstance3D" parent="ClockTower" unique_id=513829420]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.85, 0, 0.64)
+material_override = SubResource("StandardMaterial3D_2")
+mesh = ExtResource("15")
+
+[node name="SouthMast" type="Node3D" parent="ClockTower" unique_id=820394742]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.96, 8.8, 0.64)
+
+[node name="Shaft" type="MeshInstance3D" parent="ClockTower/SouthMast" unique_id=2129916003]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.19, 0)
+material_override = SubResource("StandardMaterial3D_9")
+mesh = SubResource("CylinderMesh_69")
+
+[node name="Cap" type="MeshInstance3D" parent="ClockTower/SouthMast" unique_id=1659646797]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 4.395, 0)
+material_override = SubResource("StandardMaterial3D_8")
+mesh = SubResource("CylinderMesh_70")
+
+[node name="Socket1" type="MeshInstance3D" parent="ClockTower/SouthMast" unique_id=388318492]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.25, 0)
+material_override = SubResource("StandardMaterial3D_6")
+mesh = SubResource("CylinderMesh_71")
+
+[node name="Clamp1" type="MeshInstance3D" parent="ClockTower/SouthMast" unique_id=260475979]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.125, 0.25, 0)
+material_override = SubResource("StandardMaterial3D_9")
+mesh = SubResource("BoxMesh_72")
+
+[node name="Socket2" type="MeshInstance3D" parent="ClockTower/SouthMast" unique_id=300952776]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.23, 0)
+material_override = SubResource("StandardMaterial3D_6")
+mesh = SubResource("CylinderMesh_71")
+
+[node name="Clamp2" type="MeshInstance3D" parent="ClockTower/SouthMast" unique_id=928001268]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.125, 1.23, 0)
+material_override = SubResource("StandardMaterial3D_9")
+mesh = SubResource("BoxMesh_72")
+
+[node name="Rungs" type="MeshInstance3D" parent="ClockTower" unique_id=631557258]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.53, -1.1692123, 0)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = ExtResource("16")
+
+[node name="PlazaClock" type="Node3D" parent="ClockTower" unique_id=1128058791]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, -1.15, 7.36, 0)
+
+[node name="Case" type="MeshInstance3D" parent="ClockTower/PlazaClock" unique_id=491187949]
+transform = Transform3D(7.54979e-08, 1, 0, -1, 7.54979e-08, 0, 0, 0, 1, 0.09, 0, 0)
+material_override = SubResource("StandardMaterial3D_8")
+mesh = SubResource("CylinderMesh_73")
+
+[node name="BrassLip" type="MeshInstance3D" parent="ClockTower/PlazaClock" unique_id=784221565]
+transform = Transform3D(7.54979e-08, 1, 0, -1, 7.54979e-08, 0, 0, 0, 1, 0.185, 0, 0)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("CylinderMesh_74")
+
+[node name="Face" type="MeshInstance3D" parent="ClockTower/PlazaClock" unique_id=1073002820]
+transform = Transform3D(7.54979e-08, 1, 0, -1, 7.54979e-08, 0, 0, 0, 1, 0.202, 0, 0)
+material_override = SubResource("StandardMaterial3D_14")
+mesh = SubResource("CylinderMesh_75")
+
+[node name="Hub" type="MeshInstance3D" parent="ClockTower/PlazaClock" unique_id=1559634837]
+transform = Transform3D(7.54979e-08, 1, 0, -1, 7.54979e-08, 0, 0, 0, 1, 0.25, 0, 0)
+material_override = SubResource("StandardMaterial3D_15")
+mesh = SubResource("CylinderMesh_76")
+
+[node name="Indices" type="MeshInstance3D" parent="ClockTower/PlazaClock" unique_id=369122303]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.215, 0, 0)
+material_override = SubResource("StandardMaterial3D_15")
+mesh = ExtResource("17")
+
+[node name="HourMarks" type="Node3D" parent="ClockTower/PlazaClock" unique_id=553573075]
+
+[node name="Index01" type="MeshInstance3D" parent="ClockTower/PlazaClock/HourMarks" unique_id=1707670955]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.22, 0.401, 0)
+material_override = SubResource("StandardMaterial3D_15")
+mesh = SubResource("BoxMesh_77")
+
+[node name="Index02" type="MeshInstance3D" parent="ClockTower/PlazaClock/HourMarks" unique_id=1817165049]
+transform = Transform3D(1, 0, 0, 0, 0.8660254, -0.5, 0, 0.5, 0.8660254, 0.22, 0.34727618, 0.2005)
+material_override = SubResource("StandardMaterial3D_15")
+mesh = SubResource("BoxMesh_77")
+
+[node name="Index03" type="MeshInstance3D" parent="ClockTower/PlazaClock/HourMarks" unique_id=773098526]
+transform = Transform3D(1, 0, 0, 0, 0.49999997, -0.86602545, 0, 0.86602545, 0.49999997, 0.22, 0.2005, 0.34727618)
+material_override = SubResource("StandardMaterial3D_15")
+mesh = SubResource("BoxMesh_77")
+
+[node name="Index04" type="MeshInstance3D" parent="ClockTower/PlazaClock/HourMarks" unique_id=1281623802]
+transform = Transform3D(1, 0, 0, 0, 7.54979e-08, -1, 0, 1, 7.54979e-08, 0.22, 2.4553358e-17, 0.401)
+material_override = SubResource("StandardMaterial3D_15")
+mesh = SubResource("BoxMesh_77")
+
+[node name="Index05" type="MeshInstance3D" parent="ClockTower/PlazaClock/HourMarks" unique_id=1133300357]
+transform = Transform3D(1, 0, 0, 0, -0.50000006, -0.8660254, 0, 0.8660254, -0.50000006, 0.22, -0.2005, 0.34727618)
+material_override = SubResource("StandardMaterial3D_15")
+mesh = SubResource("BoxMesh_77")
+
+[node name="Index06" type="MeshInstance3D" parent="ClockTower/PlazaClock/HourMarks" unique_id=1646513785]
+transform = Transform3D(1, 0, 0, 0, -0.8660254, -0.50000006, 0, 0.50000006, -0.8660254, 0.22, -0.34727618, 0.2005)
+material_override = SubResource("StandardMaterial3D_15")
+mesh = SubResource("BoxMesh_77")
+
+[node name="Index07" type="MeshInstance3D" parent="ClockTower/PlazaClock/HourMarks" unique_id=1279641784]
+transform = Transform3D(1, 0, 0, 0, -1, 8.742278e-08, 0, -8.742278e-08, -1, 0.22, -0.401, 4.9106715e-17)
+material_override = SubResource("StandardMaterial3D_15")
+mesh = SubResource("BoxMesh_77")
+
+[node name="Index08" type="MeshInstance3D" parent="ClockTower/PlazaClock/HourMarks" unique_id=454092836]
+transform = Transform3D(1, 0, 0, 0, -0.8660254, 0.49999997, 0, -0.49999997, -0.8660254, 0.22, -0.34727618, -0.2005)
+material_override = SubResource("StandardMaterial3D_15")
+mesh = SubResource("BoxMesh_77")
+
+[node name="Index09" type="MeshInstance3D" parent="ClockTower/PlazaClock/HourMarks" unique_id=618341859]
+transform = Transform3D(1, 0, 0, 0, -0.4999999, 0.86602545, 0, -0.86602545, -0.4999999, 0.22, -0.2005, -0.34727618)
+material_override = SubResource("StandardMaterial3D_15")
+mesh = SubResource("BoxMesh_77")
+
+[node name="Index10" type="MeshInstance3D" parent="ClockTower/PlazaClock/HourMarks" unique_id=590562024]
+transform = Transform3D(1, 0, 0, 0, 1.1924881e-08, 1, 0, -1, 1.1924881e-08, 0.22, -7.366007e-17, -0.401)
+material_override = SubResource("StandardMaterial3D_15")
+mesh = SubResource("BoxMesh_77")
+
+[node name="Index11" type="MeshInstance3D" parent="ClockTower/PlazaClock/HourMarks" unique_id=209365229]
+transform = Transform3D(1, 0, 0, 0, 0.4999999, 0.86602545, 0, -0.86602545, 0.4999999, 0.22, 0.2005, -0.34727618)
+material_override = SubResource("StandardMaterial3D_15")
+mesh = SubResource("BoxMesh_77")
+
+[node name="Index12" type="MeshInstance3D" parent="ClockTower/PlazaClock/HourMarks" unique_id=680915679]
+transform = Transform3D(1, 0, 0, 0, 0.8660253, 0.5000002, 0, -0.5000002, 0.8660253, 0.22, 0.34727618, -0.2005)
+material_override = SubResource("StandardMaterial3D_15")
+mesh = SubResource("BoxMesh_77")
+
+[node name="Minute" type="Node3D" parent="ClockTower/PlazaClock" unique_id=1551384301]
+transform = Transform3D(1, 0, 0, 0, 7.54979e-08, 1, 0, -1, 7.54979e-08, 0.24, 0, 0)
+
+[node name="Pointer" type="MeshInstance3D" parent="ClockTower/PlazaClock/Minute" unique_id=1932310479]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.1825, 0)
+material_override = SubResource("StandardMaterial3D_15")
+mesh = SubResource("BoxMesh_78")
+
+[node name="Hour" type="Node3D" parent="ClockTower/PlazaClock" unique_id=1702102620]
+transform = Transform3D(1, 0, 0, 0, -0.6087614, 0.7933533, 0, -0.7933533, -0.6087614, 0.26, 0, 0)
+
+[node name="Pointer" type="MeshInstance3D" parent="ClockTower/PlazaClock/Hour" unique_id=369976061]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.1295, 0)
+material_override = SubResource("StandardMaterial3D_15")
+mesh = SubResource("BoxMesh_79")
+
+[node name="TrackClock" type="Node3D" parent="ClockTower" unique_id=846064793]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.59, 7.36, 0)
+
+[node name="Case" type="MeshInstance3D" parent="ClockTower/TrackClock" unique_id=879343968]
+transform = Transform3D(7.54979e-08, 1, 0, -1, 7.54979e-08, 0, 0, 0, 1, 0.09, 0, 0)
+material_override = SubResource("StandardMaterial3D_8")
+mesh = SubResource("CylinderMesh_73")
+
+[node name="BrassLip" type="MeshInstance3D" parent="ClockTower/TrackClock" unique_id=2128046304]
+transform = Transform3D(7.54979e-08, 1, 0, -1, 7.54979e-08, 0, 0, 0, 1, 0.185, 0, 0)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("CylinderMesh_74")
+
+[node name="Face" type="MeshInstance3D" parent="ClockTower/TrackClock" unique_id=895500547]
+transform = Transform3D(7.54979e-08, 1, 0, -1, 7.54979e-08, 0, 0, 0, 1, 0.202, 0, 0)
+material_override = SubResource("StandardMaterial3D_14")
+mesh = SubResource("CylinderMesh_75")
+
+[node name="Hub" type="MeshInstance3D" parent="ClockTower/TrackClock" unique_id=45382888]
+transform = Transform3D(7.54979e-08, 1, 0, -1, 7.54979e-08, 0, 0, 0, 1, 0.25, 0, 0)
+material_override = SubResource("StandardMaterial3D_15")
+mesh = SubResource("CylinderMesh_76")
+
+[node name="Indices" type="MeshInstance3D" parent="ClockTower/TrackClock" unique_id=1012090856]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.215, 0, 0)
+material_override = SubResource("StandardMaterial3D_15")
+mesh = ExtResource("17")
+
+[node name="HourMarks" type="Node3D" parent="ClockTower/TrackClock" unique_id=1369005101]
+
+[node name="Index01" type="MeshInstance3D" parent="ClockTower/TrackClock/HourMarks" unique_id=179402633]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.22, 0.401, 0)
+material_override = SubResource("StandardMaterial3D_15")
+mesh = SubResource("BoxMesh_77")
+
+[node name="Index02" type="MeshInstance3D" parent="ClockTower/TrackClock/HourMarks" unique_id=1612868791]
+transform = Transform3D(1, 0, 0, 0, 0.8660254, -0.5, 0, 0.5, 0.8660254, 0.22, 0.34727618, 0.2005)
+material_override = SubResource("StandardMaterial3D_15")
+mesh = SubResource("BoxMesh_77")
+
+[node name="Index03" type="MeshInstance3D" parent="ClockTower/TrackClock/HourMarks" unique_id=805961220]
+transform = Transform3D(1, 0, 0, 0, 0.49999997, -0.86602545, 0, 0.86602545, 0.49999997, 0.22, 0.2005, 0.34727618)
+material_override = SubResource("StandardMaterial3D_15")
+mesh = SubResource("BoxMesh_77")
+
+[node name="Index04" type="MeshInstance3D" parent="ClockTower/TrackClock/HourMarks" unique_id=1441513776]
+transform = Transform3D(1, 0, 0, 0, 7.54979e-08, -1, 0, 1, 7.54979e-08, 0.22, 2.4553358e-17, 0.401)
+material_override = SubResource("StandardMaterial3D_15")
+mesh = SubResource("BoxMesh_77")
+
+[node name="Index05" type="MeshInstance3D" parent="ClockTower/TrackClock/HourMarks" unique_id=2122699112]
+transform = Transform3D(1, 0, 0, 0, -0.50000006, -0.8660254, 0, 0.8660254, -0.50000006, 0.22, -0.2005, 0.34727618)
+material_override = SubResource("StandardMaterial3D_15")
+mesh = SubResource("BoxMesh_77")
+
+[node name="Index06" type="MeshInstance3D" parent="ClockTower/TrackClock/HourMarks" unique_id=2031734693]
+transform = Transform3D(1, 0, 0, 0, -0.8660254, -0.50000006, 0, 0.50000006, -0.8660254, 0.22, -0.34727618, 0.2005)
+material_override = SubResource("StandardMaterial3D_15")
+mesh = SubResource("BoxMesh_77")
+
+[node name="Index07" type="MeshInstance3D" parent="ClockTower/TrackClock/HourMarks" unique_id=351209976]
+transform = Transform3D(1, 0, 0, 0, -1, 8.742278e-08, 0, -8.742278e-08, -1, 0.22, -0.401, 4.9106715e-17)
+material_override = SubResource("StandardMaterial3D_15")
+mesh = SubResource("BoxMesh_77")
+
+[node name="Index08" type="MeshInstance3D" parent="ClockTower/TrackClock/HourMarks" unique_id=1968569766]
+transform = Transform3D(1, 0, 0, 0, -0.8660254, 0.49999997, 0, -0.49999997, -0.8660254, 0.22, -0.34727618, -0.2005)
+material_override = SubResource("StandardMaterial3D_15")
+mesh = SubResource("BoxMesh_77")
+
+[node name="Index09" type="MeshInstance3D" parent="ClockTower/TrackClock/HourMarks" unique_id=1466563475]
+transform = Transform3D(1, 0, 0, 0, -0.4999999, 0.86602545, 0, -0.86602545, -0.4999999, 0.22, -0.2005, -0.34727618)
+material_override = SubResource("StandardMaterial3D_15")
+mesh = SubResource("BoxMesh_77")
+
+[node name="Index10" type="MeshInstance3D" parent="ClockTower/TrackClock/HourMarks" unique_id=1485901860]
+transform = Transform3D(1, 0, 0, 0, 1.1924881e-08, 1, 0, -1, 1.1924881e-08, 0.22, -7.366007e-17, -0.401)
+material_override = SubResource("StandardMaterial3D_15")
+mesh = SubResource("BoxMesh_77")
+
+[node name="Index11" type="MeshInstance3D" parent="ClockTower/TrackClock/HourMarks" unique_id=1078533966]
+transform = Transform3D(1, 0, 0, 0, 0.4999999, 0.86602545, 0, -0.86602545, 0.4999999, 0.22, 0.2005, -0.34727618)
+material_override = SubResource("StandardMaterial3D_15")
+mesh = SubResource("BoxMesh_77")
+
+[node name="Index12" type="MeshInstance3D" parent="ClockTower/TrackClock/HourMarks" unique_id=1037220865]
+transform = Transform3D(1, 0, 0, 0, 0.8660253, 0.5000002, 0, -0.5000002, 0.8660253, 0.22, 0.34727618, -0.2005)
+material_override = SubResource("StandardMaterial3D_15")
+mesh = SubResource("BoxMesh_77")
+
+[node name="Minute" type="Node3D" parent="ClockTower/TrackClock" unique_id=910861713]
+transform = Transform3D(1, 0, 0, 0, 7.54979e-08, 1, 0, -1, 7.54979e-08, 0.24, 0, 0)
+
+[node name="Pointer" type="MeshInstance3D" parent="ClockTower/TrackClock/Minute" unique_id=146442971]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.1825, 0)
+material_override = SubResource("StandardMaterial3D_15")
+mesh = SubResource("BoxMesh_78")
+
+[node name="Hour" type="Node3D" parent="ClockTower/TrackClock" unique_id=855934072]
+transform = Transform3D(1, 0, 0, 0, -0.6087614, 0.7933533, 0, -0.7933533, -0.6087614, 0.26, 0, 0)
+
+[node name="Pointer" type="MeshInstance3D" parent="ClockTower/TrackClock/Hour" unique_id=802267463]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.1295, 0)
+material_override = SubResource("StandardMaterial3D_15")
+mesh = SubResource("BoxMesh_79")
+
+[node name="Mount" type="MeshInstance3D" parent="ClockTower/TrackClock" unique_id=1773413645]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.066, 0, 0)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("BoxMesh_80")
+
+[node name="StationPlanter" type="Node3D" parent="." unique_id=1412233289]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.874, 0.2, 2)
+
+[node name="Soil" type="MeshInstance3D" parent="StationPlanter" unique_id=1912704008]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.18, 0)
+material_override = SubResource("StandardMaterial3D_17")
+mesh = SubResource("BoxMesh_81")
+
+[node name="Body" type="StaticBody3D" parent="StationPlanter/Soil" unique_id=1745430861]
+collision_layer = 25
+collision_mask = 0
+
+[node name="Shape" type="CollisionShape3D" parent="StationPlanter/Soil/Body" unique_id=1707911000]
+shape = SubResource("BoxShape3D_82")
+
+[node name="Side1" type="MeshInstance3D" parent="StationPlanter" unique_id=1527599857]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.275, 0.202, 0)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_83")
+
+[node name="End1" type="MeshInstance3D" parent="StationPlanter" unique_id=1422498644]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.202, -1.49)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_84")
+
+[node name="Side3" type="MeshInstance3D" parent="StationPlanter" unique_id=1447712828]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.275, 0.202, 0)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_83")
+
+[node name="End3" type="MeshInstance3D" parent="StationPlanter" unique_id=537673131]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.202, 1.49)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_84")
+
+[node name="Sprig0_0" type="MeshInstance3D" parent="StationPlanter" unique_id=267130171]
+transform = Transform3D(7.54979e-08, 0.6427876, 0.76604444, 0, 0.76604444, -0.6427876, -1, 4.8529113e-08, 5.7834747e-08, 0.092, 0.428, -1.234)
+material_override = SubResource("StandardMaterial3D_18")
+mesh = SubResource("CylinderMesh_85")
+
+[node name="Sprig0_1" type="MeshInstance3D" parent="StationPlanter" unique_id=179247258]
+transform = Transform3D(1, 0, 0, 0, 0.76604444, -0.6427876, 0, 0.6427876, 0.76604444, 5.6331893e-18, 0.428, -1.156)
+material_override = SubResource("StandardMaterial3D_18")
+mesh = SubResource("CylinderMesh_85")
+
+[node name="Sprig0_2" type="MeshInstance3D" parent="StationPlanter" unique_id=292705992]
+transform = Transform3D(7.54979e-08, -0.6427876, -0.76604444, 0, 0.76604444, -0.6427876, 1, 4.8529113e-08, 5.7834747e-08, -0.092, 0.428, -1.234)
+material_override = SubResource("StandardMaterial3D_18")
+mesh = SubResource("CylinderMesh_85")
+
+[node name="Sprig0_3" type="MeshInstance3D" parent="StationPlanter" unique_id=1285151172]
+transform = Transform3D(-1, 5.6194274e-08, 6.696973e-08, 0, 0.76604444, -0.6427876, -8.742278e-08, -0.6427876, -0.76604444, -1.6899568e-17, 0.428, -1.312)
+material_override = SubResource("StandardMaterial3D_18")
+mesh = SubResource("CylinderMesh_85")
+
+[node name="Sprig1_0" type="MeshInstance3D" parent="StationPlanter" unique_id=1944399054]
+transform = Transform3D(0.841471, 0.34729958, 0.41389555, 0, 0.76604444, -0.6427876, -0.5403023, 0.5408871, 0.6446042, 0.04970781, 0.428, -0.68036526)
+material_override = SubResource("StandardMaterial3D_18")
+mesh = SubResource("CylinderMesh_85")
+
+[node name="Sprig1_1" type="MeshInstance3D" parent="StationPlanter" unique_id=940981203]
+transform = Transform3D(0.5403023, -0.54088706, -0.64460415, 0, 0.76604444, -0.6427876, 0.84147096, 0.34729958, 0.41389555, -0.07741533, 0.428, -0.7038564)
+material_override = SubResource("StandardMaterial3D_18")
+mesh = SubResource("CylinderMesh_85")
+
+[node name="Sprig1_2" type="MeshInstance3D" parent="StationPlanter" unique_id=179708682]
+transform = Transform3D(-0.84147096, -0.34729967, -0.41389564, 0, 0.76604444, -0.6427876, 0.5403024, -0.54088706, -0.64460415, -0.04970781, 0.428, -0.8116347)
+material_override = SubResource("StandardMaterial3D_18")
+mesh = SubResource("CylinderMesh_85")
+
+[node name="Sprig1_3" type="MeshInstance3D" parent="StationPlanter" unique_id=348901525]
+transform = Transform3D(-0.54030246, 0.54088706, 0.6446041, 0, 0.76604444, -0.6427876, -0.8414709, -0.3472997, -0.4138957, 0.07741533, 0.428, -0.7881436)
+material_override = SubResource("StandardMaterial3D_18")
+mesh = SubResource("CylinderMesh_85")
+
+[node name="Sprig2_0" type="MeshInstance3D" parent="StationPlanter" unique_id=1682691463]
+transform = Transform3D(0.9092974, -0.267494, -0.31878695, 0, 0.76604444, -0.6427876, 0.4161468, 0.58448505, 0.69656223, -0.03828551, 0.428, -0.1870748)
+material_override = SubResource("StandardMaterial3D_18")
+mesh = SubResource("CylinderMesh_85")
+
+[node name="Sprig2_1" type="MeshInstance3D" parent="StationPlanter" unique_id=203504107]
+transform = Transform3D(-0.41614684, -0.58448505, -0.69656223, 0, 0.76604444, -0.6427876, 0.9092974, -0.26749402, -0.31878698, -0.083655365, 0.428, -0.29045945)
+material_override = SubResource("StandardMaterial3D_18")
+mesh = SubResource("CylinderMesh_85")
+
+[node name="Sprig2_2" type="MeshInstance3D" parent="StationPlanter" unique_id=75852981]
+transform = Transform3D(-0.90929747, 0.26749396, 0.31878692, 0, 0.76604444, -0.6427876, -0.41614676, -0.5844851, -0.6965623, 0.03828551, 0.428, -0.3289252)
+material_override = SubResource("StandardMaterial3D_18")
+mesh = SubResource("CylinderMesh_85")
+
+[node name="Sprig2_3" type="MeshInstance3D" parent="StationPlanter" unique_id=1674284713]
+transform = Transform3D(0.4161467, 0.5844851, 0.6965623, 0, 0.76604444, -0.6427876, -0.90929747, 0.26749393, 0.31878686, 0.083655365, 0.428, -0.22554055)
+material_override = SubResource("StandardMaterial3D_18")
+mesh = SubResource("CylinderMesh_85")
+
+[node name="Sprig3_0" type="MeshInstance3D" parent="StationPlanter" unique_id=1692484873]
+transform = Transform3D(0.14111993, -0.63635486, -0.75837827, 0, 0.76604444, -0.6427876, 0.9899925, 0.09071013, 0.10810413, -0.09107931, 0.428, 0.24100736)
+material_override = SubResource("StandardMaterial3D_18")
+mesh = SubResource("CylinderMesh_85")
+
+[node name="Sprig3_1" type="MeshInstance3D" parent="StationPlanter" unique_id=878817065]
+transform = Transform3D(-0.9899925, -0.090710185, -0.10810419, 0, 0.76604444, -0.6427876, 0.14112, -0.63635486, -0.75837827, -0.012983041, 0.428, 0.15278059)
+material_override = SubResource("StandardMaterial3D_18")
+mesh = SubResource("CylinderMesh_85")
+
+[node name="Sprig3_2" type="MeshInstance3D" parent="StationPlanter" unique_id=357479348]
+transform = Transform3D(-0.14111985, 0.63635486, 0.75837827, 0, 0.76604444, -0.6427876, -0.9899925, -0.09071009, -0.10810408, 0.09107931, 0.428, 0.21899264)
+material_override = SubResource("StandardMaterial3D_18")
+mesh = SubResource("CylinderMesh_85")
+
+[node name="Sprig3_3" type="MeshInstance3D" parent="StationPlanter" unique_id=304492911]
+transform = Transform3D(0.9899925, 0.09071028, 0.1081043, 0, 0.76604444, -0.6427876, -0.14112015, 0.63635486, 0.75837827, 0.012983041, 0.428, 0.30721942)
+material_override = SubResource("StandardMaterial3D_18")
+mesh = SubResource("CylinderMesh_85")
+
+[node name="Sprig4_0" type="MeshInstance3D" parent="StationPlanter" unique_id=130673839]
+transform = Transform3D(-0.75680256, -0.42015395, -0.50072, 0, 0.76604444, -0.6427876, 0.65364355, -0.48646328, -0.5797444, -0.06013521, 0.428, 0.6589694)
+material_override = SubResource("StandardMaterial3D_18")
+mesh = SubResource("CylinderMesh_85")
+
+[node name="Sprig4_1" type="MeshInstance3D" parent="StationPlanter" unique_id=563883223]
+transform = Transform3D(-0.6536436, 0.48646325, 0.57974434, 0, 0.76604444, -0.6427876, -0.7568025, -0.42015398, -0.50072, 0.06962583, 0.428, 0.6670158)
+material_override = SubResource("StandardMaterial3D_18")
+mesh = SubResource("CylinderMesh_85")
+
+[node name="Sprig4_2" type="MeshInstance3D" parent="StationPlanter" unique_id=1759473551]
+transform = Transform3D(0.7568026, 0.42015392, 0.50071996, 0, 0.76604444, -0.6427876, -0.6536435, 0.4864633, 0.57974446, 0.06013521, 0.428, 0.7770306)
+material_override = SubResource("StandardMaterial3D_18")
+mesh = SubResource("CylinderMesh_85")
+
+[node name="Sprig4_3" type="MeshInstance3D" parent="StationPlanter" unique_id=1816945825]
+transform = Transform3D(0.6536437, -0.48646316, -0.5797443, 0, 0.76604444, -0.6427876, 0.7568024, 0.42015406, 0.50072014, -0.06962583, 0.428, 0.7689842)
+material_override = SubResource("StandardMaterial3D_18")
+mesh = SubResource("CylinderMesh_85")
+
+[node name="Sprig5_0" type="MeshInstance3D" parent="StationPlanter" unique_id=1264910110]
+transform = Transform3D(-0.95892423, 0.18233457, 0.2172979, 0, 0.76604444, -0.6427876, -0.28366226, -0.61638457, -0.73457855, 0.026096921, 0.428, 1.1312039)
+material_override = SubResource("StandardMaterial3D_18")
+mesh = SubResource("CylinderMesh_85")
+
+[node name="Sprig5_1" type="MeshInstance3D" parent="StationPlanter" unique_id=413027806]
+transform = Transform3D(0.2836622, 0.6163846, 0.7345786, 0, 0.76604444, -0.6427876, -0.9589243, 0.18233454, 0.21729785, 0.088221036, 0.428, 1.2281257)
+material_override = SubResource("StandardMaterial3D_18")
+mesh = SubResource("CylinderMesh_85")
+
+[node name="Sprig5_2" type="MeshInstance3D" parent="StationPlanter" unique_id=1869626442]
+transform = Transform3D(0.95892423, -0.18233463, -0.21729797, 0, 0.76604444, -0.6427876, 0.28366235, 0.61638457, 0.73457855, -0.026096921, 0.428, 1.280796)
+material_override = SubResource("StandardMaterial3D_18")
+mesh = SubResource("CylinderMesh_85")
+
+[node name="Sprig5_3" type="MeshInstance3D" parent="StationPlanter" unique_id=2102011350]
+transform = Transform3D(-0.2836625, -0.61638457, -0.73457855, 0, 0.76604444, -0.6427876, 0.9589242, -0.18233474, -0.21729808, -0.088221036, 0.428, 1.1838742)
+material_override = SubResource("StandardMaterial3D_18")
+mesh = SubResource("CylinderMesh_85")

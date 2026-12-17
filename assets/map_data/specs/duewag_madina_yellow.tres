@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="TramSpec" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/data/tram_spec.gd" id="1_spec"]
+
+[resource]
+script = ExtResource("1_spec")
+model_id = "duewag_madina_yellow"
+display_name = "Duewag GT6 / Madina 2-Car (Yellow)"
+scene_path = "res://scenes/tram/duewag_madina_yellow.tscn"
+line_type = "MADINA"
+car_lengths_m = PackedFloat32Array(10.25, 10.25)
+bogie_spacings_m = PackedFloat32Array(6.0, 6.0)
+carbody_width_m = 2.4
+carbody_height_m = 3.45
+pantograph_height_m = 5.7
+door_offsets_m = PackedFloat32Array(-3.0, 3.0)
+max_speed_mps = 15.5
+accel_mps2 = 1.1
+brake_mps2 = 1.4

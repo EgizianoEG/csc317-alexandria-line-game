@@ -1,0 +1,30 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/world/environment_rig.gd" id="1_t3t0v"]
+[ext_resource type="Script" path="res://scripts/world/track_graph_manager.gd" id="2_g67p3"]
+[ext_resource type="Script" path="res://scripts/world/corridor_streamer.gd" id="3_uapvi"]
+[ext_resource type="PackedScene" path="res://scenes/world/segments/seg_00_raml_terminus.tscn" id="4_cdnmj"]
+[ext_resource type="PackedScene" path="res://scenes/world/segments/seg_01_raml_to_qaed_ibrahim.tscn" id="5_rco4p"]
+[ext_resource type="PackedScene" path="res://scenes/world/segments/seg_02_qaed_ibrahim_to_azarita.tscn" id="6_8lxxa"]
+
+[node name="AlexandriaWorld" type="Node3D" unique_id=1934944013]
+
+[node name="EnvironmentRig" type="Node3D" parent="." unique_id=938935351]
+script = ExtResource("1_t3t0v")
+
+[node name="TrackGraphManager" type="Node" parent="." unique_id=1092771775]
+script = ExtResource("2_g67p3")
+search_root_path = NodePath("../CorridorStreamer")
+
+[node name="CorridorStreamer" type="Node3D" parent="." unique_id=1532014197]
+script = ExtResource("3_uapvi")
+track_graph_manager_path = NodePath("../TrackGraphManager")
+
+[node name="Seg00RamlTerminus" type="Node3D" parent="CorridorStreamer" unique_id=207670946 instance=ExtResource("4_cdnmj")]
+metadata/segment_id = "seg_00_raml_terminus"
+
+[node name="Seg01RamlToQaedIbrahim" type="Node3D" parent="CorridorStreamer" unique_id=1358378845 instance=ExtResource("5_rco4p")]
+metadata/segment_id = "seg_01_raml_to_qaed_ibrahim"
+
+[node name="Seg02QaedIbrahimToAzarita" type="Node3D" parent="CorridorStreamer" unique_id=390965570 instance=ExtResource("6_8lxxa")]
+metadata/segment_id = "seg_02_qaed_ibrahim_to_azarita"

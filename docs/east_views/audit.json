@@ -1,0 +1,458 @@
+{
+  "gate_4_live_perf": {
+    "max_allowed_draw_calls": 260,
+    "max_allowed_visible_tris": 950000,
+    "pass": false,
+    "peak_draw_calls": 5062,
+    "peak_visible_tris": 1809804
+  },
+  "gate_5_screenshots": [
+    {
+      "camera": "cab",
+      "draw_calls": 3770,
+      "file": "res://.godot/east_after/raml_station_day_cab.png",
+      "time_preset": "day",
+      "viewpoint": "raml_station",
+      "visible_primitives": 1211603
+    },
+    {
+      "camera": "chase",
+      "draw_calls": 4096,
+      "file": "res://.godot/east_after/raml_station_day_chase.png",
+      "time_preset": "day",
+      "viewpoint": "raml_station",
+      "visible_primitives": 1496152
+    },
+    {
+      "camera": "orbit",
+      "draw_calls": 3925,
+      "file": "res://.godot/east_after/raml_station_day_orbit.png",
+      "time_preset": "day",
+      "viewpoint": "raml_station",
+      "visible_primitives": 1276618
+    },
+    {
+      "camera": "cab",
+      "draw_calls": 2005,
+      "file": "res://.godot/east_after/cecil_saad_zaghloul_day_cab.png",
+      "time_preset": "day",
+      "viewpoint": "cecil_saad_zaghloul",
+      "visible_primitives": 971745
+    },
+    {
+      "camera": "chase",
+      "draw_calls": 2056,
+      "file": "res://.godot/east_after/cecil_saad_zaghloul_day_chase.png",
+      "time_preset": "day",
+      "viewpoint": "cecil_saad_zaghloul",
+      "visible_primitives": 1187976
+    },
+    {
+      "camera": "orbit",
+      "draw_calls": 202,
+      "file": "res://.godot/east_after/cecil_saad_zaghloul_day_orbit.png",
+      "time_preset": "day",
+      "viewpoint": "cecil_saad_zaghloul",
+      "visible_primitives": 402902
+    },
+    {
+      "camera": "cab",
+      "draw_calls": 2325,
+      "file": "res://.godot/east_after/qaed_ibrahim_mosque_day_cab.png",
+      "time_preset": "day",
+      "viewpoint": "qaed_ibrahim_mosque",
+      "visible_primitives": 1417920
+    },
+    {
+      "camera": "chase",
+      "draw_calls": 2274,
+      "file": "res://.godot/east_after/qaed_ibrahim_mosque_day_chase.png",
+      "time_preset": "day",
+      "viewpoint": "qaed_ibrahim_mosque",
+      "visible_primitives": 1547452
+    },
+    {
+      "camera": "orbit",
+      "draw_calls": 2093,
+      "file": "res://.godot/east_after/qaed_ibrahim_mosque_day_orbit.png",
+      "time_preset": "day",
+      "viewpoint": "qaed_ibrahim_mosque",
+      "visible_primitives": 1380227
+    },
+    {
+      "camera": "cab",
+      "draw_calls": 3094,
+      "file": "res://.godot/east_after/corniche_seafront_day_cab.png",
+      "time_preset": "day",
+      "viewpoint": "corniche_seafront",
+      "visible_primitives": 944233
+    },
+    {
+      "camera": "chase",
+      "draw_calls": 3194,
+      "file": "res://.godot/east_after/corniche_seafront_day_chase.png",
+      "time_preset": "day",
+      "viewpoint": "corniche_seafront",
+      "visible_primitives": 1147283
+    },
+    {
+      "camera": "orbit",
+      "draw_calls": 63,
+      "file": "res://.godot/east_after/corniche_seafront_day_orbit.png",
+      "time_preset": "day",
+      "viewpoint": "corniche_seafront",
+      "visible_primitives": 142926
+    },
+    {
+      "camera": "cab",
+      "draw_calls": 1457,
+      "file": "res://.godot/east_after/azarita_champollion_day_cab.png",
+      "time_preset": "day",
+      "viewpoint": "azarita_champollion",
+      "visible_primitives": 737848
+    },
+    {
+      "camera": "chase",
+      "draw_calls": 1453,
+      "file": "res://.godot/east_after/azarita_champollion_day_chase.png",
+      "time_preset": "day",
+      "viewpoint": "azarita_champollion",
+      "visible_primitives": 928648
+    },
+    {
+      "camera": "orbit",
+      "draw_calls": 1566,
+      "file": "res://.godot/east_after/azarita_champollion_day_orbit.png",
+      "time_preset": "day",
+      "viewpoint": "azarita_champollion",
+      "visible_primitives": 723922
+    },
+    {
+      "camera": "cab",
+      "draw_calls": 5036,
+      "file": "res://.godot/east_after/raml_station_evening_cab.png",
+      "time_preset": "evening",
+      "viewpoint": "raml_station",
+      "visible_primitives": 1359189
+    },
+    {
+      "camera": "chase",
+      "draw_calls": 5062,
+      "file": "res://.godot/east_after/raml_station_evening_chase.png",
+      "time_preset": "evening",
+      "viewpoint": "raml_station",
+      "visible_primitives": 1664462
+    },
+    {
+      "camera": "orbit",
+      "draw_calls": 3982,
+      "file": "res://.godot/east_after/raml_station_evening_orbit.png",
+      "time_preset": "evening",
+      "viewpoint": "raml_station",
+      "visible_primitives": 1306514
+    },
+    {
+      "camera": "cab",
+      "draw_calls": 2027,
+      "file": "res://.godot/east_after/cecil_saad_zaghloul_evening_cab.png",
+      "time_preset": "evening",
+      "viewpoint": "cecil_saad_zaghloul",
+      "visible_primitives": 977539
+    },
+    {
+      "camera": "chase",
+      "draw_calls": 2067,
+      "file": "res://.godot/east_after/cecil_saad_zaghloul_evening_chase.png",
+      "time_preset": "evening",
+      "viewpoint": "cecil_saad_zaghloul",
+      "visible_primitives": 1179496
+    },
+    {
+      "camera": "orbit",
+      "draw_calls": 197,
+      "file": "res://.godot/east_after/cecil_saad_zaghloul_evening_orbit.png",
+      "time_preset": "evening",
+      "viewpoint": "cecil_saad_zaghloul",
+      "visible_primitives": 394631
+    },
+    {
+      "camera": "cab",
+      "draw_calls": 3883,
+      "file": "res://.godot/east_after/qaed_ibrahim_mosque_evening_cab.png",
+      "time_preset": "evening",
+      "viewpoint": "qaed_ibrahim_mosque",
+      "visible_primitives": 1722840
+    },
+    {
+      "camera": "chase",
+      "draw_calls": 3564,
+      "file": "res://.godot/east_after/qaed_ibrahim_mosque_evening_chase.png",
+      "time_preset": "evening",
+      "viewpoint": "qaed_ibrahim_mosque",
+      "visible_primitives": 1809804
+    },
+    {
+      "camera": "orbit",
+      "draw_calls": 3461,
+      "file": "res://.godot/east_after/qaed_ibrahim_mosque_evening_orbit.png",
+      "time_preset": "evening",
+      "viewpoint": "qaed_ibrahim_mosque",
+      "visible_primitives": 1569891
+    },
+    {
+      "camera": "cab",
+      "draw_calls": 2806,
+      "file": "res://.godot/east_after/corniche_seafront_evening_cab.png",
+      "time_preset": "evening",
+      "viewpoint": "corniche_seafront",
+      "visible_primitives": 973053
+    },
+    {
+      "camera": "chase",
+      "draw_calls": 2829,
+      "file": "res://.godot/east_after/corniche_seafront_evening_chase.png",
+      "time_preset": "evening",
+      "viewpoint": "corniche_seafront",
+      "visible_primitives": 1204029
+    },
+    {
+      "camera": "orbit",
+      "draw_calls": 59,
+      "file": "res://.godot/east_after/corniche_seafront_evening_orbit.png",
+      "time_preset": "evening",
+      "viewpoint": "corniche_seafront",
+      "visible_primitives": 124076
+    },
+    {
+      "camera": "cab",
+      "draw_calls": 2550,
+      "file": "res://.godot/east_after/azarita_champollion_evening_cab.png",
+      "time_preset": "evening",
+      "viewpoint": "azarita_champollion",
+      "visible_primitives": 1154808
+    },
+    {
+      "camera": "chase",
+      "draw_calls": 2475,
+      "file": "res://.godot/east_after/azarita_champollion_evening_chase.png",
+      "time_preset": "evening",
+      "viewpoint": "azarita_champollion",
+      "visible_primitives": 1288693
+    },
+    {
+      "camera": "orbit",
+      "draw_calls": 2230,
+      "file": "res://.godot/east_after/azarita_champollion_evening_orbit.png",
+      "time_preset": "evening",
+      "viewpoint": "azarita_champollion",
+      "visible_primitives": 970986
+    }
+  ],
+  "overall_status": "FAIL",
+  "static_qa": {
+    "segments": {
+      "seg_00_raml_terminus": {
+        "gate_1_clearance": {
+          "errors": [],
+          "max_wire_height_m": 5.62,
+          "min_building_clearance_m": 4.301,
+          "min_pole_clearance_m": 2.0,
+          "min_wire_height_m": 5.535,
+          "pass": true,
+          "platform_gap_max_m": 0.1,
+          "platform_gap_min_m": 0.1,
+          "sweep_points": 2756.0
+        },
+        "gate_2_seams": {
+          "errors": [],
+          "max_angle_delta_deg": 0.0,
+          "max_pos_delta_mm": 0.0341,
+          "pass": true,
+          "seams": [
+            {
+              "angle_delta_deg": 0.0,
+              "from": "seg_00_raml_terminus__bahri_main_trunk",
+              "pos_delta_mm": 0.0341,
+              "to": "seg_01_raml_to_qaed_ibrahim__bahri_main_trunk"
+            },
+            {
+              "angle_delta_deg": 0.0,
+              "from": "seg_00_raml_terminus__qibly_main_trunk",
+              "pos_delta_mm": 0.0153,
+              "to": "seg_01_raml_to_qaed_ibrahim__qibly_main_trunk"
+            },
+            {
+              "angle_delta_deg": 0.0,
+              "from": "seg_01_raml_to_qaed_ibrahim__bahri_main_trunk",
+              "pos_delta_mm": 0.0,
+              "to": "seg_02_qaed_ibrahim_to_azarita__bahri_main_trunk"
+            },
+            {
+              "angle_delta_deg": 0.0,
+              "from": "seg_01_raml_to_qaed_ibrahim__qibly_main_trunk",
+              "pos_delta_mm": 0.0,
+              "to": "seg_02_qaed_ibrahim_to_azarita__qibly_main_trunk"
+            }
+          ]
+        },
+        "gate_3_contract": {
+          "bad_camera_blockers": 0.0,
+          "errors": [],
+          "levers_resolved": 7.0,
+          "officers_resolved": 3.0,
+          "pass": true,
+          "spawn_points_count": 5.0,
+          "stations_resolved": 3.0,
+          "switches_resolved": 7.0
+        },
+        "gate_4_gl_compat_static": {
+          "directional_lights": 1.0,
+          "errors": [],
+          "forbidden_env_features": 0.0,
+          "line_primitive_meshes": 0.0,
+          "max_lights_per_aabb": 7.0,
+          "max_materials_per_chunk": 15.0,
+          "pass": true,
+          "shadowed_local_lights": 0.0
+        },
+        "overall_static_status": "PASS",
+        "segment_id": "seg_00_raml_terminus"
+      },
+      "seg_01_raml_to_qaed_ibrahim": {
+        "gate_1_clearance": {
+          "errors": [],
+          "max_wire_height_m": 5.734,
+          "min_building_clearance_m": 13.038,
+          "min_pole_clearance_m": 2.172,
+          "min_wire_height_m": 5.645,
+          "pass": true,
+          "platform_gap_max_m": 0.08,
+          "platform_gap_min_m": 0.08,
+          "sweep_points": 1227.0
+        },
+        "gate_2_seams": {
+          "errors": [],
+          "max_angle_delta_deg": 0.0,
+          "max_pos_delta_mm": 0.0341,
+          "pass": true,
+          "seams": [
+            {
+              "angle_delta_deg": 0.0,
+              "from": "seg_00_raml_terminus__bahri_main_trunk",
+              "pos_delta_mm": 0.0341,
+              "to": "seg_01_raml_to_qaed_ibrahim__bahri_main_trunk"
+            },
+            {
+              "angle_delta_deg": 0.0,
+              "from": "seg_00_raml_terminus__qibly_main_trunk",
+              "pos_delta_mm": 0.0153,
+              "to": "seg_01_raml_to_qaed_ibrahim__qibly_main_trunk"
+            },
+            {
+              "angle_delta_deg": 0.0,
+              "from": "seg_01_raml_to_qaed_ibrahim__bahri_main_trunk",
+              "pos_delta_mm": 0.0,
+              "to": "seg_02_qaed_ibrahim_to_azarita__bahri_main_trunk"
+            },
+            {
+              "angle_delta_deg": 0.0,
+              "from": "seg_01_raml_to_qaed_ibrahim__qibly_main_trunk",
+              "pos_delta_mm": 0.0,
+              "to": "seg_02_qaed_ibrahim_to_azarita__qibly_main_trunk"
+            }
+          ]
+        },
+        "gate_3_contract": {
+          "bad_camera_blockers": 0.0,
+          "errors": [],
+          "levers_resolved": 7.0,
+          "officers_resolved": 3.0,
+          "pass": true,
+          "spawn_points_count": 5.0,
+          "stations_resolved": 3.0,
+          "switches_resolved": 7.0
+        },
+        "gate_4_gl_compat_static": {
+          "directional_lights": 1.0,
+          "errors": [],
+          "forbidden_env_features": 0.0,
+          "line_primitive_meshes": 0.0,
+          "max_lights_per_aabb": 7.0,
+          "max_materials_per_chunk": 15.0,
+          "pass": true,
+          "shadowed_local_lights": 0.0
+        },
+        "overall_static_status": "PASS",
+        "segment_id": "seg_01_raml_to_qaed_ibrahim"
+      },
+      "seg_02_qaed_ibrahim_to_azarita": {
+        "gate_1_clearance": {
+          "errors": [],
+          "max_wire_height_m": 5.734,
+          "min_building_clearance_m": 10.338,
+          "min_pole_clearance_m": 1.955,
+          "min_wire_height_m": 5.645,
+          "pass": true,
+          "platform_gap_max_m": 0.081,
+          "platform_gap_min_m": 0.08,
+          "sweep_points": 1204.0
+        },
+        "gate_2_seams": {
+          "errors": [],
+          "max_angle_delta_deg": 0.0,
+          "max_pos_delta_mm": 0.0341,
+          "pass": true,
+          "seams": [
+            {
+              "angle_delta_deg": 0.0,
+              "from": "seg_00_raml_terminus__bahri_main_trunk",
+              "pos_delta_mm": 0.0341,
+              "to": "seg_01_raml_to_qaed_ibrahim__bahri_main_trunk"
+            },
+            {
+              "angle_delta_deg": 0.0,
+              "from": "seg_00_raml_terminus__qibly_main_trunk",
+              "pos_delta_mm": 0.0153,
+              "to": "seg_01_raml_to_qaed_ibrahim__qibly_main_trunk"
+            },
+            {
+              "angle_delta_deg": 0.0,
+              "from": "seg_01_raml_to_qaed_ibrahim__bahri_main_trunk",
+              "pos_delta_mm": 0.0,
+              "to": "seg_02_qaed_ibrahim_to_azarita__bahri_main_trunk"
+            },
+            {
+              "angle_delta_deg": 0.0,
+              "from": "seg_01_raml_to_qaed_ibrahim__qibly_main_trunk",
+              "pos_delta_mm": 0.0,
+              "to": "seg_02_qaed_ibrahim_to_azarita__qibly_main_trunk"
+            }
+          ]
+        },
+        "gate_3_contract": {
+          "bad_camera_blockers": 0.0,
+          "errors": [],
+          "levers_resolved": 7.0,
+          "officers_resolved": 3.0,
+          "pass": true,
+          "spawn_points_count": 5.0,
+          "stations_resolved": 3.0,
+          "switches_resolved": 7.0
+        },
+        "gate_4_gl_compat_static": {
+          "directional_lights": 1.0,
+          "errors": [],
+          "forbidden_env_features": 0.0,
+          "line_primitive_meshes": 0.0,
+          "max_lights_per_aabb": 7.0,
+          "max_materials_per_chunk": 15.0,
+          "pass": true,
+          "shadowed_local_lights": 0.0
+        },
+        "overall_static_status": "PASS",
+        "segment_id": "seg_02_qaed_ibrahim_to_azarita"
+      }
+    },
+    "status": "PASS"
+  }
+}

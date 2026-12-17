@@ -1,0 +1,1957 @@
+{
+  "generated_at_utc": "2026-12-12T14:34:16.502367+00:00",
+  "source_mirror": "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
+  "bbox": {
+    "south": 31.199,
+    "west": 29.897,
+    "north": 31.2145,
+    "east": 29.921
+  },
+  "origin": {
+    "node_id": 5149459855,
+    "lat": 31.2014345,
+    "lon": 29.9010964,
+    "expected_lat": 31.2014345,
+    "expected_lon": 29.9010964,
+    "lat_delta_deg": 0.0,
+    "lon_delta_deg": 0.0,
+    "tags": {
+      "name": "Ramleh Station",
+      "public_transport": "stop_position",
+      "railway": "tram_stop",
+      "tram": "yes"
+    }
+  },
+  "element_counts": {
+    "total_elements": 13414,
+    "nodes": 11785,
+    "ways": 1620,
+    "relations": 9,
+    "tram_or_disused_ways": 30,
+    "tram_route_relations": 9,
+    "buildings": 733,
+    "highways": 748,
+    "amenities": 55,
+    "leisure": 64,
+    "place": 7,
+    "tree_nodes": 132,
+    "tree_row_ways": 0,
+    "coastline_ways": 1,
+    "coastline_way_9557087_nodes": 820,
+    "coastline_unique_nodes": 820
+  },
+  "verification": {
+    "all_verified_tram_ways_present": true,
+    "missing_verified_tram_ways": [],
+    "coastline_9557087_present": true,
+    "all_landmarks_present": true,
+    "all_overpasses_present": true,
+    "all_7_switches_degree_ge_3": true
+  },
+  "stops": {
+    "configured_stops": {
+      "raml_station": {
+        "tier": "primary",
+        "nodes": [
+          {
+            "node_id": 5149459855,
+            "present": true,
+            "lat": 31.2014345,
+            "lon": 29.9010964,
+            "enu": {
+              "east_m": 0.0,
+              "north_m": 0.0,
+              "godot_x_m": 0.0,
+              "godot_y_m": 0.0,
+              "godot_z_m": -0.0
+            },
+            "tags": {
+              "name": "Ramleh Station",
+              "public_transport": "stop_position",
+              "railway": "tram_stop",
+              "tram": "yes"
+            }
+          },
+          {
+            "node_id": 316824639,
+            "present": true,
+            "lat": 31.2014119,
+            "lon": 29.9011183,
+            "enu": {
+              "east_m": 2.0871,
+              "north_m": -2.5057,
+              "godot_x_m": 2.0871,
+              "godot_y_m": 0.0,
+              "godot_z_m": 2.5057
+            },
+            "tags": {
+              "name": "محطة ترام الرمل",
+              "name:ar": "محطة الرمل",
+              "name:en": "Al-Raml Station",
+              "public_transport": "stop_position",
+              "railway": "tram_stop",
+              "tram": "yes"
+            }
+          }
+        ]
+      },
+      "qaed_ibrahim": {
+        "tier": "primary",
+        "nodes": [
+          {
+            "node_id": 1263173062,
+            "present": true,
+            "lat": 31.2027191,
+            "lon": 29.9034442,
+            "enu": {
+              "east_m": 223.7492,
+              "north_m": 142.4298,
+              "godot_x_m": 223.7492,
+              "godot_y_m": 0.0,
+              "godot_z_m": -142.4298
+            },
+            "tags": {
+              "name": "محطة جامع ابراهيم",
+              "name:ar": "محطة جامع ابراهيم",
+              "name:en": "Ibrahim Mosque Station",
+              "public_transport": "stop_position",
+              "railway": "tram_stop",
+              "tram": "yes"
+            }
+          }
+        ]
+      },
+      "azarita": {
+        "tier": "primary",
+        "nodes": [
+          {
+            "node_id": 1263172984,
+            "present": true,
+            "lat": 31.2039707,
+            "lon": 29.9062507,
+            "enu": {
+              "east_m": 491.2067,
+              "north_m": 281.2074,
+              "godot_x_m": 491.2067,
+              "godot_y_m": 0.0,
+              "godot_z_m": -281.2074
+            },
+            "tags": {
+              "alt_name:en": "Azaritah",
+              "name": "محطة الأزاريطة",
+              "name:ar": "محطة الأزاريطة",
+              "name:en": "El Azarita Station",
+              "public_transport": "stop_position",
+              "railway": "tram_stop",
+              "tram": "yes"
+            }
+          }
+        ]
+      },
+      "mustafa_zayan": {
+        "tier": "expansion",
+        "nodes": [
+          {
+            "node_id": 4984424561,
+            "present": true,
+            "lat": 31.20591,
+            "lon": 29.9103323,
+            "enu": {
+              "east_m": 880.1668,
+              "north_m": 496.2487,
+              "godot_x_m": 880.1668,
+              "godot_y_m": 0.0,
+              "godot_z_m": -496.2487
+            },
+            "tags": {
+              "name": "محطة الشهيد مصطفى زيان",
+              "name:ar": "محطة الشهيد مصطفى زيان",
+              "name:en": "El Shahid Mustafa Zayan Station",
+              "public_transport": "stop_position",
+              "railway": "tram_stop",
+              "tram": "yes"
+            }
+          }
+        ]
+      },
+      "shoban": {
+        "tier": "expansion",
+        "nodes": [
+          {
+            "node_id": 1091401101,
+            "present": true,
+            "lat": 31.20727,
+            "lon": 29.9130408,
+            "enu": {
+              "east_m": 1138.2663,
+              "north_m": 647.0608,
+              "godot_x_m": 1138.2663,
+              "godot_y_m": 0.0,
+              "godot_z_m": -647.0608
+            },
+            "tags": {
+              "name": "محطة الشبان المسلمين",
+              "name:ar": "محطة الشبان المسلمين",
+              "name:en": "El Shoban El Muslmen Station",
+              "public_transport": "stop_position",
+              "railway": "tram_stop",
+              "tram": "yes"
+            }
+          },
+          {
+            "node_id": 6095519914,
+            "present": true,
+            "lat": 31.2077321,
+            "lon": 29.9138658,
+            "enu": {
+              "east_m": 1216.8805,
+              "north_m": 698.304,
+              "godot_x_m": 1216.8805,
+              "godot_y_m": 0.0,
+              "godot_z_m": -698.304
+            },
+            "tags": {
+              "name": "محطة الشبان المسلمين",
+              "name:ar": "محطة الشبان المسلمين",
+              "name:en": "El Shoban El Muslmen Station",
+              "public_transport": "stop_position",
+              "railway": "tram_stop",
+              "tram": "yes"
+            }
+          }
+        ]
+      },
+      "el_shatby": {
+        "tier": "expansion",
+        "nodes": [
+          {
+            "node_id": 6095433436,
+            "present": true,
+            "lat": 31.2091091,
+            "lon": 29.9167039,
+            "enu": {
+              "east_m": 1487.3202,
+              "north_m": 851.0109,
+              "godot_x_m": 1487.3202,
+              "godot_y_m": 0.0,
+              "godot_z_m": -851.0109
+            },
+            "tags": {
+              "name": "محطة الشاطبي",
+              "name:ar": "محطة الشاطبي",
+              "name:en": "El Shatby Station",
+              "public_transport": "stop_position",
+              "railway": "tram_stop",
+              "tram": "yes"
+            }
+          },
+          {
+            "node_id": 6095433435,
+            "present": true,
+            "lat": 31.2094977,
+            "lon": 29.9173761,
+            "enu": {
+              "east_m": 1551.3713,
+              "north_m": 894.1054,
+              "godot_x_m": 1551.3713,
+              "godot_y_m": 0.0,
+              "godot_z_m": -894.1054
+            },
+            "tags": {
+              "name": "محطة الشاطبي",
+              "name:ar": "محطة الشاطبي",
+              "name:en": "El Shatby Station",
+              "public_transport": "stop_position",
+              "railway": "tram_stop",
+              "tram": "yes"
+            }
+          }
+        ]
+      },
+      "el_gamaa": {
+        "tier": "expansion",
+        "nodes": [
+          {
+            "node_id": 6095471258,
+            "present": true,
+            "lat": 31.2113138,
+            "lon": 29.9207195,
+            "enu": {
+              "east_m": 1869.9443,
+              "north_m": 1095.5137,
+              "godot_x_m": 1869.9443,
+              "godot_y_m": 0.0,
+              "godot_z_m": -1095.5137
+            },
+            "tags": {
+              "name": "محطة الجامعة",
+              "name:ar": "محطة الجامعة",
+              "name:en": "El Gamaa",
+              "public_transport": "stop_position",
+              "railway": "tram_stop",
+              "tram": "yes"
+            }
+          }
+        ]
+      }
+    },
+    "all_bbox_stop_and_pt_nodes": [
+      {
+        "node_id": 316823148,
+        "configured": false,
+        "name": "El Nasr Station",
+        "name_en": null,
+        "railway": "tram_stop",
+        "public_transport": "stop_position",
+        "lat": 31.2488275,
+        "lon": 29.9796529,
+        "enu": {
+          "east_m": 7482.9266,
+          "north_m": 5257.2772,
+          "godot_x_m": 7482.9266,
+          "godot_y_m": 0.0,
+          "godot_z_m": -5257.2772
+        }
+      },
+      {
+        "node_id": 316824347,
+        "configured": false,
+        "name": "محطة باكوس",
+        "name_en": "Bakus",
+        "railway": "tram_stop",
+        "public_transport": "stop_position",
+        "lat": 31.2348552,
+        "lon": 29.9659175,
+        "enu": {
+          "east_m": 6175.466,
+          "north_m": 3707.2701,
+          "godot_x_m": 6175.466,
+          "godot_y_m": 0.0,
+          "godot_z_m": -3707.2701
+        }
+      },
+      {
+        "node_id": 316824433,
+        "configured": false,
+        "name": "الرياضة (سبورتنج) الكبرى",
+        "name_en": "El Reyada El Kobra (Sporting Kobra)",
+        "railway": "tram_stop",
+        "public_transport": "stop_position",
+        "lat": 31.2183272,
+        "lon": 29.9327185,
+        "enu": {
+          "east_m": 3013.1426,
+          "north_m": 1873.3764,
+          "godot_x_m": 3013.1426,
+          "godot_y_m": 0.0,
+          "godot_z_m": -1873.3764
+        }
+      },
+      {
+        "node_id": 316824639,
+        "configured": true,
+        "name": "محطة ترام الرمل",
+        "name_en": "Al-Raml Station",
+        "railway": "tram_stop",
+        "public_transport": "stop_position",
+        "lat": 31.2014119,
+        "lon": 29.9011183,
+        "enu": {
+          "east_m": 2.0871,
+          "north_m": -2.5057,
+          "godot_x_m": 2.0871,
+          "godot_y_m": 0.0,
+          "godot_z_m": 2.5057
+        }
+      },
+      {
+        "node_id": 316824788,
+        "configured": false,
+        "name": "محطة الرمل",
+        "name_en": "Ramleh Station",
+        "railway": "tram_stop",
+        "public_transport": "stop_position",
+        "lat": 31.2015623,
+        "lon": 29.9011406,
+        "enu": {
+          "east_m": 4.2124,
+          "north_m": 14.1696,
+          "godot_x_m": 4.2124,
+          "godot_y_m": 0.0,
+          "godot_z_m": -14.1696
+        }
+      },
+      {
+        "node_id": 316829952,
+        "configured": false,
+        "name": "محطة بُكلة",
+        "name_en": "Bulky Station",
+        "railway": "tram_stop",
+        "public_transport": "stop_position",
+        "lat": 31.2314273,
+        "lon": 29.9548652,
+        "enu": {
+          "east_m": 5122.7055,
+          "north_m": 3326.6425,
+          "godot_x_m": 5122.7055,
+          "godot_y_m": 0.0,
+          "godot_z_m": -3326.6425
+        }
+      },
+      {
+        "node_id": 401866306,
+        "configured": false,
+        "name": "الرياضة (سبورتنج) الصغرى",
+        "name_en": "Sporting El Soghra",
+        "railway": "tram_stop",
+        "public_transport": "stop_position",
+        "lat": 31.2168581,
+        "lon": 29.9302303,
+        "enu": {
+          "east_m": 2776.095,
+          "north_m": 1710.4274,
+          "godot_x_m": 2776.095,
+          "godot_y_m": 0.0,
+          "godot_z_m": -1710.4274
+        }
+      },
+      {
+        "node_id": 1091401101,
+        "configured": true,
+        "name": "محطة الشبان المسلمين",
+        "name_en": "El Shoban El Muslmen Station",
+        "railway": "tram_stop",
+        "public_transport": "stop_position",
+        "lat": 31.20727,
+        "lon": 29.9130408,
+        "enu": {
+          "east_m": 1138.2663,
+          "north_m": 647.0608,
+          "godot_x_m": 1138.2663,
+          "godot_y_m": 0.0,
+          "godot_z_m": -647.0608
+        }
+      },
+      {
+        "node_id": 1263172984,
+        "configured": true,
+        "name": "محطة الأزاريطة",
+        "name_en": "El Azarita Station",
+        "railway": "tram_stop",
+        "public_transport": "stop_position",
+        "lat": 31.2039707,
+        "lon": 29.9062507,
+        "enu": {
+          "east_m": 491.2067,
+          "north_m": 281.2074,
+          "godot_x_m": 491.2067,
+          "godot_y_m": 0.0,
+          "godot_z_m": -281.2074
+        }
+      },
+      {
+        "node_id": 1263173062,
+        "configured": true,
+        "name": "محطة جامع ابراهيم",
+        "name_en": "Ibrahim Mosque Station",
+        "railway": "tram_stop",
+        "public_transport": "stop_position",
+        "lat": 31.2027191,
+        "lon": 29.9034442,
+        "enu": {
+          "east_m": 223.7492,
+          "north_m": 142.4298,
+          "godot_x_m": 223.7492,
+          "godot_y_m": 0.0,
+          "godot_z_m": -142.4298
+        }
+      },
+      {
+        "node_id": 1885060212,
+        "configured": false,
+        "name": "محطة ترام مصطفى كامل",
+        "name_en": "Moustafa Kamel",
+        "railway": "tram_stop",
+        "public_transport": "stop_position",
+        "lat": 31.2242143,
+        "lon": 29.9453276,
+        "enu": {
+          "east_m": 4214.3517,
+          "north_m": 2526.5104,
+          "godot_x_m": 4214.3517,
+          "godot_y_m": 0.0,
+          "godot_z_m": -2526.5104
+        }
+      },
+      {
+        "node_id": 1885931713,
+        "configured": false,
+        "name": "Nokrashi",
+        "name_en": null,
+        "railway": "tram_stop",
+        "public_transport": "stop_position",
+        "lat": 31.2088378,
+        "lon": 29.8815299,
+        "enu": {
+          "east_m": -1864.5993,
+          "north_m": 820.991,
+          "godot_x_m": -1864.5993,
+          "godot_y_m": 0.0,
+          "godot_z_m": -820.991
+        }
+      },
+      {
+        "node_id": 1885931735,
+        "configured": false,
+        "name": "المحكمة",
+        "name_en": "El Mahkama",
+        "railway": "tram_stop",
+        "public_transport": "stop_position",
+        "lat": 31.1996784,
+        "lon": 29.8950856,
+        "enu": {
+          "east_m": -572.8574,
+          "north_m": -194.6884,
+          "godot_x_m": -572.8574,
+          "godot_y_m": 0.0,
+          "godot_z_m": 194.6884
+        }
+      },
+      {
+        "node_id": 1885931737,
+        "configured": false,
+        "name": "El Koweri",
+        "name_en": null,
+        "railway": "tram_stop",
+        "public_transport": "stop_position",
+        "lat": 31.2019647,
+        "lon": 29.8866387,
+        "enu": {
+          "east_m": -1377.8533,
+          "north_m": 58.8749,
+          "godot_x_m": -1377.8533,
+          "godot_y_m": 0.0,
+          "godot_z_m": -58.8749
+        }
+      },
+      {
+        "node_id": 1886380196,
+        "configured": false,
+        "name": "El Anfoushi",
+        "name_en": null,
+        "railway": "tram_stop",
+        "public_transport": "stop_position",
+        "lat": 31.2100021,
+        "lon": 29.8800227,
+        "enu": {
+          "east_m": -2008.2041,
+          "north_m": 950.1069,
+          "godot_x_m": -2008.2041,
+          "godot_y_m": 0.0,
+          "godot_z_m": -950.1069
+        }
+      },
+      {
+        "node_id": 1886590968,
+        "configured": false,
+        "name": "Gnaklis Station",
+        "name_en": null,
+        "railway": "tram_stop",
+        "public_transport": "stop_position",
+        "lat": 31.2431729,
+        "lon": 29.9692122,
+        "enu": {
+          "east_m": 6488.7812,
+          "north_m": 4629.6716,
+          "godot_x_m": 6488.7812,
+          "godot_y_m": 0.0,
+          "godot_z_m": -4629.6716
+        }
+      },
+      {
+        "node_id": 1886590988,
+        "configured": false,
+        "name": "سان ستيفانو",
+        "name_en": "San Stefano",
+        "railway": "tram_stop",
+        "public_transport": "stop_position",
+        "lat": 31.2452178,
+        "lon": 29.9679321,
+        "enu": {
+          "east_m": 6366.7005,
+          "north_m": 4856.3227,
+          "godot_x_m": 6366.7005,
+          "godot_y_m": 0.0,
+          "godot_z_m": -4856.3227
+        }
+      },
+      {
+        "node_id": 3880407513,
+        "configured": false,
+        "name": "Sidi Bishr Station",
+        "name_en": "Sidi Bishr",
+        "railway": "tram_stop",
+        "public_transport": "stop_position",
+        "lat": 31.2525588,
+        "lon": 29.9766823,
+        "enu": {
+          "east_m": 7199.6781,
+          "north_m": 5670.7831,
+          "godot_x_m": 7199.6781,
+          "godot_y_m": 0.0,
+          "godot_z_m": -5670.7831
+        }
+      },
+      {
+        "node_id": 3909161113,
+        "configured": false,
+        "name": "El Suyuf Station",
+        "name_en": null,
+        "railway": "tram_stop",
+        "public_transport": "stop_position",
+        "lat": 31.2517716,
+        "lon": 29.9789796,
+        "enu": {
+          "east_m": 7418.561,
+          "north_m": 5583.6551,
+          "godot_x_m": 7418.561,
+          "godot_y_m": 0.0,
+          "godot_z_m": -5583.6551
+        }
+      },
+      {
+        "node_id": 3909161121,
+        "configured": false,
+        "name": "El Saraya Station",
+        "name_en": "El Saraya",
+        "railway": "tram_stop",
+        "public_transport": "stop_position",
+        "lat": 31.2517382,
+        "lon": 29.9743809,
+        "enu": {
+          "east_m": 6980.5266,
+          "north_m": 5579.6526,
+          "godot_x_m": 6980.5266,
+          "godot_y_m": 0.0,
+          "godot_z_m": -5579.6526
+        }
+      },
+      {
+        "node_id": 3909161122,
+        "configured": false,
+        "name": "Luran Station",
+        "name_en": null,
+        "railway": "tram_stop",
+        "public_transport": "stop_position",
+        "lat": 31.2495429,
+        "lon": 29.9716712,
+        "enu": {
+          "east_m": 6722.5767,
+          "north_m": 5336.0836,
+          "godot_x_m": 6722.5767,
+          "godot_y_m": 0.0,
+          "godot_z_m": -5336.0836
+        }
+      },
+      {
+        "node_id": 3909161123,
+        "configured": false,
+        "name": "Tharwat Station",
+        "name_en": null,
+        "railway": "tram_stop",
+        "public_transport": "stop_position",
+        "lat": 31.2475056,
+        "lon": 29.9691849,
+        "enu": {
+          "east_m": 6485.8845,
+          "north_m": 5110.0522,
+          "godot_x_m": 6485.8845,
+          "godot_y_m": 0.0,
+          "godot_z_m": -5110.0522
+        }
+      },
+      {
+        "node_id": 3909161128,
+        "configured": false,
+        "name": "San Stefano Station",
+        "name_en": null,
+        "railway": "tram_stop",
+        "public_transport": "stop_position",
+        "lat": 31.2450201,
+        "lon": 29.9681748,
+        "enu": {
+          "east_m": 6389.8331,
+          "north_m": 4834.4169,
+          "godot_x_m": 6389.8331,
+          "godot_y_m": 0.0,
+          "godot_z_m": -4834.4169
+        }
+      },
+      {
+        "node_id": 3950015169,
+        "configured": false,
+        "name": "محطة ترام الوزارة",
+        "name_en": "El Wezarah",
+        "railway": "tram_stop",
+        "public_transport": "stop_position",
+        "lat": 31.2323621,
+        "lon": 29.9572958,
+        "enu": {
+          "east_m": 5354.2228,
+          "north_m": 3430.4021,
+          "godot_x_m": 5354.2228,
+          "godot_y_m": 0.0,
+          "godot_z_m": -3430.4021
+        }
+      },
+      {
+        "node_id": 4002201650,
+        "configured": false,
+        "name": "محطة سيدي جابر الشيخ",
+        "name_en": "Sidi Gaber El Sheikh",
+        "railway": "tram_stop",
+        "public_transport": "stop_position",
+        "lat": 31.2234788,
+        "lon": 29.9417414,
+        "enu": {
+          "east_m": 3872.6883,
+          "north_m": 2444.8319,
+          "godot_x_m": 3872.6883,
+          "godot_y_m": 0.0,
+          "godot_z_m": -2444.8319
+        }
+      },
+      {
+        "node_id": 4002201652,
+        "configured": false,
+        "name": "سيدي جابر المحطة",
+        "name_en": "Sidi Gaber El Mahatta",
+        "railway": "tram_stop",
+        "public_transport": "stop_position",
+        "lat": 31.2204673,
+        "lon": 29.9426357,
+        "enu": {
+          "east_m": 3958.0234,
+          "north_m": 2110.9687,
+          "godot_x_m": 3958.0234,
+          "godot_y_m": 0.0,
+          "godot_z_m": -2110.9687
+        }
+      },
+      {
+        "node_id": 4054205942,
+        "configured": false,
+        "name": "El Wezara Station",
+        "name_en": null,
+        "railway": "tram_stop",
+        "public_transport": "stop_position",
+        "lat": 31.2316502,
+        "lon": 29.9559493,
+        "enu": {
+          "east_m": 5225.9784,
+          "north_m": 3351.4069,
+          "godot_x_m": 5225.9784,
+          "godot_y_m": 0.0,
+          "godot_z_m": -3351.4069
+        }
+      },
+      {
+        "node_id": 4628330178,
+        "configured": false,
+        "name": "محطة مصطفى كامل",
+        "name_en": "Mustafa Kamel Station",
+        "railway": "tram_stop",
+        "public_transport": "stop_position",
+        "lat": 31.2243474,
+        "lon": 29.9451864,
+        "enu": {
+          "east_m": 4200.8922,
+          "north_m": 2541.2622,
+          "godot_x_m": 4200.8922,
+          "godot_y_m": 0.0,
+          "godot_z_m": -2541.2622
+        }
+      },
+      {
+        "node_id": 4628330183,
+        "configured": false,
+        "name": "محطة رشدي",
+        "name_en": "Roshdy Station",
+        "railway": "tram_stop",
+        "public_transport": "stop_position",
+        "lat": 31.228945,
+        "lon": 29.9514973,
+        "enu": {
+          "east_m": 4801.9617,
+          "north_m": 3051.2704,
+          "godot_x_m": 4801.9617,
+          "godot_y_m": 0.0,
+          "godot_z_m": -3051.2704
+        }
+      },
+      {
+        "node_id": 4748507684,
+        "configured": false,
+        "name": "محطة كليوباترا الكبرى",
+        "name_en": "Cleopatra El Kobra Station",
+        "railway": "tram_stop",
+        "public_transport": "stop_position",
+        "lat": 31.221523,
+        "lon": 29.9382563,
+        "enu": {
+          "east_m": 3540.6981,
+          "north_m": 2227.8692,
+          "godot_x_m": 3540.6981,
+          "godot_y_m": 0.0,
+          "godot_z_m": -2227.8692
+        }
+      },
+      {
+        "node_id": 4748562215,
+        "configured": false,
+        "name": "محطة محمد محفوظ",
+        "name_en": "Mohamed Mahfouz Station",
+        "railway": "tram_stop",
+        "public_transport": "stop_position",
+        "lat": 31.2268992,
+        "lon": 29.9485458,
+        "enu": {
+          "east_m": 4520.8541,
+          "north_m": 2824.3212,
+          "godot_x_m": 4520.8541,
+          "godot_y_m": 0.0,
+          "godot_z_m": -2824.3212
+        }
+      },
+      {
+        "node_id": 4792326286,
+        "configured": false,
+        "name": "Shots Station",
+        "name_en": null,
+        "railway": "tram_stop",
+        "public_transport": "stop_position",
+        "lat": 31.2400777,
+        "lon": 29.971308,
+        "enu": {
+          "east_m": 6688.6473,
+          "north_m": 4286.6206,
+          "godot_x_m": 6688.6473,
+          "godot_y_m": 0.0,
+          "godot_z_m": -4286.6206
+        }
+      },
+      {
+        "node_id": 4984424561,
+        "configured": true,
+        "name": "محطة الشهيد مصطفى زيان",
+        "name_en": "El Shahid Mustafa Zayan Station",
+        "railway": "tram_stop",
+        "public_transport": "stop_position",
+        "lat": 31.20591,
+        "lon": 29.9103323,
+        "enu": {
+          "east_m": 880.1668,
+          "north_m": 496.2487,
+          "godot_x_m": 880.1668,
+          "godot_y_m": 0.0,
+          "godot_z_m": -496.2487
+        }
+      },
+      {
+        "node_id": 4984441116,
+        "configured": false,
+        "name": "الرياضة (سبورتنج) الكبرى",
+        "name_en": "Sporting El-Kobra Station",
+        "railway": "tram_stop",
+        "public_transport": "stop_position",
+        "lat": 31.2182402,
+        "lon": 29.9327927,
+        "enu": {
+          "east_m": 3020.2156,
+          "north_m": 1863.7324,
+          "godot_x_m": 3020.2156,
+          "godot_y_m": 0.0,
+          "godot_z_m": -1863.7324
+        }
+      },
+      {
+        "node_id": 4985034622,
+        "configured": false,
+        "name": "Abu El Abbas",
+        "name_en": null,
+        "railway": "tram_stop",
+        "public_transport": "stop_position",
+        "lat": 31.2059497,
+        "lon": 29.8833631,
+        "enu": {
+          "east_m": -1689.955,
+          "north_m": 500.7491,
+          "godot_x_m": -1689.955,
+          "godot_y_m": 0.0,
+          "godot_z_m": -500.7491
+        }
+      },
+      {
+        "node_id": 4985034623,
+        "configured": false,
+        "name": "Kahwet Farouk",
+        "name_en": null,
+        "railway": "tram_stop",
+        "public_transport": "stop_position",
+        "lat": 31.2034994,
+        "lon": 29.8848462,
+        "enu": {
+          "east_m": -1548.6578,
+          "north_m": 229.0553,
+          "godot_x_m": -1548.6578,
+          "godot_y_m": 0.0,
+          "godot_z_m": -229.0553
+        }
+      },
+      {
+        "node_id": 4985034625,
+        "configured": false,
+        "name": "El Matafi",
+        "name_en": null,
+        "railway": "tram_stop",
+        "public_transport": "stop_position",
+        "lat": 31.2005759,
+        "lon": 29.8889152,
+        "enu": {
+          "east_m": -1160.9144,
+          "north_m": -95.1316,
+          "godot_x_m": -1160.9144,
+          "godot_y_m": 0.0,
+          "godot_z_m": 95.1316
+        }
+      },
+      {
+        "node_id": 4985051222,
+        "configured": false,
+        "name": "Ras El Tin",
+        "name_en": null,
+        "railway": "tram_stop",
+        "public_transport": "stop_position",
+        "lat": 31.2025589,
+        "lon": 29.8739833,
+        "enu": {
+          "east_m": -2583.9269,
+          "north_m": 124.9823,
+          "godot_x_m": -2583.9269,
+          "godot_y_m": 0.0,
+          "godot_z_m": -124.9823
+        }
+      },
+      {
+        "node_id": 5149459855,
+        "configured": true,
+        "name": "Ramleh Station",
+        "name_en": null,
+        "railway": "tram_stop",
+        "public_transport": "stop_position",
+        "lat": 31.2014345,
+        "lon": 29.9010964,
+        "enu": {
+          "east_m": 0.0,
+          "north_m": 0.0,
+          "godot_x_m": 0.0,
+          "godot_y_m": 0.0,
+          "godot_z_m": -0.0
+        }
+      },
+      {
+        "node_id": 5496880530,
+        "configured": false,
+        "name": "محطة الرمل",
+        "name_en": null,
+        "railway": null,
+        "public_transport": "station",
+        "lat": 31.2012369,
+        "lon": 29.9008504,
+        "enu": {
+          "east_m": -23.4446,
+          "north_m": -21.9085,
+          "godot_x_m": -23.4446,
+          "godot_y_m": 0.0,
+          "godot_z_m": 21.9085
+        }
+      },
+      {
+        "node_id": 5969128858,
+        "configured": false,
+        "name": "Fleming Station",
+        "name_en": null,
+        "railway": "tram_stop",
+        "public_transport": "stop_position",
+        "lat": 31.2335792,
+        "lon": 29.9602682,
+        "enu": {
+          "east_m": 5637.3366,
+          "north_m": 3565.4939,
+          "godot_x_m": 5637.3366,
+          "godot_y_m": 0.0,
+          "godot_z_m": -3565.4939
+        }
+      },
+      {
+        "node_id": 6095358857,
+        "configured": false,
+        "name": "محطة ترام كليوباترا (زنانيري)",
+        "name_en": "Cleopatra Station",
+        "railway": "tram_stop",
+        "public_transport": "stop_position",
+        "lat": 31.218417,
+        "lon": 29.9382455,
+        "enu": {
+          "east_m": 3539.7848,
+          "north_m": 1883.4965,
+          "godot_x_m": 3539.7848,
+          "godot_y_m": 0.0,
+          "godot_z_m": -1883.4965
+        }
+      },
+      {
+        "node_id": 6095358858,
+        "configured": false,
+        "name": "محطة ترام كليوباترا (زنانيري)",
+        "name_en": "Cleopatra Station",
+        "railway": "tram_stop",
+        "public_transport": "stop_position",
+        "lat": 31.2185046,
+        "lon": 29.938747,
+        "enu": {
+          "east_m": 3587.5674,
+          "north_m": 1893.2252,
+          "godot_x_m": 3587.5674,
+          "godot_y_m": 0.0,
+          "godot_z_m": -1893.2252
+        }
+      },
+      {
+        "node_id": 6095379250,
+        "configured": false,
+        "name": "محطة كليوباترا الصغرى",
+        "name_en": "Cleopatra Alsoghra Tram Station",
+        "railway": "tram_stop",
+        "public_transport": "stop_position",
+        "lat": 31.2201196,
+        "lon": 29.9358088,
+        "enu": {
+          "east_m": 3307.5425,
+          "north_m": 2072.1939,
+          "godot_x_m": 3307.5425,
+          "godot_y_m": 0.0,
+          "godot_z_m": -2072.1939
+        }
+      },
+      {
+        "node_id": 6095433434,
+        "configured": false,
+        "name": "كمب شيزار",
+        "name_en": "Camp Chezar",
+        "railway": "tram_stop",
+        "public_transport": "stop_position",
+        "lat": 31.2127372,
+        "lon": 29.9231694,
+        "enu": {
+          "east_m": 2103.3711,
+          "north_m": 1253.3745,
+          "godot_x_m": 2103.3711,
+          "godot_y_m": 0.0,
+          "godot_z_m": -1253.3745
+        }
+      },
+      {
+        "node_id": 6095433435,
+        "configured": true,
+        "name": "محطة الشاطبي",
+        "name_en": "El Shatby Station",
+        "railway": "tram_stop",
+        "public_transport": "stop_position",
+        "lat": 31.2094977,
+        "lon": 29.9173761,
+        "enu": {
+          "east_m": 1551.3713,
+          "north_m": 894.1054,
+          "godot_x_m": 1551.3713,
+          "godot_y_m": 0.0,
+          "godot_z_m": -894.1054
+        }
+      },
+      {
+        "node_id": 6095433436,
+        "configured": true,
+        "name": "محطة الشاطبي",
+        "name_en": "El Shatby Station",
+        "railway": "tram_stop",
+        "public_transport": "stop_position",
+        "lat": 31.2091091,
+        "lon": 29.9167039,
+        "enu": {
+          "east_m": 1487.3202,
+          "north_m": 851.0109,
+          "godot_x_m": 1487.3202,
+          "godot_y_m": 0.0,
+          "godot_z_m": -851.0109
+        }
+      },
+      {
+        "node_id": 6095471258,
+        "configured": true,
+        "name": "محطة الجامعة",
+        "name_en": "El Gamaa",
+        "railway": "tram_stop",
+        "public_transport": "stop_position",
+        "lat": 31.2113138,
+        "lon": 29.9207195,
+        "enu": {
+          "east_m": 1869.9443,
+          "north_m": 1095.5137,
+          "godot_x_m": 1869.9443,
+          "godot_y_m": 0.0,
+          "godot_z_m": -1095.5137
+        }
+      },
+      {
+        "node_id": 6095519914,
+        "configured": true,
+        "name": "محطة الشبان المسلمين",
+        "name_en": "El Shoban El Muslmen Station",
+        "railway": "tram_stop",
+        "public_transport": "stop_position",
+        "lat": 31.2077321,
+        "lon": 29.9138658,
+        "enu": {
+          "east_m": 1216.8805,
+          "north_m": 698.304,
+          "godot_x_m": 1216.8805,
+          "godot_y_m": 0.0,
+          "godot_z_m": -698.304
+        }
+      },
+      {
+        "node_id": 8412131579,
+        "configured": false,
+        "name": "Safer Station",
+        "name_en": null,
+        "railway": "tram_stop",
+        "public_transport": "stop_position",
+        "lat": 31.2361763,
+        "lon": 29.9692412,
+        "enu": {
+          "east_m": 6492.0223,
+          "north_m": 3853.9354,
+          "godot_x_m": 6492.0223,
+          "godot_y_m": 0.0,
+          "godot_z_m": -3853.9354
+        }
+      },
+      {
+        "node_id": 10970120024,
+        "configured": false,
+        "name": "محطة الإبراهيمية",
+        "name_en": "Al Ibrahimia Station",
+        "railway": "tram_stop",
+        "public_transport": "stop_position",
+        "lat": 31.214524,
+        "lon": 29.9261539,
+        "enu": {
+          "east_m": 2387.724,
+          "north_m": 1451.5432,
+          "godot_x_m": 2387.724,
+          "godot_y_m": 0.0,
+          "godot_z_m": -1451.5432
+        }
+      },
+      {
+        "node_id": 12236648340,
+        "configured": false,
+        "name": null,
+        "name_en": null,
+        "railway": null,
+        "public_transport": "platform",
+        "lat": 31.2016352,
+        "lon": 29.9161355,
+        "enu": {
+          "east_m": 1433.2671,
+          "north_m": 22.3496,
+          "godot_x_m": 1433.2671,
+          "godot_y_m": 0.0,
+          "godot_z_m": -22.3496
+        }
+      },
+      {
+        "node_id": 14144098354,
+        "configured": false,
+        "name": "موقف الاتوبيس المكيف",
+        "name_en": "The Air-conditioned Bus Station",
+        "railway": null,
+        "public_transport": "station",
+        "lat": 31.2003948,
+        "lon": 29.8991422,
+        "enu": {
+          "east_m": -186.243,
+          "north_m": -115.2729,
+          "godot_x_m": -186.243,
+          "godot_y_m": 0.0,
+          "godot_z_m": 115.2729
+        }
+      },
+      {
+        "node_id": 14144118000,
+        "configured": false,
+        "name": "موقف سعد زغلول",
+        "name_en": "Saad Zaghloul",
+        "railway": null,
+        "public_transport": "station",
+        "lat": 31.2003108,
+        "lon": 29.8988249,
+        "enu": {
+          "east_m": -216.4831,
+          "north_m": -124.5857,
+          "godot_x_m": -216.4831,
+          "godot_y_m": 0.0,
+          "godot_z_m": 124.5857
+        }
+      }
+    ]
+  },
+  "verified_tram_ways": {
+    "530266075": {
+      "label": "bahri_main_trunk_west",
+      "present": true,
+      "node_count": 31,
+      "resolved_node_count": 31,
+      "closed": false,
+      "tags": {
+        "railway": "disused"
+      }
+    },
+    "624199073": {
+      "label": "bahri_main_trunk_east",
+      "present": true,
+      "node_count": 17,
+      "resolved_node_count": 17,
+      "closed": false,
+      "tags": {
+        "railway": "disused"
+      }
+    },
+    "28817577": {
+      "label": "qibly_main_trunk_west",
+      "present": true,
+      "node_count": 30,
+      "resolved_node_count": 30,
+      "closed": false,
+      "tags": {
+        "railway": "disused"
+      }
+    },
+    "509241424": {
+      "label": "qibly_main_trunk_east",
+      "present": true,
+      "node_count": 15,
+      "resolved_node_count": 15,
+      "closed": false,
+      "tags": {
+        "railway": "disused"
+      }
+    },
+    "178125340": {
+      "label": "raml_stub_bay_1",
+      "present": true,
+      "node_count": 5,
+      "resolved_node_count": 5,
+      "closed": false,
+      "tags": {
+        "railway": "disused"
+      }
+    },
+    "614224642": {
+      "label": "raml_stub_bay_2",
+      "present": true,
+      "node_count": 2,
+      "resolved_node_count": 2,
+      "closed": false,
+      "tags": {
+        "railway": "disused"
+      }
+    },
+    "614224646": {
+      "label": "raml_platform_1",
+      "present": true,
+      "node_count": 5,
+      "resolved_node_count": 5,
+      "closed": true,
+      "tags": {
+        "public_transport": "platform",
+        "railway": "platform",
+        "tram": "yes"
+      }
+    },
+    "614224647": {
+      "label": "raml_platform_2",
+      "present": true,
+      "node_count": 5,
+      "resolved_node_count": 5,
+      "closed": true,
+      "tags": {
+        "public_transport": "platform",
+        "railway": "platform",
+        "tram": "yes"
+      }
+    },
+    "687668606": {
+      "label": "qaed_ibrahim_bahri_loop",
+      "present": true,
+      "node_count": 21,
+      "resolved_node_count": 21,
+      "closed": false,
+      "tags": {
+        "railway": "disused"
+      }
+    },
+    "44639695": {
+      "label": "city_tram_approach_1",
+      "present": true,
+      "node_count": 3,
+      "resolved_node_count": 3,
+      "closed": false,
+      "tags": {
+        "railway": "tram"
+      }
+    },
+    "509244232": {
+      "label": "city_tram_approach_2",
+      "present": true,
+      "node_count": 20,
+      "resolved_node_count": 20,
+      "closed": false,
+      "tags": {
+        "railway": "tram"
+      }
+    },
+    "1181222683": {
+      "label": "city_tram_approach_3",
+      "present": true,
+      "node_count": 22,
+      "resolved_node_count": 22,
+      "closed": false,
+      "tags": {
+        "railway": "tram"
+      }
+    }
+  },
+  "coastline_9557087": {
+    "present": true,
+    "tags": {
+      "natural": "coastline"
+    },
+    "metrics": {
+      "node_count": 820,
+      "resolved_points": 820,
+      "closed": false,
+      "length_m": 9234.752,
+      "min_segment_m": 0.188,
+      "max_segment_m": 250.576,
+      "min_radius_of_curvature_m": 0.599,
+      "min_radius_detail": {
+        "center_node_id": 13542964914,
+        "triplet_node_ids": [
+          13542964915,
+          13542964914,
+          13542964916
+        ],
+        "radius_m": 0.599,
+        "chord_ab_m": 0.92,
+        "chord_bc_m": 0.734
+      },
+      "curved_sample_count": 818
+    }
+  },
+  "landmarks": {
+    "385725357": {
+      "label": "el_qaed_ibrahim_mosque",
+      "present": true,
+      "node_count": 34,
+      "resolved_node_count": 34,
+      "closed": true,
+      "tags": {
+        "amenity": "place_of_worship",
+        "building": "yes",
+        "name": "جامع القائد ابراهيم",
+        "name:ar": "جامع القائد ابراهيم",
+        "name:en": "AL Kaed Ibrahim Mosque",
+        "religion": "muslim"
+      }
+    },
+    "614224641": {
+      "label": "mahatet_el_raml_station",
+      "present": true,
+      "node_count": 19,
+      "resolved_node_count": 19,
+      "closed": true,
+      "tags": {
+        "building": "yes"
+      }
+    },
+    "110658142": {
+      "label": "cecil_hotel",
+      "present": true,
+      "node_count": 5,
+      "resolved_node_count": 5,
+      "closed": true,
+      "tags": {
+        "architect": "Giacomo Alessandro Loria",
+        "building": "yes",
+        "check_date": "2024-10-28",
+        "name": "شتيجنبرجر سيسيل الإسكندرية",
+        "name:ar": "شتيجنبرجر سيسيل الإسكندرية",
+        "name:en": "Steigenberger Cecil Alexandria",
+        "tourism": "hotel",
+        "wheelchair": "limited",
+        "wikidata": "Q5056137",
+        "wikimedia_commons": "Category:Cecil Hotel (Alexandria)",
+        "wikipedia": "en:Cecil Hotel (Alexandria)"
+      }
+    },
+    "263558344": {
+      "label": "farah_and_salem_little_venice",
+      "present": true,
+      "node_count": 6,
+      "resolved_node_count": 6,
+      "closed": true,
+      "tags": {
+        "addr:country": "EG",
+        "addr:district": "العطارين",
+        "addr:district:en": "Al Attarin",
+        "addr:housenumber": "19",
+        "addr:postcode": "21521",
+        "addr:province": "الاسكندرية",
+        "addr:province:en": "Alexandria",
+        "addr:street": "شارع الاسكندر الاكبر",
+        "addr:street:en": "Al Iskandar Al Akbar Street",
+        "addr:subdistrict": "المسله شرق",
+        "addr:subdistrict:en": "Al Masala East",
+        "alt_name:ar": "عــارة فينيســيا الصغــرى",
+        "alt_name:en": "Little Venice building",
+        "architect": "Giacomo Alessandro Loria",
+        "building": "yes",
+        "name": "مبنى ‫فرح وسامل‬‬",
+        "name:ar": "مبنى ‫فرح وسامل‬‬",
+        "name:en": "Farah and Salem Building",
+        "wikidata": "Q130320481",
+        "wikimedia_commons": "Category:Farah and Salem Building"
+      }
+    },
+    "916734844": {
+      "label": "cinema_radio",
+      "present": true,
+      "node_count": 5,
+      "resolved_node_count": 5,
+      "closed": true,
+      "tags": {
+        "amenity": "cinema",
+        "building": "yes",
+        "name": "راديو",
+        "name:ar": "راديو",
+        "name:en": "Radio"
+      }
+    }
+  },
+  "overpasses": {
+    "1181247153": {
+      "label": "aflatoun_st_overpass",
+      "present": true,
+      "node_count": 2,
+      "resolved_node_count": 2,
+      "closed": false,
+      "tags": {
+        "bridge": "yes",
+        "highway": "tertiary",
+        "layer": "1",
+        "lit": "yes",
+        "name": "شارع افلاطون",
+        "name:ar": "شارع افلاطون",
+        "name:en": "Aflatoun Street",
+        "oneway": "yes"
+      }
+    },
+    "1181247152": {
+      "label": "al_gamaa_bridge_1",
+      "present": true,
+      "node_count": 2,
+      "resolved_node_count": 2,
+      "closed": false,
+      "tags": {
+        "bridge": "yes",
+        "highway": "secondary",
+        "layer": "1",
+        "lit": "yes",
+        "maxweight:signed": "no",
+        "name": "كوبري الجامعة",
+        "name:ar": "كوبري الجامعة",
+        "name:en": "Al Gamaa Bridge",
+        "oneway": "yes"
+      }
+    },
+    "1181247150": {
+      "label": "al_gamaa_bridge_2",
+      "present": true,
+      "node_count": 2,
+      "resolved_node_count": 2,
+      "closed": false,
+      "tags": {
+        "bridge": "yes",
+        "highway": "secondary",
+        "layer": "1",
+        "lit": "yes",
+        "maxweight:signed": "no",
+        "name": "كوبري الجامعة",
+        "name:ar": "كوبري الجامعة",
+        "name:en": "Al Gamaa Bridge",
+        "oneway": "yes"
+      }
+    }
+  },
+  "track_topology": {
+    "analyzed_track_way_ids": [
+      530266075,
+      624199073,
+      28817577,
+      509241424,
+      178125340,
+      614224642,
+      687668606,
+      44639695,
+      509244232,
+      1181222683
+    ],
+    "missing_track_way_ids": [],
+    "unique_track_nodes": 155,
+    "unique_track_edges": 156,
+    "all_7_switches_verified": true,
+    "required_switches": {
+      "5810380947": {
+        "present": true,
+        "degree_unique_edges": 3,
+        "degree_incident_segments": 3,
+        "degree_ge_3": true,
+        "way_ids": [
+          178125340,
+          614224642
+        ],
+        "neighbor_node_ids": [
+          1884999055,
+          5810380946,
+          5810381066
+        ],
+        "lat": 31.2019041,
+        "lon": 29.9017907,
+        "enu": {
+          "east_m": 66.1685,
+          "north_m": 52.0661,
+          "godot_x_m": 66.1685,
+          "godot_y_m": 0.0,
+          "godot_z_m": -52.0661
+        }
+      },
+      "5149459857": {
+        "present": true,
+        "degree_unique_edges": 4,
+        "degree_incident_segments": 4,
+        "degree_ge_3": true,
+        "way_ids": [
+          44639695,
+          530266075
+        ],
+        "neighbor_node_ids": [
+          316824788,
+          1884999056,
+          5149459856,
+          5149459858
+        ],
+        "lat": 31.2019619,
+        "lon": 29.9018084,
+        "enu": {
+          "east_m": 67.8553,
+          "north_m": 58.4746,
+          "godot_x_m": 67.8553,
+          "godot_y_m": 0.0,
+          "godot_z_m": -58.4746
+        }
+      },
+      "5810380937": {
+        "present": true,
+        "degree_unique_edges": 3,
+        "degree_incident_segments": 3,
+        "degree_ge_3": true,
+        "way_ids": [
+          530266075,
+          1181222683
+        ],
+        "neighbor_node_ids": [
+          5149459858,
+          5810380938,
+          10969872622
+        ],
+        "lat": 31.2021647,
+        "lon": 29.9020917,
+        "enu": {
+          "east_m": 94.8543,
+          "north_m": 80.9598,
+          "godot_x_m": 94.8543,
+          "godot_y_m": 0.0,
+          "godot_z_m": -80.9598
+        }
+      },
+      "1884999056": {
+        "present": true,
+        "degree_unique_edges": 3,
+        "degree_incident_segments": 3,
+        "degree_ge_3": true,
+        "way_ids": [
+          28817577,
+          44639695,
+          178125340
+        ],
+        "neighbor_node_ids": [
+          5149459857,
+          5810380945,
+          5810381066
+        ],
+        "lat": 31.2021349,
+        "lon": 29.9021081,
+        "enu": {
+          "east_m": 96.4173,
+          "north_m": 77.6558,
+          "godot_x_m": 96.4173,
+          "godot_y_m": 0.0,
+          "godot_z_m": -77.6558
+        }
+      },
+      "6446573608": {
+        "present": true,
+        "degree_unique_edges": 4,
+        "degree_incident_segments": 4,
+        "degree_ge_3": true,
+        "way_ids": [
+          530266075,
+          687668606
+        ],
+        "neighbor_node_ids": [
+          5149459860,
+          5810381094,
+          6446573607,
+          6446573609
+        ],
+        "lat": 31.2026169,
+        "lon": 29.9031021,
+        "enu": {
+          "east_m": 191.1467,
+          "north_m": 131.0979,
+          "godot_x_m": 191.1467,
+          "godot_y_m": 0.0,
+          "godot_z_m": -131.0979
+        }
+      },
+      "6446573609": {
+        "present": true,
+        "degree_unique_edges": 3,
+        "degree_incident_segments": 3,
+        "degree_ge_3": true,
+        "way_ids": [
+          28817577,
+          687668606
+        ],
+        "neighbor_node_ids": [
+          2457706321,
+          6446573608,
+          10971247574
+        ],
+        "lat": 31.2026054,
+        "lon": 29.9031698,
+        "enu": {
+          "east_m": 197.5986,
+          "north_m": 129.823,
+          "godot_x_m": 197.5986,
+          "godot_y_m": 0.0,
+          "godot_z_m": -129.823
+        }
+      },
+      "6446573597": {
+        "present": true,
+        "degree_unique_edges": 3,
+        "degree_incident_segments": 3,
+        "degree_ge_3": true,
+        "way_ids": [
+          530266075,
+          687668606
+        ],
+        "neighbor_node_ids": [
+          5810381094,
+          5810381099,
+          10969872621
+        ],
+        "lat": 31.2028671,
+        "lon": 29.9037007,
+        "enu": {
+          "east_m": 248.1937,
+          "north_m": 158.8395,
+          "godot_x_m": 248.1937,
+          "godot_y_m": 0.0,
+          "godot_z_m": -158.8395
+        }
+      }
+    },
+    "all_degree_ge_3_nodes": [
+      {
+        "node_id": 1884999056,
+        "degree": 3,
+        "required_switch": true,
+        "way_ids": [
+          28817577,
+          44639695,
+          178125340
+        ],
+        "enu": {
+          "east_m": 96.4173,
+          "north_m": 77.6558,
+          "godot_x_m": 96.4173,
+          "godot_y_m": 0.0,
+          "godot_z_m": -77.6558
+        }
+      },
+      {
+        "node_id": 5149459857,
+        "degree": 4,
+        "required_switch": true,
+        "way_ids": [
+          44639695,
+          530266075
+        ],
+        "enu": {
+          "east_m": 67.8553,
+          "north_m": 58.4746,
+          "godot_x_m": 67.8553,
+          "godot_y_m": 0.0,
+          "godot_z_m": -58.4746
+        }
+      },
+      {
+        "node_id": 5810380937,
+        "degree": 3,
+        "required_switch": true,
+        "way_ids": [
+          530266075,
+          1181222683
+        ],
+        "enu": {
+          "east_m": 94.8543,
+          "north_m": 80.9598,
+          "godot_x_m": 94.8543,
+          "godot_y_m": 0.0,
+          "godot_z_m": -80.9598
+        }
+      },
+      {
+        "node_id": 5810380947,
+        "degree": 3,
+        "required_switch": true,
+        "way_ids": [
+          178125340,
+          614224642
+        ],
+        "enu": {
+          "east_m": 66.1685,
+          "north_m": 52.0661,
+          "godot_x_m": 66.1685,
+          "godot_y_m": 0.0,
+          "godot_z_m": -52.0661
+        }
+      },
+      {
+        "node_id": 6446573597,
+        "degree": 3,
+        "required_switch": true,
+        "way_ids": [
+          530266075,
+          687668606
+        ],
+        "enu": {
+          "east_m": 248.1937,
+          "north_m": 158.8395,
+          "godot_x_m": 248.1937,
+          "godot_y_m": 0.0,
+          "godot_z_m": -158.8395
+        }
+      },
+      {
+        "node_id": 6446573608,
+        "degree": 4,
+        "required_switch": true,
+        "way_ids": [
+          530266075,
+          687668606
+        ],
+        "enu": {
+          "east_m": 191.1467,
+          "north_m": 131.0979,
+          "godot_x_m": 191.1467,
+          "godot_y_m": 0.0,
+          "godot_z_m": -131.0979
+        }
+      },
+      {
+        "node_id": 6446573609,
+        "degree": 3,
+        "required_switch": true,
+        "way_ids": [
+          28817577,
+          687668606
+        ],
+        "enu": {
+          "east_m": 197.5986,
+          "north_m": 129.823,
+          "godot_x_m": 197.5986,
+          "godot_y_m": 0.0,
+          "godot_z_m": -129.823
+        }
+      }
+    ]
+  },
+  "qaed_ibrahim_loop_687668606": {
+    "node_count": 21,
+    "resolved_points": 21,
+    "closed": false,
+    "length_m": 119.651,
+    "min_segment_m": 3.404,
+    "max_segment_m": 15.334,
+    "min_radius_of_curvature_m": 15.504,
+    "min_radius_detail": {
+      "center_node_id": 8962584691,
+      "triplet_node_ids": [
+        6446573604,
+        8962584691,
+        6446573610
+      ],
+      "radius_m": 15.504,
+      "chord_ab_m": 3.986,
+      "chord_bc_m": 3.989
+    },
+    "curved_sample_count": 19
+  },
+  "tram_route_relations": [
+    {
+      "id": 331250,
+      "tags": {
+        "name": "El Nasr 8",
+        "operator": "Alexandria Passenger Transportation Authority",
+        "public_transport:version": "2",
+        "ref": "El Nasr 8",
+        "route": "tram",
+        "type": "route"
+      },
+      "member_count": 11
+    },
+    {
+      "id": 331251,
+      "tags": {
+        "name": "El Nasr 2",
+        "operator": "Alexandria Passenger Transportation Authority",
+        "public_transport:version": "2",
+        "ref": "2",
+        "route": "tram",
+        "type": "route"
+      },
+      "member_count": 11
+    },
+    {
+      "id": 331252,
+      "tags": {
+        "name": "El Nasr 1",
+        "network": "El Nasr",
+        "operator": "Alexandria Passenger Transportation Authority",
+        "public_transport:version": "2",
+        "ref": "1",
+        "route": "tram",
+        "type": "route"
+      },
+      "member_count": 17
+    },
+    {
+      "id": 331253,
+      "tags": {
+        "name": "36",
+        "operator": "Alexandria Passenger Transportation Authority",
+        "public_transport:version": "2",
+        "ref": "36",
+        "route": "tram",
+        "type": "route"
+      },
+      "member_count": 15
+    },
+    {
+      "id": 7409680,
+      "tags": {
+        "name": "El Nasr 6",
+        "operator": "Alexandria Passenger Transportation Authority",
+        "public_transport:version": "2",
+        "ref": "El Nasr 6",
+        "route": "tram",
+        "type": "route"
+      },
+      "member_count": 14
+    },
+    {
+      "id": 7409686,
+      "tags": {
+        "name": "El Nasr 4",
+        "operator": "Alexandria Passenger Transportation Authority",
+        "public_transport:version": "2",
+        "ref": "El Nasr 4",
+        "route": "tram",
+        "type": "route"
+      },
+      "member_count": 3
+    },
+    {
+      "id": 7409703,
+      "tags": {
+        "colour": "yellow",
+        "name": "25",
+        "operator": "Alexandria Passenger Transportation Authority",
+        "public_transport:version": "2",
+        "ref": "25",
+        "route": "tram",
+        "type": "route"
+      },
+      "member_count": 4
+    },
+    {
+      "id": 7409709,
+      "tags": {
+        "name": "El Nasr 3",
+        "network": "El Nasr",
+        "operator": "Alexandria Passenger Transportation Authority",
+        "public_transport:version": "2",
+        "ref": "El Nasr 3",
+        "route": "tram",
+        "type": "route"
+      },
+      "member_count": 5
+    },
+    {
+      "id": 7409813,
+      "tags": {
+        "name": "15",
+        "operator": "Alexandria Passenger Transportation Authority",
+        "public_transport:version": "2",
+        "ref": "15",
+        "route": "tram",
+        "type": "route"
+      },
+      "member_count": 7
+    }
+  ]
+}

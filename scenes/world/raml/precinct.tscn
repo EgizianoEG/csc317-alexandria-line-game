@@ -1,0 +1,26 @@
+[gd_scene format=3 uid="uid://d1dnmp1xwaciq"]
+
+[ext_resource type="Script" uid="uid://pn0errjgjrls" path="res://scripts/world/raml/precinct.gd" id="1"]
+[ext_resource type="PackedScene" path="res://scenes/world/raml/street.tscn" id="2"]
+[ext_resource type="PackedScene" path="res://scenes/world/raml/rail.tscn" id="3"]
+[ext_resource type="PackedScene" path="res://scenes/world/raml/urban.tscn" id="4"]
+[ext_resource type="PackedScene" uid="uid://q42kpfy08h4f" path="res://scenes/world/raml/station.tscn" id="5"]
+[ext_resource type="PackedScene" path="res://scenes/world/raml/cecil.tscn" id="6"]
+
+[node name="Precinct" type="Node3D" unique_id=1434938118]
+script = ExtResource("1")
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=1426925900]
+transform = Transform3D(-0.8660254, -0.43301278, 0.25, 0, 0.49999997, 0.86602545, -0.50000006, 0.75, -0.43301266, 0, 0, 0)
+shadow_enabled = true
+
+[node name="Street" parent="." unique_id=1167556608 instance=ExtResource("2")]
+
+[node name="Rail" parent="." unique_id=1938354402 instance=ExtResource("3")]
+
+[node name="Urban" parent="." unique_id=864676224 instance=ExtResource("4")]
+
+[node name="Station" parent="." unique_id=1921315725 instance=ExtResource("5")]
+
+[node name="CecilHotelArcade" parent="." unique_id=243008164 instance=ExtResource("6")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -84, 0.18, -53.8)

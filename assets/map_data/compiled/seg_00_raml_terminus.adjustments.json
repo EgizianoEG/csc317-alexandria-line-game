@@ -1,0 +1,32 @@
+{
+  "schema_version": "1.0.0",
+  "segment_id": "seg_00_raml_terminus",
+  "adjustment_count": 5,
+  "adjustments": [
+    {
+      "osm_way_id": 110658142,
+      "action": "suppressed_by_osm_way_id",
+      "reason": "Hero landmark override"
+    },
+    {
+      "osm_way_id": 263558344,
+      "action": "suppressed_by_osm_way_id",
+      "reason": "Hero landmark override"
+    },
+    {
+      "osm_way_id": 614224641,
+      "action": "suppressed_by_osm_way_id",
+      "reason": "Hero landmark override"
+    },
+    {
+      "osm_way_id": 614226967,
+      "action": "suppressed_by_osm_way_id",
+      "reason": "Hero landmark override"
+    },
+    {
+      "osm_way_id": 916734844,
+      "action": "suppressed_by_osm_way_id",
+      "reason": "Hero landmark override"
+    }
+  ]
+}

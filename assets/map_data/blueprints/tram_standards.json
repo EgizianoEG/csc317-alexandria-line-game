@@ -1,0 +1,145 @@
+{
+  "schema_version": "1.0.0",
+  "project": "Alexandria Line",
+  "renderer": "gl_compatibility",
+  "coordinate_system": {
+    "projection": "WGS84_Local_Tangent_ENU_to_Godot_Y_Up",
+    "origin_node_id": 5149459855,
+    "origin_name": "Mahatet El Raml (Al-Raml Station)",
+    "lat0": 31.2014345,
+    "lon0": 29.9010964,
+    "axes": {
+      "plus_x": "East",
+      "minus_z": "North (Bahri / Seaward)",
+      "plus_z": "South (Qibly / Inland)",
+      "plus_y": "Up (1.0 unit = 1.0 m)"
+    },
+    "elevations_m": {
+      "sea_msl_y": 0.0,
+      "corniche_seawall_crest_y": 3.8,
+      "corniche_parapet_height_m": 0.6,
+      "corniche_parapet_top_y": 4.4,
+      "corridor_tor_y": 4.2,
+      "overpass_deck_offset_above_tor_m": 6.2
+    }
+  },
+  "track_geometry": {
+    "gauge_m": 1.435,
+    "rail_head_width_m": 0.072,
+    "rail_height_m": 0.16,
+    "double_track_nominal_spacing_m": 4.02,
+    "double_track_spacing_clamp_m": [3.4, 4.95],
+    "curve_bake_interval_default_m": 0.5,
+    "curve_bake_interval_tight_loop_m": 0.25,
+    "qaed_ibrahim_loop_way_id": 687668606,
+    "qaed_ibrahim_loop_min_radius_m": 15.5
+  },
+  "rolling_stock_envelope": {
+    "reference_consist": "Classic Blue Kinki Sharyo 3-Car (with middle double-deck trailer)",
+    "max_consist_length_m": 49.5,
+    "max_car_length_m": 16.5,
+    "max_bogie_spacing_m": 9.2,
+    "carbody_width_nominal_m": 2.5,
+    "carbody_width_range_m": [2.4, 2.5],
+    "max_envelope_width_m": 2.6,
+    "double_deck_height_m": 4.3,
+    "single_deck_height_m": 3.45
+  },
+  "clearance_envelope": {
+    "horizontal_solid_keepout_m": 1.8,
+    "horizontal_pole_min_m": 1.95,
+    "horizontal_building_min_m": 2.2,
+    "building_retract_target_m": 2.3,
+    "vertical_min_m": 5.85,
+    "curve_overthrow_formula": "(L^2 - B^2) / (8 * R)"
+  },
+  "overhead_line_equipment": {
+    "voltage_dc": 600,
+    "contact_wire_height_m": 5.7,
+    "contact_wire_tolerance_m": [5.5, 6.0],
+    "contact_wire_stagger_m": 0.2,
+    "messenger_offset_m": 0.85,
+    "dropper_spacing_m": 6.5,
+    "wire_ribbon_width_m": 0.024,
+    "wire_chunk_length_m": 120.0,
+    "center_mast_straight_spacing_m": 30.0,
+    "center_mast_curve_spacing_m": 17.5,
+    "crossing_and_canopy_pole_exclusion_m": 4.5,
+    "min_spacing_for_center_mast_m": 4.0
+  },
+  "platforms": {
+    "standard_length_m": 48.0,
+    "raml_length_m": 54.0,
+    "height_above_tor_m": 0.32,
+    "carbody_gap_target_m": 0.08,
+    "carbody_gap_hard_tolerance_m": [0.05, 0.15],
+    "coping_offset_from_centerline_m": 1.33,
+    "tactile_strip_setback_m": 0.35,
+    "tactile_strip_width_m": 0.4
+  },
+  "corniche_seafront": {
+    "coastline_way_id": 9557087,
+    "seawall_crest_y_m": 3.8,
+    "parapet_height_m": 0.6,
+    "tetrapod_band_seaward_m": [3.5, 14.0],
+    "sea_apron_offshore_m": 250.0,
+    "sea_shore_gradient_m": 30.0
+  },
+  "operations_and_signaling": {
+    "automated_tram_traffic_lights": false,
+    "manual_switch_levers_group": "switch_levers",
+    "traffic_officers_group": "traffic_officers",
+    "tram_spawn_points_group": "tram_spawn_points",
+    "station_zones_group": "station_zones"
+  },
+  "clipping_and_perf": {
+    "bahri_clip_m": null,
+    "qibly_full_detail_m": 60.0,
+    "qibly_backdrop_m": 110.0,
+    "chunk_size_m": 100.0,
+    "max_materials_per_chunk": 4,
+    "max_lights_per_aabb_ceiling": 8,
+    "target_lights_per_aabb": 4,
+    "max_main_draws": 260,
+    "max_shadow_draws": 160,
+    "max_visible_tris": 950000,
+    "directional_shadow_max_distance_m": 220.0,
+    "directional_shadow_atlas_px": 4096,
+    "visibility_ranges_m": {
+      "masts_lamps_palms": 480.0,
+      "buildings_landmarks": 1100.0,
+      "overhead_wires": 260.0,
+      "fine_clutter": 180.0,
+      "hysteresis_margin": 20.0
+    }
+  },
+  "building_synthesis_priors": {
+    "ground_floor_height_m": 4.2,
+    "upper_floor_height_m": 3.2,
+    "districts": {
+      "raml_belle_epoque": {
+        "floors_range": [4, 6],
+        "s_range": [-340.0, 165.0]
+      },
+      "qaed_ibrahim_plaza": {
+        "floors_range": [6, 9],
+        "s_range": [165.0, 410.0]
+      },
+      "azarita_mixed": {
+        "floors_range": [5, 9],
+        "s_range": [410.0, 740.0]
+      },
+      "corniche_midrise": {
+        "floors_range": [6, 11],
+        "s_range": [-340.0, 740.0]
+      }
+    }
+  },
+  "physics_layers": {
+    "1": "WorldStatic",
+    "2": "TramBody",
+    "3": "TramSensors",
+    "4": "TrafficAndNPC",
+    "5": "CameraBlocker"
+  }
+}

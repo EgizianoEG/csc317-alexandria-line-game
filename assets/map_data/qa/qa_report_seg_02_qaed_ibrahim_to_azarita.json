@@ -1,0 +1,67 @@
+{
+  "gate_1_clearance": {
+    "errors": [],
+    "max_wire_height_m": 5.734,
+    "min_building_clearance_m": 10.338,
+    "min_pole_clearance_m": 1.955,
+    "min_wire_height_m": 5.645,
+    "pass": true,
+    "platform_gap_max_m": 0.081,
+    "platform_gap_min_m": 0.08,
+    "sweep_points": 1204
+  },
+  "gate_2_seams": {
+    "errors": [],
+    "max_angle_delta_deg": 0.0,
+    "max_pos_delta_mm": 0.0341,
+    "pass": true,
+    "seams": [
+      {
+        "angle_delta_deg": 0.0,
+        "from": "seg_00_raml_terminus__bahri_main_trunk",
+        "pos_delta_mm": 0.0341,
+        "to": "seg_01_raml_to_qaed_ibrahim__bahri_main_trunk"
+      },
+      {
+        "angle_delta_deg": 0.0,
+        "from": "seg_00_raml_terminus__qibly_main_trunk",
+        "pos_delta_mm": 0.0153,
+        "to": "seg_01_raml_to_qaed_ibrahim__qibly_main_trunk"
+      },
+      {
+        "angle_delta_deg": 0.0,
+        "from": "seg_01_raml_to_qaed_ibrahim__bahri_main_trunk",
+        "pos_delta_mm": 0.0,
+        "to": "seg_02_qaed_ibrahim_to_azarita__bahri_main_trunk"
+      },
+      {
+        "angle_delta_deg": 0.0,
+        "from": "seg_01_raml_to_qaed_ibrahim__qibly_main_trunk",
+        "pos_delta_mm": 0.0,
+        "to": "seg_02_qaed_ibrahim_to_azarita__qibly_main_trunk"
+      }
+    ]
+  },
+  "gate_3_contract": {
+    "bad_camera_blockers": 0,
+    "errors": [],
+    "levers_resolved": 7,
+    "officers_resolved": 3,
+    "pass": true,
+    "spawn_points_count": 5,
+    "stations_resolved": 3,
+    "switches_resolved": 7
+  },
+  "gate_4_gl_compat_static": {
+    "directional_lights": 1,
+    "errors": [],
+    "forbidden_env_features": 0,
+    "line_primitive_meshes": 0,
+    "max_lights_per_aabb": 7,
+    "max_materials_per_chunk": 15,
+    "pass": true,
+    "shadowed_local_lights": 0
+  },
+  "overall_static_status": "PASS",
+  "segment_id": "seg_02_qaed_ibrahim_to_azarita"
+}

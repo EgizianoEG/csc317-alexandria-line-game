@@ -1,0 +1,25 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://assets/models/world/hero_glb/azarita_station_shelter.glb" id="1_qslyj"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_vmys4"]
+size = Vector3(12.2, 2.8, 0.25)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_hy576"]
+size = Vector3(12.2, 0.65, 1.95)
+
+[node name="AzaritaStationShelter" type="Node3D" unique_id=888859795]
+
+[node name="StaticBody3D" type="StaticBody3D" parent="." unique_id=1393760491]
+collision_layer = 17
+collision_mask = 0
+
+[node name="ShelterBackWallCol" type="CollisionShape3D" parent="StaticBody3D" unique_id=1681765935]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.72, 4.08)
+shape = SubResource("BoxShape3D_vmys4")
+
+[node name="ShelterRoofCol" type="CollisionShape3D" parent="StaticBody3D" unique_id=540696072]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.37, 3.34)
+shape = SubResource("BoxShape3D_hy576")
+
+[node name="VisualModel" type="Node3D" parent="." unique_id=1312718787 instance=ExtResource("1_qslyj")]
