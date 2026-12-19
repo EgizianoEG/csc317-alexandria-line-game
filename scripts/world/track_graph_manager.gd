@@ -16,6 +16,7 @@ var _officers_by_id: Dictionary = {}
 var _spawn_points: Array[TramSpawnPoint] = []
 
 
+## Initialize the lookup tables when this manager joins the world.
 func _ready() -> void:
 	add_to_group("track_graph_manager")
 	rebuild_index()
@@ -109,6 +110,7 @@ func sample_bogie_transforms(edge_id: String, center_offset_m: float, bogie_spac
 	}
 
 
+## Prefer the configured subtree, then the parent and finally the active scene.
 func _resolve_search_root() -> Node:
 	if not search_root_path.is_empty():
 		var explicit_root: Node = get_node_or_null(search_root_path)
@@ -122,12 +124,14 @@ func _resolve_search_root() -> Node:
 	return null
 
 
+## Walk every descendant so entities inside nested segment scenes enter the index.
 func _scan_subtree(node: Node) -> void:
 	_register_node(node)
 	for child: Node in node.get_children():
 		_scan_subtree(child)
 
 
+## Include registered track entities that live outside the search subtree.
 func _merge_group_nodes() -> void:
 	var tree: SceneTree = get_tree()
 	for group_name: String in ["track_edges", "station_zones", "switch_levers", "traffic_officers", "tram_spawn_points"]:
@@ -135,8 +139,10 @@ func _merge_group_nodes() -> void:
 			_register_node(node)
 
 
+## Index each supported entity by its logical ID and avoid registering a spawn point twice.
 func _register_node(node: Node) -> void:
 	if node is Path3D:
+		# Road paths and rail paths both use Path3D. Only rail paths belong in the driving graph.
 		if node.has_meta("street_edge"):
 			return
 		var path_node: Path3D = node as Path3D
@@ -165,6 +171,7 @@ func _register_node(node: Node) -> void:
 			_spawn_points.append(sp)
 
 
+## Prefer explicit edge metadata, then a populated property, then the path node name.
 func _resolve_edge_id(path_node: Path3D) -> String:
 	if path_node.has_meta("edge_id"):
 		return String(path_node.get_meta("edge_id"))

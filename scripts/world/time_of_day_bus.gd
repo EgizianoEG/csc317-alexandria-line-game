@@ -21,6 +21,7 @@ var night_factor: float = 0.0
 var sun_direction: Vector3 = Vector3(0.4, 0.7, 0.5).normalized()
 
 
+## Publish the initial solar state when the autoload starts.
 func _ready() -> void:
 	set_time_hours(time_hours)
 
@@ -45,6 +46,7 @@ func apply_preset(preset_name: String) -> void:
 	preset_applied.emit(key)
 
 
+## Ease from daylight to darkness at dusk and reverse the transition at dawn.
 func _compute_night_factor(hours: float) -> float:
 	if hours >= 17.5 and hours <= 20.5:
 		return smoothstep(17.5, 20.5, hours)
@@ -55,6 +57,7 @@ func _compute_night_factor(hours: float) -> float:
 	return 0.0
 
 
+## Approximate the solar arc with a normalized direction for lights and water reflections.
 func _compute_sun_direction(hours: float) -> Vector3:
 	# Map 06:00 -> 20:00 across an east-to-west Mediterranean solar arc.
 	var solar_angle: float = ((hours - 6.0) / 14.0) * PI
@@ -67,6 +70,7 @@ func _compute_sun_direction(hours: float) -> Vector3:
 	return candidate.normalized()
 
 
+## Send shared lighting values to the renderer when the project defines those uniforms.
 func _sync_shader_globals() -> void:
 	if ProjectSettings.has_setting("shader_globals/tod_night_factor"):
 		RenderingServer.global_shader_parameter_set("tod_night_factor", night_factor)

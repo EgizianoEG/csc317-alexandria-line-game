@@ -38,6 +38,7 @@ varying vec4 v_bldg_data;
 varying vec3 v_world_pos;
 varying vec3 v_world_normal;
 
+// Map the building's palette index to a plaster tint shared across its walls.
 vec3 pick_stucco_swatch(float idx) {
 	if (idx < 0.20) {
 		return swatch_cream.rgb;
@@ -54,6 +55,7 @@ vec3 pick_stucco_swatch(float idx) {
 	return swatch_cream.rgb;
 }
 
+// Carry building variation and world coordinates into the surface calculation.
 void vertex() {
 	v_custom = INSTANCE_CUSTOM;
 	v_bldg_data = COLOR;
@@ -61,11 +63,15 @@ void vertex() {
 	v_world_normal = normalize((MODEL_MATRIX * vec4(NORMAL, 0.0)).xyz);
 }
 
+// Combine architectural textures, plaster detail and lit windows into Godot's material inputs.
 void fragment() {
+	// Prefer explicit instance data. Baked geometry stores the same parameters in vertex
+	// colours.
 	vec4 bldg = (dot(v_custom, v_custom) > 0.0001) ? v_custom : v_bldg_data;
 
 	vec4 alb_sample = texture(albedo_tex, UV);
 	vec3 nrm_sample = texture(normal_tex, UV).rgb;
+	// One lookup supplies occlusion in red, roughness in green and metallic response in blue.
 	vec3 orm_sample = texture(orm_tex, UV).rgb;
 	vec3 em_sample = texture(emissive_mask_tex, UV).rgb;
 

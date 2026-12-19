@@ -25,12 +25,14 @@ varying float v_shore_depth;
 varying float v_wave_crest;
 varying vec3 v_world_pos;
 
+// Derive a repeatable scalar from a grid point so adjacent noise cells share corner values.
 float hash21(vec2 p) {
 	p = fract(p * vec2(123.34, 456.21));
 	p += dot(p, p + 45.32);
 	return fract(p.x * p.y);
 }
 
+// Interpolate the four surrounding grid samples to make a continuous noise field.
 float value_noise(vec2 p) {
 	vec2 i = floor(p);
 	vec2 f = fract(p);
@@ -42,6 +44,7 @@ float value_noise(vec2 p) {
 	return mix(mix(a, b, u.x), mix(c, d, u.x), u.y);
 }
 
+// Sum three travelling waves with different directions and speeds for the large-scale swell.
 float wave_height(vec2 xz, float t) {
 	float h = 0.0;
 	h += sin(xz.x * 0.19 + xz.y * 0.34 + t * 1.35) * 0.50;
@@ -50,6 +53,7 @@ float wave_height(vec2 xz, float t) {
 	return h;
 }
 
+// Estimate local slopes from neighbouring noise samples to perturb the reflected light.
 vec3 ripple_normal(vec2 xz, float t) {
 	// Dual scrolling procedural normal layers in world XZ
 	vec2 p1 = xz * ripple_scale + vec2(t * 0.22, -t * 0.17);
@@ -64,11 +68,14 @@ vec3 ripple_normal(vec2 xz, float t) {
 	float n2_x = value_noise(p2 + vec2(e, 0.0));
 	float n2_z = value_noise(p2 + vec2(0.0, e));
 
+	// Divide each height difference by the sample spacing to approximate the surface gradient.
 	float dx = ((n1_x - n1_c) * 0.60 + (n2_x - n2_c) * 0.40) / e;
 	float dz = ((n1_z - n1_c) * 0.60 + (n2_z - n2_c) * 0.40) / e;
 	return normalize(vec3(-dx * 0.18, 1.0, -dz * 0.18));
 }
 
+// Displace the surface and pass shore depth, crest height and world position to the fragment
+// stage.
 void vertex() {
 	v_shore_depth = clamp(COLOR.r, 0.0, 1.0);
 	vec3 world_p = (MODEL_MATRIX * vec4(VERTEX, 1.0)).xyz;
@@ -83,11 +90,13 @@ void vertex() {
 	VERTEX.y += h0 * amp;
 	v_wave_crest = clamp(h0 * 0.5 + 0.5, 0.0, 1.0);
 
+	// The negative slopes and an upward component form a normal to the displaced surface.
 	vec3 disp_normal = normalize(vec3(-(hx - h0) * amp / 0.35, 1.0, -(hz - h0) * amp / 0.35));
 	NORMAL = normalize(mix(NORMAL, disp_normal, 0.85));
 	v_world_pos = (MODEL_MATRIX * vec4(VERTEX, 1.0)).xyz;
 }
 
+// Combine fine ripples, shoreline foam, grazing reflections and directional highlights.
 void fragment() {
 	float t = TIME * wave_speed;
 	float night = clamp(tod_night_factor, 0.0, 1.0);
@@ -122,6 +131,8 @@ void fragment() {
 
 	// Fresnel sky reflection
 	vec3 world_v = normalize(CAMERA_POSITION_WORLD - v_world_pos);
+	// As the view approaches a grazing angle, the dot product falls and the sky becomes
+	// stronger.
 	float fresnel = pow(1.0 - clamp(dot(world_n, world_v), 0.0, 1.0), 4.5);
 	vec3 sky_col = mix(sky_reflect_day.rgb, sky_reflect_night.rgb, night);
 	water_col = mix(water_col, sky_col, fresnel * (1.0 - foam_mask * 0.75) * 0.68);

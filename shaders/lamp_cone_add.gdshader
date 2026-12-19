@@ -11,6 +11,7 @@ uniform float intensity : hint_range(0.0, 4.0) = 0.75;
 uniform float vertical_fade_power : hint_range(0.5, 4.0) = 1.65;
 uniform float edge_fade_power : hint_range(0.5, 5.0) = 2.2;
 
+// Fade the additive cone with night level, height and view angle to suggest a pool of light.
 void fragment() {
 	float night_gain = smoothstep(0.15, 0.75, clamp(tod_night_factor, 0.0, 1.0));
 

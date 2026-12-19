@@ -20,6 +20,7 @@ var _procedural_sky: ProceduralSkyMaterial = null
 var _hdri_cache: Dictionary = {}
 
 
+## Initialize one lighting rig for the corridor and apply the current time immediately.
 func _ready() -> void:
 	# Keep the standalone Raml editor sun out of the assembled world.
 	var preview := get_node_or_null("../CorridorStreamer/Seg00RamlTerminus/RamlPrecinct/DirectionalLight3D")
@@ -48,6 +49,7 @@ func get_world_environment() -> WorldEnvironment:
 	return _world_environment
 
 
+## Reuse the scene's light and environment where available and create missing resources.
 func _ensure_nodes() -> void:
 	for child: Node in get_children():
 		if child is DirectionalLight3D and _sun_light == null:
@@ -81,8 +83,9 @@ func _ensure_nodes() -> void:
 		_procedural_sky = _environment.sky.sky_material as ProceduralSkyMaterial
 
 
+## Set the shadow range, sky lighting and rendering options shared by all times of day.
 func _configure_static_rendering_constraints() -> void:
-	# Four cascades keep slim wires and platform edges legible at street level.
+	# Two shadow splits distribute detail over the first 100 metres.
 	_sun_light.shadow_enabled = true
 	_sun_light.directional_shadow_mode = DirectionalLight3D.SHADOW_PARALLEL_2_SPLITS
 	_sun_light.directional_shadow_max_distance = 100.0
@@ -123,11 +126,13 @@ func _configure_static_rendering_constraints() -> void:
 	_environment.ssil_enabled = false
 
 
+## Blend sunlight, sky brightness, ambient fill and fog using the same night factor.
 func _apply_lighting_for_time(time_hours: float, night_factor: float) -> void:
 	if _sun_light == null or _environment == null or _environment.sky == null:
 		return
 
 	var nf: float = clampf(night_factor, 0.0, 1.0)
+	# Two overlapping colour transitions pass through the warm evening palette before moonlight.
 	var to_evening: float = smoothstep(0.0, 0.5, nf)
 	var to_night: float = smoothstep(0.5, 1.0, nf)
 
@@ -153,6 +158,7 @@ func _apply_lighting_for_time(time_hours: float, night_factor: float) -> void:
 	_sun_light.light_energy = lerpf(lerpf(0.94, 0.66, to_evening), 0.18, to_night)
 
 	var sky_energy: float = lerpf(lerpf(1.0, 1.15, to_evening), 0.14, to_night)
+	# Select a panorama separately from its energy so the evening sky can dim into night.
 	var hdri_path: String = HDRI_DAY_PATH if nf < 0.25 else HDRI_GOLDEN_HOUR_PATH
 	if ResourceLoader.exists(hdri_path):
 		var hdri_tex: Texture2D = _get_hdri_texture(hdri_path)
@@ -178,6 +184,7 @@ func _apply_lighting_for_time(time_hours: float, night_factor: float) -> void:
 	_environment.volumetric_fog_albedo = fog_col
 
 
+## Cache each successfully loaded panorama by path for subsequent preset changes.
 func _get_hdri_texture(path: String) -> Texture2D:
 	if _hdri_cache.has(path):
 		return _hdri_cache[path] as Texture2D
@@ -187,6 +194,7 @@ func _get_hdri_texture(path: String) -> Texture2D:
 	return tex
 
 
+## Build a gradient sky from the current lighting weights if a panorama cannot load.
 func _apply_procedural_sky_fallback(to_evening: float, to_night: float, nf: float, sky_energy: float) -> void:
 	if _procedural_sky == null:
 		_procedural_sky = ProceduralSkyMaterial.new()
@@ -210,5 +218,6 @@ func _apply_procedural_sky_fallback(to_evening: float, to_night: float, nf: floa
 	_procedural_sky.energy_multiplier = sky_energy
 
 
+## Apply each broadcast to the shared lighting rig.
 func _on_time_of_day_bus_time_changed(time_hours: float, night_factor: float) -> void:
 	_apply_lighting_for_time(time_hours, night_factor)

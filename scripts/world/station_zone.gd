@@ -27,6 +27,7 @@ var _stopped_trams: Dictionary = {}
 var _tram_lengths_m: Dictionary = {}
 
 
+## Configure the platform area to observe tram bodies and subscribe to entry and exit once.
 func _ready() -> void:
 	add_to_group("station_zones")
 	# Layer 3 (TramSensors = bit 2 -> 4), scanning Layer 2 (TramBody = bit 1 -> 2).
@@ -40,6 +41,7 @@ func _ready() -> void:
 		body_exited.connect(_on_body_exited)
 
 
+## Track valid occupants and emit one stop per transition below the speed threshold.
 func _physics_process(_delta: float) -> void:
 	if _occupying_trams.is_empty():
 		return
@@ -56,18 +58,21 @@ func _physics_process(_delta: float) -> void:
 				_stopped_trams[tram_key] = true
 				var stop_error: float = evaluate_stop_error_m(tram)
 				tram_stopped_at_platform.emit(station_id, stop_error, platform_side)
+		# Rearm only above twice the threshold so small speed fluctuations cannot repeat a stop.
 		elif speed_mps > stop_speed_threshold_mps * 2.0:
 			_stopped_trams[tram_key] = false
 	_occupying_trams = valid_trams
 
 
-## Computes longitudinal signed/absolute alignment error in meters against the platform stopping zone.
+## Return the nonnegative stopping error in metres along the local platform axis.
 ## Takes dynamically queried `TramSpec.get_total_length_m()` into account when available.
 func evaluate_stop_error_m(tram: Node3D) -> float:
 	if tram == null or not is_instance_valid(tram):
 		return 0.0
 	var local_pos: Vector3 = to_local(tram.global_position)
 	var tram_len: float = _get_cached_tram_length_m(tram)
+	# Half the spare platform length is allowed on each side of centre. Short platforms give no
+	# slack.
 	var slack_m: float = maxf(0.0, (platform_length_m - tram_len) * 0.5)
 	var raw_offset_m: float = absf(local_pos.z)
 	return maxf(0.0, raw_offset_m - slack_m)
@@ -78,6 +83,7 @@ func get_occupying_trams() -> Array[Node3D]:
 	return _occupying_trams.duplicate()
 
 
+## Read the full train length from its specification, falling back to zero when unavailable.
 func _read_tram_length_m(tram: Node) -> float:
 	var spec: Variant = null
 	if tram.has_method("get_tram_spec"):
@@ -92,6 +98,7 @@ func _read_tram_length_m(tram: Node) -> float:
 	return 0.0
 
 
+## Cache length by body instance for the duration of its stay at this station.
 func _get_cached_tram_length_m(tram: Node3D) -> float:
 	var key: int = tram.get_instance_id()
 	if _tram_lengths_m.has(key):
@@ -101,6 +108,7 @@ func _get_cached_tram_length_m(tram: Node3D) -> float:
 	return measured
 
 
+## Read unsigned speed from the driver's published value or a supported physics body.
 func _read_tram_speed_mps(tram: Node3D) -> float:
 	if tram.has_method("get_speed_mps"):
 		return absf(float(tram.call("get_speed_mps")))
@@ -115,6 +123,7 @@ func _read_tram_speed_mps(tram: Node3D) -> float:
 	return 0.0
 
 
+## Register one visit and cache the train length before notifying Main.
 func _on_body_entered(body: Node3D) -> void:
 	if body == null or _occupying_trams.has(body):
 		return
@@ -125,6 +134,7 @@ func _on_body_entered(body: Node3D) -> void:
 	tram_entered_station.emit(station_id, body)
 
 
+## Clear the visit's stop and length caches before reporting departure.
 func _on_body_exited(body: Node3D) -> void:
 	if body == null:
 		return
