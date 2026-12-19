@@ -1,157 +1,139 @@
 class_name GameRules
 extends Node
-# Timetable, score and win/lose. It knows nothing about the world,
-# so it works in the small test project and in the real city.
+## Own the timetable and score. Main connects station events and displays the result.
 
 signal score_changed(score: int)
 signal message(text: String)
 signal game_over(won: bool, reason: String)
 
-var SCHEDULE: Array = [30.0, 65.0, 100.0]  # seconds from the start for each station
+# Seconds from departure. Raml is the starting platform and only earns boarding points.
+const SCHEDULE := [0.0, 75.0, 140.0]
 const EXTRA_TIME := 40.0  # extra time after the last station
-const WIN_SCORE := 140  # max is 240 (3 stations x 80)
+const WIN_SCORE := 140  # Required when both scheduled stops are resolved.
 const STOP_POINTS := {"Perfect": 50, "Good": 30, "Okay": 10}
 const ONTIME_POINTS := 30  # loses 1 point per second late
-const PENALTIES := {
-	"pedestrian": 50,
-	"car": 30,
-	"red_signal": 40,
-	"doors_moving": 20,
-	"missed_station": 20,
-}
-const MAX_PEDESTRIAN_HITS := 3
+const PENALTIES := {"doors_moving": 20, "missed_station": 20}
 
 var elapsed := 0.0
 var score := 0
 var finished := false
 var free_drive := false
-var resolved: Array = []
-var pedestrian_hits := 0
+var resolved: Array[bool] = []
 
 
-func _ready():
+## Begin with Raml resolved so the first timed target is Qaed Ibrahim.
+func _ready() -> void:
 	resolved.resize(SCHEDULE.size())
-	resolved.fill(false)
+	resolved[0] = true
 
 
-func _process(delta):
+## Advance the trip clock for deadlines and boarding cooldowns. Free drive has no time limit.
+func _process(delta: float) -> void:
 	if finished:
 		return
 	elapsed += delta
-	if not free_drive and elapsed > SCHEDULE[SCHEDULE.size() - 1] + EXTRA_TIME:
+	if not free_drive and elapsed > SCHEDULE.back() + EXTRA_TIME:
 		_finish(false, "Out of time")
 
 
-# Use a different timetable (seconds for each station)
-func configure(new_schedule: Array) -> void:
-	SCHEDULE = new_schedule.duplicate()
-	resolved.resize(SCHEDULE.size())
-	resolved.fill(false)
-	elapsed = 0.0
-
-
-# Mark a station as done without points (for example the start station)
-func skip(index: int) -> void:
-	if index >= 0 and index < resolved.size():
-		resolved[index] = true
-
-
-# Call when the tram has stopped at a station. error_m = distance from the perfect spot.
+## Combine accuracy and punctuality once per scheduled stop using the sensor error in metres.
 func station_stopped(index: int, error_m: float) -> void:
 	if finished or index < 0 or index >= resolved.size() or resolved[index]:
 		return
 	resolved[index] = true
 	var rating := _rate(error_m)
-	var late := maxf(0.0, elapsed - SCHEDULE[index])
-	var time_pts := maxi(0, ONTIME_POINTS - int(late))
-	var pts := int(STOP_POINTS[rating]) + time_pts
+	# Each full second late costs one point until the time bonus reaches zero.
+	var late := maxf(0.0, -time_to_deadline(index))
+	var time_points := maxi(0, ONTIME_POINTS - int(late))
+	var points := int(STOP_POINTS[rating]) + time_points
 	var when := "on time" if late <= 0.0 else "%ds late" % int(late)
-	_add(pts)
-	message.emit("Station %d: %s  +%d  (%s)" % [index + 1, rating, pts, when])
+	_add(points)
+	message.emit("Station %d: %s  +%d  (%s)" % [index + 1, rating, points, when])
+	# The last stop can end the scheduled run before a later door-opening event.
 	_check_end()
 
 
-# Call when the tram drove past a station without stopping.
+## Resolve a missed stop, deduct its penalty and check whether that completes the trip.
 func station_missed(index: int) -> void:
 	if finished or index < 0 or index >= resolved.size() or resolved[index]:
 		return
 	resolved[index] = true
-	_add(-int(PENALTIES["missed_station"]))
-	message.emit("Station %d missed!  -%d" % [index + 1, int(PENALTIES["missed_station"])])
+	var cost: int = PENALTIES["missed_station"]
+	_add(-cost)
+	message.emit("Station %d missed!  -%d" % [index + 1, cost])
 	_check_end()
 
 
-# Call for any penalty: "pedestrian", "car", "red_signal", "doors_moving"
+## Apply a known violation and notify the HUD. Unknown penalty keys are ignored.
 func penalty(kind: String) -> void:
 	if finished or not PENALTIES.has(kind):
 		return
-	_add(-int(PENALTIES[kind]))
-	message.emit("Penalty: %s  -%d" % [kind, int(PENALTIES[kind])])
-	if kind == "pedestrian":
-		pedestrian_hits += 1
-		if pedestrian_hits >= MAX_PEDESTRIAN_HITS:
-			_finish(false, "Too many pedestrian hits")
+	var cost: int = PENALTIES[kind]
+	_add(-cost)
+	message.emit("Penalty: %s  -%d" % [kind, cost])
 
 
-# Extra points, for example when passengers board
-func bonus(pts: int, text: String) -> void:
+## Add a reward and describe it to the driver while the trip is active.
+func bonus(points: int, text: String) -> void:
 	if finished:
 		return
-	_add(pts)
-	message.emit("%s  +%d" % [text, pts])
+	_add(points)
+	message.emit("%s  +%d" % [text, points])
 
 
-# Index of the next station not done yet, or -1 when all are done
+## Find the earliest unresolved station or return -1 after the final stop.
 func next_station_index() -> int:
-	for i in range(resolved.size()):
-		if not resolved[i]:
-			return i
-	return -1
+	return resolved.find(false)
 
 
-# Seconds left until the deadline of station idx (negative = late)
+## Return seconds until the target. Negative values tell the HUD how late the tram is.
 func time_to_deadline(idx: int) -> float:
 	return SCHEDULE[idx] - elapsed
 
 
-func _rate(d: float) -> String:
-	if d <= 1.0:
+## Classify absolute stop error in metres using inclusive one- and three-metre limits.
+func _rate(error_m: float) -> String:
+	if error_m <= 1.0:
 		return "Perfect"
-	elif d <= 3.0:
+	elif error_m <= 3.0:
 		return "Good"
 	return "Okay"
 
 
-func _add(pts: int) -> void:
-	score += pts
+## Publish the changed score and trigger a failure as soon as it becomes negative.
+func _add(points: int) -> void:
+	score += points
 	score_changed.emit(score)
 	if score < 0:
 		_finish(false, "Score fell below zero")
 
 
+## Compare the final score with the win threshold once every scheduled stop is resolved.
 func _check_end() -> void:
 	if finished:
 		return
-	if next_station_index() == -1:
-		if score >= WIN_SCORE:
-			_finish(true, "All stations completed")
-		else:
-			_finish(false, "Score too low (need %d)" % WIN_SCORE)
+	if next_station_index() != -1:
+		return
+	if score >= WIN_SCORE:
+		_finish(true, "All stations completed")
+	else:
+		_finish(false, "Score too low (need %d)" % WIN_SCORE)
 
 
+## Resume a completed session in free drive while retaining the current route and score.
 func continue_driving() -> void:
 	if not finished:
 		return
 	free_drive = true
 	finished = false
-	pedestrian_hits = 0
 
 
+## End an active trip with the specific collision or invalid-turn message from the driver.
 func derail(reason: String) -> void:
-	if not finished:
-		_finish(false, reason)
+	_finish(false, reason)
 
 
+## Emit one result per incident. A free-drive failure clears points before showing the overlay.
 func _finish(won: bool, reason: String) -> void:
 	if finished:
 		return

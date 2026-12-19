@@ -2,8 +2,17 @@
 
 [ext_resource type="Script" uid="uid://bjpnmne3mm45t" path="res://scripts/main.gd" id="1_main"]
 [ext_resource type="PackedScene" path="res://scenes/world/preview_world.tscn" id="2_world"]
+[ext_resource type="PackedScene" path="res://scenes/tram/BlueTram.tscn" id="3_tram"]
+[ext_resource type="PackedScene" path="res://scenes/ui/DepartureMenu.tscn" id="4_menu"]
+[ext_resource type="PackedScene" path="res://scenes/ui/DrivingHUD.tscn" id="5_hud"]
+[ext_resource type="PackedScene" path="res://scenes/ui/TripResult.tscn" id="6_result"]
+
 [node name="Main" type="Node3D"]
 script = ExtResource("1_main")
+tram_scene = ExtResource("3_tram")
+departure_scene = ExtResource("4_menu")
+hud_scene = ExtResource("5_hud")
+result_scene = ExtResource("6_result")
 
 [node name="AlexandriaWorld" parent="." instance=ExtResource("2_world")]
 

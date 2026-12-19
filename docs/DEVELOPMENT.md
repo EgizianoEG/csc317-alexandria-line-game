@@ -26,6 +26,24 @@ For a lower-cost rendering check use `& $godot --path . --rendering-method gl_co
 | Segment generation and map validation | [scripts/world/gen](../scripts/world/gen), [tools/map_compiler](../tools/map_compiler) |
 | Compact gameplay bake and regression tests | [tools/east](../tools/east) |
 
+### Editing the train and screens
+
+Open [BlueTram.tscn](../scenes/tram/BlueTram.tscn) to see the consist. Open FrontCar, MiddleCar or RearCar from its scene icon to edit a car. For example, select DriverCab > DriverSeat > Cushion in FrontCar, then use Transform > Scale or the move tool. To change a mesh resource or its material for one part, make that resource unique first. A Material Override also works for individual pieces. The curved shell and trim use ArrayMesh surfaces.
+
+The track controls the car and bogie pivots during play. Edit wheel children for permanent offsets. Move an entire door group to shift its four leaves together. Keep the two bogie names, car instance names and fold partner paths intact. The game animates from the saved closed pose. Marked primitives are batched by parent and mesh at startup. Clear the batch_at_runtime metadata flag on a piece if it needs to stay individually addressable during play.
+
+Open [DepartureMenu](../scenes/ui/DepartureMenu.tscn), [DrivingHUD](../scenes/ui/DrivingHUD.tscn) or [TripResult](../scenes/ui/TripResult.tscn) in the 2D editor. Edit container spacing, minimum sizes and theme overrides there. Keep control paths and live tokens such as {speed}, {route}, {score} and {reason}. Notification text is a preview. Actual messages come from gameplay.
+
+Save and press F5. The Main node in scenes/main.tscn exposes **Editable Scenes** with the scene assignments and independent **Procedural Tram** and **Procedural UI** switches. Both switches default to off. Turn either on to use its builder for that run after saving Main.
+
+To regenerate defaults, run the following from the project root after the first import.
+
+~~~powershell
+& $godot --headless --path . --script tools/export_editable.gd
+~~~
+
+The exporter writes three cars and three UI scenes to generated_defaults and refuses to overwrite an existing output folder. Compare these copies with your edits before adopting changes. BlueTram.tscn remains the assembly for the three cars.
+
 ### Lifecycle
 
 1. The main scene loads the compact world, indexes track paths, builds three interactive cars and positions the two parked sets. The menu pauses the tree before the timetable advances.

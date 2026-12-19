@@ -31,13 +31,14 @@ We narrowed the scope to simplify the initial alpha demo and submit it on time. 
 ### Design and implementation changes
 
 - **Doors and controls.** Each doorway uses four folding panels in place of the proposed sliding doors. Press **O** to operate the doors and **left-click** to sound the horn. The proposal assigned the mouse click to doors and a key to the horn.
-- **World and vehicles.** A custom Python pipeline processes OpenStreetMap data alongside hand-edited Godot scenes. The proposal suggested a Godot map importer and a textured Blender tram. The alpha builds the tram in Godot with colored materials and transparent glass. Blender remains part of the environment workflow.
+- **World and vehicles.** A custom Python pipeline processes OpenStreetMap data alongside hand-edited Godot scenes. The proposal suggested a Godot map importer and a textured Blender tram. The alpha loads editable Godot car scenes with colored materials and transparent glass. Blender remains part of the environment workflow.
 - **Renderer.** The project defaults to Godot 4.8 Forward Plus. Compatibility, the tentative choice in the proposal, remains available for testing.
 
 The alpha also adds three selectable Raml departures, driver-controlled junctions, reversible cabs and free driving after a win.
 
 ## Guides
 
+- [Editing the tram and UI, including procedural mode](docs/DEVELOPMENT.md#editing-the-train-and-screens)
 - [Driving, controls, routes and scoring](docs/DRIVING.md)
 - [Development, verification and troubleshooting](docs/DEVELOPMENT.md)
 - [Raml editing](docs/RAML_EDITING.md) and [Qaed Ibrahim and Azarita editing](docs/EAST_EDITING.md)
@@ -50,4 +51,4 @@ CSC317 Computer Graphics & Visualization
 - **Toqa Mohsen** (320210197) authored the driving, door, game rule, HUD and horn foundation in commit `d95e6ca`.
 - **Abdulrahman Salem** (320240133) developed the world, integrated the tram systems and extended the playable route.
 
-The current prototype covers three stops. Passenger spaces are intentionally empty. The cab and vehicle meshes are procedural, and derailments are represented by a stopped tram and a result screen.
+The current prototype covers three stops. Passenger spaces are intentionally empty. The car scenes are generated from procedural defaults, and derailments are represented by a stopped tram and a result screen.

@@ -35,6 +35,7 @@ try {
             preview = "Compact preview .* 0 failures"
             network = "Network checks: 0 failures"
             turnout = "Turnout checks: 0 failures"
+            editable = "Editable scene failures 0"
             departure = "Departure failures 0"
             audio = "Tram audio failures 0"
             free_drive = "Free drive failures 0"
