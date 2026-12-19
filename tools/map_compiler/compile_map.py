@@ -774,23 +774,20 @@ def main() -> None:
                         "has_canopy": False,
                     })
             elif st_id in ("qaed_ibrahim", "azarita"):
-                # Straight 48 m modules must clear both the loop turnouts and the
-                # road. Measure along each edge from its own physical landmark.
-                # Champollion has 11 m of traffic lanes; leave a 12 m half-width
-                # between platform tips and road centre for tapers and crossings.
-                # Distances beyond the observed stagger are layout estimates.
-                for p_suffix, side_sign in [("bahri", -1.0), ("qibly", 1.0)]:
+                # One stop along the straight inside the palm loop. The two Azarita stops
+                # remain staggered on opposite approaches to Champollion.
+                sides = [("bahri", -1.0)]
+                if st_id == "azarita":
+                    sides.append(("qibly", 1.0))
+                for p_suffix, side_sign in sides:
                     tr = next(t for t in seg_tracks if t["role"] == p_suffix + "_main_trunk")
                     tpts = [(p[0], p[2]) for p in tr["points_xyz"]]
                     if st_id == "azarita":
                         anchor = (527.0446, -305.4345) if p_suffix == "bahri" else (528.3598, -301.5761)
-                        shift = -side_sign * 36.0
-                    elif p_suffix == "bahri":
-                        anchor, shift = (248.1976, -158.8375), 50.8  # loop switch
+                        _, proj, idx = point_to_polyline_dist(anchor, tpts)
+                        arc_d = polyline_length(tpts[:idx+1]) + dist2d(tpts[idx], proj) - side_sign * 36
                     else:
-                        anchor, shift = (223.7524, -142.4282), 32.3  # allow front overhang out of bend
-                    _, proj, idx = point_to_polyline_dist(anchor, tpts)
-                    arc_d = polyline_length(tpts[:idx+1]) + dist2d(tpts[idx], proj) + shift
+                        arc_d = 80.5
                     pt, tan = sample_polyline(tpts, arc_d)
                     nrm = (-tan[1] * side_sign, tan[0] * side_sign)
                     plat_w = 2.8
@@ -806,7 +803,7 @@ def main() -> None:
                         "served_edge_id": tr["edge_id"],
                         "served_offset_m": round(arc_d, 3),
                         "side": "BAHRI" if side_sign < 0 else "QIBLY",
-                        "length_m": 48.0,
+                        "length_m": 21.0 if st_id == "qaed_ibrahim" else 48.0,
                         "width_m": plat_w,
                         "height_above_tor_m": 0.32,
                         "coping_offset_m": coping_off,
@@ -938,7 +935,7 @@ def main() -> None:
                 d_cur = 12.0
                 while d_cur < total_l - 8.0:
                     # Keep the support outside the approach to Champollion
-                    # and the pedestrian crossing across the mosque loop.
+                    # and clear of the palm plantings in the loop.
                     mast_s = d_cur
                     if seg_id.startswith("seg_02_") and abs(d_cur - 192.0) < .1:
                         mast_s -= 3.5
@@ -1065,32 +1062,8 @@ def main() -> None:
                     })
                 d_l += 34.0
 
-        # OSM Trees -> Palms (plus signature ring of tall palms around El Qaed Ibrahim Mosque!)
-        for idx_t, tp in enumerate(osm_trees):
-            st = s_coord(tp)
-            qt = q_coord(tp)
-            if s_min <= st < s_max and qt <= 105.0 and min_track_clearance(tp) >= 2.6:
-                palms.append({
-                    "pos_xyz": [round(tp[0], 3), TOR_Y, round(tp[1], 3)],
-                    "yaw_rad": round(fnv_unit(f"palm_osm_{idx_t}") * 6.283, 3),
-                    "scale": round(0.9 + 0.35 * fnv_unit(f"palm_s_{idx_t}"), 3),
-                })
-
-        if seg_id == "seg_01_raml_to_qaed_ibrahim":
-            # Iconic perimeter ring of 28 tall date palms around El Qaed Ibrahim Mosque (center 267.5, -203.5)
-            mx, mz = 267.5, -203.5
-            for k in range(28):
-                ang = (k / 28.0) * 2.0 * math.pi
-                rad = 26.5 + (k % 2) * 2.5
-                px = mx + rad * math.cos(ang)
-                pz = mz + rad * math.sin(ang)
-                if min_track_clearance((px, pz)) >= 2.8:
-                    palms.append({
-                        "pos_xyz": [round(px, 3), TOR_Y, round(pz, 3)],
-                        "yaw_rad": round(fnv_unit(f"mosque_palm_{k}") * 6.283, 3),
-                        "scale": round(1.05 + 0.25 * fnv_unit(f"mosque_ps_{k}"), 3),
-                    })
-
+        # Street Ficus and mosque palms belong to the authored precincts.
+        # Untyped OSM trees cannot establish a palm location on a sidewalk.
         # Corniche promenade palms
         if len(coast_pts) >= 2:
             c_len = polyline_length(coast_pts)

@@ -5,7 +5,6 @@ extends SceneTree
 ##   Godot_v4.8-stable_win64_console.exe --headless --path . --script res://scripts/world/qa/run_qa_gates.gd
 
 const WORLD_SCENE_PATH: String = "res://scenes/world/alexandria_world.tscn"
-const MAIN_SCENE_PATH: String = "res://scenes/main.tscn"
 const COMPILED_DIR: String = "res://assets/map_data/compiled/"
 const QA_OUT_DIR: String = "res://assets/map_data/qa/"
 const RamlMount := preload("res://scripts/world/raml/precinct_mount.gd")
@@ -40,18 +39,18 @@ func _init() -> void:
 func _run_all_gates() -> void:
 	DirAccess.make_dir_recursive_absolute(ProjectSettings.globalize_path(QA_OUT_DIR))
 
-	var packed_main: PackedScene = load(MAIN_SCENE_PATH) as PackedScene
-	if packed_main == null:
-		push_error("QA FAIL: Could not load %s" % MAIN_SCENE_PATH)
+	var packed_world: PackedScene = load(WORLD_SCENE_PATH) as PackedScene
+	if packed_world == null:
+		push_error("QA FAIL: Could not load %s" % WORLD_SCENE_PATH)
 		quit(1)
 		return
 
-	var main_inst: Node = packed_main.instantiate()
-	root.add_child(main_inst)
+	var source_world: Node = packed_world.instantiate()
+	root.add_child(source_world)
 	await process_frame
 	await physics_frame
 
-	var world: Node = main_inst.get_node_or_null("AlexandriaWorld")
+	var world: Node = source_world
 	var tgm: TrackGraphManager = world.get_node_or_null("TrackGraphManager") as TrackGraphManager if world != null else null
 	if tgm == null:
 		push_error("QA FAIL: TrackGraphManager not found under AlexandriaWorld")
@@ -119,7 +118,7 @@ func _run_all_gates() -> void:
 		int(gate4["line_primitive_meshes"]),
 	])
 
-	main_inst.queue_free()
+	source_world.queue_free()
 	await process_frame
 	quit(0 if all_pass else 1)
 
@@ -452,8 +451,10 @@ func _verify_gate4_static(world: Node) -> Dictionary:
 		if n is DirectionalLight3D:
 			dir_lights += 1
 			var dl := n as DirectionalLight3D
-			if dl.directional_shadow_mode != DirectionalLight3D.SHADOW_PARALLEL_4_SPLITS:
-				errors.append("DirectionalLight3D not using SHADOW_PARALLEL_4_SPLITS")
+			if not dl.shadow_enabled or not is_equal_approx(dl.directional_shadow_max_distance,100.0):
+				errors.append("Expected the 100 m preview shadow range")
+			if dl.directional_shadow_mode != DirectionalLight3D.SHADOW_PARALLEL_2_SPLITS:
+				errors.append("DirectionalLight3D not using SHADOW_PARALLEL_2_SPLITS")
 		elif n is OmniLight3D or n is SpotLight3D:
 			local_light_count += 1
 			var l3d := n as Light3D

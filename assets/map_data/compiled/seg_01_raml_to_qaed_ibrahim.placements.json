@@ -8,53 +8,25 @@
       "name_en": "El Qaed Ibrahim Mosque",
       "name_ar": "محطة جامع القائد إبراهيم",
       "served_edge_id": "seg_01_raml_to_qaed_ibrahim__bahri_main_trunk",
-      "served_offset_m": 181.016,
+      "served_offset_m": 80.5,
       "side": "BAHRI",
-      "length_m": 48.0,
+      "length_m": 21.0,
       "width_m": 2.8,
       "height_above_tor_m": 0.32,
       "coping_offset_m": 1.33,
       "carbody_gap_m": 0.08,
       "center_xyz": [
-        291.892,
+        202.578,
         4.255,
-        -184.893
+        -139.198
       ],
       "tangent_xz": [
-        0.885133,
-        -0.465337
+        0.912868,
+        -0.408255
       ],
       "outward_normal_xz": [
-        -0.465337,
-        -0.885133
-      ],
-      "has_canopy": true
-    },
-    {
-      "platform_id": "qaed_ibrahim_qibly",
-      "station_id": "qaed_ibrahim",
-      "name_en": "El Qaed Ibrahim Mosque",
-      "name_ar": "محطة جامع القائد إبراهيم",
-      "served_edge_id": "seg_01_raml_to_qaed_ibrahim__qibly_main_trunk",
-      "served_offset_m": 133.014,
-      "side": "QIBLY",
-      "length_m": 48.0,
-      "width_m": 2.8,
-      "height_above_tor_m": 0.32,
-      "coping_offset_m": 1.33,
-      "carbody_gap_m": 0.08,
-      "center_xyz": [
-        253.681,
-        4.255,
-        -154.88
-      ],
-      "tangent_xz": [
-        0.887643,
-        -0.460533
-      ],
-      "outward_normal_xz": [
-        0.460533,
-        0.887643
+        -0.408255,
+        -0.912868
       ],
       "has_canopy": true
     }
@@ -73,16 +45,6 @@
     {
       "kind": "side_cantilever",
       "pos_xyz": [
-        194.953,
-        4.2,
-        -135.427
-      ],
-      "yaw_rad": 1.9913,
-      "clearance_m": 2.4
-    },
-    {
-      "kind": "side_cantilever",
-      "pos_xyz": [
         221.98,
         4.2,
         -148.135
@@ -93,11 +55,51 @@
     {
       "kind": "side_cantilever",
       "pos_xyz": [
+        248.66,
+        4.2,
+        -161.792
+      ],
+      "yaw_rad": 2.0548,
+      "clearance_m": 2.4
+    },
+    {
+      "kind": "side_cantilever",
+      "pos_xyz": [
+        275.214,
+        4.2,
+        -175.752
+      ],
+      "yaw_rad": 2.0548,
+      "clearance_m": 2.4
+    },
+    {
+      "kind": "side_cantilever",
+      "pos_xyz": [
+        301.768,
+        4.2,
+        -189.712
+      ],
+      "yaw_rad": 2.0548,
+      "clearance_m": 2.4
+    },
+    {
+      "kind": "side_cantilever",
+      "pos_xyz": [
         328.322,
         4.2,
         -203.673
       ],
       "yaw_rad": 2.0548,
+      "clearance_m": 2.4
+    },
+    {
+      "kind": "side_cantilever",
+      "pos_xyz": [
+        235.963,
+        4.2,
+        -159.092
+      ],
+      "yaw_rad": 1.7474,
       "clearance_m": 2.4
     },
     {
@@ -1481,312 +1483,6 @@
     }
   ],
   "palms": [
-    {
-      "pos_xyz": [
-        95.57,
-        4.2,
-        -182.409
-      ],
-      "yaw_rad": 2.365,
-      "scale": 1.249
-    },
-    {
-      "pos_xyz": [
-        93.311,
-        4.2,
-        -180.158
-      ],
-      "yaw_rad": 2.365,
-      "scale": 1.249
-    },
-    {
-      "pos_xyz": [
-        256.641,
-        4.2,
-        -214.64
-      ],
-      "yaw_rad": 2.367,
-      "scale": 1.249
-    },
-    {
-      "pos_xyz": [
-        257.747,
-        4.2,
-        -304.415
-      ],
-      "yaw_rad": 2.421,
-      "scale": 0.903
-    },
-    {
-      "pos_xyz": [
-        268.335,
-        4.2,
-        -253.867
-      ],
-      "yaw_rad": 2.422,
-      "scale": 0.903
-    },
-    {
-      "pos_xyz": [
-        248.369,
-        4.2,
-        -330.57
-      ],
-      "yaw_rad": 2.422,
-      "scale": 0.903
-    },
-    {
-      "pos_xyz": [
-        258.624,
-        4.2,
-        -341.358
-      ],
-      "yaw_rad": 2.422,
-      "scale": 0.903
-    },
-    {
-      "pos_xyz": [
-        294.0,
-        4.2,
-        -203.5
-      ],
-      "yaw_rad": 5.024,
-      "scale": 1.072
-    },
-    {
-      "pos_xyz": [
-        295.773,
-        4.2,
-        -197.047
-      ],
-      "yaw_rad": 5.024,
-      "scale": 1.072
-    },
-    {
-      "pos_xyz": [
-        291.376,
-        4.2,
-        -192.002
-      ],
-      "yaw_rad": 5.024,
-      "scale": 1.072
-    },
-    {
-      "pos_xyz": [
-        290.173,
-        4.2,
-        -185.419
-      ],
-      "yaw_rad": 5.024,
-      "scale": 1.072
-    },
-    {
-      "pos_xyz": [
-        284.022,
-        4.2,
-        -182.781
-      ],
-      "yaw_rad": 5.025,
-      "scale": 1.072
-    },
-    {
-      "pos_xyz": [
-        273.397,
-        4.2,
-        -177.664
-      ],
-      "yaw_rad": 5.025,
-      "scale": 1.072
-    },
-    {
-      "pos_xyz": [
-        267.5,
-        4.2,
-        -174.5
-      ],
-      "yaw_rad": 5.025,
-      "scale": 1.072
-    },
-    {
-      "pos_xyz": [
-        261.603,
-        4.2,
-        -177.664
-      ],
-      "yaw_rad": 5.025,
-      "scale": 1.072
-    },
-    {
-      "pos_xyz": [
-        254.917,
-        4.2,
-        -177.372
-      ],
-      "yaw_rad": 5.025,
-      "scale": 1.072
-    },
-    {
-      "pos_xyz": [
-        250.978,
-        4.2,
-        -182.781
-      ],
-      "yaw_rad": 1.562,
-      "scale": 1.123
-    },
-    {
-      "pos_xyz": [
-        244.827,
-        4.2,
-        -185.419
-      ],
-      "yaw_rad": 1.562,
-      "scale": 1.123
-    },
-    {
-      "pos_xyz": [
-        243.624,
-        4.2,
-        -192.002
-      ],
-      "yaw_rad": 1.563,
-      "scale": 1.124
-    },
-    {
-      "pos_xyz": [
-        239.227,
-        4.2,
-        -197.047
-      ],
-      "yaw_rad": 1.563,
-      "scale": 1.124
-    },
-    {
-      "pos_xyz": [
-        241.0,
-        4.2,
-        -203.5
-      ],
-      "yaw_rad": 1.563,
-      "scale": 1.123
-    },
-    {
-      "pos_xyz": [
-        239.227,
-        4.2,
-        -209.953
-      ],
-      "yaw_rad": 1.563,
-      "scale": 1.123
-    },
-    {
-      "pos_xyz": [
-        243.624,
-        4.2,
-        -214.998
-      ],
-      "yaw_rad": 1.563,
-      "scale": 1.123
-    },
-    {
-      "pos_xyz": [
-        244.827,
-        4.2,
-        -221.581
-      ],
-      "yaw_rad": 1.563,
-      "scale": 1.123
-    },
-    {
-      "pos_xyz": [
-        250.978,
-        4.2,
-        -224.219
-      ],
-      "yaw_rad": 1.563,
-      "scale": 1.124
-    },
-    {
-      "pos_xyz": [
-        254.917,
-        4.2,
-        -229.628
-      ],
-      "yaw_rad": 1.564,
-      "scale": 1.124
-    },
-    {
-      "pos_xyz": [
-        261.603,
-        4.2,
-        -229.336
-      ],
-      "yaw_rad": 1.73,
-      "scale": 1.116
-    },
-    {
-      "pos_xyz": [
-        267.5,
-        4.2,
-        -232.5
-      ],
-      "yaw_rad": 1.73,
-      "scale": 1.116
-    },
-    {
-      "pos_xyz": [
-        273.397,
-        4.2,
-        -229.336
-      ],
-      "yaw_rad": 1.731,
-      "scale": 1.116
-    },
-    {
-      "pos_xyz": [
-        280.083,
-        4.2,
-        -229.628
-      ],
-      "yaw_rad": 1.73,
-      "scale": 1.116
-    },
-    {
-      "pos_xyz": [
-        284.022,
-        4.2,
-        -224.219
-      ],
-      "yaw_rad": 1.731,
-      "scale": 1.116
-    },
-    {
-      "pos_xyz": [
-        290.173,
-        4.2,
-        -221.581
-      ],
-      "yaw_rad": 1.731,
-      "scale": 1.116
-    },
-    {
-      "pos_xyz": [
-        291.376,
-        4.2,
-        -214.998
-      ],
-      "yaw_rad": 1.731,
-      "scale": 1.116
-    },
-    {
-      "pos_xyz": [
-        295.773,
-        4.2,
-        -209.953
-      ],
-      "yaw_rad": 1.731,
-      "scale": 1.116
-    },
     {
       "pos_xyz": [
         87.604,

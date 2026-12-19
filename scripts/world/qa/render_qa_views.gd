@@ -133,7 +133,9 @@ func _run_visual_audit() -> void:
 				})
 				print("Rendered %s -> draws=%d, tris=%d" % [fname, draws, prims])
 
-	var perf_pass: bool = (peak_draws < 260) and (peak_tris < 950000)
+	var standards: Dictionary = JSON.parse_string(FileAccess.get_file_as_string("res://assets/map_data/blueprints/tram_standards.json"))
+	var limits: Dictionary = standards.clipping_and_perf
+	var perf_pass: bool = peak_draws < limits.max_main_draws and peak_tris < limits.max_visible_tris
 	var static_rep: Dictionary = {}
 	if FileAccess.file_exists(STATIC_REPORT_PATH):
 		static_rep = JSON.parse_string(FileAccess.get_file_as_string(STATIC_REPORT_PATH)) as Dictionary
@@ -143,9 +145,9 @@ func _run_visual_audit() -> void:
 		"gate_4_live_perf": {
 			"pass": perf_pass,
 			"peak_draw_calls": peak_draws,
-			"max_allowed_draw_calls": 260,
+			"max_allowed_draw_calls": limits.max_main_draws,
 			"peak_visible_tris": peak_tris,
-			"max_allowed_visible_tris": 950000,
+			"max_allowed_visible_tris": limits.max_visible_tris,
 		},
 		"gate_5_screenshots": shots,
 		"static_qa": static_rep,
@@ -155,8 +157,8 @@ func _run_visual_audit() -> void:
 		f.store_string(JSON.stringify(summary, "  "))
 		f.close()
 
-	print("QA RENDER SUMMARY: overall=%s, peak_draws=%d (<260), peak_tris=%d (<950k), screenshots=%d" % [
-		summary["overall_status"], peak_draws, peak_tris, shots.size()
+	print("QA RENDER SUMMARY: overall=%s, peak_draws=%d (<%d), peak_tris=%d (<%d), screenshots=%d" % [
+		summary["overall_status"], peak_draws, limits.max_main_draws, peak_tris, limits.max_visible_tris, shots.size()
 	])
 
 	main_inst.queue_free()

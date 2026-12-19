@@ -75,9 +75,9 @@
         "min_pole_clearance_m": 2.172,
         "min_wire_height_m": 5.645,
         "pass": true,
-        "platform_gap_max_m": 0.08,
-        "platform_gap_min_m": 0.08,
-        "sweep_points": 1227
+        "platform_gap_max_m": 0.146,
+        "platform_gap_min_m": 0.079,
+        "sweep_points": 1228
       },
       "gate_2_seams": {
         "errors": [],
@@ -138,7 +138,7 @@
       "gate_1_clearance": {
         "errors": [],
         "max_wire_height_m": 5.734,
-        "min_building_clearance_m": 10.338,
+        "min_building_clearance_m": 9.722,
         "min_pole_clearance_m": 1.955,
         "min_wire_height_m": 5.645,
         "pass": true,

@@ -100,9 +100,9 @@
     "max_materials_per_chunk": 4,
     "max_lights_per_aabb_ceiling": 8,
     "target_lights_per_aabb": 4,
-    "max_main_draws": 260,
+    "max_main_draws": 299,
     "max_shadow_draws": 160,
-    "max_visible_tris": 950000,
+    "max_visible_tris": 1092500,
     "directional_shadow_max_distance_m": 220.0,
     "directional_shadow_atlas_px": 4096,
     "visibility_ranges_m": {

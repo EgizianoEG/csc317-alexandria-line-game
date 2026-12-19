@@ -474,7 +474,7 @@ func build_terrain_and_seawall_chunk(
 
 
 ## Builds a batched road ribbon ArrayMesh (asphalt roadways, footways, dashed lane markings, 0.18 m Egyptian black-and-yellow curbs) + collider triangles.
-func build_roads_chunk_mesh(roads: Array) -> Dictionary:
+func build_roads_chunk_mesh(roads: Array, network: Array = [], buildings: Array = [], eastern := false, rail_beds: Array = []) -> Dictionary:
 	var mesh := ArrayMesh.new()
 	var st_asphalt := SurfaceTool.new()
 	st_asphalt.begin(Mesh.PRIMITIVE_TRIANGLES)
@@ -497,6 +497,7 @@ func build_roads_chunk_mesh(roads: Array) -> Dictionary:
 	const MARK_HALF_W: float = 0.07
 
 	for rd: Dictionary in roads:
+		var blockers := _curb_blockers(rd, network, buildings, eastern) + rail_beds
 		var pts_raw: Array = rd.get("points_xyz", [])
 		if pts_raw.size() < 2:
 			continue
@@ -547,6 +548,13 @@ func build_roads_chunk_mesh(roads: Array) -> Dictionary:
 							continue
 						var da: Vector2 = a + dir * d0
 						var db: Vector2 = a + dir * d1
+						var on_track := false
+						for bed: PackedVector2Array in rail_beds:
+							if not Geometry2D.intersect_polyline_with_polygon(PackedVector2Array([da,db]), bed).is_empty():
+								on_track = true
+								break
+						if on_track:
+							continue
 						var mp0 := Vector3(da.x - m_nrm.x, y_mark, da.y - m_nrm.y)
 						var mp1 := Vector3(da.x + m_nrm.x, y_mark, da.y + m_nrm.y)
 						var mp2 := Vector3(db.x + m_nrm.x, y_mark, db.y + m_nrm.y)
@@ -557,8 +565,11 @@ func build_roads_chunk_mesh(roads: Array) -> Dictionary:
 				# 0.18 m tall x 0.22 m wide alternating 1.0 m black-and-yellow Egyptian curbstones
 				var y_top: float = y_road + CURB_H
 				for side_sign: float in [-1.0, 1.0]:
-					_add_striped_curb_segment(st_curb, a, b, dir, nrm_unit, side_sign, hw, CURB_W, y_road, y_top, cum_s)
-				has_curb = true
+					if rd.get("authored_sidewalk",false):
+						continue
+					var count := _add_striped_curb_segment(st_curb, st_footway, col_tris, a, b, dir, nrm_unit, side_sign, hw, CURB_W, y_road, y_top, cum_s, blockers)
+					has_curb = has_curb or count > 0
+					has_footway = has_footway or count > 0
 
 			cum_s += seg_len
 			_push_quad_tris(col_tris, p0, p3, p2, p1)
@@ -793,23 +804,12 @@ func build_wires_chunk_mesh(wire_spans: Array) -> ArrayMesh:
 	return mesh
 
 
-## Builds a batched 3D architectural building chunk ArrayMesh with raised 0.18 m sidewalks,
-## Egyptian black-and-yellow curbstones, recessed ground-floor shopfronts, 3D balcony loggias,
+## Road edges own sidewalks. Buildings supply recessed ground-floor shopfronts, 3D balcony loggias,
 ## cornice overhangs, and vertex COLOR encoded for alexandria_facade.gdshader.
 func build_buildings_chunk_mesh(buildings: Array) -> ArrayMesh:
 	var mesh := ArrayMesh.new()
 	var st := SurfaceTool.new()
 	st.begin(Mesh.PRIMITIVE_TRIANGLES)
-	var st_sidewalk := SurfaceTool.new()
-	st_sidewalk.begin(Mesh.PRIMITIVE_TRIANGLES)
-	var st_curb := SurfaceTool.new()
-	st_curb.begin(Mesh.PRIMITIVE_TRIANGLES)
-	var has_sidewalk: bool = false
-
-	const SW_W: float = 2.4
-	const SW_H: float = 0.18
-	const SW_CURB_LIP: float = 0.18
-
 	for b: Dictionary in buildings:
 		var poly_raw: Array = b.get("polygon_xz", [])
 		if poly_raw.size() < 3:
@@ -833,101 +833,6 @@ func build_buildings_chunk_mesh(buildings: Array) -> ArrayMesh:
 		var ground_h: float = minf(4.2, h * 0.35)
 		var cornice_h: float = 0.85
 		var upper_h: float = maxf(1.0, h - ground_h - cornice_h)
-
-		# Raised 2.4 m wide, 0.18 m high tiled sidewalk plinth + alternating black-and-yellow curbstone around full-tier buildings
-		if is_full:
-			var n_pts: int = poly.size()
-			var edge_norms: Array[Vector2] = []
-			for ei: int in range(n_pts):
-				var ev: Vector2 = poly[(ei + 1) % n_pts] - poly[ei]
-				var el: float = ev.length()
-				if el < 0.01:
-					edge_norms.append(Vector2(1.0, 0.0))
-				else:
-					var ed: Vector2 = ev / el
-					edge_norms.append(Vector2(-ed.y, ed.x))
-			var outer_poly: Array[Vector2] = []
-			var inner_lip_poly: Array[Vector2] = []
-			for vi: int in range(n_pts):
-				var n_prev: Vector2 = edge_norms[(vi - 1 + n_pts) % n_pts]
-				var n_curr: Vector2 = edge_norms[vi]
-				var bis: Vector2 = n_prev + n_curr
-				if bis.length_squared() < 0.001:
-					bis = n_curr
-				else:
-					bis = bis.normalized()
-				var denom: float = maxf(0.45, bis.dot(n_curr))
-				var miter_d: float = minf(SW_W / denom, SW_W * 2.0)
-				var lip_d: float = maxf(0.2, miter_d - SW_CURB_LIP / denom)
-				outer_poly.append(poly[vi] + bis * miter_d)
-				inner_lip_poly.append(poly[vi] + bis * lip_d)
-
-			var y_sw_bot: float = base_y - 0.07
-			var y_sw_top: float = y_sw_bot + SW_H
-			var sw_curb_s: float = 0.0
-			for ei: int in range(n_pts):
-				var a: Vector2 = poly[ei]
-				var c: Vector2 = poly[(ei + 1) % n_pts]
-				var oa: Vector2 = outer_poly[ei]
-				var oc: Vector2 = outer_poly[(ei + 1) % n_pts]
-				var la: Vector2 = inner_lip_poly[ei]
-				var lc: Vector2 = inner_lip_poly[(ei + 1) % n_pts]
-				if a.distance_to(c) < 0.1 or oa.distance_to(oc) < 0.1:
-					continue
-				# Tiled sidewalk top deck (1.8 m world-space tile, +Y up)
-				_add_quad_uv(
-					st_sidewalk,
-					Vector3(a.x, y_sw_top, a.y),
-					Vector3(c.x, y_sw_top, c.y),
-					Vector3(lc.x, y_sw_top, lc.y),
-					Vector3(la.x, y_sw_top, la.y),
-					Vector2(a.x / 1.8, a.y / 1.8),
-					Vector2(c.x / 1.8, c.y / 1.8),
-					Vector2(lc.x / 1.8, lc.y / 1.8),
-					Vector2(la.x / 1.8, la.y / 1.8)
-				)
-				# Alternating 1.0 m black-and-yellow Egyptian curbstone outer face + top cap
-				var o_len: float = oa.distance_to(oc)
-				var o_dir: Vector2 = (oc - oa) / o_len
-				var cur_t: float = 0.0
-				while cur_t < o_len - 0.01:
-					var next_t: float = minf(o_len, floor(sw_curb_s + cur_t) + 1.0 - sw_curb_s)
-					if next_t <= cur_t + 0.01:
-						next_t = minf(o_len, cur_t + 1.0)
-					var f0: float = cur_t / o_len
-					var f1: float = next_t / o_len
-					var s_oa: Vector2 = oa.lerp(oc, f0)
-					var s_oc: Vector2 = oa.lerp(oc, f1)
-					var s_la: Vector2 = la.lerp(lc, f0)
-					var s_lc: Vector2 = la.lerp(lc, f1)
-					var stripe_col: Color = CURB_YELLOW if (int(floor(sw_curb_s + (cur_t + next_t) * 0.5)) % 2 == 0) else CURB_BLACK
-					var uc0: float = (sw_curb_s + cur_t) / 2.5
-					var uc1: float = (sw_curb_s + next_t) / 2.5
-					var vc_h: float = SW_H / 2.5
-					# Outer vertical curbstone face (normal outward)
-					_add_quad_colored(
-						st_curb,
-						Vector3(s_oa.x, y_sw_bot, s_oa.y),
-						Vector3(s_oa.x, y_sw_top, s_oa.y),
-						Vector3(s_oc.x, y_sw_top, s_oc.y),
-						Vector3(s_oc.x, y_sw_bot, s_oc.y),
-						Vector2(uc0, vc_h), Vector2(uc0, 0.0), Vector2(uc1, 0.0), Vector2(uc1, vc_h),
-						stripe_col, stripe_col, stripe_col, stripe_col
-					)
-					# Top curbstone rim strip (+Y up)
-					_add_quad_colored(
-						st_curb,
-						Vector3(s_la.x, y_sw_top + 0.004, s_la.y),
-						Vector3(s_lc.x, y_sw_top + 0.004, s_lc.y),
-						Vector3(s_oc.x, y_sw_top + 0.004, s_oc.y),
-						Vector3(s_oa.x, y_sw_top + 0.004, s_oa.y),
-						Vector2(uc0, 0.0), Vector2(uc1, 0.0), Vector2(uc1, 0.1), Vector2(uc0, 0.1),
-						stripe_col, stripe_col, stripe_col, stripe_col
-					)
-					cur_t = next_t
-				var _unused_odir: float = o_dir.x
-				sw_curb_s += o_len
-				has_sidewalk = true
 
 		for ei: int in range(poly.size()):
 			var a: Vector2 = poly[ei]
@@ -1071,13 +976,6 @@ func build_buildings_chunk_mesh(buildings: Array) -> ArrayMesh:
 	st.commit(mesh)
 	if mesh.get_surface_count() > 0:
 		mesh.surface_set_name(0, "AlexandriaBuildings")
-	if has_sidewalk:
-		st_sidewalk.set_material(get_paving_material())
-		st_sidewalk.commit(mesh)
-		mesh.surface_set_name(mesh.get_surface_count() - 1, "BuildingSidewalks")
-		st_curb.set_material(get_curb_stripe_material())
-		st_curb.commit(mesh)
-		mesh.surface_set_name(mesh.get_surface_count() - 1, "SidewalkCurbs")
 	return mesh
 
 
@@ -1233,8 +1131,35 @@ func build_platform_mesh(plat: Dictionary) -> ArrayMesh:
 	return mesh
 
 
+func _curb_blockers(road: Dictionary, network: Array, buildings: Array, eastern: bool) -> Array:
+	var result := []
+	for other: Dictionary in network:
+		if other.road_id == road.road_id:
+			continue
+		var line := PackedVector2Array()
+		for p: Array in other.points_xyz:
+			line.append(Vector2(p[0], p[2]))
+		if line.size() >= 2:
+			result.append_array(Geometry2D.offset_polyline(line, float(other.width_m)*.5+.24, Geometry2D.JOIN_MITER, Geometry2D.END_SQUARE))
+	for building: Dictionary in buildings:
+		var poly := PackedVector2Array()
+		for p: Array in building.polygon_xz:
+			poly.append(Vector2(p[0],p[1]))
+		result.append_array(Geometry2D.offset_polygon(poly,.2))
+	if eastern:
+		const East := preload("res://scripts/world/east/mount.gd")
+		for r: Rect2 in [East.WEST, East.EAST, East.PLAZA, East.CROSSING] + East.FRONTAGES:
+			var poly := PackedVector2Array()
+			for point: Vector2 in [r.position,Vector2(r.end.x,r.position.y),r.end,Vector2(r.position.x,r.end.y)]:
+				poly.append(point.rotated(-East.YAW)+Vector2(East.ORIGIN.x,East.ORIGIN.z))
+			result.append(poly)
+	return result
+
+
 func _add_striped_curb_segment(
 	st_curb: SurfaceTool,
+	st_walk: SurfaceTool,
+	tris: PackedVector3Array,
 	a: Vector2,
 	b: Vector2,
 	dir: Vector2,
@@ -1244,8 +1169,9 @@ func _add_striped_curb_segment(
 	curb_w: float,
 	y_bot: float,
 	y_top: float,
-	start_s: float
-) -> void:
+	start_s: float, blockers: Array
+) -> int:
+	var count := 0
 	var seg_len: float = a.distance_to(b)
 	var vc_h: float = (y_top - y_bot) / 2.5
 	var vc_w: float = curb_w / 2.5
@@ -1265,6 +1191,19 @@ func _add_striped_curb_segment(
 		var oa: Vector2 = sa + nrm_unit * (side_sign * (hw + curb_w))
 		var ob: Vector2 = sb + nrm_unit * (side_sign * (hw + curb_w))
 
+		# A curb and its raised sidewalk are one unit at junctions.
+		var walk := nrm_unit * (side_sign * 1.6)
+		var wa := oa + walk
+		var wb := ob + walk
+		var blocked := false
+		for polygon: PackedVector2Array in blockers:
+			if Geometry2D.is_point_in_polygon(ia,polygon) or Geometry2D.is_point_in_polygon(wb,polygon) or not Geometry2D.intersect_polyline_with_polygon(PackedVector2Array([ia,ib,wb,wa,ia]),polygon).is_empty():
+				blocked = true
+				break
+		if blocked:
+			cur_t = next_t
+			continue
+		count += 1
 		var ia_b := Vector3(ia.x, y_bot, ia.y)
 		var ib_b := Vector3(ib.x, y_bot, ib.y)
 		var ia_t := Vector3(ia.x, y_top, ia.y)
@@ -1273,6 +1212,14 @@ func _add_striped_curb_segment(
 		var ob_b := Vector3(ob.x, y_bot, ob.y)
 		var oa_t := Vector3(oa.x, y_top, oa.y)
 		var ob_t := Vector3(ob.x, y_top, ob.y)
+		var wa_t := Vector3(wa.x, y_top, wa.y)
+		var wb_t := Vector3(wb.x, y_top, wb.y)
+		if side_sign > 0:
+			_add_solid_box_uv(st_walk, oa, ob, wb, wa, y_bot, y_top)
+			_push_quad_tris(tris,ia_t,ib_t,wb_t,wa_t)
+		else:
+			_add_solid_box_uv(st_walk, ob, oa, wa, wb, y_bot, y_top)
+			_push_quad_tris(tris,ib_t,ia_t,wa_t,wb_t)
 
 		if side_sign > 0.0:
 			_add_quad_colored(st_curb, ia_t, ib_t, ob_t, oa_t,
@@ -1295,6 +1242,7 @@ func _add_striped_curb_segment(
 				Vector2(uc1, vc_h), Vector2(uc1, 0.0), Vector2(uc0, 0.0), Vector2(uc0, vc_h),
 				col, col, col, col)
 		cur_t = next_t
+	return count
 
 
 func _add_solid_box_uv(

@@ -2,7 +2,7 @@
   "gate_1_clearance": {
     "errors": [],
     "max_wire_height_m": 5.734,
-    "min_building_clearance_m": 10.338,
+    "min_building_clearance_m": 9.722,
     "min_pole_clearance_m": 1.955,
     "min_wire_height_m": 5.645,
     "pass": true,

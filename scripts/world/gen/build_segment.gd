@@ -88,6 +88,22 @@ func _build_one_segment(seg_id: String, builders: Variant) -> bool:
 		root.free()
 		return false
 
+	# Project nested editor paths into segment XZ before entering the tree.
+	var rail_beds := []
+	for path: Path3D in root.find_children("*","Path3D",true,false):
+		if not path.is_in_group("track_edges"):
+			continue
+		var xf := path.transform
+		var parent := path.get_parent() as Node3D
+		while parent != root:
+			xf = parent.transform * xf
+			parent = parent.get_parent() as Node3D
+		var line := PackedVector2Array()
+		for point: Vector3 in path.curve.get_baked_points():
+			var pos := xf * point
+			line.append(Vector2(pos.x,pos.z))
+		rail_beds.append_array(Geometry2D.offset_polyline(line,1.85,Geometry2D.JOIN_ROUND,Geometry2D.END_SQUARE))
+
 	var spine: Dictionary = geo.get("corridor_spine", {})
 	var ux_arr: Array = spine.get("unit_dir_xz", [0.8678, -0.4968])
 	var qx_arr: Array = spine.get("qibly_normal_xz", [0.4968, 0.8678])
@@ -170,7 +186,7 @@ func _build_one_segment(seg_id: String, builders: Variant) -> bool:
 				if _seen_ids.has("r_" + rid):
 					continue
 				_seen_ids["r_" + rid] = true
-				var rd_dict: Dictionary = builders.build_roads_chunk_mesh([rd])
+				var rd_dict: Dictionary = builders.build_roads_chunk_mesh([rd], geo.roads, geo.buildings, eastern, rail_beds)
 				var rd_mesh: ArrayMesh = rd_dict["mesh"] as ArrayMesh
 				if rd_mesh.get_surface_count() > 0:
 					var rd_path: String = mesh_dir + "road_%s.res" % rid
@@ -546,8 +562,7 @@ func _build_one_segment(seg_id: String, builders: Variant) -> bool:
 		mi_arm.visibility_range_fade_mode = GeometryInstance3D.VISIBILITY_RANGE_FADE_DISABLED
 		_add_owned(lever, mi_arm, root)
 
-	var kiosk_mesh: Mesh = load(PROP_DIR + "traffic_officer_kiosk.res") as Mesh
-	var fig_mesh: Mesh = load(PROP_DIR + "traffic_officer_figure.res") as Mesh
+	# Keep logical crossing controllers without kiosks or officer meshes.
 	for off_d: Dictionary in placements.get("traffic_officers", []):
 		var cid: String = String(off_d["crossing_id"])
 		var ctrl := TrafficOfficerController.new()
@@ -559,23 +574,6 @@ func _build_one_segment(seg_id: String, builders: Variant) -> bool:
 		ctrl.position = Vector3(float(op_arr[0]), float(op_arr[1]), float(op_arr[2]))
 		ctrl.rotation.y = float(off_d.get("yaw_rad", 0.0))
 		_add_owned(ops_grp, ctrl, root)
-
-		var mi_kiosk := MeshInstance3D.new()
-		mi_kiosk.name = "Kiosk"
-		mi_kiosk.mesh = kiosk_mesh
-		mi_kiosk.cast_shadow = GeometryInstance3D.SHADOW_CASTING_SETTING_OFF
-		mi_kiosk.visibility_range_end = 300.0
-		mi_kiosk.visibility_range_fade_mode = GeometryInstance3D.VISIBILITY_RANGE_FADE_DISABLED
-		_add_owned(ctrl, mi_kiosk, root)
-
-		var mi_fig := MeshInstance3D.new()
-		mi_fig.name = "OfficerArms"
-		mi_fig.mesh = fig_mesh
-		mi_fig.position = Vector3(0.0, 0.24, 0.0)
-		mi_fig.cast_shadow = GeometryInstance3D.SHADOW_CASTING_SETTING_OFF
-		mi_fig.visibility_range_end = 300.0
-		mi_fig.visibility_range_fade_mode = GeometryInstance3D.VISIBILITY_RANGE_FADE_DISABLED
-		_add_owned(ctrl, mi_fig, root)
 
 	for sp_d: Dictionary in placements.get("spawn_points", []):
 		var sp := TramSpawnPoint.new()
