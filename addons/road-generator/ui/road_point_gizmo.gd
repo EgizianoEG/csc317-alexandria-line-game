@@ -33,7 +33,6 @@ var lane_widget := Node3D.new()
 var lane_widget_mat := StandardMaterial3D.new()
 var arrow_left := MeshInstance3D.new()
 var arrow_right := MeshInstance3D.new()
-var lane_divider := MeshInstance3D.new()
 var lane_dividers := Node3D.new()
 var road_width_line := MeshInstance3D.new()
 var arrow_left_mesh:= PrismMesh.new()
@@ -110,9 +109,6 @@ func setup_lane_widgets():
 
 	# Setup lane divider template and node container
 	lane_divider_mesh.size = Vector3(0.2, 0.2, 2)
-	lane_divider.mesh = lane_divider_mesh
-	lane_divider.position = Vector3(0, 0, 0)
-	lane_divider.material_override = lane_widget_mat
 	lane_widget.add_child(lane_dividers)
 
 	_editor_plugin.add_child(lane_widget)
@@ -222,10 +218,13 @@ func _redraw(gizmo) -> void:
 
 	var x_pos = div_start_pos
 	var div_count = lane_dividers.get_child_count()
-	var div: Node3D
+	var div: MeshInstance3D
 	for i in range(max(lane_count, div_count)):
 		if div_count == 0 or i >= div_count:
-			div = lane_divider.duplicate()
+			# Only allocate dividers that the editor widget owns.
+			div = MeshInstance3D.new()
+			div.mesh = lane_divider_mesh
+			div.material_override = lane_widget_mat
 			lane_dividers.add_child(div)
 		else:
 			div = lane_dividers.get_child(i)

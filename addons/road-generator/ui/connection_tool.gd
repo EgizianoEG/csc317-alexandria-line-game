@@ -1,4 +1,4 @@
-extends Object
+extends RefCounted
 
 # ------------------------------------------------------------------------------
 #region Signals, Enums, constants, vars, and initializer
