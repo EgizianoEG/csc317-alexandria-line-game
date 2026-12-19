@@ -1,0 +1,15 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://scenes/tram/FrontCar.tscn" id="1_front"]
+[ext_resource type="PackedScene" path="res://scenes/tram/MiddleCar.tscn" id="2_middle"]
+[ext_resource type="PackedScene" path="res://scenes/tram/RearCar.tscn" id="3_rear"]
+
+[node name="BlueTram" type="Node3D"]
+
+[node name="FrontCar" parent="." instance=ExtResource("1_front")]
+
+[node name="MiddleCar" parent="." instance=ExtResource("2_middle")]
+position = Vector3(0, 0, 17.1)
+
+[node name="RearCar" parent="." instance=ExtResource("3_rear")]
+position = Vector3(0, 0, 34.2)

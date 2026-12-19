@@ -1,0 +1,47 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/ui/end_screen.gd" id="1_xy8du"]
+
+[node name="TripResult" type="CanvasLayer" unique_id=30061143]
+process_mode = 3
+layer = 10
+script = ExtResource("1_xy8du")
+
+[node name="Backdrop" type="ColorRect" parent="." unique_id=434239645]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+color = Color(0, 0, 0, 0.7)
+
+[node name="ResultCenter" type="CenterContainer" parent="." unique_id=797564099]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+
+[node name="ResultPanel" type="VBoxContainer" parent="ResultCenter" unique_id=572441213]
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="Outcome" type="Label" parent="ResultCenter/ResultPanel" unique_id=1334491405]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.60784316, 0.8862745, 0.60784316, 1)
+theme_override_font_sizes/font_size = 40
+text = "YOU WIN"
+horizontal_alignment = 1
+
+[node name="ScoreSummary" type="Label" parent="ResultCenter/ResultPanel" unique_id=1722177254]
+layout_mode = 2
+theme_override_font_sizes/font_size = 20
+text = "{reason}
+Final score: {score}"
+horizontal_alignment = 1
+
+[node name="KeepDriving" type="Button" parent="ResultCenter/ResultPanel" unique_id=1279905818]
+custom_minimum_size = Vector2(220, 48)
+layout_mode = 2
+text = "Keep driving"
+
+[node name="PlayAgain" type="Button" parent="ResultCenter/ResultPanel" unique_id=1234332206]
+custom_minimum_size = Vector2(180, 44)
+layout_mode = 2
+text = "Play again"

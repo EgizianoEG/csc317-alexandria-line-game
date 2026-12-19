@@ -1,0 +1,44 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/ui/hud_layer.gd" id="1_b17xb"]
+
+[node name="DrivingHUD" type="CanvasLayer" unique_id=188540771]
+script = ExtResource("1_b17xb")
+
+[node name="SpeedAndRoute" type="Label" parent="." unique_id=1343427577]
+offset_left = 10.0
+offset_top = 6.0
+offset_right = 10.0
+offset_bottom = 6.0
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 4
+theme_override_font_sizes/font_size = 14
+text = "{speed} km/h    {fps} FPS
+{route}
+W/S drive   O doors   R cab   C camera   Q/E toggle turn"
+
+[node name="ScoreAndTime" type="Label" parent="." unique_id=1306559654]
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -200.0
+offset_top = 6.0
+offset_right = -10.0
+offset_bottom = 23.0
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 4
+theme_override_font_sizes/font_size = 14
+text = "Score: {score}
+{schedule}"
+horizontal_alignment = 2
+
+[node name="Notification" type="Label" parent="." unique_id=1909702102]
+offset_left = 10.0
+offset_top = 102.0
+offset_right = 10.0
+offset_bottom = 102.0
+theme_override_colors/font_color = Color(1, 0.8784314, 0.5411765, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 5
+theme_override_font_sizes/font_size = 18
+text = "Boarding"

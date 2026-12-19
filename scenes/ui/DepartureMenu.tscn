@@ -1,0 +1,171 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/ui/departure_menu.gd" id="1_yvfgc"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_wsxfo"]
+content_margin_left = 24.0
+content_margin_top = 24.0
+content_margin_right = 24.0
+content_margin_bottom = 24.0
+bg_color = Color(0.03137255, 0.11372549, 0.20784314, 0.9607843)
+border_width_top = 4
+border_color = Color(0.9098039, 0.70980394, 0.3254902, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ifjp4"]
+bg_color = Color(0.09803922, 0.20784314, 0.3137255, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_kerd8"]
+bg_color = Color(0.9372549, 0.7607843, 0.4117647, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_17t4k"]
+bg_color = Color(0.15294118, 0.39215687, 0.6039216, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_sr7n4"]
+bg_color = Color(0.9372549, 0.7607843, 0.4117647, 1)
+
+[sub_resource type="ButtonGroup" id="ButtonGroup_1v05q"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_vhlw3"]
+bg_color = Color(0.09803922, 0.20784314, 0.3137255, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_r5ypf"]
+bg_color = Color(0.9372549, 0.7607843, 0.4117647, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_dft0q"]
+bg_color = Color(0.15294118, 0.39215687, 0.6039216, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_d8cta"]
+bg_color = Color(0.9372549, 0.7607843, 0.4117647, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ohqme"]
+bg_color = Color(0.09803922, 0.20784314, 0.3137255, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_qjlqr"]
+bg_color = Color(0.9372549, 0.7607843, 0.4117647, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_yljbq"]
+bg_color = Color(0.15294118, 0.39215687, 0.6039216, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_oilu0"]
+bg_color = Color(0.9372549, 0.7607843, 0.4117647, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_oiu4r"]
+bg_color = Color(0.12941177, 0.40784314, 0.6745098, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_m5d3t"]
+bg_color = Color(0.09803922, 0.20784314, 0.3137255, 1)
+
+[node name="DepartureMenu" type="CanvasLayer" unique_id=1149494279]
+process_mode = 2
+layer = 10
+script = ExtResource("1_yvfgc")
+
+[node name="Backdrop" type="ColorRect" parent="." unique_id=895064695]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+color = Color(0.02745098, 0.101960786, 0.21176471, 0.24705882)
+
+[node name="DeparturePanel" type="PanelContainer" parent="." unique_id=882457116]
+anchors_preset = 4
+anchor_top = 0.5
+anchor_bottom = 0.5
+offset_left = 38.0
+offset_top = -199.0
+offset_right = 38.0
+offset_bottom = -199.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_wsxfo")
+
+[node name="Choices" type="VBoxContainer" parent="DeparturePanel" unique_id=1656277831]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="Line" type="Label" parent="DeparturePanel/Choices" unique_id=53098057]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.9372549, 0.7607843, 0.4117647, 1)
+theme_override_font_sizes/font_size = 14
+text = "RAML    /    BLUE LINE"
+
+[node name="Title" type="Label" parent="DeparturePanel/Choices" unique_id=1143429395]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.9607843, 0.8745098, 1)
+theme_override_font_sizes/font_size = 34
+text = "Alexandria Line"
+
+[node name="Stations" type="Label" parent="DeparturePanel/Choices" unique_id=372224023]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.7411765, 0.84705883, 0.92941177, 1)
+theme_override_font_sizes/font_size = 16
+text = "Raml   -   Qaed Ibrahim   -   Azarita"
+
+[node name="Controls" type="Label" parent="DeparturePanel/Choices" unique_id=806261404]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.8627451, 0.90588236, 0.93333334, 1)
+theme_override_font_sizes/font_size = 14
+text = "W / S    Drive and brake      O    Doors
+Q / E    Toggle turn             R    Change cab
+C           Camera                    Mouse    Look"
+
+[node name="DepartureRails" type="HBoxContainer" parent="DeparturePanel/Choices" unique_id=844852117]
+layout_mode = 2
+
+[node name="Bay1" type="Button" parent="DeparturePanel/Choices/DepartureRails" unique_id=87193578]
+custom_minimum_size = Vector2(0, 54)
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_colors/font_pressed_color = Color(0.03137255, 0.11372549, 0.20784314, 1)
+theme_override_colors/font_hover_pressed_color = Color(0.03137255, 0.11372549, 0.20784314, 1)
+theme_override_font_sizes/font_size = 14
+theme_override_styles/normal = SubResource("StyleBoxFlat_ifjp4")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_kerd8")
+theme_override_styles/hover = SubResource("StyleBoxFlat_17t4k")
+theme_override_styles/hover_pressed = SubResource("StyleBoxFlat_sr7n4")
+toggle_mode = true
+button_pressed = true
+button_group = SubResource("ButtonGroup_1v05q")
+text = "Rail 1
+Tram 174"
+
+[node name="Bay2" type="Button" parent="DeparturePanel/Choices/DepartureRails" unique_id=1000554480]
+custom_minimum_size = Vector2(0, 54)
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_colors/font_pressed_color = Color(0.03137255, 0.11372549, 0.20784314, 1)
+theme_override_colors/font_hover_pressed_color = Color(0.03137255, 0.11372549, 0.20784314, 1)
+theme_override_font_sizes/font_size = 14
+theme_override_styles/normal = SubResource("StyleBoxFlat_vhlw3")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_r5ypf")
+theme_override_styles/hover = SubResource("StyleBoxFlat_dft0q")
+theme_override_styles/hover_pressed = SubResource("StyleBoxFlat_d8cta")
+toggle_mode = true
+button_group = SubResource("ButtonGroup_1v05q")
+text = "Rail 2
+Tram 180"
+
+[node name="Bay3" type="Button" parent="DeparturePanel/Choices/DepartureRails" unique_id=369581638]
+custom_minimum_size = Vector2(0, 54)
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_colors/font_pressed_color = Color(0.03137255, 0.11372549, 0.20784314, 1)
+theme_override_colors/font_hover_pressed_color = Color(0.03137255, 0.11372549, 0.20784314, 1)
+theme_override_font_sizes/font_size = 14
+theme_override_styles/normal = SubResource("StyleBoxFlat_ohqme")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_qjlqr")
+theme_override_styles/hover = SubResource("StyleBoxFlat_yljbq")
+theme_override_styles/hover_pressed = SubResource("StyleBoxFlat_oilu0")
+toggle_mode = true
+button_group = SubResource("ButtonGroup_1v05q")
+text = "Rail 3
+Tram 183"
+
+[node name="StartDriving" type="Button" parent="DeparturePanel/Choices" unique_id=1027050588]
+custom_minimum_size = Vector2(0, 40)
+layout_mode = 2
+theme_override_styles/normal = SubResource("StyleBoxFlat_oiu4r")
+text = "Start driving"
+
+[node name="Quit" type="Button" parent="DeparturePanel/Choices" unique_id=466195894]
+custom_minimum_size = Vector2(0, 40)
+layout_mode = 2
+theme_override_styles/normal = SubResource("StyleBoxFlat_m5d3t")
+text = "Quit"

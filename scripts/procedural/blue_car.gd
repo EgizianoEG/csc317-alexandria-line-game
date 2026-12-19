@@ -7,9 +7,12 @@ const METAL = "828688"
 const GLASS = "759aba"
 var leaves := []
 var batches := {}
+var primitives := {}
 
 
+## Queue a scaled box or cylinder in parent-local space, sharing geometry by shape and finish.
 func part(parent, color, x, y, z, w, h, d, axis := 0, angle := 0.0):
+	# A moving panel needs its own batch so its paint follows the hinge instead of the car body.
 	var key: String = str(parent.get_instance_id()) + color + str(axis)
 	if not batches.has(key):
 		var node := MultiMeshInstance3D.new()
@@ -17,21 +20,26 @@ func part(parent, color, x, y, z, w, h, d, axis := 0, angle := 0.0):
 		parent.add_child(node, true)
 		var mm := MultiMesh.new()
 		mm.transform_format = MultiMesh.TRANSFORM_3D
-		if axis:
-			var cyl := CylinderMesh.new()
-			cyl.height = 1
-			cyl.radial_segments = 20
-			mm.mesh = cyl
-		else:
-			mm.mesh = BoxMesh.new()
-		var mat := StandardMaterial3D.new()
-		mat.albedo_color = Color(color)
-		if color == GLASS:
-			mat.transparency = BaseMaterial3D.TRANSPARENCY_ALPHA
-			mat.albedo_color.a = .29
-		mm.mesh.material = mat
+		var finish: String = color + ("_round" if axis else "_flat")
+		if not primitives.has(finish):
+			if axis:
+				var cyl := CylinderMesh.new()
+				cyl.height = 1
+				cyl.radial_segments = 20
+				mm.mesh = cyl
+			else:
+				mm.mesh = BoxMesh.new()
+			var mat := StandardMaterial3D.new()
+			mat.albedo_color = Color(color)
+			if color == GLASS:
+				mat.transparency = BaseMaterial3D.TRANSPARENCY_ALPHA
+				mat.albedo_color.a = .29
+			mm.mesh.material = mat
+			primitives[finish] = mm.mesh
+		mm.mesh = primitives[finish]
 		node.multimesh = mm
-		batches[key] = [mm, []]
+		batches[key] = [mm, [], node]
+	# Scale the unit primitive along its own axes before rotating and translating it.
 	var basis := Basis(Vector3.BACK, angle)
 	if axis:
 		basis *= Basis(Vector3.RIGHT if axis == 1 else Vector3.FORWARD, PI / 2)
@@ -40,11 +48,13 @@ func part(parent, color, x, y, z, w, h, d, axis := 0, angle := 0.0):
 	)
 
 
-func build(index: int):
+## Create one car by fleet index. An optional callback expands the batches into editor nodes.
+func build(index: int, expand := Callable()):
 	part(self, BLACK, 0, .71, 0, 1.24, .22, 16.4)
 	for span in [[-8.2, -6.5], [-5.1, -1.2], [.2, 5.3], [6.7, 8.2]]:
 		for side in [-1, 1]:
 			part(self, BLACK, side * .9, .71, (span[0] + span[1]) / 2, .56, .22, span[1] - span[0])
+	# The rear cab faces outward. Its local left and right are reversed in the train frame.
 	if index == 2:
 		rotation.y = PI
 	for z in [-4.6, 4.6]:
@@ -60,6 +70,7 @@ func build(index: int):
 		part(self, METAL, 0, 3.5, z, .68, .1, .54)
 	for side in [-1, 1]:
 		var x: float = side * 1.21
+		# Leave gaps between side sections for the three doorways on each side.
 		for span in [[-7.79, -6.5], [-5.1, -1.2], [.2, 5.3], [6.7, 7.79]]:
 			var mid: float = (span[0] + span[1]) / 2
 			var length: float = span[1] - span[0]
@@ -108,6 +119,8 @@ func build(index: int):
 				part(self, METAL, side * (1.07 - step * .30), .46 + step * .18, z, .30, .09, 1.39)
 				part(self, BLACK, side * (.93 - step * .30), .55 + step * .18, z, .035, .18, 1.39)
 			part(self, METAL, side * .89, 1.88, z, .037, 2.39, .037)
+			# Build two mirrored folding pairs. Their closed offsets are measured from the doorway
+			# centre.
 			for direction in [-1, 1]:
 				var pair := []
 				for panel in 2:
@@ -165,6 +178,7 @@ func build(index: int):
 				part(self, BLACK, side * 1.217, .354, z + axle, .21, .07, .21, 2)
 			part(self, METAL, side * 1.19, .395, z - sign(z) * .82, .082, .135, 1.82)
 	shell()
+	# Only the two end cars carry driver controls and roof current collectors.
 	if index != 1:
 		cab()
 		for side in [-1, 1]:
@@ -179,12 +193,19 @@ func build(index: int):
 		part(self, BLACK, 0, 5.63, -4, 1.95, .06, .16)
 	for pair in batches.values():
 		var mm: MultiMesh = pair[0]
+		# The headless renderer cannot read transforms back from MultiMesh.
+		if expand.is_valid():
+			expand.call(pair[2], pair[1])
+			pair[2].free()
+			continue
 		mm.instance_count = pair[1].size()
 		for i in mm.instance_count:
 			mm.set_instance_transform(i, pair[1][i])
 	batches.clear()
+	primitives.clear()
 
 
+## Assemble the seat, mirrors, instrument panel and controls in the forward end of a cab car.
 func cab():
 	var seat := Node3D.new()
 	seat.name = "DriverSeat"
@@ -212,6 +233,7 @@ func cab():
 		var x := -.54 + i * .175
 		part(self, BLACK, x, 1.68, -7.81, .138, .025, .138, 1)
 		part(self, CREAM, x, 1.68, -7.791, .106, .025, .106, 1)
+		# Sine and cosine place graduations around each dial in the dashboard plane.
 		for tick in 9:
 			var a := (tick - 4) * .49
 			part(
@@ -239,6 +261,7 @@ func cab():
 var panels := {}
 
 
+## Sample a rounded rectangular perimeter with six angular steps per corner.
 func ring(w: float, h: float, r: float) -> Array[Vector2]:
 	var result: Array[Vector2] = []
 	for corner in 4:
@@ -249,6 +272,7 @@ func ring(w: float, h: float, r: float) -> Array[Vector2]:
 	return result
 
 
+## Connect matching perimeter points with triangles and accumulate them by paint colour.
 func strip(color: String, a: Array, b: Array):
 	if not panels.has(color):
 		var st := SurfaceTool.new()
@@ -256,11 +280,13 @@ func strip(color: String, a: Array, b: Array):
 		panels[color] = st
 	var tool: SurfaceTool = panels[color]
 	for i in a.size():
+		# Wrap the final perimeter edge to the first point to close the strip.
 		var j := (i + 1) % a.size()
 		for v in [a[i], b[i], a[j], a[j], b[i], b[j]]:
 			tool.add_vertex(v)
 
 
+## Join inset rings in the side or end plane to form a layered window surround.
 func trim(center: Vector3, w: float, h: float, r: float, side: bool):
 	var prev := []
 	for k in 4:
@@ -273,8 +299,10 @@ func trim(center: Vector3, w: float, h: float, r: float, side: bool):
 		prev = row
 
 
+## Loft rounded body sections and commit the painted surfaces as separate meshes.
 func shell():
 	var prev := []
+	# Each cross section supplies height, width, length and corner radius in metres.
 	for section in [
 		[.33, 2.33, 16.17, .34],
 		[.4, 2.44, 16.31, .38],
@@ -341,6 +369,7 @@ func shell():
 		destination.rotation.y = PI if side < 0 else 0
 		destination.name = "Destination"
 		add_child(destination, true)
+	# Generate face normals before committing so lighting follows the curved shell.
 	for color in panels:
 		var node := MeshInstance3D.new()
 		var st: SurfaceTool = panels[color]
