@@ -1,0 +1,159 @@
+[gd_scene format=3]
+
+[ext_resource type="Texture2D" path="res://assets/textures/pbr/paving/albedo.jpg" id="1"]
+
+[ext_resource type="Texture2D" path="res://assets/textures/pbr/paving/rough.jpg" id="2"]
+
+[ext_resource type="Texture2D" path="res://assets/textures/pbr/paving/normal_gl.jpg" id="3"]
+
+[ext_resource type="Texture2D" path="res://assets/textures/pbr/limestone/albedo.jpg" id="4"]
+
+[ext_resource type="Texture2D" path="res://assets/textures/pbr/limestone/rough.jpg" id="5"]
+
+[ext_resource type="Texture2D" path="res://assets/textures/pbr/limestone/normal_gl.jpg" id="6"]
+
+[ext_resource type="Texture2D" path="res://assets/textures/pbr/plaster/albedo.jpg" id="7"]
+
+[ext_resource type="Texture2D" path="res://assets/textures/pbr/plaster/rough.jpg" id="8"]
+
+[ext_resource type="Texture2D" path="res://assets/textures/pbr/plaster/normal_gl.jpg" id="9"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_1"]
+resource_name = "Brick"
+albedo_color = Color(0.87451, 0.60392, 0.47059, 1)
+roughness = 0.92
+metallic = 0
+albedo_texture = ExtResource("1")
+roughness_texture = ExtResource("2")
+normal_texture = ExtResource("3")
+normal_enabled = true
+normal_scale = 0.68
+uv1_triplanar = true
+uv1_scale = Vector3(0.60606061, 0.60606061, 0.60606061)
+texture_filter = 5
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_2"]
+resource_name = "Stone"
+albedo_color = Color(1.00000, 0.94118, 0.84706, 1)
+roughness = 0.82
+metallic = 0
+albedo_texture = ExtResource("4")
+roughness_texture = ExtResource("5")
+normal_texture = ExtResource("6")
+normal_enabled = true
+normal_scale = 0.68
+uv1_triplanar = true
+uv1_scale = Vector3(0.625, 0.625, 0.625)
+texture_filter = 5
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_3"]
+resource_name = "Tar"
+albedo_color = Color(0.18824, 0.18431, 0.19216, 1)
+roughness = 0.83
+metallic = 0
+albedo_texture = ExtResource("7")
+roughness_texture = ExtResource("8")
+normal_texture = ExtResource("9")
+normal_enabled = true
+normal_scale = 0.68
+uv1_triplanar = true
+uv1_scale = Vector3(0.83333333, 0.83333333, 0.83333333)
+texture_filter = 5
+
+[sub_resource type="BoxMesh" id="BoxMesh_4"]
+size = Vector3(0.38, 0.1, 5.35)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_5"]
+size = Vector3(0.38, 0.1, 5.35)
+
+[sub_resource type="BoxMesh" id="BoxMesh_6"]
+size = Vector3(0.38, 0.1, 4.9)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_7"]
+size = Vector3(0.38, 0.1, 4.9)
+
+[node name="Ends" type="Node3D"]
+
+[node name="Bahri" parent="." type="Node3D"]
+position = Vector3(50, 0, -4.725)
+
+[node name="Return-1" parent="Bahri" type="CSGPolygon3D"]
+position = Vector3(0, 0.207, 0)
+rotation = Vector3(-1.5707963, 0, 0)
+polygon = PackedVector2Array(0.000000,3.375000, 0.101682,3.366997, 0.200861,3.343187, 0.295094,3.304154, 0.382060,3.250861, 0.459619,3.184619, 0.525861,3.107060, 0.579154,3.020094, 0.618187,2.925861, 0.641997,2.826682, 0.650000,2.725000, 0.410000,2.725000, 0.404952,2.789138, 0.389933,2.851697, 0.365313,2.911136, 0.331697,2.965992, 0.289914,3.014914, 0.240992,3.056697, 0.186136,3.090313, 0.126697,3.114933, 0.064138,3.129952, 0.000000,3.135000)
+depth = 0.247
+material = SubResource("StandardMaterial3D_3")
+use_collision = true
+collision_layer = 9
+
+[node name="Return1" parent="Bahri" type="CSGPolygon3D"]
+position = Vector3(0, 0.207, 0)
+rotation = Vector3(-1.5707963, 0, 0)
+polygon = PackedVector2Array(0.000000,-3.375000, 0.101682,-3.366997, 0.200861,-3.343187, 0.295094,-3.304154, 0.382060,-3.250861, 0.459619,-3.184619, 0.525861,-3.107060, 0.579154,-3.020094, 0.618187,-2.925861, 0.641997,-2.826682, 0.650000,-2.725000, 0.410000,-2.725000, 0.404952,-2.789138, 0.389933,-2.851697, 0.365313,-2.911136, 0.331697,-2.965992, 0.289914,-3.014914, 0.240992,-3.056697, 0.186136,-3.090313, 0.126697,-3.114933, 0.064138,-3.129952, 0.000000,-3.135000)
+depth = 0.247
+material = SubResource("StandardMaterial3D_3")
+use_collision = true
+collision_layer = 9
+
+[node name="Landing" parent="Bahri" type="CSGPolygon3D"]
+position = Vector3(0, 0.2, 0)
+rotation = Vector3(-1.5707963, 0, 0)
+polygon = PackedVector2Array(0.000000,3.135000, 0.064138,3.129952, 0.126697,3.114933, 0.186136,3.090313, 0.240992,3.056697, 0.289914,3.014914, 0.331697,2.965992, 0.365313,2.911136, 0.389933,2.851697, 0.404952,2.789138, 0.410000,2.725000, 0.650000,2.725000, 0.650000,-2.725000, 0.410000,-2.725000, 0.404952,-2.789138, 0.389933,-2.851697, 0.365313,-2.911136, 0.331697,-2.965992, 0.289914,-3.014914, 0.240992,-3.056697, 0.186136,-3.090313, 0.126697,-3.114933, 0.064138,-3.129952, 0.000000,-3.135000)
+depth = 0.24000000000000002
+material = SubResource("StandardMaterial3D_1")
+use_collision = true
+collision_layer = 9
+
+[node name="Step" parent="Bahri" type="MeshInstance3D"]
+position = Vector3(0.84, 0.05, 0)
+material_override = SubResource("StandardMaterial3D_2")
+mesh = SubResource("BoxMesh_4")
+
+[node name="Body" parent="Bahri/Step" type="StaticBody3D"]
+collision_layer = 25
+collision_mask = 0
+
+[node name="Shape" parent="Bahri/Step/Body" type="CollisionShape3D"]
+shape = SubResource("BoxShape3D_5")
+
+[node name="Saad" parent="." type="Node3D"]
+position = Vector3(50, 0, 8.5)
+
+[node name="Return-1" parent="Saad" type="CSGPolygon3D"]
+position = Vector3(0, 0.207, 0)
+rotation = Vector3(-1.5707963, 0, 0)
+polygon = PackedVector2Array(0.000000,3.150000, 0.101682,3.141997, 0.200861,3.118187, 0.295094,3.079154, 0.382060,3.025861, 0.459619,2.959619, 0.525861,2.882060, 0.579154,2.795094, 0.618187,2.700861, 0.641997,2.601682, 0.650000,2.500000, 0.410000,2.500000, 0.404952,2.564138, 0.389933,2.626697, 0.365313,2.686136, 0.331697,2.740992, 0.289914,2.789914, 0.240992,2.831697, 0.186136,2.865313, 0.126697,2.889933, 0.064138,2.904952, 0.000000,2.910000)
+depth = 0.247
+material = SubResource("StandardMaterial3D_3")
+use_collision = true
+collision_layer = 9
+
+[node name="Return1" parent="Saad" type="CSGPolygon3D"]
+position = Vector3(0, 0.207, 0)
+rotation = Vector3(-1.5707963, 0, 0)
+polygon = PackedVector2Array(0.000000,-3.150000, 0.101682,-3.141997, 0.200861,-3.118187, 0.295094,-3.079154, 0.382060,-3.025861, 0.459619,-2.959619, 0.525861,-2.882060, 0.579154,-2.795094, 0.618187,-2.700861, 0.641997,-2.601682, 0.650000,-2.500000, 0.410000,-2.500000, 0.404952,-2.564138, 0.389933,-2.626697, 0.365313,-2.686136, 0.331697,-2.740992, 0.289914,-2.789914, 0.240992,-2.831697, 0.186136,-2.865313, 0.126697,-2.889933, 0.064138,-2.904952, 0.000000,-2.910000)
+depth = 0.247
+material = SubResource("StandardMaterial3D_3")
+use_collision = true
+collision_layer = 9
+
+[node name="Landing" parent="Saad" type="CSGPolygon3D"]
+position = Vector3(0, 0.2, 0)
+rotation = Vector3(-1.5707963, 0, 0)
+polygon = PackedVector2Array(0.000000,2.910000, 0.064138,2.904952, 0.126697,2.889933, 0.186136,2.865313, 0.240992,2.831697, 0.289914,2.789914, 0.331697,2.740992, 0.365313,2.686136, 0.389933,2.626697, 0.404952,2.564138, 0.410000,2.500000, 0.650000,2.500000, 0.650000,-2.500000, 0.410000,-2.500000, 0.404952,-2.564138, 0.389933,-2.626697, 0.365313,-2.686136, 0.331697,-2.740992, 0.289914,-2.789914, 0.240992,-2.831697, 0.186136,-2.865313, 0.126697,-2.889933, 0.064138,-2.904952, 0.000000,-2.910000)
+depth = 0.24000000000000002
+material = SubResource("StandardMaterial3D_1")
+use_collision = true
+collision_layer = 9
+
+[node name="Step" parent="Saad" type="MeshInstance3D"]
+position = Vector3(0.84, 0.05, 0)
+material_override = SubResource("StandardMaterial3D_2")
+mesh = SubResource("BoxMesh_6")
+
+[node name="Body" parent="Saad/Step" type="StaticBody3D"]
+collision_layer = 25
+collision_mask = 0
+
+[node name="Shape" parent="Saad/Step/Body" type="CollisionShape3D"]
+shape = SubResource("BoxShape3D_7")

@@ -1,0 +1,3166 @@
+[gd_scene format=3]
+
+[ext_resource type="Texture2D" path="res://assets/textures/pbr/paving/albedo.jpg" id="1"]
+
+[ext_resource type="Texture2D" path="res://assets/textures/pbr/paving/rough.jpg" id="2"]
+
+[ext_resource type="Texture2D" path="res://assets/textures/pbr/paving/normal_gl.jpg" id="3"]
+
+[ext_resource type="Texture2D" path="res://assets/textures/pbr/limestone/albedo.jpg" id="4"]
+
+[ext_resource type="Texture2D" path="res://assets/textures/pbr/limestone/rough.jpg" id="5"]
+
+[ext_resource type="Texture2D" path="res://assets/textures/pbr/limestone/normal_gl.jpg" id="6"]
+
+[ext_resource type="Texture2D" path="res://assets/textures/pbr/grass/albedo.jpg" id="7"]
+
+[ext_resource type="Texture2D" path="res://assets/textures/pbr/grass/rough.jpg" id="8"]
+
+[ext_resource type="Texture2D" path="res://assets/textures/pbr/grass/normal_gl.jpg" id="9"]
+
+[ext_resource type="Texture2D" path="res://assets/textures/pbr/brick/albedo.jpg" id="10"]
+
+[ext_resource type="Texture2D" path="res://assets/textures/pbr/brick/rough.jpg" id="11"]
+
+[ext_resource type="Texture2D" path="res://assets/textures/pbr/brick/normal_gl.jpg" id="12"]
+
+[ext_resource type="Texture2D" path="res://assets/textures/pbr/plaster/albedo.jpg" id="13"]
+
+[ext_resource type="Texture2D" path="res://assets/textures/pbr/plaster/rough.jpg" id="14"]
+
+[ext_resource type="Texture2D" path="res://assets/textures/pbr/plaster/normal_gl.jpg" id="15"]
+
+[ext_resource type="Script" path="res://scripts/world/east/ficus.gd" id="16"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_1"]
+resource_name = "Pavers"
+albedo_color = Color(0.87451, 0.60392, 0.47059, 1)
+roughness = 0.8
+metallic = 0
+albedo_texture = ExtResource("1")
+roughness_texture = ExtResource("2")
+normal_texture = ExtResource("3")
+normal_enabled = true
+normal_scale = 0.68
+uv1_triplanar = true
+uv1_scale = Vector3(0.5, 0.5, 0.5)
+texture_filter = 5
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_2"]
+resource_name = "Stone"
+albedo_color = Color(0.85098, 0.75686, 0.63529, 1)
+roughness = 0.8
+metallic = 0
+albedo_texture = ExtResource("4")
+roughness_texture = ExtResource("5")
+normal_texture = ExtResource("6")
+normal_enabled = true
+normal_scale = 0.68
+uv1_triplanar = true
+uv1_scale = Vector3(0.5, 0.5, 0.5)
+texture_filter = 5
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_3"]
+resource_name = "Turf"
+albedo_color = Color(0.44706, 0.57255, 0.26667, 1)
+roughness = 0.8
+metallic = 0
+albedo_texture = ExtResource("7")
+roughness_texture = ExtResource("8")
+normal_texture = ExtResource("9")
+normal_enabled = true
+normal_scale = 0.68
+uv1_triplanar = true
+uv1_scale = Vector3(0.5, 0.5, 0.5)
+texture_filter = 5
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_4"]
+resource_name = "Brick"
+albedo_color = Color(0.60000, 0.36471, 0.21961, 1)
+roughness = 0.8
+metallic = 0
+albedo_texture = ExtResource("10")
+roughness_texture = ExtResource("11")
+normal_texture = ExtResource("12")
+normal_enabled = true
+normal_scale = 0.68
+uv1_triplanar = true
+uv1_scale = Vector3(0.5, 0.5, 0.5)
+texture_filter = 5
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_5"]
+resource_name = "Ochre"
+albedo_color = Color(1.00000, 0.79216, 0.21569, 1)
+roughness = 0.8
+metallic = 0
+albedo_texture = ExtResource("13")
+roughness_texture = ExtResource("14")
+normal_texture = ExtResource("15")
+normal_enabled = true
+normal_scale = 0.68
+uv1_triplanar = true
+uv1_scale = Vector3(0.5, 0.5, 0.5)
+texture_filter = 5
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_6"]
+resource_name = "Coal"
+albedo_color = Color(0.18824, 0.18431, 0.19216, 1)
+roughness = 0.8
+metallic = 0
+albedo_texture = ExtResource("13")
+roughness_texture = ExtResource("14")
+normal_texture = ExtResource("15")
+normal_enabled = true
+normal_scale = 0.68
+uv1_triplanar = true
+uv1_scale = Vector3(0.5, 0.5, 0.5)
+texture_filter = 5
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_7"]
+resource_name = "Bark"
+albedo_color = Color(0.43922, 0.35294, 0.27451, 1)
+roughness = 0.8
+metallic = 0
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_8"]
+vertex_color_use_as_albedo = true
+vertex_color_is_srgb = true
+roughness = 0.88
+cull_mode = 2
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_9"]
+bottom_radius = 0.155
+height = 2.48
+top_radius = 0.085
+radial_segments = 9
+rings = 1
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_10"]
+size = Vector3(0.26, 2.6, 0.26)
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_11"]
+bottom_radius = 0.055
+height = 1.1601724009818541
+top_radius = 0.055
+radial_segments = 8
+rings = 1
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_12"]
+bottom_radius = 0.055
+height = 1.2677933585565118
+top_radius = 0.055
+radial_segments = 8
+rings = 1
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_13"]
+bottom_radius = 0.055
+height = 1.3792751719653331
+top_radius = 0.055
+radial_segments = 8
+rings = 1
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_14"]
+bottom_radius = 0.055
+height = 1.2677933585565115
+top_radius = 0.055
+radial_segments = 8
+rings = 1
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_15"]
+bottom_radius = 0.055
+height = 1.7599999999999998
+top_radius = 0.055
+radial_segments = 8
+rings = 1
+
+[sub_resource type="BoxMesh" id="BoxMesh_16"]
+size = Vector3(2, 0.1, 0.48)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_17"]
+size = Vector3(2, 0.1, 0.48)
+
+[sub_resource type="BoxMesh" id="BoxMesh_18"]
+size = Vector3(0.2, 0.4, 0.42)
+
+[node name="Squares" type="Node3D"]
+
+[node name="Bahri" parent="." type="Node3D"]
+
+[node name="Return" parent="Bahri" type="CSGPolygon3D"]
+position = Vector3(0, 0.2, 0)
+rotation = Vector3(-1.5707963, 0, 0)
+polygon = PackedVector2Array(84.00000,27.00000, 84.00000,25.42000, 84.19318,25.43352, 84.38305,25.47384, 84.56637,25.54027, 84.74000,25.63168, 84.90097,25.74650, 85.04652,25.88277, 85.17416,26.03816, 85.28172,26.21000, 85.36734,26.39536, 85.42957,26.59107, 85.46734,26.79377, 85.48000,27.00000, 85.48000,38.00000, 84.00000,38.00000)
+depth = 0.24000000000000002
+material = SubResource("StandardMaterial3D_1")
+use_collision = true
+collision_layer = 25
+
+[node name="Arc0" parent="Bahri" type="CSGPolygon3D"]
+position = Vector3(0, 0.204, 0)
+rotation = Vector3(-1.5707963, 0, 0)
+polygon = PackedVector2Array(84.00000,25.18000, 84.22451,25.19557, 84.44517,25.24201, 84.65822,25.31854, 84.56637,25.54027, 84.38305,25.47384, 84.19318,25.43352, 84.00000,25.42000)
+depth = 0.244
+material = SubResource("StandardMaterial3D_6")
+use_collision = true
+collision_layer = 25
+
+[node name="Arc1" parent="Bahri" type="CSGPolygon3D"]
+position = Vector3(0, 0.204, 0)
+rotation = Vector3(-1.5707963, 0, 0)
+polygon = PackedVector2Array(84.65822,25.31854, 84.86000,25.42383, 85.04707,25.55610, 85.21622,25.71307, 85.04652,25.88277, 84.90097,25.74650, 84.74000,25.63168, 84.56637,25.54027)
+depth = 0.244
+material = SubResource("StandardMaterial3D_5")
+use_collision = true
+collision_layer = 25
+
+[node name="Arc2" parent="Bahri" type="CSGPolygon3D"]
+position = Vector3(0, 0.204, 0)
+rotation = Vector3(-1.5707963, 0, 0)
+polygon = PackedVector2Array(85.21622,25.71307, 85.36457,25.89205, 85.48956,26.09000, 85.58907,26.30352, 85.36734,26.39536, 85.28172,26.21000, 85.17416,26.03816, 85.04652,25.88277)
+depth = 0.244
+material = SubResource("StandardMaterial3D_6")
+use_collision = true
+collision_layer = 25
+
+[node name="Arc3" parent="Bahri" type="CSGPolygon3D"]
+position = Vector3(0, 0.204, 0)
+rotation = Vector3(-1.5707963, 0, 0)
+polygon = PackedVector2Array(85.58907,26.30352, 85.66139,26.52895, 85.70529,26.76244, 85.72000,27.00000, 85.48000,27.00000, 85.46734,26.79377, 85.42957,26.59107, 85.36734,26.39536)
+depth = 0.244
+material = SubResource("StandardMaterial3D_5")
+use_collision = true
+collision_layer = 25
+
+[node name="Side0" parent="Bahri" type="CSGPolygon3D"]
+position = Vector3(0, 0.204, 0)
+rotation = Vector3(-1.5707963, 0, 0)
+polygon = PackedVector2Array(85.48000,27.00000, 85.72000,27.00000, 85.72000,28.00000, 85.48000,28.00000)
+depth = 0.244
+material = SubResource("StandardMaterial3D_6")
+use_collision = true
+collision_layer = 25
+
+[node name="Side1" parent="Bahri" type="CSGPolygon3D"]
+position = Vector3(0, 0.204, 0)
+rotation = Vector3(-1.5707963, 0, 0)
+polygon = PackedVector2Array(85.48000,28.00000, 85.72000,28.00000, 85.72000,29.00000, 85.48000,29.00000)
+depth = 0.244
+material = SubResource("StandardMaterial3D_5")
+use_collision = true
+collision_layer = 25
+
+[node name="Side2" parent="Bahri" type="CSGPolygon3D"]
+position = Vector3(0, 0.204, 0)
+rotation = Vector3(-1.5707963, 0, 0)
+polygon = PackedVector2Array(85.48000,29.00000, 85.72000,29.00000, 85.72000,30.00000, 85.48000,30.00000)
+depth = 0.244
+material = SubResource("StandardMaterial3D_6")
+use_collision = true
+collision_layer = 25
+
+[node name="Side3" parent="Bahri" type="CSGPolygon3D"]
+position = Vector3(0, 0.204, 0)
+rotation = Vector3(-1.5707963, 0, 0)
+polygon = PackedVector2Array(85.48000,30.00000, 85.72000,30.00000, 85.72000,31.00000, 85.48000,31.00000)
+depth = 0.244
+material = SubResource("StandardMaterial3D_5")
+use_collision = true
+collision_layer = 25
+
+[node name="Side4" parent="Bahri" type="CSGPolygon3D"]
+position = Vector3(0, 0.204, 0)
+rotation = Vector3(-1.5707963, 0, 0)
+polygon = PackedVector2Array(85.48000,31.00000, 85.72000,31.00000, 85.72000,32.00000, 85.48000,32.00000)
+depth = 0.244
+material = SubResource("StandardMaterial3D_6")
+use_collision = true
+collision_layer = 25
+
+[node name="Side5" parent="Bahri" type="CSGPolygon3D"]
+position = Vector3(0, 0.204, 0)
+rotation = Vector3(-1.5707963, 0, 0)
+polygon = PackedVector2Array(85.48000,32.00000, 85.72000,32.00000, 85.72000,33.00000, 85.48000,33.00000)
+depth = 0.244
+material = SubResource("StandardMaterial3D_5")
+use_collision = true
+collision_layer = 25
+
+[node name="Side6" parent="Bahri" type="CSGPolygon3D"]
+position = Vector3(0, 0.204, 0)
+rotation = Vector3(-1.5707963, 0, 0)
+polygon = PackedVector2Array(85.48000,33.00000, 85.72000,33.00000, 85.72000,34.00000, 85.48000,34.00000)
+depth = 0.244
+material = SubResource("StandardMaterial3D_6")
+use_collision = true
+collision_layer = 25
+
+[node name="Side7" parent="Bahri" type="CSGPolygon3D"]
+position = Vector3(0, 0.204, 0)
+rotation = Vector3(-1.5707963, 0, 0)
+polygon = PackedVector2Array(85.48000,34.00000, 85.72000,34.00000, 85.72000,35.00000, 85.48000,35.00000)
+depth = 0.244
+material = SubResource("StandardMaterial3D_5")
+use_collision = true
+collision_layer = 25
+
+[node name="Side8" parent="Bahri" type="CSGPolygon3D"]
+position = Vector3(0, 0.204, 0)
+rotation = Vector3(-1.5707963, 0, 0)
+polygon = PackedVector2Array(85.48000,35.00000, 85.72000,35.00000, 85.72000,36.00000, 85.48000,36.00000)
+depth = 0.244
+material = SubResource("StandardMaterial3D_6")
+use_collision = true
+collision_layer = 25
+
+[node name="Side9" parent="Bahri" type="CSGPolygon3D"]
+position = Vector3(0, 0.204, 0)
+rotation = Vector3(-1.5707963, 0, 0)
+polygon = PackedVector2Array(85.48000,36.00000, 85.72000,36.00000, 85.72000,37.00000, 85.48000,37.00000)
+depth = 0.244
+material = SubResource("StandardMaterial3D_5")
+use_collision = true
+collision_layer = 25
+
+[node name="Side10" parent="Bahri" type="CSGPolygon3D"]
+position = Vector3(0, 0.204, 0)
+rotation = Vector3(-1.5707963, 0, 0)
+polygon = PackedVector2Array(85.48000,37.00000, 85.72000,37.00000, 85.72000,38.00000, 85.48000,38.00000)
+depth = 0.244
+material = SubResource("StandardMaterial3D_6")
+use_collision = true
+collision_layer = 25
+
+[node name="Saad" parent="." type="Node3D"]
+
+[node name="Return" parent="Saad" type="CSGPolygon3D"]
+position = Vector3(0, 0.2, 0)
+rotation = Vector3(-1.5707963, 0, 0)
+polygon = PackedVector2Array(84.00000,-28.00000, 84.00000,-26.42000, 84.19318,-26.43352, 84.38305,-26.47384, 84.56637,-26.54027, 84.74000,-26.63168, 84.90097,-26.74650, 85.04652,-26.88277, 85.17416,-27.03816, 85.28172,-27.21000, 85.36734,-27.39536, 85.42957,-27.59107, 85.46734,-27.79377, 85.48000,-28.00000, 85.48000,-39.00000, 84.00000,-39.00000)
+depth = 0.24000000000000002
+material = SubResource("StandardMaterial3D_1")
+use_collision = true
+collision_layer = 25
+
+[node name="Arc0" parent="Saad" type="CSGPolygon3D"]
+position = Vector3(0, 0.204, 0)
+rotation = Vector3(-1.5707963, 0, 0)
+polygon = PackedVector2Array(84.00000,-26.18000, 84.22451,-26.19557, 84.44517,-26.24201, 84.65822,-26.31854, 84.56637,-26.54027, 84.38305,-26.47384, 84.19318,-26.43352, 84.00000,-26.42000)
+depth = 0.244
+material = SubResource("StandardMaterial3D_6")
+use_collision = true
+collision_layer = 25
+
+[node name="Arc1" parent="Saad" type="CSGPolygon3D"]
+position = Vector3(0, 0.204, 0)
+rotation = Vector3(-1.5707963, 0, 0)
+polygon = PackedVector2Array(84.65822,-26.31854, 84.86000,-26.42383, 85.04707,-26.55610, 85.21622,-26.71307, 85.04652,-26.88277, 84.90097,-26.74650, 84.74000,-26.63168, 84.56637,-26.54027)
+depth = 0.244
+material = SubResource("StandardMaterial3D_5")
+use_collision = true
+collision_layer = 25
+
+[node name="Arc2" parent="Saad" type="CSGPolygon3D"]
+position = Vector3(0, 0.204, 0)
+rotation = Vector3(-1.5707963, 0, 0)
+polygon = PackedVector2Array(85.21622,-26.71307, 85.36457,-26.89205, 85.48956,-27.09000, 85.58907,-27.30352, 85.36734,-27.39536, 85.28172,-27.21000, 85.17416,-27.03816, 85.04652,-26.88277)
+depth = 0.244
+material = SubResource("StandardMaterial3D_6")
+use_collision = true
+collision_layer = 25
+
+[node name="Arc3" parent="Saad" type="CSGPolygon3D"]
+position = Vector3(0, 0.204, 0)
+rotation = Vector3(-1.5707963, 0, 0)
+polygon = PackedVector2Array(85.58907,-27.30352, 85.66139,-27.52895, 85.70529,-27.76244, 85.72000,-28.00000, 85.48000,-28.00000, 85.46734,-27.79377, 85.42957,-27.59107, 85.36734,-27.39536)
+depth = 0.244
+material = SubResource("StandardMaterial3D_5")
+use_collision = true
+collision_layer = 25
+
+[node name="Side0" parent="Saad" type="CSGPolygon3D"]
+position = Vector3(0, 0.204, 0)
+rotation = Vector3(-1.5707963, 0, 0)
+polygon = PackedVector2Array(85.48000,-28.00000, 85.72000,-28.00000, 85.72000,-29.00000, 85.48000,-29.00000)
+depth = 0.244
+material = SubResource("StandardMaterial3D_6")
+use_collision = true
+collision_layer = 25
+
+[node name="Side1" parent="Saad" type="CSGPolygon3D"]
+position = Vector3(0, 0.204, 0)
+rotation = Vector3(-1.5707963, 0, 0)
+polygon = PackedVector2Array(85.48000,-29.00000, 85.72000,-29.00000, 85.72000,-30.00000, 85.48000,-30.00000)
+depth = 0.244
+material = SubResource("StandardMaterial3D_5")
+use_collision = true
+collision_layer = 25
+
+[node name="Side2" parent="Saad" type="CSGPolygon3D"]
+position = Vector3(0, 0.204, 0)
+rotation = Vector3(-1.5707963, 0, 0)
+polygon = PackedVector2Array(85.48000,-30.00000, 85.72000,-30.00000, 85.72000,-31.00000, 85.48000,-31.00000)
+depth = 0.244
+material = SubResource("StandardMaterial3D_6")
+use_collision = true
+collision_layer = 25
+
+[node name="Side3" parent="Saad" type="CSGPolygon3D"]
+position = Vector3(0, 0.204, 0)
+rotation = Vector3(-1.5707963, 0, 0)
+polygon = PackedVector2Array(85.48000,-31.00000, 85.72000,-31.00000, 85.72000,-32.00000, 85.48000,-32.00000)
+depth = 0.244
+material = SubResource("StandardMaterial3D_5")
+use_collision = true
+collision_layer = 25
+
+[node name="Side4" parent="Saad" type="CSGPolygon3D"]
+position = Vector3(0, 0.204, 0)
+rotation = Vector3(-1.5707963, 0, 0)
+polygon = PackedVector2Array(85.48000,-32.00000, 85.72000,-32.00000, 85.72000,-33.00000, 85.48000,-33.00000)
+depth = 0.244
+material = SubResource("StandardMaterial3D_6")
+use_collision = true
+collision_layer = 25
+
+[node name="Side5" parent="Saad" type="CSGPolygon3D"]
+position = Vector3(0, 0.204, 0)
+rotation = Vector3(-1.5707963, 0, 0)
+polygon = PackedVector2Array(85.48000,-33.00000, 85.72000,-33.00000, 85.72000,-34.00000, 85.48000,-34.00000)
+depth = 0.244
+material = SubResource("StandardMaterial3D_5")
+use_collision = true
+collision_layer = 25
+
+[node name="Side6" parent="Saad" type="CSGPolygon3D"]
+position = Vector3(0, 0.204, 0)
+rotation = Vector3(-1.5707963, 0, 0)
+polygon = PackedVector2Array(85.48000,-34.00000, 85.72000,-34.00000, 85.72000,-35.00000, 85.48000,-35.00000)
+depth = 0.244
+material = SubResource("StandardMaterial3D_6")
+use_collision = true
+collision_layer = 25
+
+[node name="Side7" parent="Saad" type="CSGPolygon3D"]
+position = Vector3(0, 0.204, 0)
+rotation = Vector3(-1.5707963, 0, 0)
+polygon = PackedVector2Array(85.48000,-35.00000, 85.72000,-35.00000, 85.72000,-36.00000, 85.48000,-36.00000)
+depth = 0.244
+material = SubResource("StandardMaterial3D_5")
+use_collision = true
+collision_layer = 25
+
+[node name="Side8" parent="Saad" type="CSGPolygon3D"]
+position = Vector3(0, 0.204, 0)
+rotation = Vector3(-1.5707963, 0, 0)
+polygon = PackedVector2Array(85.48000,-36.00000, 85.72000,-36.00000, 85.72000,-37.00000, 85.48000,-37.00000)
+depth = 0.244
+material = SubResource("StandardMaterial3D_6")
+use_collision = true
+collision_layer = 25
+
+[node name="Side9" parent="Saad" type="CSGPolygon3D"]
+position = Vector3(0, 0.204, 0)
+rotation = Vector3(-1.5707963, 0, 0)
+polygon = PackedVector2Array(85.48000,-37.00000, 85.72000,-37.00000, 85.72000,-38.00000, 85.48000,-38.00000)
+depth = 0.244
+material = SubResource("StandardMaterial3D_5")
+use_collision = true
+collision_layer = 25
+
+[node name="Side10" parent="Saad" type="CSGPolygon3D"]
+position = Vector3(0, 0.204, 0)
+rotation = Vector3(-1.5707963, 0, 0)
+polygon = PackedVector2Array(85.48000,-38.00000, 85.72000,-38.00000, 85.72000,-39.00000, 85.48000,-39.00000)
+depth = 0.244
+material = SubResource("StandardMaterial3D_6")
+use_collision = true
+collision_layer = 25
+
+[node name="NorthSquare" parent="." type="Node3D"]
+
+[node name="Walk" parent="NorthSquare" type="CSGPolygon3D"]
+position = Vector3(0, 0.2, 0)
+rotation = Vector3(-1.5707963, 0, 0)
+polygon = PackedVector2Array(124.35000,25.00000, 124.60812,24.97969, 124.85988,24.91924, 125.09908,24.82016, 125.31985,24.68488, 125.51673,24.51673, 125.68488,24.31985, 125.82016,24.09908, 125.91924,23.85988, 125.97969,23.60812, 126.00000,23.35000, 126.00000,17.05000, 125.97969,16.79188, 125.91924,16.54012, 125.82016,16.30092, 125.68488,16.08015, 125.51673,15.88327, 125.31985,15.71512, 125.09908,15.57984, 124.85988,15.48076, 124.60812,15.42031, 124.35000,15.40000, 99.65000,15.40000, 99.39188,15.42031, 99.14012,15.48076, 98.90092,15.57984, 98.68015,15.71512, 98.48327,15.88327, 98.31512,16.08015, 98.17984,16.30092, 98.08076,16.54012, 98.02031,16.79188, 98.00000,17.05000, 98.00000,23.35000, 98.02031,23.60812, 98.08076,23.85988, 98.17984,24.09908, 98.31512,24.31985, 98.48327,24.51673, 98.68015,24.68488, 98.90092,24.82016, 99.14012,24.91924, 99.39188,24.97969, 99.65000,25.00000)
+depth = 0.24000000000000002
+material = SubResource("StandardMaterial3D_1")
+use_collision = true
+collision_layer = 25
+
+[node name="Bed0" parent="NorthSquare" type="Node3D"]
+
+[node name="Lawn" parent="NorthSquare/Bed0" type="CSGPolygon3D"]
+position = Vector3(0, 0.255, 0)
+rotation = Vector3(-1.5707963, 0, 0)
+polygon = PackedVector2Array(110.05000,23.50000, 110.18297,23.48954, 110.31266,23.45840, 110.43589,23.40736, 110.54962,23.33766, 110.65104,23.25104, 110.73766,23.14962, 110.80736,23.03589, 110.85840,22.91266, 110.88954,22.78297, 110.90000,22.65000, 110.90000,17.75000, 110.88954,17.61703, 110.85840,17.48734, 110.80736,17.36411, 110.73766,17.25038, 110.65104,17.14896, 110.54962,17.06234, 110.43589,16.99264, 110.31266,16.94160, 110.18297,16.91046, 110.05000,16.90000, 100.35000,16.90000, 100.21703,16.91046, 100.08734,16.94160, 99.96411,16.99264, 99.85038,17.06234, 99.74896,17.14896, 99.66234,17.25038, 99.59264,17.36411, 99.54160,17.48734, 99.51046,17.61703, 99.50000,17.75000, 99.50000,22.65000, 99.51046,22.78297, 99.54160,22.91266, 99.59264,23.03589, 99.66234,23.14962, 99.74896,23.25104, 99.85038,23.33766, 99.96411,23.40736, 100.08734,23.45840, 100.21703,23.48954, 100.35000,23.50000)
+depth = 0.295
+material = SubResource("StandardMaterial3D_3")
+use_collision = true
+collision_layer = 25
+
+[node name="FicusNitida0" parent="NorthSquare/Bed0" type="Node3D"]
+position = Vector3(102.35, 0.255, -20.2)
+
+[node name="Trunk" parent="NorthSquare/Bed0/FicusNitida0" type="MeshInstance3D"]
+position = Vector3(0, 1.24, 0)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("CylinderMesh_9")
+
+[node name="Body" parent="NorthSquare/Bed0/FicusNitida0" type="StaticBody3D"]
+collision_layer = 25
+collision_mask = 0
+
+[node name="Shape" parent="NorthSquare/Bed0/FicusNitida0/Body" type="CollisionShape3D"]
+position = Vector3(0, 1.3, 0)
+shape = SubResource("BoxShape3D_10")
+
+[node name="Limb0" parent="NorthSquare/Bed0/FicusNitida0" type="MeshInstance3D"]
+position = Vector3(0.34, 2.32, 0)
+rotation = Vector3(0.62626144, 1.5707963, 0)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("CylinderMesh_11")
+
+[node name="Leaves0" parent="NorthSquare/Bed0/FicusNitida0" type="MeshInstance3D"]
+position = Vector3(0.68, 3.04, 0)
+script = ExtResource("16")
+material_override = SubResource("StandardMaterial3D_8")
+
+[node name="Limb1" parent="NorthSquare/Bed0/FicusNitida0" type="MeshInstance3D"]
+position = Vector3(0.10506578, 2.385, 0.32335922)
+rotation = Vector3(0.56612426, 0.31415927, 0)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("CylinderMesh_12")
+
+[node name="Leaves1" parent="NorthSquare/Bed0/FicusNitida0" type="MeshInstance3D"]
+position = Vector3(0.21013156, 3.17, 0.64671843)
+rotation = Vector3(0.13962634, 0, 0)
+script = ExtResource("16")
+material_override = SubResource("StandardMaterial3D_8")
+
+[node name="Limb2" parent="NorthSquare/Bed0/FicusNitida0" type="MeshInstance3D"]
+position = Vector3(-0.27506578, 2.45, 0.19984699)
+rotation = Vector3(0.51554901, -0.9424778, 0)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("CylinderMesh_13")
+
+[node name="Leaves2" parent="NorthSquare/Bed0/FicusNitida0" type="MeshInstance3D"]
+position = Vector3(-0.55013156, 3.3, 0.39969397)
+rotation = Vector3(0.27925268, 0, 0)
+script = ExtResource("16")
+material_override = SubResource("StandardMaterial3D_8")
+
+[node name="Limb3" parent="NorthSquare/Bed0/FicusNitida0" type="MeshInstance3D"]
+position = Vector3(-0.27506578, 2.32, -0.19984699)
+rotation = Vector3(0.62626144, -2.1991149, 0)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("CylinderMesh_11")
+
+[node name="Leaves3" parent="NorthSquare/Bed0/FicusNitida0" type="MeshInstance3D"]
+position = Vector3(-0.55013156, 3.04, -0.39969397)
+rotation = Vector3(0.41887902, 0, 0)
+script = ExtResource("16")
+material_override = SubResource("StandardMaterial3D_8")
+
+[node name="Limb4" parent="NorthSquare/Bed0/FicusNitida0" type="MeshInstance3D"]
+position = Vector3(0.10506578, 2.385, -0.32335922)
+rotation = Vector3(0.56612426, 2.8274334, 0)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("CylinderMesh_14")
+
+[node name="Leaves4" parent="NorthSquare/Bed0/FicusNitida0" type="MeshInstance3D"]
+position = Vector3(0.21013156, 3.17, -0.64671843)
+rotation = Vector3(0.55850536, 0, 0)
+script = ExtResource("16")
+material_override = SubResource("StandardMaterial3D_8")
+
+[node name="Limb5" parent="NorthSquare/Bed0/FicusNitida0" type="MeshInstance3D"]
+position = Vector3(0, 2.73, 0)
+rotation = Vector3(0, 3.1415927, 0)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("CylinderMesh_15")
+
+[node name="Leaves5" parent="NorthSquare/Bed0/FicusNitida0" type="MeshInstance3D"]
+position = Vector3(0, 3.86, -0)
+rotation = Vector3(0.6981317, 0, 0)
+script = ExtResource("16")
+material_override = SubResource("StandardMaterial3D_8")
+
+[node name="FicusNitida1" parent="NorthSquare/Bed0" type="Node3D"]
+position = Vector3(108.05, 0.255, -20.2)
+rotation = Vector3(0, 0.82030475, 0)
+
+[node name="Trunk" parent="NorthSquare/Bed0/FicusNitida1" type="MeshInstance3D"]
+position = Vector3(0, 1.24, 0)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("CylinderMesh_9")
+
+[node name="Body" parent="NorthSquare/Bed0/FicusNitida1" type="StaticBody3D"]
+collision_layer = 25
+collision_mask = 0
+
+[node name="Shape" parent="NorthSquare/Bed0/FicusNitida1/Body" type="CollisionShape3D"]
+position = Vector3(0, 1.3, 0)
+shape = SubResource("BoxShape3D_10")
+
+[node name="Limb0" parent="NorthSquare/Bed0/FicusNitida1" type="MeshInstance3D"]
+position = Vector3(0.34, 2.385, 0)
+rotation = Vector3(0.56612426, 1.5707963, 0)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("CylinderMesh_12")
+
+[node name="Leaves0" parent="NorthSquare/Bed0/FicusNitida1" type="MeshInstance3D"]
+position = Vector3(0.68, 3.17, 0)
+rotation = Vector3(0, 0.54105207, 0)
+script = ExtResource("16")
+material_override = SubResource("StandardMaterial3D_8")
+
+[node name="Limb1" parent="NorthSquare/Bed0/FicusNitida1" type="MeshInstance3D"]
+position = Vector3(0.10506578, 2.45, 0.32335922)
+rotation = Vector3(0.51554901, 0.31415927, 0)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("CylinderMesh_13")
+
+[node name="Leaves1" parent="NorthSquare/Bed0/FicusNitida1" type="MeshInstance3D"]
+position = Vector3(0.21013156, 3.3, 0.64671843)
+rotation = Vector3(0.13962634, 0.54105207, 0)
+script = ExtResource("16")
+material_override = SubResource("StandardMaterial3D_8")
+
+[node name="Limb2" parent="NorthSquare/Bed0/FicusNitida1" type="MeshInstance3D"]
+position = Vector3(-0.27506578, 2.32, 0.19984699)
+rotation = Vector3(0.62626144, -0.9424778, 0)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("CylinderMesh_11")
+
+[node name="Leaves2" parent="NorthSquare/Bed0/FicusNitida1" type="MeshInstance3D"]
+position = Vector3(-0.55013156, 3.04, 0.39969397)
+rotation = Vector3(0.27925268, 0.54105207, 0)
+script = ExtResource("16")
+material_override = SubResource("StandardMaterial3D_8")
+
+[node name="Limb3" parent="NorthSquare/Bed0/FicusNitida1" type="MeshInstance3D"]
+position = Vector3(-0.27506578, 2.385, -0.19984699)
+rotation = Vector3(0.56612426, -2.1991149, 0)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("CylinderMesh_12")
+
+[node name="Leaves3" parent="NorthSquare/Bed0/FicusNitida1" type="MeshInstance3D"]
+position = Vector3(-0.55013156, 3.17, -0.39969397)
+rotation = Vector3(0.41887902, 0.54105207, 0)
+script = ExtResource("16")
+material_override = SubResource("StandardMaterial3D_8")
+
+[node name="Limb4" parent="NorthSquare/Bed0/FicusNitida1" type="MeshInstance3D"]
+position = Vector3(0.10506578, 2.45, -0.32335922)
+rotation = Vector3(0.51554901, 2.8274334, 0)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("CylinderMesh_13")
+
+[node name="Leaves4" parent="NorthSquare/Bed0/FicusNitida1" type="MeshInstance3D"]
+position = Vector3(0.21013156, 3.3, -0.64671843)
+rotation = Vector3(0.55850536, 0.54105207, 0)
+script = ExtResource("16")
+material_override = SubResource("StandardMaterial3D_8")
+
+[node name="Limb5" parent="NorthSquare/Bed0/FicusNitida1" type="MeshInstance3D"]
+position = Vector3(0, 2.73, 0)
+rotation = Vector3(0, 3.1415927, 0)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("CylinderMesh_15")
+
+[node name="Leaves5" parent="NorthSquare/Bed0/FicusNitida1" type="MeshInstance3D"]
+position = Vector3(0, 3.86, -0)
+rotation = Vector3(0.6981317, 0.54105207, 0)
+script = ExtResource("16")
+material_override = SubResource("StandardMaterial3D_8")
+
+[node name="Seat" parent="NorthSquare/Bed0" type="MeshInstance3D"]
+position = Vector3(105.2, 0.64, -16.47)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_16")
+
+[node name="Body" parent="NorthSquare/Bed0/Seat" type="StaticBody3D"]
+collision_layer = 25
+collision_mask = 0
+
+[node name="Shape" parent="NorthSquare/Bed0/Seat/Body" type="CollisionShape3D"]
+shape = SubResource("BoxShape3D_17")
+
+[node name="Leg-1" parent="NorthSquare/Bed0" type="MeshInstance3D"]
+position = Vector3(104.47, 0.39, -16.47)
+material_override = SubResource("StandardMaterial3D_2")
+mesh = SubResource("BoxMesh_18")
+
+[node name="Leg1" parent="NorthSquare/Bed0" type="MeshInstance3D"]
+position = Vector3(105.93, 0.39, -16.47)
+material_override = SubResource("StandardMaterial3D_2")
+mesh = SubResource("BoxMesh_18")
+
+[node name="Bed1" parent="NorthSquare" type="Node3D"]
+
+[node name="Lawn" parent="NorthSquare/Bed1" type="CSGPolygon3D"]
+position = Vector3(0, 0.255, 0)
+rotation = Vector3(-1.5707963, 0, 0)
+polygon = PackedVector2Array(123.65000,23.50000, 123.78297,23.48954, 123.91266,23.45840, 124.03589,23.40736, 124.14962,23.33766, 124.25104,23.25104, 124.33766,23.14962, 124.40736,23.03589, 124.45840,22.91266, 124.48954,22.78297, 124.50000,22.65000, 124.50000,17.75000, 124.48954,17.61703, 124.45840,17.48734, 124.40736,17.36411, 124.33766,17.25038, 124.25104,17.14896, 124.14962,17.06234, 124.03589,16.99264, 123.91266,16.94160, 123.78297,16.91046, 123.65000,16.90000, 113.95000,16.90000, 113.81703,16.91046, 113.68734,16.94160, 113.56411,16.99264, 113.45038,17.06234, 113.34896,17.14896, 113.26234,17.25038, 113.19264,17.36411, 113.14160,17.48734, 113.11046,17.61703, 113.10000,17.75000, 113.10000,22.65000, 113.11046,22.78297, 113.14160,22.91266, 113.19264,23.03589, 113.26234,23.14962, 113.34896,23.25104, 113.45038,23.33766, 113.56411,23.40736, 113.68734,23.45840, 113.81703,23.48954, 113.95000,23.50000)
+depth = 0.295
+material = SubResource("StandardMaterial3D_3")
+use_collision = true
+collision_layer = 25
+
+[node name="FicusNitida0" parent="NorthSquare/Bed1" type="Node3D"]
+position = Vector3(115.95, 0.255, -20.2)
+rotation = Vector3(0, 2.4609142, 0)
+
+[node name="Trunk" parent="NorthSquare/Bed1/FicusNitida0" type="MeshInstance3D"]
+position = Vector3(0, 1.24, 0)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("CylinderMesh_9")
+
+[node name="Body" parent="NorthSquare/Bed1/FicusNitida0" type="StaticBody3D"]
+collision_layer = 25
+collision_mask = 0
+
+[node name="Shape" parent="NorthSquare/Bed1/FicusNitida0/Body" type="CollisionShape3D"]
+position = Vector3(0, 1.3, 0)
+shape = SubResource("BoxShape3D_10")
+
+[node name="Limb0" parent="NorthSquare/Bed1/FicusNitida0" type="MeshInstance3D"]
+position = Vector3(0.34, 2.32, 0)
+rotation = Vector3(0.62626144, 1.5707963, 0)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("CylinderMesh_11")
+
+[node name="Leaves0" parent="NorthSquare/Bed1/FicusNitida0" type="MeshInstance3D"]
+position = Vector3(0.68, 3.04, 0)
+rotation = Vector3(0, 1.6231562, 0)
+script = ExtResource("16")
+material_override = SubResource("StandardMaterial3D_8")
+
+[node name="Limb1" parent="NorthSquare/Bed1/FicusNitida0" type="MeshInstance3D"]
+position = Vector3(0.10506578, 2.385, 0.32335922)
+rotation = Vector3(0.56612426, 0.31415927, 0)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("CylinderMesh_12")
+
+[node name="Leaves1" parent="NorthSquare/Bed1/FicusNitida0" type="MeshInstance3D"]
+position = Vector3(0.21013156, 3.17, 0.64671843)
+rotation = Vector3(0.13962634, 1.6231562, 0)
+script = ExtResource("16")
+material_override = SubResource("StandardMaterial3D_8")
+
+[node name="Limb2" parent="NorthSquare/Bed1/FicusNitida0" type="MeshInstance3D"]
+position = Vector3(-0.27506578, 2.45, 0.19984699)
+rotation = Vector3(0.51554901, -0.9424778, 0)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("CylinderMesh_13")
+
+[node name="Leaves2" parent="NorthSquare/Bed1/FicusNitida0" type="MeshInstance3D"]
+position = Vector3(-0.55013156, 3.3, 0.39969397)
+rotation = Vector3(0.27925268, 1.6231562, 0)
+script = ExtResource("16")
+material_override = SubResource("StandardMaterial3D_8")
+
+[node name="Limb3" parent="NorthSquare/Bed1/FicusNitida0" type="MeshInstance3D"]
+position = Vector3(-0.27506578, 2.32, -0.19984699)
+rotation = Vector3(0.62626144, -2.1991149, 0)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("CylinderMesh_11")
+
+[node name="Leaves3" parent="NorthSquare/Bed1/FicusNitida0" type="MeshInstance3D"]
+position = Vector3(-0.55013156, 3.04, -0.39969397)
+rotation = Vector3(0.41887902, 1.6231562, 0)
+script = ExtResource("16")
+material_override = SubResource("StandardMaterial3D_8")
+
+[node name="Limb4" parent="NorthSquare/Bed1/FicusNitida0" type="MeshInstance3D"]
+position = Vector3(0.10506578, 2.385, -0.32335922)
+rotation = Vector3(0.56612426, 2.8274334, 0)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("CylinderMesh_14")
+
+[node name="Leaves4" parent="NorthSquare/Bed1/FicusNitida0" type="MeshInstance3D"]
+position = Vector3(0.21013156, 3.17, -0.64671843)
+rotation = Vector3(0.55850536, 1.6231562, 0)
+script = ExtResource("16")
+material_override = SubResource("StandardMaterial3D_8")
+
+[node name="Limb5" parent="NorthSquare/Bed1/FicusNitida0" type="MeshInstance3D"]
+position = Vector3(0, 2.73, 0)
+rotation = Vector3(0, 3.1415927, 0)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("CylinderMesh_15")
+
+[node name="Leaves5" parent="NorthSquare/Bed1/FicusNitida0" type="MeshInstance3D"]
+position = Vector3(0, 3.86, -0)
+rotation = Vector3(0.6981317, 1.6231562, 0)
+script = ExtResource("16")
+material_override = SubResource("StandardMaterial3D_8")
+
+[node name="FicusNitida1" parent="NorthSquare/Bed1" type="Node3D"]
+position = Vector3(121.65, 0.255, -20.2)
+rotation = Vector3(0, 3.281219, 0)
+
+[node name="Trunk" parent="NorthSquare/Bed1/FicusNitida1" type="MeshInstance3D"]
+position = Vector3(0, 1.24, 0)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("CylinderMesh_9")
+
+[node name="Body" parent="NorthSquare/Bed1/FicusNitida1" type="StaticBody3D"]
+collision_layer = 25
+collision_mask = 0
+
+[node name="Shape" parent="NorthSquare/Bed1/FicusNitida1/Body" type="CollisionShape3D"]
+position = Vector3(0, 1.3, 0)
+shape = SubResource("BoxShape3D_10")
+
+[node name="Limb0" parent="NorthSquare/Bed1/FicusNitida1" type="MeshInstance3D"]
+position = Vector3(0.34, 2.385, 0)
+rotation = Vector3(0.56612426, 1.5707963, 0)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("CylinderMesh_12")
+
+[node name="Leaves0" parent="NorthSquare/Bed1/FicusNitida1" type="MeshInstance3D"]
+position = Vector3(0.68, 3.17, 0)
+rotation = Vector3(0, 2.1642083, 0)
+script = ExtResource("16")
+material_override = SubResource("StandardMaterial3D_8")
+
+[node name="Limb1" parent="NorthSquare/Bed1/FicusNitida1" type="MeshInstance3D"]
+position = Vector3(0.10506578, 2.45, 0.32335922)
+rotation = Vector3(0.51554901, 0.31415927, 0)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("CylinderMesh_13")
+
+[node name="Leaves1" parent="NorthSquare/Bed1/FicusNitida1" type="MeshInstance3D"]
+position = Vector3(0.21013156, 3.3, 0.64671843)
+rotation = Vector3(0.13962634, 2.1642083, 0)
+script = ExtResource("16")
+material_override = SubResource("StandardMaterial3D_8")
+
+[node name="Limb2" parent="NorthSquare/Bed1/FicusNitida1" type="MeshInstance3D"]
+position = Vector3(-0.27506578, 2.32, 0.19984699)
+rotation = Vector3(0.62626144, -0.9424778, 0)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("CylinderMesh_11")
+
+[node name="Leaves2" parent="NorthSquare/Bed1/FicusNitida1" type="MeshInstance3D"]
+position = Vector3(-0.55013156, 3.04, 0.39969397)
+rotation = Vector3(0.27925268, 2.1642083, 0)
+script = ExtResource("16")
+material_override = SubResource("StandardMaterial3D_8")
+
+[node name="Limb3" parent="NorthSquare/Bed1/FicusNitida1" type="MeshInstance3D"]
+position = Vector3(-0.27506578, 2.385, -0.19984699)
+rotation = Vector3(0.56612426, -2.1991149, 0)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("CylinderMesh_12")
+
+[node name="Leaves3" parent="NorthSquare/Bed1/FicusNitida1" type="MeshInstance3D"]
+position = Vector3(-0.55013156, 3.17, -0.39969397)
+rotation = Vector3(0.41887902, 2.1642083, 0)
+script = ExtResource("16")
+material_override = SubResource("StandardMaterial3D_8")
+
+[node name="Limb4" parent="NorthSquare/Bed1/FicusNitida1" type="MeshInstance3D"]
+position = Vector3(0.10506578, 2.45, -0.32335922)
+rotation = Vector3(0.51554901, 2.8274334, 0)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("CylinderMesh_13")
+
+[node name="Leaves4" parent="NorthSquare/Bed1/FicusNitida1" type="MeshInstance3D"]
+position = Vector3(0.21013156, 3.3, -0.64671843)
+rotation = Vector3(0.55850536, 2.1642083, 0)
+script = ExtResource("16")
+material_override = SubResource("StandardMaterial3D_8")
+
+[node name="Limb5" parent="NorthSquare/Bed1/FicusNitida1" type="MeshInstance3D"]
+position = Vector3(0, 2.73, 0)
+rotation = Vector3(0, 3.1415927, 0)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("CylinderMesh_15")
+
+[node name="Leaves5" parent="NorthSquare/Bed1/FicusNitida1" type="MeshInstance3D"]
+position = Vector3(0, 3.86, -0)
+rotation = Vector3(0.6981317, 2.1642083, 0)
+script = ExtResource("16")
+material_override = SubResource("StandardMaterial3D_8")
+
+[node name="Seat" parent="NorthSquare/Bed1" type="MeshInstance3D"]
+position = Vector3(118.8, 0.64, -16.47)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_16")
+
+[node name="Body" parent="NorthSquare/Bed1/Seat" type="StaticBody3D"]
+collision_layer = 25
+collision_mask = 0
+
+[node name="Shape" parent="NorthSquare/Bed1/Seat/Body" type="CollisionShape3D"]
+shape = SubResource("BoxShape3D_17")
+
+[node name="Leg-1" parent="NorthSquare/Bed1" type="MeshInstance3D"]
+position = Vector3(118.07, 0.39, -16.47)
+material_override = SubResource("StandardMaterial3D_2")
+mesh = SubResource("BoxMesh_18")
+
+[node name="Leg1" parent="NorthSquare/Bed1" type="MeshInstance3D"]
+position = Vector3(119.53, 0.39, -16.47)
+material_override = SubResource("StandardMaterial3D_2")
+mesh = SubResource("BoxMesh_18")
+
+[node name="SouthSquare" parent="." type="Node3D"]
+
+[node name="Walk" parent="SouthSquare" type="CSGPolygon3D"]
+position = Vector3(0, 0.2, 0)
+rotation = Vector3(-1.5707963, 0, 0)
+polygon = PackedVector2Array(108.25000,-16.30000, 108.50812,-16.32031, 108.75988,-16.38076, 108.99908,-16.47984, 109.21985,-16.61512, 109.41673,-16.78327, 109.58488,-16.98015, 109.72016,-17.20092, 109.81924,-17.44012, 109.87969,-17.69188, 109.90000,-17.95000, 109.90000,-38.15000, 109.87969,-38.40812, 109.81924,-38.65988, 109.72016,-38.89908, 109.58488,-39.11985, 109.41673,-39.31673, 109.21985,-39.48488, 108.99908,-39.62016, 108.75988,-39.71924, 108.50812,-39.77969, 108.25000,-39.80000, 98.65000,-39.80000, 98.39188,-39.77969, 98.14012,-39.71924, 97.90092,-39.62016, 97.68015,-39.48488, 97.48327,-39.31673, 97.31512,-39.11985, 97.17984,-38.89908, 97.08076,-38.65988, 97.02031,-38.40812, 97.00000,-38.15000, 97.00000,-17.95000, 97.02031,-17.69188, 97.08076,-17.44012, 97.17984,-17.20092, 97.31512,-16.98015, 97.48327,-16.78327, 97.68015,-16.61512, 97.90092,-16.47984, 98.14012,-16.38076, 98.39188,-16.32031, 98.65000,-16.30000)
+depth = 0.24000000000000002
+material = SubResource("StandardMaterial3D_1")
+use_collision = true
+collision_layer = 25
+
+[node name="Bed0" parent="SouthSquare" type="Node3D"]
+
+[node name="Lawn" parent="SouthSquare/Bed0" type="CSGPolygon3D"]
+position = Vector3(0, 0.255, 0)
+rotation = Vector3(-1.5707963, 0, 0)
+polygon = PackedVector2Array(107.55000,-17.80000, 107.68297,-17.81046, 107.81266,-17.84160, 107.93589,-17.89264, 108.04962,-17.96234, 108.15104,-18.04896, 108.23766,-18.15038, 108.30736,-18.26411, 108.35840,-18.38734, 108.38954,-18.51703, 108.40000,-18.65000, 108.40000,-26.10000, 108.38954,-26.23297, 108.35840,-26.36266, 108.30736,-26.48589, 108.23766,-26.59962, 108.15104,-26.70104, 108.04962,-26.78766, 107.93589,-26.85736, 107.81266,-26.90840, 107.68297,-26.93954, 107.55000,-26.95000, 99.35000,-26.95000, 99.21703,-26.93954, 99.08734,-26.90840, 98.96411,-26.85736, 98.85038,-26.78766, 98.74896,-26.70104, 98.66234,-26.59962, 98.59264,-26.48589, 98.54160,-26.36266, 98.51046,-26.23297, 98.50000,-26.10000, 98.50000,-18.65000, 98.51046,-18.51703, 98.54160,-18.38734, 98.59264,-18.26411, 98.66234,-18.15038, 98.74896,-18.04896, 98.85038,-17.96234, 98.96411,-17.89264, 99.08734,-17.84160, 99.21703,-17.81046, 99.35000,-17.80000)
+depth = 0.295
+material = SubResource("StandardMaterial3D_3")
+use_collision = true
+collision_layer = 25
+
+[node name="FicusNitida0" parent="SouthSquare/Bed0" type="Node3D"]
+position = Vector3(100.975, 0.255, 22.375)
+
+[node name="Trunk" parent="SouthSquare/Bed0/FicusNitida0" type="MeshInstance3D"]
+position = Vector3(0, 1.24, 0)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("CylinderMesh_9")
+
+[node name="Body" parent="SouthSquare/Bed0/FicusNitida0" type="StaticBody3D"]
+collision_layer = 25
+collision_mask = 0
+
+[node name="Shape" parent="SouthSquare/Bed0/FicusNitida0/Body" type="CollisionShape3D"]
+position = Vector3(0, 1.3, 0)
+shape = SubResource("BoxShape3D_10")
+
+[node name="Limb0" parent="SouthSquare/Bed0/FicusNitida0" type="MeshInstance3D"]
+position = Vector3(0.34, 2.32, 0)
+rotation = Vector3(0.62626144, 1.5707963, 0)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("CylinderMesh_11")
+
+[node name="Leaves0" parent="SouthSquare/Bed0/FicusNitida0" type="MeshInstance3D"]
+position = Vector3(0.68, 3.04, 0)
+script = ExtResource("16")
+material_override = SubResource("StandardMaterial3D_8")
+
+[node name="Limb1" parent="SouthSquare/Bed0/FicusNitida0" type="MeshInstance3D"]
+position = Vector3(0.10506578, 2.385, 0.32335922)
+rotation = Vector3(0.56612426, 0.31415927, 0)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("CylinderMesh_12")
+
+[node name="Leaves1" parent="SouthSquare/Bed0/FicusNitida0" type="MeshInstance3D"]
+position = Vector3(0.21013156, 3.17, 0.64671843)
+rotation = Vector3(0.13962634, 0, 0)
+script = ExtResource("16")
+material_override = SubResource("StandardMaterial3D_8")
+
+[node name="Limb2" parent="SouthSquare/Bed0/FicusNitida0" type="MeshInstance3D"]
+position = Vector3(-0.27506578, 2.45, 0.19984699)
+rotation = Vector3(0.51554901, -0.9424778, 0)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("CylinderMesh_13")
+
+[node name="Leaves2" parent="SouthSquare/Bed0/FicusNitida0" type="MeshInstance3D"]
+position = Vector3(-0.55013156, 3.3, 0.39969397)
+rotation = Vector3(0.27925268, 0, 0)
+script = ExtResource("16")
+material_override = SubResource("StandardMaterial3D_8")
+
+[node name="Limb3" parent="SouthSquare/Bed0/FicusNitida0" type="MeshInstance3D"]
+position = Vector3(-0.27506578, 2.32, -0.19984699)
+rotation = Vector3(0.62626144, -2.1991149, 0)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("CylinderMesh_11")
+
+[node name="Leaves3" parent="SouthSquare/Bed0/FicusNitida0" type="MeshInstance3D"]
+position = Vector3(-0.55013156, 3.04, -0.39969397)
+rotation = Vector3(0.41887902, 0, 0)
+script = ExtResource("16")
+material_override = SubResource("StandardMaterial3D_8")
+
+[node name="Limb4" parent="SouthSquare/Bed0/FicusNitida0" type="MeshInstance3D"]
+position = Vector3(0.10506578, 2.385, -0.32335922)
+rotation = Vector3(0.56612426, 2.8274334, 0)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("CylinderMesh_14")
+
+[node name="Leaves4" parent="SouthSquare/Bed0/FicusNitida0" type="MeshInstance3D"]
+position = Vector3(0.21013156, 3.17, -0.64671843)
+rotation = Vector3(0.55850536, 0, 0)
+script = ExtResource("16")
+material_override = SubResource("StandardMaterial3D_8")
+
+[node name="Limb5" parent="SouthSquare/Bed0/FicusNitida0" type="MeshInstance3D"]
+position = Vector3(0, 2.73, 0)
+rotation = Vector3(0, 3.1415927, 0)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("CylinderMesh_15")
+
+[node name="Leaves5" parent="SouthSquare/Bed0/FicusNitida0" type="MeshInstance3D"]
+position = Vector3(0, 3.86, -0)
+rotation = Vector3(0.6981317, 0, 0)
+script = ExtResource("16")
+material_override = SubResource("StandardMaterial3D_8")
+
+[node name="FicusNitida1" parent="SouthSquare/Bed0" type="Node3D"]
+position = Vector3(105.925, 0.255, 22.375)
+rotation = Vector3(0, 0.82030475, 0)
+
+[node name="Trunk" parent="SouthSquare/Bed0/FicusNitida1" type="MeshInstance3D"]
+position = Vector3(0, 1.24, 0)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("CylinderMesh_9")
+
+[node name="Body" parent="SouthSquare/Bed0/FicusNitida1" type="StaticBody3D"]
+collision_layer = 25
+collision_mask = 0
+
+[node name="Shape" parent="SouthSquare/Bed0/FicusNitida1/Body" type="CollisionShape3D"]
+position = Vector3(0, 1.3, 0)
+shape = SubResource("BoxShape3D_10")
+
+[node name="Limb0" parent="SouthSquare/Bed0/FicusNitida1" type="MeshInstance3D"]
+position = Vector3(0.34, 2.385, 0)
+rotation = Vector3(0.56612426, 1.5707963, 0)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("CylinderMesh_12")
+
+[node name="Leaves0" parent="SouthSquare/Bed0/FicusNitida1" type="MeshInstance3D"]
+position = Vector3(0.68, 3.17, 0)
+rotation = Vector3(0, 0.54105207, 0)
+script = ExtResource("16")
+material_override = SubResource("StandardMaterial3D_8")
+
+[node name="Limb1" parent="SouthSquare/Bed0/FicusNitida1" type="MeshInstance3D"]
+position = Vector3(0.10506578, 2.45, 0.32335922)
+rotation = Vector3(0.51554901, 0.31415927, 0)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("CylinderMesh_13")
+
+[node name="Leaves1" parent="SouthSquare/Bed0/FicusNitida1" type="MeshInstance3D"]
+position = Vector3(0.21013156, 3.3, 0.64671843)
+rotation = Vector3(0.13962634, 0.54105207, 0)
+script = ExtResource("16")
+material_override = SubResource("StandardMaterial3D_8")
+
+[node name="Limb2" parent="SouthSquare/Bed0/FicusNitida1" type="MeshInstance3D"]
+position = Vector3(-0.27506578, 2.32, 0.19984699)
+rotation = Vector3(0.62626144, -0.9424778, 0)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("CylinderMesh_11")
+
+[node name="Leaves2" parent="SouthSquare/Bed0/FicusNitida1" type="MeshInstance3D"]
+position = Vector3(-0.55013156, 3.04, 0.39969397)
+rotation = Vector3(0.27925268, 0.54105207, 0)
+script = ExtResource("16")
+material_override = SubResource("StandardMaterial3D_8")
+
+[node name="Limb3" parent="SouthSquare/Bed0/FicusNitida1" type="MeshInstance3D"]
+position = Vector3(-0.27506578, 2.385, -0.19984699)
+rotation = Vector3(0.56612426, -2.1991149, 0)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("CylinderMesh_12")
+
+[node name="Leaves3" parent="SouthSquare/Bed0/FicusNitida1" type="MeshInstance3D"]
+position = Vector3(-0.55013156, 3.17, -0.39969397)
+rotation = Vector3(0.41887902, 0.54105207, 0)
+script = ExtResource("16")
+material_override = SubResource("StandardMaterial3D_8")
+
+[node name="Limb4" parent="SouthSquare/Bed0/FicusNitida1" type="MeshInstance3D"]
+position = Vector3(0.10506578, 2.45, -0.32335922)
+rotation = Vector3(0.51554901, 2.8274334, 0)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("CylinderMesh_13")
+
+[node name="Leaves4" parent="SouthSquare/Bed0/FicusNitida1" type="MeshInstance3D"]
+position = Vector3(0.21013156, 3.3, -0.64671843)
+rotation = Vector3(0.55850536, 0.54105207, 0)
+script = ExtResource("16")
+material_override = SubResource("StandardMaterial3D_8")
+
+[node name="Limb5" parent="SouthSquare/Bed0/FicusNitida1" type="MeshInstance3D"]
+position = Vector3(0, 2.73, 0)
+rotation = Vector3(0, 3.1415927, 0)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("CylinderMesh_15")
+
+[node name="Leaves5" parent="SouthSquare/Bed0/FicusNitida1" type="MeshInstance3D"]
+position = Vector3(0, 3.86, -0)
+rotation = Vector3(0.6981317, 0.54105207, 0)
+script = ExtResource("16")
+material_override = SubResource("StandardMaterial3D_8")
+
+[node name="Seat" parent="SouthSquare/Bed0" type="MeshInstance3D"]
+position = Vector3(103.45, 0.64, 27.4)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_16")
+
+[node name="Body" parent="SouthSquare/Bed0/Seat" type="StaticBody3D"]
+collision_layer = 25
+collision_mask = 0
+
+[node name="Shape" parent="SouthSquare/Bed0/Seat/Body" type="CollisionShape3D"]
+shape = SubResource("BoxShape3D_17")
+
+[node name="Leg-1" parent="SouthSquare/Bed0" type="MeshInstance3D"]
+position = Vector3(102.72, 0.39, 27.4)
+material_override = SubResource("StandardMaterial3D_2")
+mesh = SubResource("BoxMesh_18")
+
+[node name="Leg1" parent="SouthSquare/Bed0" type="MeshInstance3D"]
+position = Vector3(104.18, 0.39, 27.4)
+material_override = SubResource("StandardMaterial3D_2")
+mesh = SubResource("BoxMesh_18")
+
+[node name="Bed1" parent="SouthSquare" type="Node3D"]
+
+[node name="Lawn" parent="SouthSquare/Bed1" type="CSGPolygon3D"]
+position = Vector3(0, 0.255, 0)
+rotation = Vector3(-1.5707963, 0, 0)
+polygon = PackedVector2Array(107.55000,-29.15000, 107.68297,-29.16046, 107.81266,-29.19160, 107.93589,-29.24264, 108.04962,-29.31234, 108.15104,-29.39896, 108.23766,-29.50038, 108.30736,-29.61411, 108.35840,-29.73734, 108.38954,-29.86703, 108.40000,-30.00000, 108.40000,-37.45000, 108.38954,-37.58297, 108.35840,-37.71266, 108.30736,-37.83589, 108.23766,-37.94962, 108.15104,-38.05104, 108.04962,-38.13766, 107.93589,-38.20736, 107.81266,-38.25840, 107.68297,-38.28954, 107.55000,-38.30000, 99.35000,-38.30000, 99.21703,-38.28954, 99.08734,-38.25840, 98.96411,-38.20736, 98.85038,-38.13766, 98.74896,-38.05104, 98.66234,-37.94962, 98.59264,-37.83589, 98.54160,-37.71266, 98.51046,-37.58297, 98.50000,-37.45000, 98.50000,-30.00000, 98.51046,-29.86703, 98.54160,-29.73734, 98.59264,-29.61411, 98.66234,-29.50038, 98.74896,-29.39896, 98.85038,-29.31234, 98.96411,-29.24264, 99.08734,-29.19160, 99.21703,-29.16046, 99.35000,-29.15000)
+depth = 0.295
+material = SubResource("StandardMaterial3D_3")
+use_collision = true
+collision_layer = 25
+
+[node name="FicusNitida0" parent="SouthSquare/Bed1" type="Node3D"]
+position = Vector3(100.975, 0.255, 33.725)
+rotation = Vector3(0, 2.4609142, 0)
+
+[node name="Trunk" parent="SouthSquare/Bed1/FicusNitida0" type="MeshInstance3D"]
+position = Vector3(0, 1.24, 0)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("CylinderMesh_9")
+
+[node name="Body" parent="SouthSquare/Bed1/FicusNitida0" type="StaticBody3D"]
+collision_layer = 25
+collision_mask = 0
+
+[node name="Shape" parent="SouthSquare/Bed1/FicusNitida0/Body" type="CollisionShape3D"]
+position = Vector3(0, 1.3, 0)
+shape = SubResource("BoxShape3D_10")
+
+[node name="Limb0" parent="SouthSquare/Bed1/FicusNitida0" type="MeshInstance3D"]
+position = Vector3(0.34, 2.32, 0)
+rotation = Vector3(0.62626144, 1.5707963, 0)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("CylinderMesh_11")
+
+[node name="Leaves0" parent="SouthSquare/Bed1/FicusNitida0" type="MeshInstance3D"]
+position = Vector3(0.68, 3.04, 0)
+rotation = Vector3(0, 1.6231562, 0)
+script = ExtResource("16")
+material_override = SubResource("StandardMaterial3D_8")
+
+[node name="Limb1" parent="SouthSquare/Bed1/FicusNitida0" type="MeshInstance3D"]
+position = Vector3(0.10506578, 2.385, 0.32335922)
+rotation = Vector3(0.56612426, 0.31415927, 0)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("CylinderMesh_12")
+
+[node name="Leaves1" parent="SouthSquare/Bed1/FicusNitida0" type="MeshInstance3D"]
+position = Vector3(0.21013156, 3.17, 0.64671843)
+rotation = Vector3(0.13962634, 1.6231562, 0)
+script = ExtResource("16")
+material_override = SubResource("StandardMaterial3D_8")
+
+[node name="Limb2" parent="SouthSquare/Bed1/FicusNitida0" type="MeshInstance3D"]
+position = Vector3(-0.27506578, 2.45, 0.19984699)
+rotation = Vector3(0.51554901, -0.9424778, 0)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("CylinderMesh_13")
+
+[node name="Leaves2" parent="SouthSquare/Bed1/FicusNitida0" type="MeshInstance3D"]
+position = Vector3(-0.55013156, 3.3, 0.39969397)
+rotation = Vector3(0.27925268, 1.6231562, 0)
+script = ExtResource("16")
+material_override = SubResource("StandardMaterial3D_8")
+
+[node name="Limb3" parent="SouthSquare/Bed1/FicusNitida0" type="MeshInstance3D"]
+position = Vector3(-0.27506578, 2.32, -0.19984699)
+rotation = Vector3(0.62626144, -2.1991149, 0)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("CylinderMesh_11")
+
+[node name="Leaves3" parent="SouthSquare/Bed1/FicusNitida0" type="MeshInstance3D"]
+position = Vector3(-0.55013156, 3.04, -0.39969397)
+rotation = Vector3(0.41887902, 1.6231562, 0)
+script = ExtResource("16")
+material_override = SubResource("StandardMaterial3D_8")
+
+[node name="Limb4" parent="SouthSquare/Bed1/FicusNitida0" type="MeshInstance3D"]
+position = Vector3(0.10506578, 2.385, -0.32335922)
+rotation = Vector3(0.56612426, 2.8274334, 0)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("CylinderMesh_14")
+
+[node name="Leaves4" parent="SouthSquare/Bed1/FicusNitida0" type="MeshInstance3D"]
+position = Vector3(0.21013156, 3.17, -0.64671843)
+rotation = Vector3(0.55850536, 1.6231562, 0)
+script = ExtResource("16")
+material_override = SubResource("StandardMaterial3D_8")
+
+[node name="Limb5" parent="SouthSquare/Bed1/FicusNitida0" type="MeshInstance3D"]
+position = Vector3(0, 2.73, 0)
+rotation = Vector3(0, 3.1415927, 0)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("CylinderMesh_15")
+
+[node name="Leaves5" parent="SouthSquare/Bed1/FicusNitida0" type="MeshInstance3D"]
+position = Vector3(0, 3.86, -0)
+rotation = Vector3(0.6981317, 1.6231562, 0)
+script = ExtResource("16")
+material_override = SubResource("StandardMaterial3D_8")
+
+[node name="FicusNitida1" parent="SouthSquare/Bed1" type="Node3D"]
+position = Vector3(105.925, 0.255, 33.725)
+rotation = Vector3(0, 3.281219, 0)
+
+[node name="Trunk" parent="SouthSquare/Bed1/FicusNitida1" type="MeshInstance3D"]
+position = Vector3(0, 1.24, 0)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("CylinderMesh_9")
+
+[node name="Body" parent="SouthSquare/Bed1/FicusNitida1" type="StaticBody3D"]
+collision_layer = 25
+collision_mask = 0
+
+[node name="Shape" parent="SouthSquare/Bed1/FicusNitida1/Body" type="CollisionShape3D"]
+position = Vector3(0, 1.3, 0)
+shape = SubResource("BoxShape3D_10")
+
+[node name="Limb0" parent="SouthSquare/Bed1/FicusNitida1" type="MeshInstance3D"]
+position = Vector3(0.34, 2.385, 0)
+rotation = Vector3(0.56612426, 1.5707963, 0)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("CylinderMesh_12")
+
+[node name="Leaves0" parent="SouthSquare/Bed1/FicusNitida1" type="MeshInstance3D"]
+position = Vector3(0.68, 3.17, 0)
+rotation = Vector3(0, 2.1642083, 0)
+script = ExtResource("16")
+material_override = SubResource("StandardMaterial3D_8")
+
+[node name="Limb1" parent="SouthSquare/Bed1/FicusNitida1" type="MeshInstance3D"]
+position = Vector3(0.10506578, 2.45, 0.32335922)
+rotation = Vector3(0.51554901, 0.31415927, 0)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("CylinderMesh_13")
+
+[node name="Leaves1" parent="SouthSquare/Bed1/FicusNitida1" type="MeshInstance3D"]
+position = Vector3(0.21013156, 3.3, 0.64671843)
+rotation = Vector3(0.13962634, 2.1642083, 0)
+script = ExtResource("16")
+material_override = SubResource("StandardMaterial3D_8")
+
+[node name="Limb2" parent="SouthSquare/Bed1/FicusNitida1" type="MeshInstance3D"]
+position = Vector3(-0.27506578, 2.32, 0.19984699)
+rotation = Vector3(0.62626144, -0.9424778, 0)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("CylinderMesh_11")
+
+[node name="Leaves2" parent="SouthSquare/Bed1/FicusNitida1" type="MeshInstance3D"]
+position = Vector3(-0.55013156, 3.04, 0.39969397)
+rotation = Vector3(0.27925268, 2.1642083, 0)
+script = ExtResource("16")
+material_override = SubResource("StandardMaterial3D_8")
+
+[node name="Limb3" parent="SouthSquare/Bed1/FicusNitida1" type="MeshInstance3D"]
+position = Vector3(-0.27506578, 2.385, -0.19984699)
+rotation = Vector3(0.56612426, -2.1991149, 0)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("CylinderMesh_12")
+
+[node name="Leaves3" parent="SouthSquare/Bed1/FicusNitida1" type="MeshInstance3D"]
+position = Vector3(-0.55013156, 3.17, -0.39969397)
+rotation = Vector3(0.41887902, 2.1642083, 0)
+script = ExtResource("16")
+material_override = SubResource("StandardMaterial3D_8")
+
+[node name="Limb4" parent="SouthSquare/Bed1/FicusNitida1" type="MeshInstance3D"]
+position = Vector3(0.10506578, 2.45, -0.32335922)
+rotation = Vector3(0.51554901, 2.8274334, 0)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("CylinderMesh_13")
+
+[node name="Leaves4" parent="SouthSquare/Bed1/FicusNitida1" type="MeshInstance3D"]
+position = Vector3(0.21013156, 3.3, -0.64671843)
+rotation = Vector3(0.55850536, 2.1642083, 0)
+script = ExtResource("16")
+material_override = SubResource("StandardMaterial3D_8")
+
+[node name="Limb5" parent="SouthSquare/Bed1/FicusNitida1" type="MeshInstance3D"]
+position = Vector3(0, 2.73, 0)
+rotation = Vector3(0, 3.1415927, 0)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("CylinderMesh_15")
+
+[node name="Leaves5" parent="SouthSquare/Bed1/FicusNitida1" type="MeshInstance3D"]
+position = Vector3(0, 3.86, -0)
+rotation = Vector3(0.6981317, 2.1642083, 0)
+script = ExtResource("16")
+material_override = SubResource("StandardMaterial3D_8")
+
+[node name="Seat" parent="SouthSquare/Bed1" type="MeshInstance3D"]
+position = Vector3(103.45, 0.64, 28.7)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_16")
+
+[node name="Body" parent="SouthSquare/Bed1/Seat" type="StaticBody3D"]
+collision_layer = 25
+collision_mask = 0
+
+[node name="Shape" parent="SouthSquare/Bed1/Seat/Body" type="CollisionShape3D"]
+shape = SubResource("BoxShape3D_17")
+
+[node name="Leg-1" parent="SouthSquare/Bed1" type="MeshInstance3D"]
+position = Vector3(102.72, 0.39, 28.7)
+material_override = SubResource("StandardMaterial3D_2")
+mesh = SubResource("BoxMesh_18")
+
+[node name="Leg1" parent="SouthSquare/Bed1" type="MeshInstance3D"]
+position = Vector3(104.18, 0.39, 28.7)
+material_override = SubResource("StandardMaterial3D_2")
+mesh = SubResource("BoxMesh_18")
+
+[node name="NorthCourt" parent="." type="Node3D"]
+
+[node name="Walk" parent="NorthCourt" type="CSGPolygon3D"]
+position = Vector3(0, 0.2, 0)
+rotation = Vector3(-1.5707963, 0, 0)
+polygon = PackedVector2Array(98.35000,60.00000, 98.60812,59.97969, 98.85988,59.91924, 99.09908,59.82016, 99.31985,59.68488, 99.51673,59.51673, 99.68488,59.31985, 99.82016,59.09908, 99.91924,58.85988, 99.97969,58.60812, 100.00000,58.35000, 100.00000,40.65000, 99.97969,40.39188, 99.91924,40.14012, 99.82016,39.90092, 99.68488,39.68015, 99.51673,39.48327, 99.31985,39.31512, 99.09908,39.17984, 98.85988,39.08076, 98.60812,39.02031, 98.35000,39.00000, 76.65000,39.00000, 76.39188,39.02031, 76.14012,39.08076, 75.90092,39.17984, 75.68015,39.31512, 75.48327,39.48327, 75.31512,39.68015, 75.17984,39.90092, 75.08076,40.14012, 75.02031,40.39188, 75.00000,40.65000, 75.00000,58.35000, 75.02031,58.60812, 75.08076,58.85988, 75.17984,59.09908, 75.31512,59.31985, 75.48327,59.51673, 75.68015,59.68488, 75.90092,59.82016, 76.14012,59.91924, 76.39188,59.97969, 76.65000,60.00000)
+depth = 0.24000000000000002
+material = SubResource("StandardMaterial3D_1")
+use_collision = true
+collision_layer = 25
+
+[node name="Bed0" parent="NorthCourt" type="Node3D"]
+
+[node name="Lawn" parent="NorthCourt/Bed0" type="CSGPolygon3D"]
+position = Vector3(0, 0.255, 0)
+rotation = Vector3(-1.5707963, 0, 0)
+polygon = PackedVector2Array(85.55000,58.50000, 85.68297,58.48954, 85.81266,58.45840, 85.93589,58.40736, 86.04962,58.33766, 86.15104,58.25104, 86.23766,58.14962, 86.30736,58.03589, 86.35840,57.91266, 86.38954,57.78297, 86.40000,57.65000, 86.40000,41.35000, 86.38954,41.21703, 86.35840,41.08734, 86.30736,40.96411, 86.23766,40.85038, 86.15104,40.74896, 86.04962,40.66234, 85.93589,40.59264, 85.81266,40.54160, 85.68297,40.51046, 85.55000,40.50000, 77.35000,40.50000, 77.21703,40.51046, 77.08734,40.54160, 76.96411,40.59264, 76.85038,40.66234, 76.74896,40.74896, 76.66234,40.85038, 76.59264,40.96411, 76.54160,41.08734, 76.51046,41.21703, 76.50000,41.35000, 76.50000,57.65000, 76.51046,57.78297, 76.54160,57.91266, 76.59264,58.03589, 76.66234,58.14962, 76.74896,58.25104, 76.85038,58.33766, 76.96411,58.40736, 77.08734,58.45840, 77.21703,58.48954, 77.35000,58.50000)
+depth = 0.295
+material = SubResource("StandardMaterial3D_3")
+use_collision = true
+collision_layer = 25
+
+[node name="FicusNitida0" parent="NorthCourt/Bed0" type="Node3D"]
+position = Vector3(81.45, 0.255, -56.25)
+
+[node name="Trunk" parent="NorthCourt/Bed0/FicusNitida0" type="MeshInstance3D"]
+position = Vector3(0, 1.24, 0)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("CylinderMesh_9")
+
+[node name="Body" parent="NorthCourt/Bed0/FicusNitida0" type="StaticBody3D"]
+collision_layer = 25
+collision_mask = 0
+
+[node name="Shape" parent="NorthCourt/Bed0/FicusNitida0/Body" type="CollisionShape3D"]
+position = Vector3(0, 1.3, 0)
+shape = SubResource("BoxShape3D_10")
+
+[node name="Limb0" parent="NorthCourt/Bed0/FicusNitida0" type="MeshInstance3D"]
+position = Vector3(0.34, 2.32, 0)
+rotation = Vector3(0.62626144, 1.5707963, 0)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("CylinderMesh_11")
+
+[node name="Leaves0" parent="NorthCourt/Bed0/FicusNitida0" type="MeshInstance3D"]
+position = Vector3(0.68, 3.04, 0)
+script = ExtResource("16")
+material_override = SubResource("StandardMaterial3D_8")
+
+[node name="Limb1" parent="NorthCourt/Bed0/FicusNitida0" type="MeshInstance3D"]
+position = Vector3(0.10506578, 2.385, 0.32335922)
+rotation = Vector3(0.56612426, 0.31415927, 0)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("CylinderMesh_12")
+
+[node name="Leaves1" parent="NorthCourt/Bed0/FicusNitida0" type="MeshInstance3D"]
+position = Vector3(0.21013156, 3.17, 0.64671843)
+rotation = Vector3(0.13962634, 0, 0)
+script = ExtResource("16")
+material_override = SubResource("StandardMaterial3D_8")
+
+[node name="Limb2" parent="NorthCourt/Bed0/FicusNitida0" type="MeshInstance3D"]
+position = Vector3(-0.27506578, 2.45, 0.19984699)
+rotation = Vector3(0.51554901, -0.9424778, 0)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("CylinderMesh_13")
+
+[node name="Leaves2" parent="NorthCourt/Bed0/FicusNitida0" type="MeshInstance3D"]
+position = Vector3(-0.55013156, 3.3, 0.39969397)
+rotation = Vector3(0.27925268, 0, 0)
+script = ExtResource("16")
+material_override = SubResource("StandardMaterial3D_8")
+
+[node name="Limb3" parent="NorthCourt/Bed0/FicusNitida0" type="MeshInstance3D"]
+position = Vector3(-0.27506578, 2.32, -0.19984699)
+rotation = Vector3(0.62626144, -2.1991149, 0)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("CylinderMesh_11")
+
+[node name="Leaves3" parent="NorthCourt/Bed0/FicusNitida0" type="MeshInstance3D"]
+position = Vector3(-0.55013156, 3.04, -0.39969397)
+rotation = Vector3(0.41887902, 0, 0)
+script = ExtResource("16")
+material_override = SubResource("StandardMaterial3D_8")
+
+[node name="Limb4" parent="NorthCourt/Bed0/FicusNitida0" type="MeshInstance3D"]
+position = Vector3(0.10506578, 2.385, -0.32335922)
+rotation = Vector3(0.56612426, 2.8274334, 0)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("CylinderMesh_14")
+
+[node name="Leaves4" parent="NorthCourt/Bed0/FicusNitida0" type="MeshInstance3D"]
+position = Vector3(0.21013156, 3.17, -0.64671843)
+rotation = Vector3(0.55850536, 0, 0)
+script = ExtResource("16")
+material_override = SubResource("StandardMaterial3D_8")
+
+[node name="Limb5" parent="NorthCourt/Bed0/FicusNitida0" type="MeshInstance3D"]
+position = Vector3(0, 2.73, 0)
+rotation = Vector3(0, 3.1415927, 0)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("CylinderMesh_15")
+
+[node name="Leaves5" parent="NorthCourt/Bed0/FicusNitida0" type="MeshInstance3D"]
+position = Vector3(0, 3.86, -0)
+rotation = Vector3(0.6981317, 0, 0)
+script = ExtResource("16")
+material_override = SubResource("StandardMaterial3D_8")
+
+[node name="FicusNitida1" parent="NorthCourt/Bed0" type="Node3D"]
+position = Vector3(81.45, 0.255, -51.75)
+rotation = Vector3(0, 0.82030475, 0)
+
+[node name="Trunk" parent="NorthCourt/Bed0/FicusNitida1" type="MeshInstance3D"]
+position = Vector3(0, 1.24, 0)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("CylinderMesh_9")
+
+[node name="Body" parent="NorthCourt/Bed0/FicusNitida1" type="StaticBody3D"]
+collision_layer = 25
+collision_mask = 0
+
+[node name="Shape" parent="NorthCourt/Bed0/FicusNitida1/Body" type="CollisionShape3D"]
+position = Vector3(0, 1.3, 0)
+shape = SubResource("BoxShape3D_10")
+
+[node name="Limb0" parent="NorthCourt/Bed0/FicusNitida1" type="MeshInstance3D"]
+position = Vector3(0.34, 2.385, 0)
+rotation = Vector3(0.56612426, 1.5707963, 0)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("CylinderMesh_12")
+
+[node name="Leaves0" parent="NorthCourt/Bed0/FicusNitida1" type="MeshInstance3D"]
+position = Vector3(0.68, 3.17, 0)
+rotation = Vector3(0, 0.54105207, 0)
+script = ExtResource("16")
+material_override = SubResource("StandardMaterial3D_8")
+
+[node name="Limb1" parent="NorthCourt/Bed0/FicusNitida1" type="MeshInstance3D"]
+position = Vector3(0.10506578, 2.45, 0.32335922)
+rotation = Vector3(0.51554901, 0.31415927, 0)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("CylinderMesh_13")
+
+[node name="Leaves1" parent="NorthCourt/Bed0/FicusNitida1" type="MeshInstance3D"]
+position = Vector3(0.21013156, 3.3, 0.64671843)
+rotation = Vector3(0.13962634, 0.54105207, 0)
+script = ExtResource("16")
+material_override = SubResource("StandardMaterial3D_8")
+
+[node name="Limb2" parent="NorthCourt/Bed0/FicusNitida1" type="MeshInstance3D"]
+position = Vector3(-0.27506578, 2.32, 0.19984699)
+rotation = Vector3(0.62626144, -0.9424778, 0)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("CylinderMesh_11")
+
+[node name="Leaves2" parent="NorthCourt/Bed0/FicusNitida1" type="MeshInstance3D"]
+position = Vector3(-0.55013156, 3.04, 0.39969397)
+rotation = Vector3(0.27925268, 0.54105207, 0)
+script = ExtResource("16")
+material_override = SubResource("StandardMaterial3D_8")
+
+[node name="Limb3" parent="NorthCourt/Bed0/FicusNitida1" type="MeshInstance3D"]
+position = Vector3(-0.27506578, 2.385, -0.19984699)
+rotation = Vector3(0.56612426, -2.1991149, 0)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("CylinderMesh_12")
+
+[node name="Leaves3" parent="NorthCourt/Bed0/FicusNitida1" type="MeshInstance3D"]
+position = Vector3(-0.55013156, 3.17, -0.39969397)
+rotation = Vector3(0.41887902, 0.54105207, 0)
+script = ExtResource("16")
+material_override = SubResource("StandardMaterial3D_8")
+
+[node name="Limb4" parent="NorthCourt/Bed0/FicusNitida1" type="MeshInstance3D"]
+position = Vector3(0.10506578, 2.45, -0.32335922)
+rotation = Vector3(0.51554901, 2.8274334, 0)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("CylinderMesh_13")
+
+[node name="Leaves4" parent="NorthCourt/Bed0/FicusNitida1" type="MeshInstance3D"]
+position = Vector3(0.21013156, 3.3, -0.64671843)
+rotation = Vector3(0.55850536, 0.54105207, 0)
+script = ExtResource("16")
+material_override = SubResource("StandardMaterial3D_8")
+
+[node name="Limb5" parent="NorthCourt/Bed0/FicusNitida1" type="MeshInstance3D"]
+position = Vector3(0, 2.73, 0)
+rotation = Vector3(0, 3.1415927, 0)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("CylinderMesh_15")
+
+[node name="Leaves5" parent="NorthCourt/Bed0/FicusNitida1" type="MeshInstance3D"]
+position = Vector3(0, 3.86, -0)
+rotation = Vector3(0.6981317, 0.54105207, 0)
+script = ExtResource("16")
+material_override = SubResource("StandardMaterial3D_8")
+
+[node name="FicusNitida2" parent="NorthCourt/Bed0" type="Node3D"]
+position = Vector3(81.45, 0.255, -47.25)
+rotation = Vector3(0, 1.6406095, 0)
+
+[node name="Trunk" parent="NorthCourt/Bed0/FicusNitida2" type="MeshInstance3D"]
+position = Vector3(0, 1.24, 0)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("CylinderMesh_9")
+
+[node name="Body" parent="NorthCourt/Bed0/FicusNitida2" type="StaticBody3D"]
+collision_layer = 25
+collision_mask = 0
+
+[node name="Shape" parent="NorthCourt/Bed0/FicusNitida2/Body" type="CollisionShape3D"]
+position = Vector3(0, 1.3, 0)
+shape = SubResource("BoxShape3D_10")
+
+[node name="Limb0" parent="NorthCourt/Bed0/FicusNitida2" type="MeshInstance3D"]
+position = Vector3(0.34, 2.45, 0)
+rotation = Vector3(0.51554901, 1.5707963, 0)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("CylinderMesh_13")
+
+[node name="Leaves0" parent="NorthCourt/Bed0/FicusNitida2" type="MeshInstance3D"]
+position = Vector3(0.68, 3.3, 0)
+rotation = Vector3(0, 1.0821041, 0)
+script = ExtResource("16")
+material_override = SubResource("StandardMaterial3D_8")
+
+[node name="Limb1" parent="NorthCourt/Bed0/FicusNitida2" type="MeshInstance3D"]
+position = Vector3(0.10506578, 2.32, 0.32335922)
+rotation = Vector3(0.62626144, 0.31415927, 0)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("CylinderMesh_11")
+
+[node name="Leaves1" parent="NorthCourt/Bed0/FicusNitida2" type="MeshInstance3D"]
+position = Vector3(0.21013156, 3.04, 0.64671843)
+rotation = Vector3(0.13962634, 1.0821041, 0)
+script = ExtResource("16")
+material_override = SubResource("StandardMaterial3D_8")
+
+[node name="Limb2" parent="NorthCourt/Bed0/FicusNitida2" type="MeshInstance3D"]
+position = Vector3(-0.27506578, 2.385, 0.19984699)
+rotation = Vector3(0.56612426, -0.9424778, 0)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("CylinderMesh_14")
+
+[node name="Leaves2" parent="NorthCourt/Bed0/FicusNitida2" type="MeshInstance3D"]
+position = Vector3(-0.55013156, 3.17, 0.39969397)
+rotation = Vector3(0.27925268, 1.0821041, 0)
+script = ExtResource("16")
+material_override = SubResource("StandardMaterial3D_8")
+
+[node name="Limb3" parent="NorthCourt/Bed0/FicusNitida2" type="MeshInstance3D"]
+position = Vector3(-0.27506578, 2.45, -0.19984699)
+rotation = Vector3(0.51554901, -2.1991149, 0)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("CylinderMesh_13")
+
+[node name="Leaves3" parent="NorthCourt/Bed0/FicusNitida2" type="MeshInstance3D"]
+position = Vector3(-0.55013156, 3.3, -0.39969397)
+rotation = Vector3(0.41887902, 1.0821041, 0)
+script = ExtResource("16")
+material_override = SubResource("StandardMaterial3D_8")
+
+[node name="Limb4" parent="NorthCourt/Bed0/FicusNitida2" type="MeshInstance3D"]
+position = Vector3(0.10506578, 2.32, -0.32335922)
+rotation = Vector3(0.62626144, 2.8274334, 0)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("CylinderMesh_11")
+
+[node name="Leaves4" parent="NorthCourt/Bed0/FicusNitida2" type="MeshInstance3D"]
+position = Vector3(0.21013156, 3.04, -0.64671843)
+rotation = Vector3(0.55850536, 1.0821041, 0)
+script = ExtResource("16")
+material_override = SubResource("StandardMaterial3D_8")
+
+[node name="Limb5" parent="NorthCourt/Bed0/FicusNitida2" type="MeshInstance3D"]
+position = Vector3(0, 2.73, 0)
+rotation = Vector3(0, 3.1415927, 0)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("CylinderMesh_15")
+
+[node name="Leaves5" parent="NorthCourt/Bed0/FicusNitida2" type="MeshInstance3D"]
+position = Vector3(0, 3.86, -0)
+rotation = Vector3(0.6981317, 1.0821041, 0)
+script = ExtResource("16")
+material_override = SubResource("StandardMaterial3D_8")
+
+[node name="FicusNitida3" parent="NorthCourt/Bed0" type="Node3D"]
+position = Vector3(81.45, 0.255, -42.75)
+rotation = Vector3(0, 2.4609142, 0)
+
+[node name="Trunk" parent="NorthCourt/Bed0/FicusNitida3" type="MeshInstance3D"]
+position = Vector3(0, 1.24, 0)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("CylinderMesh_9")
+
+[node name="Body" parent="NorthCourt/Bed0/FicusNitida3" type="StaticBody3D"]
+collision_layer = 25
+collision_mask = 0
+
+[node name="Shape" parent="NorthCourt/Bed0/FicusNitida3/Body" type="CollisionShape3D"]
+position = Vector3(0, 1.3, 0)
+shape = SubResource("BoxShape3D_10")
+
+[node name="Limb0" parent="NorthCourt/Bed0/FicusNitida3" type="MeshInstance3D"]
+position = Vector3(0.34, 2.32, 0)
+rotation = Vector3(0.62626144, 1.5707963, 0)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("CylinderMesh_11")
+
+[node name="Leaves0" parent="NorthCourt/Bed0/FicusNitida3" type="MeshInstance3D"]
+position = Vector3(0.68, 3.04, 0)
+rotation = Vector3(0, 1.6231562, 0)
+script = ExtResource("16")
+material_override = SubResource("StandardMaterial3D_8")
+
+[node name="Limb1" parent="NorthCourt/Bed0/FicusNitida3" type="MeshInstance3D"]
+position = Vector3(0.10506578, 2.385, 0.32335922)
+rotation = Vector3(0.56612426, 0.31415927, 0)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("CylinderMesh_12")
+
+[node name="Leaves1" parent="NorthCourt/Bed0/FicusNitida3" type="MeshInstance3D"]
+position = Vector3(0.21013156, 3.17, 0.64671843)
+rotation = Vector3(0.13962634, 1.6231562, 0)
+script = ExtResource("16")
+material_override = SubResource("StandardMaterial3D_8")
+
+[node name="Limb2" parent="NorthCourt/Bed0/FicusNitida3" type="MeshInstance3D"]
+position = Vector3(-0.27506578, 2.45, 0.19984699)
+rotation = Vector3(0.51554901, -0.9424778, 0)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("CylinderMesh_13")
+
+[node name="Leaves2" parent="NorthCourt/Bed0/FicusNitida3" type="MeshInstance3D"]
+position = Vector3(-0.55013156, 3.3, 0.39969397)
+rotation = Vector3(0.27925268, 1.6231562, 0)
+script = ExtResource("16")
+material_override = SubResource("StandardMaterial3D_8")
+
+[node name="Limb3" parent="NorthCourt/Bed0/FicusNitida3" type="MeshInstance3D"]
+position = Vector3(-0.27506578, 2.32, -0.19984699)
+rotation = Vector3(0.62626144, -2.1991149, 0)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("CylinderMesh_11")
+
+[node name="Leaves3" parent="NorthCourt/Bed0/FicusNitida3" type="MeshInstance3D"]
+position = Vector3(-0.55013156, 3.04, -0.39969397)
+rotation = Vector3(0.41887902, 1.6231562, 0)
+script = ExtResource("16")
+material_override = SubResource("StandardMaterial3D_8")
+
+[node name="Limb4" parent="NorthCourt/Bed0/FicusNitida3" type="MeshInstance3D"]
+position = Vector3(0.10506578, 2.385, -0.32335922)
+rotation = Vector3(0.56612426, 2.8274334, 0)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("CylinderMesh_14")
+
+[node name="Leaves4" parent="NorthCourt/Bed0/FicusNitida3" type="MeshInstance3D"]
+position = Vector3(0.21013156, 3.17, -0.64671843)
+rotation = Vector3(0.55850536, 1.6231562, 0)
+script = ExtResource("16")
+material_override = SubResource("StandardMaterial3D_8")
+
+[node name="Limb5" parent="NorthCourt/Bed0/FicusNitida3" type="MeshInstance3D"]
+position = Vector3(0, 2.73, 0)
+rotation = Vector3(0, 3.1415927, 0)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("CylinderMesh_15")
+
+[node name="Leaves5" parent="NorthCourt/Bed0/FicusNitida3" type="MeshInstance3D"]
+position = Vector3(0, 3.86, -0)
+rotation = Vector3(0.6981317, 1.6231562, 0)
+script = ExtResource("16")
+material_override = SubResource("StandardMaterial3D_8")
+
+[node name="Seat" parent="NorthCourt/Bed0" type="MeshInstance3D"]
+position = Vector3(81.45, 0.64, -40.07)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_16")
+
+[node name="Body" parent="NorthCourt/Bed0/Seat" type="StaticBody3D"]
+collision_layer = 25
+collision_mask = 0
+
+[node name="Shape" parent="NorthCourt/Bed0/Seat/Body" type="CollisionShape3D"]
+shape = SubResource("BoxShape3D_17")
+
+[node name="Leg-1" parent="NorthCourt/Bed0" type="MeshInstance3D"]
+position = Vector3(80.72, 0.39, -40.07)
+material_override = SubResource("StandardMaterial3D_2")
+mesh = SubResource("BoxMesh_18")
+
+[node name="Leg1" parent="NorthCourt/Bed0" type="MeshInstance3D"]
+position = Vector3(82.18, 0.39, -40.07)
+material_override = SubResource("StandardMaterial3D_2")
+mesh = SubResource("BoxMesh_18")
+
+[node name="Bed1" parent="NorthCourt" type="Node3D"]
+
+[node name="Lawn" parent="NorthCourt/Bed1" type="CSGPolygon3D"]
+position = Vector3(0, 0.255, 0)
+rotation = Vector3(-1.5707963, 0, 0)
+polygon = PackedVector2Array(97.65000,58.50000, 97.78297,58.48954, 97.91266,58.45840, 98.03589,58.40736, 98.14962,58.33766, 98.25104,58.25104, 98.33766,58.14962, 98.40736,58.03589, 98.45840,57.91266, 98.48954,57.78297, 98.50000,57.65000, 98.50000,41.35000, 98.48954,41.21703, 98.45840,41.08734, 98.40736,40.96411, 98.33766,40.85038, 98.25104,40.74896, 98.14962,40.66234, 98.03589,40.59264, 97.91266,40.54160, 97.78297,40.51046, 97.65000,40.50000, 89.45000,40.50000, 89.31703,40.51046, 89.18734,40.54160, 89.06411,40.59264, 88.95038,40.66234, 88.84896,40.74896, 88.76234,40.85038, 88.69264,40.96411, 88.64160,41.08734, 88.61046,41.21703, 88.60000,41.35000, 88.60000,57.65000, 88.61046,57.78297, 88.64160,57.91266, 88.69264,58.03589, 88.76234,58.14962, 88.84896,58.25104, 88.95038,58.33766, 89.06411,58.40736, 89.18734,58.45840, 89.31703,58.48954, 89.45000,58.50000)
+depth = 0.295
+material = SubResource("StandardMaterial3D_3")
+use_collision = true
+collision_layer = 25
+
+[node name="FicusNitida0" parent="NorthCourt/Bed1" type="Node3D"]
+position = Vector3(93.55, 0.255, -56.25)
+rotation = Vector3(0, 2.4609142, 0)
+
+[node name="Trunk" parent="NorthCourt/Bed1/FicusNitida0" type="MeshInstance3D"]
+position = Vector3(0, 1.24, 0)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("CylinderMesh_9")
+
+[node name="Body" parent="NorthCourt/Bed1/FicusNitida0" type="StaticBody3D"]
+collision_layer = 25
+collision_mask = 0
+
+[node name="Shape" parent="NorthCourt/Bed1/FicusNitida0/Body" type="CollisionShape3D"]
+position = Vector3(0, 1.3, 0)
+shape = SubResource("BoxShape3D_10")
+
+[node name="Limb0" parent="NorthCourt/Bed1/FicusNitida0" type="MeshInstance3D"]
+position = Vector3(0.34, 2.32, 0)
+rotation = Vector3(0.62626144, 1.5707963, 0)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("CylinderMesh_11")
+
+[node name="Leaves0" parent="NorthCourt/Bed1/FicusNitida0" type="MeshInstance3D"]
+position = Vector3(0.68, 3.04, 0)
+rotation = Vector3(0, 1.6231562, 0)
+script = ExtResource("16")
+material_override = SubResource("StandardMaterial3D_8")
+
+[node name="Limb1" parent="NorthCourt/Bed1/FicusNitida0" type="MeshInstance3D"]
+position = Vector3(0.10506578, 2.385, 0.32335922)
+rotation = Vector3(0.56612426, 0.31415927, 0)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("CylinderMesh_12")
+
+[node name="Leaves1" parent="NorthCourt/Bed1/FicusNitida0" type="MeshInstance3D"]
+position = Vector3(0.21013156, 3.17, 0.64671843)
+rotation = Vector3(0.13962634, 1.6231562, 0)
+script = ExtResource("16")
+material_override = SubResource("StandardMaterial3D_8")
+
+[node name="Limb2" parent="NorthCourt/Bed1/FicusNitida0" type="MeshInstance3D"]
+position = Vector3(-0.27506578, 2.45, 0.19984699)
+rotation = Vector3(0.51554901, -0.9424778, 0)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("CylinderMesh_13")
+
+[node name="Leaves2" parent="NorthCourt/Bed1/FicusNitida0" type="MeshInstance3D"]
+position = Vector3(-0.55013156, 3.3, 0.39969397)
+rotation = Vector3(0.27925268, 1.6231562, 0)
+script = ExtResource("16")
+material_override = SubResource("StandardMaterial3D_8")
+
+[node name="Limb3" parent="NorthCourt/Bed1/FicusNitida0" type="MeshInstance3D"]
+position = Vector3(-0.27506578, 2.32, -0.19984699)
+rotation = Vector3(0.62626144, -2.1991149, 0)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("CylinderMesh_11")
+
+[node name="Leaves3" parent="NorthCourt/Bed1/FicusNitida0" type="MeshInstance3D"]
+position = Vector3(-0.55013156, 3.04, -0.39969397)
+rotation = Vector3(0.41887902, 1.6231562, 0)
+script = ExtResource("16")
+material_override = SubResource("StandardMaterial3D_8")
+
+[node name="Limb4" parent="NorthCourt/Bed1/FicusNitida0" type="MeshInstance3D"]
+position = Vector3(0.10506578, 2.385, -0.32335922)
+rotation = Vector3(0.56612426, 2.8274334, 0)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("CylinderMesh_14")
+
+[node name="Leaves4" parent="NorthCourt/Bed1/FicusNitida0" type="MeshInstance3D"]
+position = Vector3(0.21013156, 3.17, -0.64671843)
+rotation = Vector3(0.55850536, 1.6231562, 0)
+script = ExtResource("16")
+material_override = SubResource("StandardMaterial3D_8")
+
+[node name="Limb5" parent="NorthCourt/Bed1/FicusNitida0" type="MeshInstance3D"]
+position = Vector3(0, 2.73, 0)
+rotation = Vector3(0, 3.1415927, 0)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("CylinderMesh_15")
+
+[node name="Leaves5" parent="NorthCourt/Bed1/FicusNitida0" type="MeshInstance3D"]
+position = Vector3(0, 3.86, -0)
+rotation = Vector3(0.6981317, 1.6231562, 0)
+script = ExtResource("16")
+material_override = SubResource("StandardMaterial3D_8")
+
+[node name="FicusNitida1" parent="NorthCourt/Bed1" type="Node3D"]
+position = Vector3(93.55, 0.255, -51.75)
+rotation = Vector3(0, 3.281219, 0)
+
+[node name="Trunk" parent="NorthCourt/Bed1/FicusNitida1" type="MeshInstance3D"]
+position = Vector3(0, 1.24, 0)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("CylinderMesh_9")
+
+[node name="Body" parent="NorthCourt/Bed1/FicusNitida1" type="StaticBody3D"]
+collision_layer = 25
+collision_mask = 0
+
+[node name="Shape" parent="NorthCourt/Bed1/FicusNitida1/Body" type="CollisionShape3D"]
+position = Vector3(0, 1.3, 0)
+shape = SubResource("BoxShape3D_10")
+
+[node name="Limb0" parent="NorthCourt/Bed1/FicusNitida1" type="MeshInstance3D"]
+position = Vector3(0.34, 2.385, 0)
+rotation = Vector3(0.56612426, 1.5707963, 0)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("CylinderMesh_12")
+
+[node name="Leaves0" parent="NorthCourt/Bed1/FicusNitida1" type="MeshInstance3D"]
+position = Vector3(0.68, 3.17, 0)
+rotation = Vector3(0, 2.1642083, 0)
+script = ExtResource("16")
+material_override = SubResource("StandardMaterial3D_8")
+
+[node name="Limb1" parent="NorthCourt/Bed1/FicusNitida1" type="MeshInstance3D"]
+position = Vector3(0.10506578, 2.45, 0.32335922)
+rotation = Vector3(0.51554901, 0.31415927, 0)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("CylinderMesh_13")
+
+[node name="Leaves1" parent="NorthCourt/Bed1/FicusNitida1" type="MeshInstance3D"]
+position = Vector3(0.21013156, 3.3, 0.64671843)
+rotation = Vector3(0.13962634, 2.1642083, 0)
+script = ExtResource("16")
+material_override = SubResource("StandardMaterial3D_8")
+
+[node name="Limb2" parent="NorthCourt/Bed1/FicusNitida1" type="MeshInstance3D"]
+position = Vector3(-0.27506578, 2.32, 0.19984699)
+rotation = Vector3(0.62626144, -0.9424778, 0)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("CylinderMesh_11")
+
+[node name="Leaves2" parent="NorthCourt/Bed1/FicusNitida1" type="MeshInstance3D"]
+position = Vector3(-0.55013156, 3.04, 0.39969397)
+rotation = Vector3(0.27925268, 2.1642083, 0)
+script = ExtResource("16")
+material_override = SubResource("StandardMaterial3D_8")
+
+[node name="Limb3" parent="NorthCourt/Bed1/FicusNitida1" type="MeshInstance3D"]
+position = Vector3(-0.27506578, 2.385, -0.19984699)
+rotation = Vector3(0.56612426, -2.1991149, 0)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("CylinderMesh_12")
+
+[node name="Leaves3" parent="NorthCourt/Bed1/FicusNitida1" type="MeshInstance3D"]
+position = Vector3(-0.55013156, 3.17, -0.39969397)
+rotation = Vector3(0.41887902, 2.1642083, 0)
+script = ExtResource("16")
+material_override = SubResource("StandardMaterial3D_8")
+
+[node name="Limb4" parent="NorthCourt/Bed1/FicusNitida1" type="MeshInstance3D"]
+position = Vector3(0.10506578, 2.45, -0.32335922)
+rotation = Vector3(0.51554901, 2.8274334, 0)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("CylinderMesh_13")
+
+[node name="Leaves4" parent="NorthCourt/Bed1/FicusNitida1" type="MeshInstance3D"]
+position = Vector3(0.21013156, 3.3, -0.64671843)
+rotation = Vector3(0.55850536, 2.1642083, 0)
+script = ExtResource("16")
+material_override = SubResource("StandardMaterial3D_8")
+
+[node name="Limb5" parent="NorthCourt/Bed1/FicusNitida1" type="MeshInstance3D"]
+position = Vector3(0, 2.73, 0)
+rotation = Vector3(0, 3.1415927, 0)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("CylinderMesh_15")
+
+[node name="Leaves5" parent="NorthCourt/Bed1/FicusNitida1" type="MeshInstance3D"]
+position = Vector3(0, 3.86, -0)
+rotation = Vector3(0.6981317, 2.1642083, 0)
+script = ExtResource("16")
+material_override = SubResource("StandardMaterial3D_8")
+
+[node name="FicusNitida2" parent="NorthCourt/Bed1" type="Node3D"]
+position = Vector3(93.55, 0.255, -47.25)
+rotation = Vector3(0, 4.1015237, 0)
+
+[node name="Trunk" parent="NorthCourt/Bed1/FicusNitida2" type="MeshInstance3D"]
+position = Vector3(0, 1.24, 0)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("CylinderMesh_9")
+
+[node name="Body" parent="NorthCourt/Bed1/FicusNitida2" type="StaticBody3D"]
+collision_layer = 25
+collision_mask = 0
+
+[node name="Shape" parent="NorthCourt/Bed1/FicusNitida2/Body" type="CollisionShape3D"]
+position = Vector3(0, 1.3, 0)
+shape = SubResource("BoxShape3D_10")
+
+[node name="Limb0" parent="NorthCourt/Bed1/FicusNitida2" type="MeshInstance3D"]
+position = Vector3(0.34, 2.45, 0)
+rotation = Vector3(0.51554901, 1.5707963, 0)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("CylinderMesh_13")
+
+[node name="Leaves0" parent="NorthCourt/Bed1/FicusNitida2" type="MeshInstance3D"]
+position = Vector3(0.68, 3.3, 0)
+rotation = Vector3(0, 2.7052603, 0)
+script = ExtResource("16")
+material_override = SubResource("StandardMaterial3D_8")
+
+[node name="Limb1" parent="NorthCourt/Bed1/FicusNitida2" type="MeshInstance3D"]
+position = Vector3(0.10506578, 2.32, 0.32335922)
+rotation = Vector3(0.62626144, 0.31415927, 0)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("CylinderMesh_11")
+
+[node name="Leaves1" parent="NorthCourt/Bed1/FicusNitida2" type="MeshInstance3D"]
+position = Vector3(0.21013156, 3.04, 0.64671843)
+rotation = Vector3(0.13962634, 2.7052603, 0)
+script = ExtResource("16")
+material_override = SubResource("StandardMaterial3D_8")
+
+[node name="Limb2" parent="NorthCourt/Bed1/FicusNitida2" type="MeshInstance3D"]
+position = Vector3(-0.27506578, 2.385, 0.19984699)
+rotation = Vector3(0.56612426, -0.9424778, 0)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("CylinderMesh_14")
+
+[node name="Leaves2" parent="NorthCourt/Bed1/FicusNitida2" type="MeshInstance3D"]
+position = Vector3(-0.55013156, 3.17, 0.39969397)
+rotation = Vector3(0.27925268, 2.7052603, 0)
+script = ExtResource("16")
+material_override = SubResource("StandardMaterial3D_8")
+
+[node name="Limb3" parent="NorthCourt/Bed1/FicusNitida2" type="MeshInstance3D"]
+position = Vector3(-0.27506578, 2.45, -0.19984699)
+rotation = Vector3(0.51554901, -2.1991149, 0)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("CylinderMesh_13")
+
+[node name="Leaves3" parent="NorthCourt/Bed1/FicusNitida2" type="MeshInstance3D"]
+position = Vector3(-0.55013156, 3.3, -0.39969397)
+rotation = Vector3(0.41887902, 2.7052603, 0)
+script = ExtResource("16")
+material_override = SubResource("StandardMaterial3D_8")
+
+[node name="Limb4" parent="NorthCourt/Bed1/FicusNitida2" type="MeshInstance3D"]
+position = Vector3(0.10506578, 2.32, -0.32335922)
+rotation = Vector3(0.62626144, 2.8274334, 0)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("CylinderMesh_11")
+
+[node name="Leaves4" parent="NorthCourt/Bed1/FicusNitida2" type="MeshInstance3D"]
+position = Vector3(0.21013156, 3.04, -0.64671843)
+rotation = Vector3(0.55850536, 2.7052603, 0)
+script = ExtResource("16")
+material_override = SubResource("StandardMaterial3D_8")
+
+[node name="Limb5" parent="NorthCourt/Bed1/FicusNitida2" type="MeshInstance3D"]
+position = Vector3(0, 2.73, 0)
+rotation = Vector3(0, 3.1415927, 0)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("CylinderMesh_15")
+
+[node name="Leaves5" parent="NorthCourt/Bed1/FicusNitida2" type="MeshInstance3D"]
+position = Vector3(0, 3.86, -0)
+rotation = Vector3(0.6981317, 2.7052603, 0)
+script = ExtResource("16")
+material_override = SubResource("StandardMaterial3D_8")
+
+[node name="FicusNitida3" parent="NorthCourt/Bed1" type="Node3D"]
+position = Vector3(93.55, 0.255, -42.75)
+rotation = Vector3(0, 4.9218285, 0)
+
+[node name="Trunk" parent="NorthCourt/Bed1/FicusNitida3" type="MeshInstance3D"]
+position = Vector3(0, 1.24, 0)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("CylinderMesh_9")
+
+[node name="Body" parent="NorthCourt/Bed1/FicusNitida3" type="StaticBody3D"]
+collision_layer = 25
+collision_mask = 0
+
+[node name="Shape" parent="NorthCourt/Bed1/FicusNitida3/Body" type="CollisionShape3D"]
+position = Vector3(0, 1.3, 0)
+shape = SubResource("BoxShape3D_10")
+
+[node name="Limb0" parent="NorthCourt/Bed1/FicusNitida3" type="MeshInstance3D"]
+position = Vector3(0.34, 2.32, 0)
+rotation = Vector3(0.62626144, 1.5707963, 0)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("CylinderMesh_11")
+
+[node name="Leaves0" parent="NorthCourt/Bed1/FicusNitida3" type="MeshInstance3D"]
+position = Vector3(0.68, 3.04, 0)
+rotation = Vector3(0, 3.2463124, 0)
+script = ExtResource("16")
+material_override = SubResource("StandardMaterial3D_8")
+
+[node name="Limb1" parent="NorthCourt/Bed1/FicusNitida3" type="MeshInstance3D"]
+position = Vector3(0.10506578, 2.385, 0.32335922)
+rotation = Vector3(0.56612426, 0.31415927, 0)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("CylinderMesh_12")
+
+[node name="Leaves1" parent="NorthCourt/Bed1/FicusNitida3" type="MeshInstance3D"]
+position = Vector3(0.21013156, 3.17, 0.64671843)
+rotation = Vector3(0.13962634, 3.2463124, 0)
+script = ExtResource("16")
+material_override = SubResource("StandardMaterial3D_8")
+
+[node name="Limb2" parent="NorthCourt/Bed1/FicusNitida3" type="MeshInstance3D"]
+position = Vector3(-0.27506578, 2.45, 0.19984699)
+rotation = Vector3(0.51554901, -0.9424778, 0)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("CylinderMesh_13")
+
+[node name="Leaves2" parent="NorthCourt/Bed1/FicusNitida3" type="MeshInstance3D"]
+position = Vector3(-0.55013156, 3.3, 0.39969397)
+rotation = Vector3(0.27925268, 3.2463124, 0)
+script = ExtResource("16")
+material_override = SubResource("StandardMaterial3D_8")
+
+[node name="Limb3" parent="NorthCourt/Bed1/FicusNitida3" type="MeshInstance3D"]
+position = Vector3(-0.27506578, 2.32, -0.19984699)
+rotation = Vector3(0.62626144, -2.1991149, 0)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("CylinderMesh_11")
+
+[node name="Leaves3" parent="NorthCourt/Bed1/FicusNitida3" type="MeshInstance3D"]
+position = Vector3(-0.55013156, 3.04, -0.39969397)
+rotation = Vector3(0.41887902, 3.2463124, 0)
+script = ExtResource("16")
+material_override = SubResource("StandardMaterial3D_8")
+
+[node name="Limb4" parent="NorthCourt/Bed1/FicusNitida3" type="MeshInstance3D"]
+position = Vector3(0.10506578, 2.385, -0.32335922)
+rotation = Vector3(0.56612426, 2.8274334, 0)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("CylinderMesh_14")
+
+[node name="Leaves4" parent="NorthCourt/Bed1/FicusNitida3" type="MeshInstance3D"]
+position = Vector3(0.21013156, 3.17, -0.64671843)
+rotation = Vector3(0.55850536, 3.2463124, 0)
+script = ExtResource("16")
+material_override = SubResource("StandardMaterial3D_8")
+
+[node name="Limb5" parent="NorthCourt/Bed1/FicusNitida3" type="MeshInstance3D"]
+position = Vector3(0, 2.73, 0)
+rotation = Vector3(0, 3.1415927, 0)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("CylinderMesh_15")
+
+[node name="Leaves5" parent="NorthCourt/Bed1/FicusNitida3" type="MeshInstance3D"]
+position = Vector3(0, 3.86, -0)
+rotation = Vector3(0.6981317, 3.2463124, 0)
+script = ExtResource("16")
+material_override = SubResource("StandardMaterial3D_8")
+
+[node name="Seat" parent="NorthCourt/Bed1" type="MeshInstance3D"]
+position = Vector3(93.55, 0.64, -40.07)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_16")
+
+[node name="Body" parent="NorthCourt/Bed1/Seat" type="StaticBody3D"]
+collision_layer = 25
+collision_mask = 0
+
+[node name="Shape" parent="NorthCourt/Bed1/Seat/Body" type="CollisionShape3D"]
+shape = SubResource("BoxShape3D_17")
+
+[node name="Leg-1" parent="NorthCourt/Bed1" type="MeshInstance3D"]
+position = Vector3(92.82, 0.39, -40.07)
+material_override = SubResource("StandardMaterial3D_2")
+mesh = SubResource("BoxMesh_18")
+
+[node name="Leg1" parent="NorthCourt/Bed1" type="MeshInstance3D"]
+position = Vector3(94.28, 0.39, -40.07)
+material_override = SubResource("StandardMaterial3D_2")
+mesh = SubResource("BoxMesh_18")
+
+[node name="SouthCourt" parent="." type="Node3D"]
+
+[node name="Walk" parent="SouthCourt" type="CSGPolygon3D"]
+position = Vector3(0, 0.2, 0)
+rotation = Vector3(-1.5707963, 0, 0)
+polygon = PackedVector2Array(93.35000,-58.00000, 93.60812,-58.02031, 93.85988,-58.08076, 94.09908,-58.17984, 94.31985,-58.31512, 94.51673,-58.48327, 94.68488,-58.68015, 94.82016,-58.90092, 94.91924,-59.14012, 94.97969,-59.39188, 95.00000,-59.65000, 95.00000,-66.35000, 94.97969,-66.60812, 94.91924,-66.85988, 94.82016,-67.09908, 94.68488,-67.31985, 94.51673,-67.51673, 94.31985,-67.68488, 94.09908,-67.82016, 93.85988,-67.91924, 93.60812,-67.97969, 93.35000,-68.00000, 72.65000,-68.00000, 72.39188,-67.97969, 72.14012,-67.91924, 71.90092,-67.82016, 71.68015,-67.68488, 71.48327,-67.51673, 71.31512,-67.31985, 71.17984,-67.09908, 71.08076,-66.85988, 71.02031,-66.60812, 71.00000,-66.35000, 71.00000,-59.65000, 71.02031,-59.39188, 71.08076,-59.14012, 71.17984,-58.90092, 71.31512,-58.68015, 71.48327,-58.48327, 71.68015,-58.31512, 71.90092,-58.17984, 72.14012,-58.08076, 72.39188,-58.02031, 72.65000,-58.00000)
+depth = 0.24000000000000002
+material = SubResource("StandardMaterial3D_1")
+use_collision = true
+collision_layer = 25
+
+[node name="Bed0" parent="SouthCourt" type="Node3D"]
+
+[node name="Lawn" parent="SouthCourt/Bed0" type="CSGPolygon3D"]
+position = Vector3(0, 0.255, 0)
+rotation = Vector3(-1.5707963, 0, 0)
+polygon = PackedVector2Array(81.05000,-59.50000, 81.18297,-59.51046, 81.31266,-59.54160, 81.43589,-59.59264, 81.54962,-59.66234, 81.65104,-59.74896, 81.73766,-59.85038, 81.80736,-59.96411, 81.85840,-60.08734, 81.88954,-60.21703, 81.90000,-60.35000, 81.90000,-65.65000, 81.88954,-65.78297, 81.85840,-65.91266, 81.80736,-66.03589, 81.73766,-66.14962, 81.65104,-66.25104, 81.54962,-66.33766, 81.43589,-66.40736, 81.31266,-66.45840, 81.18297,-66.48954, 81.05000,-66.50000, 73.35000,-66.50000, 73.21703,-66.48954, 73.08734,-66.45840, 72.96411,-66.40736, 72.85038,-66.33766, 72.74896,-66.25104, 72.66234,-66.14962, 72.59264,-66.03589, 72.54160,-65.91266, 72.51046,-65.78297, 72.50000,-65.65000, 72.50000,-60.35000, 72.51046,-60.21703, 72.54160,-60.08734, 72.59264,-59.96411, 72.66234,-59.85038, 72.74896,-59.74896, 72.85038,-59.66234, 72.96411,-59.59264, 73.08734,-59.54160, 73.21703,-59.51046, 73.35000,-59.50000)
+depth = 0.295
+material = SubResource("StandardMaterial3D_3")
+use_collision = true
+collision_layer = 25
+
+[node name="FicusNitida0" parent="SouthCourt/Bed0" type="Node3D"]
+position = Vector3(74.85, 0.255, 63)
+
+[node name="Trunk" parent="SouthCourt/Bed0/FicusNitida0" type="MeshInstance3D"]
+position = Vector3(0, 1.24, 0)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("CylinderMesh_9")
+
+[node name="Body" parent="SouthCourt/Bed0/FicusNitida0" type="StaticBody3D"]
+collision_layer = 25
+collision_mask = 0
+
+[node name="Shape" parent="SouthCourt/Bed0/FicusNitida0/Body" type="CollisionShape3D"]
+position = Vector3(0, 1.3, 0)
+shape = SubResource("BoxShape3D_10")
+
+[node name="Limb0" parent="SouthCourt/Bed0/FicusNitida0" type="MeshInstance3D"]
+position = Vector3(0.34, 2.32, 0)
+rotation = Vector3(0.62626144, 1.5707963, 0)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("CylinderMesh_11")
+
+[node name="Leaves0" parent="SouthCourt/Bed0/FicusNitida0" type="MeshInstance3D"]
+position = Vector3(0.68, 3.04, 0)
+script = ExtResource("16")
+material_override = SubResource("StandardMaterial3D_8")
+
+[node name="Limb1" parent="SouthCourt/Bed0/FicusNitida0" type="MeshInstance3D"]
+position = Vector3(0.10506578, 2.385, 0.32335922)
+rotation = Vector3(0.56612426, 0.31415927, 0)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("CylinderMesh_12")
+
+[node name="Leaves1" parent="SouthCourt/Bed0/FicusNitida0" type="MeshInstance3D"]
+position = Vector3(0.21013156, 3.17, 0.64671843)
+rotation = Vector3(0.13962634, 0, 0)
+script = ExtResource("16")
+material_override = SubResource("StandardMaterial3D_8")
+
+[node name="Limb2" parent="SouthCourt/Bed0/FicusNitida0" type="MeshInstance3D"]
+position = Vector3(-0.27506578, 2.45, 0.19984699)
+rotation = Vector3(0.51554901, -0.9424778, 0)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("CylinderMesh_13")
+
+[node name="Leaves2" parent="SouthCourt/Bed0/FicusNitida0" type="MeshInstance3D"]
+position = Vector3(-0.55013156, 3.3, 0.39969397)
+rotation = Vector3(0.27925268, 0, 0)
+script = ExtResource("16")
+material_override = SubResource("StandardMaterial3D_8")
+
+[node name="Limb3" parent="SouthCourt/Bed0/FicusNitida0" type="MeshInstance3D"]
+position = Vector3(-0.27506578, 2.32, -0.19984699)
+rotation = Vector3(0.62626144, -2.1991149, 0)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("CylinderMesh_11")
+
+[node name="Leaves3" parent="SouthCourt/Bed0/FicusNitida0" type="MeshInstance3D"]
+position = Vector3(-0.55013156, 3.04, -0.39969397)
+rotation = Vector3(0.41887902, 0, 0)
+script = ExtResource("16")
+material_override = SubResource("StandardMaterial3D_8")
+
+[node name="Limb4" parent="SouthCourt/Bed0/FicusNitida0" type="MeshInstance3D"]
+position = Vector3(0.10506578, 2.385, -0.32335922)
+rotation = Vector3(0.56612426, 2.8274334, 0)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("CylinderMesh_14")
+
+[node name="Leaves4" parent="SouthCourt/Bed0/FicusNitida0" type="MeshInstance3D"]
+position = Vector3(0.21013156, 3.17, -0.64671843)
+rotation = Vector3(0.55850536, 0, 0)
+script = ExtResource("16")
+material_override = SubResource("StandardMaterial3D_8")
+
+[node name="Limb5" parent="SouthCourt/Bed0/FicusNitida0" type="MeshInstance3D"]
+position = Vector3(0, 2.73, 0)
+rotation = Vector3(0, 3.1415927, 0)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("CylinderMesh_15")
+
+[node name="Leaves5" parent="SouthCourt/Bed0/FicusNitida0" type="MeshInstance3D"]
+position = Vector3(0, 3.86, -0)
+rotation = Vector3(0.6981317, 0, 0)
+script = ExtResource("16")
+material_override = SubResource("StandardMaterial3D_8")
+
+[node name="FicusNitida1" parent="SouthCourt/Bed0" type="Node3D"]
+position = Vector3(79.55, 0.255, 63)
+rotation = Vector3(0, 0.82030475, 0)
+
+[node name="Trunk" parent="SouthCourt/Bed0/FicusNitida1" type="MeshInstance3D"]
+position = Vector3(0, 1.24, 0)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("CylinderMesh_9")
+
+[node name="Body" parent="SouthCourt/Bed0/FicusNitida1" type="StaticBody3D"]
+collision_layer = 25
+collision_mask = 0
+
+[node name="Shape" parent="SouthCourt/Bed0/FicusNitida1/Body" type="CollisionShape3D"]
+position = Vector3(0, 1.3, 0)
+shape = SubResource("BoxShape3D_10")
+
+[node name="Limb0" parent="SouthCourt/Bed0/FicusNitida1" type="MeshInstance3D"]
+position = Vector3(0.34, 2.385, 0)
+rotation = Vector3(0.56612426, 1.5707963, 0)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("CylinderMesh_12")
+
+[node name="Leaves0" parent="SouthCourt/Bed0/FicusNitida1" type="MeshInstance3D"]
+position = Vector3(0.68, 3.17, 0)
+rotation = Vector3(0, 0.54105207, 0)
+script = ExtResource("16")
+material_override = SubResource("StandardMaterial3D_8")
+
+[node name="Limb1" parent="SouthCourt/Bed0/FicusNitida1" type="MeshInstance3D"]
+position = Vector3(0.10506578, 2.45, 0.32335922)
+rotation = Vector3(0.51554901, 0.31415927, 0)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("CylinderMesh_13")
+
+[node name="Leaves1" parent="SouthCourt/Bed0/FicusNitida1" type="MeshInstance3D"]
+position = Vector3(0.21013156, 3.3, 0.64671843)
+rotation = Vector3(0.13962634, 0.54105207, 0)
+script = ExtResource("16")
+material_override = SubResource("StandardMaterial3D_8")
+
+[node name="Limb2" parent="SouthCourt/Bed0/FicusNitida1" type="MeshInstance3D"]
+position = Vector3(-0.27506578, 2.32, 0.19984699)
+rotation = Vector3(0.62626144, -0.9424778, 0)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("CylinderMesh_11")
+
+[node name="Leaves2" parent="SouthCourt/Bed0/FicusNitida1" type="MeshInstance3D"]
+position = Vector3(-0.55013156, 3.04, 0.39969397)
+rotation = Vector3(0.27925268, 0.54105207, 0)
+script = ExtResource("16")
+material_override = SubResource("StandardMaterial3D_8")
+
+[node name="Limb3" parent="SouthCourt/Bed0/FicusNitida1" type="MeshInstance3D"]
+position = Vector3(-0.27506578, 2.385, -0.19984699)
+rotation = Vector3(0.56612426, -2.1991149, 0)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("CylinderMesh_12")
+
+[node name="Leaves3" parent="SouthCourt/Bed0/FicusNitida1" type="MeshInstance3D"]
+position = Vector3(-0.55013156, 3.17, -0.39969397)
+rotation = Vector3(0.41887902, 0.54105207, 0)
+script = ExtResource("16")
+material_override = SubResource("StandardMaterial3D_8")
+
+[node name="Limb4" parent="SouthCourt/Bed0/FicusNitida1" type="MeshInstance3D"]
+position = Vector3(0.10506578, 2.45, -0.32335922)
+rotation = Vector3(0.51554901, 2.8274334, 0)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("CylinderMesh_13")
+
+[node name="Leaves4" parent="SouthCourt/Bed0/FicusNitida1" type="MeshInstance3D"]
+position = Vector3(0.21013156, 3.3, -0.64671843)
+rotation = Vector3(0.55850536, 0.54105207, 0)
+script = ExtResource("16")
+material_override = SubResource("StandardMaterial3D_8")
+
+[node name="Limb5" parent="SouthCourt/Bed0/FicusNitida1" type="MeshInstance3D"]
+position = Vector3(0, 2.73, 0)
+rotation = Vector3(0, 3.1415927, 0)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("CylinderMesh_15")
+
+[node name="Leaves5" parent="SouthCourt/Bed0/FicusNitida1" type="MeshInstance3D"]
+position = Vector3(0, 3.86, -0)
+rotation = Vector3(0.6981317, 0.54105207, 0)
+script = ExtResource("16")
+material_override = SubResource("StandardMaterial3D_8")
+
+[node name="Seat" parent="SouthCourt/Bed0" type="MeshInstance3D"]
+position = Vector3(77.2, 0.64, 66.93)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_16")
+
+[node name="Body" parent="SouthCourt/Bed0/Seat" type="StaticBody3D"]
+collision_layer = 25
+collision_mask = 0
+
+[node name="Shape" parent="SouthCourt/Bed0/Seat/Body" type="CollisionShape3D"]
+shape = SubResource("BoxShape3D_17")
+
+[node name="Leg-1" parent="SouthCourt/Bed0" type="MeshInstance3D"]
+position = Vector3(76.47, 0.39, 66.93)
+material_override = SubResource("StandardMaterial3D_2")
+mesh = SubResource("BoxMesh_18")
+
+[node name="Leg1" parent="SouthCourt/Bed0" type="MeshInstance3D"]
+position = Vector3(77.93, 0.39, 66.93)
+material_override = SubResource("StandardMaterial3D_2")
+mesh = SubResource("BoxMesh_18")
+
+[node name="Bed1" parent="SouthCourt" type="Node3D"]
+
+[node name="Lawn" parent="SouthCourt/Bed1" type="CSGPolygon3D"]
+position = Vector3(0, 0.255, 0)
+rotation = Vector3(-1.5707963, 0, 0)
+polygon = PackedVector2Array(92.65000,-59.50000, 92.78297,-59.51046, 92.91266,-59.54160, 93.03589,-59.59264, 93.14962,-59.66234, 93.25104,-59.74896, 93.33766,-59.85038, 93.40736,-59.96411, 93.45840,-60.08734, 93.48954,-60.21703, 93.50000,-60.35000, 93.50000,-65.65000, 93.48954,-65.78297, 93.45840,-65.91266, 93.40736,-66.03589, 93.33766,-66.14962, 93.25104,-66.25104, 93.14962,-66.33766, 93.03589,-66.40736, 92.91266,-66.45840, 92.78297,-66.48954, 92.65000,-66.50000, 84.95000,-66.50000, 84.81703,-66.48954, 84.68734,-66.45840, 84.56411,-66.40736, 84.45038,-66.33766, 84.34896,-66.25104, 84.26234,-66.14962, 84.19264,-66.03589, 84.14160,-65.91266, 84.11046,-65.78297, 84.10000,-65.65000, 84.10000,-60.35000, 84.11046,-60.21703, 84.14160,-60.08734, 84.19264,-59.96411, 84.26234,-59.85038, 84.34896,-59.74896, 84.45038,-59.66234, 84.56411,-59.59264, 84.68734,-59.54160, 84.81703,-59.51046, 84.95000,-59.50000)
+depth = 0.295
+material = SubResource("StandardMaterial3D_3")
+use_collision = true
+collision_layer = 25
+
+[node name="FicusNitida0" parent="SouthCourt/Bed1" type="Node3D"]
+position = Vector3(86.45, 0.255, 63)
+rotation = Vector3(0, 2.4609142, 0)
+
+[node name="Trunk" parent="SouthCourt/Bed1/FicusNitida0" type="MeshInstance3D"]
+position = Vector3(0, 1.24, 0)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("CylinderMesh_9")
+
+[node name="Body" parent="SouthCourt/Bed1/FicusNitida0" type="StaticBody3D"]
+collision_layer = 25
+collision_mask = 0
+
+[node name="Shape" parent="SouthCourt/Bed1/FicusNitida0/Body" type="CollisionShape3D"]
+position = Vector3(0, 1.3, 0)
+shape = SubResource("BoxShape3D_10")
+
+[node name="Limb0" parent="SouthCourt/Bed1/FicusNitida0" type="MeshInstance3D"]
+position = Vector3(0.34, 2.32, 0)
+rotation = Vector3(0.62626144, 1.5707963, 0)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("CylinderMesh_11")
+
+[node name="Leaves0" parent="SouthCourt/Bed1/FicusNitida0" type="MeshInstance3D"]
+position = Vector3(0.68, 3.04, 0)
+rotation = Vector3(0, 1.6231562, 0)
+script = ExtResource("16")
+material_override = SubResource("StandardMaterial3D_8")
+
+[node name="Limb1" parent="SouthCourt/Bed1/FicusNitida0" type="MeshInstance3D"]
+position = Vector3(0.10506578, 2.385, 0.32335922)
+rotation = Vector3(0.56612426, 0.31415927, 0)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("CylinderMesh_12")
+
+[node name="Leaves1" parent="SouthCourt/Bed1/FicusNitida0" type="MeshInstance3D"]
+position = Vector3(0.21013156, 3.17, 0.64671843)
+rotation = Vector3(0.13962634, 1.6231562, 0)
+script = ExtResource("16")
+material_override = SubResource("StandardMaterial3D_8")
+
+[node name="Limb2" parent="SouthCourt/Bed1/FicusNitida0" type="MeshInstance3D"]
+position = Vector3(-0.27506578, 2.45, 0.19984699)
+rotation = Vector3(0.51554901, -0.9424778, 0)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("CylinderMesh_13")
+
+[node name="Leaves2" parent="SouthCourt/Bed1/FicusNitida0" type="MeshInstance3D"]
+position = Vector3(-0.55013156, 3.3, 0.39969397)
+rotation = Vector3(0.27925268, 1.6231562, 0)
+script = ExtResource("16")
+material_override = SubResource("StandardMaterial3D_8")
+
+[node name="Limb3" parent="SouthCourt/Bed1/FicusNitida0" type="MeshInstance3D"]
+position = Vector3(-0.27506578, 2.32, -0.19984699)
+rotation = Vector3(0.62626144, -2.1991149, 0)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("CylinderMesh_11")
+
+[node name="Leaves3" parent="SouthCourt/Bed1/FicusNitida0" type="MeshInstance3D"]
+position = Vector3(-0.55013156, 3.04, -0.39969397)
+rotation = Vector3(0.41887902, 1.6231562, 0)
+script = ExtResource("16")
+material_override = SubResource("StandardMaterial3D_8")
+
+[node name="Limb4" parent="SouthCourt/Bed1/FicusNitida0" type="MeshInstance3D"]
+position = Vector3(0.10506578, 2.385, -0.32335922)
+rotation = Vector3(0.56612426, 2.8274334, 0)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("CylinderMesh_14")
+
+[node name="Leaves4" parent="SouthCourt/Bed1/FicusNitida0" type="MeshInstance3D"]
+position = Vector3(0.21013156, 3.17, -0.64671843)
+rotation = Vector3(0.55850536, 1.6231562, 0)
+script = ExtResource("16")
+material_override = SubResource("StandardMaterial3D_8")
+
+[node name="Limb5" parent="SouthCourt/Bed1/FicusNitida0" type="MeshInstance3D"]
+position = Vector3(0, 2.73, 0)
+rotation = Vector3(0, 3.1415927, 0)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("CylinderMesh_15")
+
+[node name="Leaves5" parent="SouthCourt/Bed1/FicusNitida0" type="MeshInstance3D"]
+position = Vector3(0, 3.86, -0)
+rotation = Vector3(0.6981317, 1.6231562, 0)
+script = ExtResource("16")
+material_override = SubResource("StandardMaterial3D_8")
+
+[node name="FicusNitida1" parent="SouthCourt/Bed1" type="Node3D"]
+position = Vector3(91.15, 0.255, 63)
+rotation = Vector3(0, 3.281219, 0)
+
+[node name="Trunk" parent="SouthCourt/Bed1/FicusNitida1" type="MeshInstance3D"]
+position = Vector3(0, 1.24, 0)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("CylinderMesh_9")
+
+[node name="Body" parent="SouthCourt/Bed1/FicusNitida1" type="StaticBody3D"]
+collision_layer = 25
+collision_mask = 0
+
+[node name="Shape" parent="SouthCourt/Bed1/FicusNitida1/Body" type="CollisionShape3D"]
+position = Vector3(0, 1.3, 0)
+shape = SubResource("BoxShape3D_10")
+
+[node name="Limb0" parent="SouthCourt/Bed1/FicusNitida1" type="MeshInstance3D"]
+position = Vector3(0.34, 2.385, 0)
+rotation = Vector3(0.56612426, 1.5707963, 0)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("CylinderMesh_12")
+
+[node name="Leaves0" parent="SouthCourt/Bed1/FicusNitida1" type="MeshInstance3D"]
+position = Vector3(0.68, 3.17, 0)
+rotation = Vector3(0, 2.1642083, 0)
+script = ExtResource("16")
+material_override = SubResource("StandardMaterial3D_8")
+
+[node name="Limb1" parent="SouthCourt/Bed1/FicusNitida1" type="MeshInstance3D"]
+position = Vector3(0.10506578, 2.45, 0.32335922)
+rotation = Vector3(0.51554901, 0.31415927, 0)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("CylinderMesh_13")
+
+[node name="Leaves1" parent="SouthCourt/Bed1/FicusNitida1" type="MeshInstance3D"]
+position = Vector3(0.21013156, 3.3, 0.64671843)
+rotation = Vector3(0.13962634, 2.1642083, 0)
+script = ExtResource("16")
+material_override = SubResource("StandardMaterial3D_8")
+
+[node name="Limb2" parent="SouthCourt/Bed1/FicusNitida1" type="MeshInstance3D"]
+position = Vector3(-0.27506578, 2.32, 0.19984699)
+rotation = Vector3(0.62626144, -0.9424778, 0)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("CylinderMesh_11")
+
+[node name="Leaves2" parent="SouthCourt/Bed1/FicusNitida1" type="MeshInstance3D"]
+position = Vector3(-0.55013156, 3.04, 0.39969397)
+rotation = Vector3(0.27925268, 2.1642083, 0)
+script = ExtResource("16")
+material_override = SubResource("StandardMaterial3D_8")
+
+[node name="Limb3" parent="SouthCourt/Bed1/FicusNitida1" type="MeshInstance3D"]
+position = Vector3(-0.27506578, 2.385, -0.19984699)
+rotation = Vector3(0.56612426, -2.1991149, 0)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("CylinderMesh_12")
+
+[node name="Leaves3" parent="SouthCourt/Bed1/FicusNitida1" type="MeshInstance3D"]
+position = Vector3(-0.55013156, 3.17, -0.39969397)
+rotation = Vector3(0.41887902, 2.1642083, 0)
+script = ExtResource("16")
+material_override = SubResource("StandardMaterial3D_8")
+
+[node name="Limb4" parent="SouthCourt/Bed1/FicusNitida1" type="MeshInstance3D"]
+position = Vector3(0.10506578, 2.45, -0.32335922)
+rotation = Vector3(0.51554901, 2.8274334, 0)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("CylinderMesh_13")
+
+[node name="Leaves4" parent="SouthCourt/Bed1/FicusNitida1" type="MeshInstance3D"]
+position = Vector3(0.21013156, 3.3, -0.64671843)
+rotation = Vector3(0.55850536, 2.1642083, 0)
+script = ExtResource("16")
+material_override = SubResource("StandardMaterial3D_8")
+
+[node name="Limb5" parent="SouthCourt/Bed1/FicusNitida1" type="MeshInstance3D"]
+position = Vector3(0, 2.73, 0)
+rotation = Vector3(0, 3.1415927, 0)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("CylinderMesh_15")
+
+[node name="Leaves5" parent="SouthCourt/Bed1/FicusNitida1" type="MeshInstance3D"]
+position = Vector3(0, 3.86, -0)
+rotation = Vector3(0.6981317, 2.1642083, 0)
+script = ExtResource("16")
+material_override = SubResource("StandardMaterial3D_8")
+
+[node name="Seat" parent="SouthCourt/Bed1" type="MeshInstance3D"]
+position = Vector3(88.8, 0.64, 66.93)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_16")
+
+[node name="Body" parent="SouthCourt/Bed1/Seat" type="StaticBody3D"]
+collision_layer = 25
+collision_mask = 0
+
+[node name="Shape" parent="SouthCourt/Bed1/Seat/Body" type="CollisionShape3D"]
+shape = SubResource("BoxShape3D_17")
+
+[node name="Leg-1" parent="SouthCourt/Bed1" type="MeshInstance3D"]
+position = Vector3(88.07, 0.39, 66.93)
+material_override = SubResource("StandardMaterial3D_2")
+mesh = SubResource("BoxMesh_18")
+
+[node name="Leg1" parent="SouthCourt/Bed1" type="MeshInstance3D"]
+position = Vector3(89.53, 0.39, 66.93)
+material_override = SubResource("StandardMaterial3D_2")
+mesh = SubResource("BoxMesh_18")
+
+[node name="CinemaWalk" parent="." type="Node3D"]
+
+[node name="Walk" parent="CinemaWalk" type="CSGPolygon3D"]
+position = Vector3(0, 0.2, 0)
+rotation = Vector3(-1.5707963, 0, 0)
+polygon = PackedVector2Array(159.35000,-79.00000, 159.60812,-79.02031, 159.85988,-79.08076, 160.09908,-79.17984, 160.31985,-79.31512, 160.51673,-79.48327, 160.68488,-79.68015, 160.82016,-79.90092, 160.91924,-80.14012, 160.97969,-80.39188, 161.00000,-80.65000, 161.00000,-89.35000, 160.97969,-89.60812, 160.91924,-89.85988, 160.82016,-90.09908, 160.68488,-90.31985, 160.51673,-90.51673, 160.31985,-90.68488, 160.09908,-90.82016, 159.85988,-90.91924, 159.60812,-90.97969, 159.35000,-91.00000, 125.65000,-91.00000, 125.39188,-90.97969, 125.14012,-90.91924, 124.90092,-90.82016, 124.68015,-90.68488, 124.48327,-90.51673, 124.31512,-90.31985, 124.17984,-90.09908, 124.08076,-89.85988, 124.02031,-89.60812, 124.00000,-89.35000, 124.00000,-80.65000, 124.02031,-80.39188, 124.08076,-80.14012, 124.17984,-79.90092, 124.31512,-79.68015, 124.48327,-79.48327, 124.68015,-79.31512, 124.90092,-79.17984, 125.14012,-79.08076, 125.39188,-79.02031, 125.65000,-79.00000)
+depth = 0.24000000000000002
+material = SubResource("StandardMaterial3D_1")
+use_collision = true
+collision_layer = 25
+
+[node name="Bed0" parent="CinemaWalk" type="Node3D"]
+
+[node name="Lawn" parent="CinemaWalk/Bed0" type="CSGPolygon3D"]
+position = Vector3(0, 0.255, 0)
+rotation = Vector3(-1.5707963, 0, 0)
+polygon = PackedVector2Array(140.55000,-80.50000, 140.68297,-80.51046, 140.81266,-80.54160, 140.93589,-80.59264, 141.04962,-80.66234, 141.15104,-80.74896, 141.23766,-80.85038, 141.30736,-80.96411, 141.35840,-81.08734, 141.38954,-81.21703, 141.40000,-81.35000, 141.40000,-88.65000, 141.38954,-88.78297, 141.35840,-88.91266, 141.30736,-89.03589, 141.23766,-89.14962, 141.15104,-89.25104, 141.04962,-89.33766, 140.93589,-89.40736, 140.81266,-89.45840, 140.68297,-89.48954, 140.55000,-89.50000, 126.35000,-89.50000, 126.21703,-89.48954, 126.08734,-89.45840, 125.96411,-89.40736, 125.85038,-89.33766, 125.74896,-89.25104, 125.66234,-89.14962, 125.59264,-89.03589, 125.54160,-88.91266, 125.51046,-88.78297, 125.50000,-88.65000, 125.50000,-81.35000, 125.51046,-81.21703, 125.54160,-81.08734, 125.59264,-80.96411, 125.66234,-80.85038, 125.74896,-80.74896, 125.85038,-80.66234, 125.96411,-80.59264, 126.08734,-80.54160, 126.21703,-80.51046, 126.35000,-80.50000)
+depth = 0.295
+material = SubResource("StandardMaterial3D_3")
+use_collision = true
+collision_layer = 25
+
+[node name="FicusNitida0" parent="CinemaWalk/Bed0" type="Node3D"]
+position = Vector3(128.15, 0.255, 85)
+
+[node name="Trunk" parent="CinemaWalk/Bed0/FicusNitida0" type="MeshInstance3D"]
+position = Vector3(0, 1.24, 0)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("CylinderMesh_9")
+
+[node name="Body" parent="CinemaWalk/Bed0/FicusNitida0" type="StaticBody3D"]
+collision_layer = 25
+collision_mask = 0
+
+[node name="Shape" parent="CinemaWalk/Bed0/FicusNitida0/Body" type="CollisionShape3D"]
+position = Vector3(0, 1.3, 0)
+shape = SubResource("BoxShape3D_10")
+
+[node name="Limb0" parent="CinemaWalk/Bed0/FicusNitida0" type="MeshInstance3D"]
+position = Vector3(0.34, 2.32, 0)
+rotation = Vector3(0.62626144, 1.5707963, 0)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("CylinderMesh_11")
+
+[node name="Leaves0" parent="CinemaWalk/Bed0/FicusNitida0" type="MeshInstance3D"]
+position = Vector3(0.68, 3.04, 0)
+script = ExtResource("16")
+material_override = SubResource("StandardMaterial3D_8")
+
+[node name="Limb1" parent="CinemaWalk/Bed0/FicusNitida0" type="MeshInstance3D"]
+position = Vector3(0.10506578, 2.385, 0.32335922)
+rotation = Vector3(0.56612426, 0.31415927, 0)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("CylinderMesh_12")
+
+[node name="Leaves1" parent="CinemaWalk/Bed0/FicusNitida0" type="MeshInstance3D"]
+position = Vector3(0.21013156, 3.17, 0.64671843)
+rotation = Vector3(0.13962634, 0, 0)
+script = ExtResource("16")
+material_override = SubResource("StandardMaterial3D_8")
+
+[node name="Limb2" parent="CinemaWalk/Bed0/FicusNitida0" type="MeshInstance3D"]
+position = Vector3(-0.27506578, 2.45, 0.19984699)
+rotation = Vector3(0.51554901, -0.9424778, 0)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("CylinderMesh_13")
+
+[node name="Leaves2" parent="CinemaWalk/Bed0/FicusNitida0" type="MeshInstance3D"]
+position = Vector3(-0.55013156, 3.3, 0.39969397)
+rotation = Vector3(0.27925268, 0, 0)
+script = ExtResource("16")
+material_override = SubResource("StandardMaterial3D_8")
+
+[node name="Limb3" parent="CinemaWalk/Bed0/FicusNitida0" type="MeshInstance3D"]
+position = Vector3(-0.27506578, 2.32, -0.19984699)
+rotation = Vector3(0.62626144, -2.1991149, 0)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("CylinderMesh_11")
+
+[node name="Leaves3" parent="CinemaWalk/Bed0/FicusNitida0" type="MeshInstance3D"]
+position = Vector3(-0.55013156, 3.04, -0.39969397)
+rotation = Vector3(0.41887902, 0, 0)
+script = ExtResource("16")
+material_override = SubResource("StandardMaterial3D_8")
+
+[node name="Limb4" parent="CinemaWalk/Bed0/FicusNitida0" type="MeshInstance3D"]
+position = Vector3(0.10506578, 2.385, -0.32335922)
+rotation = Vector3(0.56612426, 2.8274334, 0)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("CylinderMesh_14")
+
+[node name="Leaves4" parent="CinemaWalk/Bed0/FicusNitida0" type="MeshInstance3D"]
+position = Vector3(0.21013156, 3.17, -0.64671843)
+rotation = Vector3(0.55850536, 0, 0)
+script = ExtResource("16")
+material_override = SubResource("StandardMaterial3D_8")
+
+[node name="Limb5" parent="CinemaWalk/Bed0/FicusNitida0" type="MeshInstance3D"]
+position = Vector3(0, 2.73, 0)
+rotation = Vector3(0, 3.1415927, 0)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("CylinderMesh_15")
+
+[node name="Leaves5" parent="CinemaWalk/Bed0/FicusNitida0" type="MeshInstance3D"]
+position = Vector3(0, 3.86, -0)
+rotation = Vector3(0.6981317, 0, 0)
+script = ExtResource("16")
+material_override = SubResource("StandardMaterial3D_8")
+
+[node name="FicusNitida1" parent="CinemaWalk/Bed0" type="Node3D"]
+position = Vector3(133.45, 0.255, 85)
+rotation = Vector3(0, 0.82030475, 0)
+
+[node name="Trunk" parent="CinemaWalk/Bed0/FicusNitida1" type="MeshInstance3D"]
+position = Vector3(0, 1.24, 0)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("CylinderMesh_9")
+
+[node name="Body" parent="CinemaWalk/Bed0/FicusNitida1" type="StaticBody3D"]
+collision_layer = 25
+collision_mask = 0
+
+[node name="Shape" parent="CinemaWalk/Bed0/FicusNitida1/Body" type="CollisionShape3D"]
+position = Vector3(0, 1.3, 0)
+shape = SubResource("BoxShape3D_10")
+
+[node name="Limb0" parent="CinemaWalk/Bed0/FicusNitida1" type="MeshInstance3D"]
+position = Vector3(0.34, 2.385, 0)
+rotation = Vector3(0.56612426, 1.5707963, 0)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("CylinderMesh_12")
+
+[node name="Leaves0" parent="CinemaWalk/Bed0/FicusNitida1" type="MeshInstance3D"]
+position = Vector3(0.68, 3.17, 0)
+rotation = Vector3(0, 0.54105207, 0)
+script = ExtResource("16")
+material_override = SubResource("StandardMaterial3D_8")
+
+[node name="Limb1" parent="CinemaWalk/Bed0/FicusNitida1" type="MeshInstance3D"]
+position = Vector3(0.10506578, 2.45, 0.32335922)
+rotation = Vector3(0.51554901, 0.31415927, 0)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("CylinderMesh_13")
+
+[node name="Leaves1" parent="CinemaWalk/Bed0/FicusNitida1" type="MeshInstance3D"]
+position = Vector3(0.21013156, 3.3, 0.64671843)
+rotation = Vector3(0.13962634, 0.54105207, 0)
+script = ExtResource("16")
+material_override = SubResource("StandardMaterial3D_8")
+
+[node name="Limb2" parent="CinemaWalk/Bed0/FicusNitida1" type="MeshInstance3D"]
+position = Vector3(-0.27506578, 2.32, 0.19984699)
+rotation = Vector3(0.62626144, -0.9424778, 0)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("CylinderMesh_11")
+
+[node name="Leaves2" parent="CinemaWalk/Bed0/FicusNitida1" type="MeshInstance3D"]
+position = Vector3(-0.55013156, 3.04, 0.39969397)
+rotation = Vector3(0.27925268, 0.54105207, 0)
+script = ExtResource("16")
+material_override = SubResource("StandardMaterial3D_8")
+
+[node name="Limb3" parent="CinemaWalk/Bed0/FicusNitida1" type="MeshInstance3D"]
+position = Vector3(-0.27506578, 2.385, -0.19984699)
+rotation = Vector3(0.56612426, -2.1991149, 0)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("CylinderMesh_12")
+
+[node name="Leaves3" parent="CinemaWalk/Bed0/FicusNitida1" type="MeshInstance3D"]
+position = Vector3(-0.55013156, 3.17, -0.39969397)
+rotation = Vector3(0.41887902, 0.54105207, 0)
+script = ExtResource("16")
+material_override = SubResource("StandardMaterial3D_8")
+
+[node name="Limb4" parent="CinemaWalk/Bed0/FicusNitida1" type="MeshInstance3D"]
+position = Vector3(0.10506578, 2.45, -0.32335922)
+rotation = Vector3(0.51554901, 2.8274334, 0)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("CylinderMesh_13")
+
+[node name="Leaves4" parent="CinemaWalk/Bed0/FicusNitida1" type="MeshInstance3D"]
+position = Vector3(0.21013156, 3.3, -0.64671843)
+rotation = Vector3(0.55850536, 0.54105207, 0)
+script = ExtResource("16")
+material_override = SubResource("StandardMaterial3D_8")
+
+[node name="Limb5" parent="CinemaWalk/Bed0/FicusNitida1" type="MeshInstance3D"]
+position = Vector3(0, 2.73, 0)
+rotation = Vector3(0, 3.1415927, 0)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("CylinderMesh_15")
+
+[node name="Leaves5" parent="CinemaWalk/Bed0/FicusNitida1" type="MeshInstance3D"]
+position = Vector3(0, 3.86, -0)
+rotation = Vector3(0.6981317, 0.54105207, 0)
+script = ExtResource("16")
+material_override = SubResource("StandardMaterial3D_8")
+
+[node name="FicusNitida2" parent="CinemaWalk/Bed0" type="Node3D"]
+position = Vector3(138.75, 0.255, 85)
+rotation = Vector3(0, 1.6406095, 0)
+
+[node name="Trunk" parent="CinemaWalk/Bed0/FicusNitida2" type="MeshInstance3D"]
+position = Vector3(0, 1.24, 0)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("CylinderMesh_9")
+
+[node name="Body" parent="CinemaWalk/Bed0/FicusNitida2" type="StaticBody3D"]
+collision_layer = 25
+collision_mask = 0
+
+[node name="Shape" parent="CinemaWalk/Bed0/FicusNitida2/Body" type="CollisionShape3D"]
+position = Vector3(0, 1.3, 0)
+shape = SubResource("BoxShape3D_10")
+
+[node name="Limb0" parent="CinemaWalk/Bed0/FicusNitida2" type="MeshInstance3D"]
+position = Vector3(0.34, 2.45, 0)
+rotation = Vector3(0.51554901, 1.5707963, 0)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("CylinderMesh_13")
+
+[node name="Leaves0" parent="CinemaWalk/Bed0/FicusNitida2" type="MeshInstance3D"]
+position = Vector3(0.68, 3.3, 0)
+rotation = Vector3(0, 1.0821041, 0)
+script = ExtResource("16")
+material_override = SubResource("StandardMaterial3D_8")
+
+[node name="Limb1" parent="CinemaWalk/Bed0/FicusNitida2" type="MeshInstance3D"]
+position = Vector3(0.10506578, 2.32, 0.32335922)
+rotation = Vector3(0.62626144, 0.31415927, 0)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("CylinderMesh_11")
+
+[node name="Leaves1" parent="CinemaWalk/Bed0/FicusNitida2" type="MeshInstance3D"]
+position = Vector3(0.21013156, 3.04, 0.64671843)
+rotation = Vector3(0.13962634, 1.0821041, 0)
+script = ExtResource("16")
+material_override = SubResource("StandardMaterial3D_8")
+
+[node name="Limb2" parent="CinemaWalk/Bed0/FicusNitida2" type="MeshInstance3D"]
+position = Vector3(-0.27506578, 2.385, 0.19984699)
+rotation = Vector3(0.56612426, -0.9424778, 0)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("CylinderMesh_14")
+
+[node name="Leaves2" parent="CinemaWalk/Bed0/FicusNitida2" type="MeshInstance3D"]
+position = Vector3(-0.55013156, 3.17, 0.39969397)
+rotation = Vector3(0.27925268, 1.0821041, 0)
+script = ExtResource("16")
+material_override = SubResource("StandardMaterial3D_8")
+
+[node name="Limb3" parent="CinemaWalk/Bed0/FicusNitida2" type="MeshInstance3D"]
+position = Vector3(-0.27506578, 2.45, -0.19984699)
+rotation = Vector3(0.51554901, -2.1991149, 0)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("CylinderMesh_13")
+
+[node name="Leaves3" parent="CinemaWalk/Bed0/FicusNitida2" type="MeshInstance3D"]
+position = Vector3(-0.55013156, 3.3, -0.39969397)
+rotation = Vector3(0.41887902, 1.0821041, 0)
+script = ExtResource("16")
+material_override = SubResource("StandardMaterial3D_8")
+
+[node name="Limb4" parent="CinemaWalk/Bed0/FicusNitida2" type="MeshInstance3D"]
+position = Vector3(0.10506578, 2.32, -0.32335922)
+rotation = Vector3(0.62626144, 2.8274334, 0)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("CylinderMesh_11")
+
+[node name="Leaves4" parent="CinemaWalk/Bed0/FicusNitida2" type="MeshInstance3D"]
+position = Vector3(0.21013156, 3.04, -0.64671843)
+rotation = Vector3(0.55850536, 1.0821041, 0)
+script = ExtResource("16")
+material_override = SubResource("StandardMaterial3D_8")
+
+[node name="Limb5" parent="CinemaWalk/Bed0/FicusNitida2" type="MeshInstance3D"]
+position = Vector3(0, 2.73, 0)
+rotation = Vector3(0, 3.1415927, 0)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("CylinderMesh_15")
+
+[node name="Leaves5" parent="CinemaWalk/Bed0/FicusNitida2" type="MeshInstance3D"]
+position = Vector3(0, 3.86, -0)
+rotation = Vector3(0.6981317, 1.0821041, 0)
+script = ExtResource("16")
+material_override = SubResource("StandardMaterial3D_8")
+
+[node name="Seat" parent="CinemaWalk/Bed0" type="MeshInstance3D"]
+position = Vector3(133.45, 0.64, 89.93)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_16")
+
+[node name="Body" parent="CinemaWalk/Bed0/Seat" type="StaticBody3D"]
+collision_layer = 25
+collision_mask = 0
+
+[node name="Shape" parent="CinemaWalk/Bed0/Seat/Body" type="CollisionShape3D"]
+shape = SubResource("BoxShape3D_17")
+
+[node name="Leg-1" parent="CinemaWalk/Bed0" type="MeshInstance3D"]
+position = Vector3(132.72, 0.39, 89.93)
+material_override = SubResource("StandardMaterial3D_2")
+mesh = SubResource("BoxMesh_18")
+
+[node name="Leg1" parent="CinemaWalk/Bed0" type="MeshInstance3D"]
+position = Vector3(134.18, 0.39, 89.93)
+material_override = SubResource("StandardMaterial3D_2")
+mesh = SubResource("BoxMesh_18")
+
+[node name="Bed1" parent="CinemaWalk" type="Node3D"]
+
+[node name="Lawn" parent="CinemaWalk/Bed1" type="CSGPolygon3D"]
+position = Vector3(0, 0.255, 0)
+rotation = Vector3(-1.5707963, 0, 0)
+polygon = PackedVector2Array(158.65000,-80.50000, 158.78297,-80.51046, 158.91266,-80.54160, 159.03589,-80.59264, 159.14962,-80.66234, 159.25104,-80.74896, 159.33766,-80.85038, 159.40736,-80.96411, 159.45840,-81.08734, 159.48954,-81.21703, 159.50000,-81.35000, 159.50000,-88.65000, 159.48954,-88.78297, 159.45840,-88.91266, 159.40736,-89.03589, 159.33766,-89.14962, 159.25104,-89.25104, 159.14962,-89.33766, 159.03589,-89.40736, 158.91266,-89.45840, 158.78297,-89.48954, 158.65000,-89.50000, 144.45000,-89.50000, 144.31703,-89.48954, 144.18734,-89.45840, 144.06411,-89.40736, 143.95038,-89.33766, 143.84896,-89.25104, 143.76234,-89.14962, 143.69264,-89.03589, 143.64160,-88.91266, 143.61046,-88.78297, 143.60000,-88.65000, 143.60000,-81.35000, 143.61046,-81.21703, 143.64160,-81.08734, 143.69264,-80.96411, 143.76234,-80.85038, 143.84896,-80.74896, 143.95038,-80.66234, 144.06411,-80.59264, 144.18734,-80.54160, 144.31703,-80.51046, 144.45000,-80.50000)
+depth = 0.295
+material = SubResource("StandardMaterial3D_3")
+use_collision = true
+collision_layer = 25
+
+[node name="FicusNitida0" parent="CinemaWalk/Bed1" type="Node3D"]
+position = Vector3(146.25, 0.255, 85)
+rotation = Vector3(0, 2.4609142, 0)
+
+[node name="Trunk" parent="CinemaWalk/Bed1/FicusNitida0" type="MeshInstance3D"]
+position = Vector3(0, 1.24, 0)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("CylinderMesh_9")
+
+[node name="Body" parent="CinemaWalk/Bed1/FicusNitida0" type="StaticBody3D"]
+collision_layer = 25
+collision_mask = 0
+
+[node name="Shape" parent="CinemaWalk/Bed1/FicusNitida0/Body" type="CollisionShape3D"]
+position = Vector3(0, 1.3, 0)
+shape = SubResource("BoxShape3D_10")
+
+[node name="Limb0" parent="CinemaWalk/Bed1/FicusNitida0" type="MeshInstance3D"]
+position = Vector3(0.34, 2.32, 0)
+rotation = Vector3(0.62626144, 1.5707963, 0)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("CylinderMesh_11")
+
+[node name="Leaves0" parent="CinemaWalk/Bed1/FicusNitida0" type="MeshInstance3D"]
+position = Vector3(0.68, 3.04, 0)
+rotation = Vector3(0, 1.6231562, 0)
+script = ExtResource("16")
+material_override = SubResource("StandardMaterial3D_8")
+
+[node name="Limb1" parent="CinemaWalk/Bed1/FicusNitida0" type="MeshInstance3D"]
+position = Vector3(0.10506578, 2.385, 0.32335922)
+rotation = Vector3(0.56612426, 0.31415927, 0)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("CylinderMesh_12")
+
+[node name="Leaves1" parent="CinemaWalk/Bed1/FicusNitida0" type="MeshInstance3D"]
+position = Vector3(0.21013156, 3.17, 0.64671843)
+rotation = Vector3(0.13962634, 1.6231562, 0)
+script = ExtResource("16")
+material_override = SubResource("StandardMaterial3D_8")
+
+[node name="Limb2" parent="CinemaWalk/Bed1/FicusNitida0" type="MeshInstance3D"]
+position = Vector3(-0.27506578, 2.45, 0.19984699)
+rotation = Vector3(0.51554901, -0.9424778, 0)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("CylinderMesh_13")
+
+[node name="Leaves2" parent="CinemaWalk/Bed1/FicusNitida0" type="MeshInstance3D"]
+position = Vector3(-0.55013156, 3.3, 0.39969397)
+rotation = Vector3(0.27925268, 1.6231562, 0)
+script = ExtResource("16")
+material_override = SubResource("StandardMaterial3D_8")
+
+[node name="Limb3" parent="CinemaWalk/Bed1/FicusNitida0" type="MeshInstance3D"]
+position = Vector3(-0.27506578, 2.32, -0.19984699)
+rotation = Vector3(0.62626144, -2.1991149, 0)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("CylinderMesh_11")
+
+[node name="Leaves3" parent="CinemaWalk/Bed1/FicusNitida0" type="MeshInstance3D"]
+position = Vector3(-0.55013156, 3.04, -0.39969397)
+rotation = Vector3(0.41887902, 1.6231562, 0)
+script = ExtResource("16")
+material_override = SubResource("StandardMaterial3D_8")
+
+[node name="Limb4" parent="CinemaWalk/Bed1/FicusNitida0" type="MeshInstance3D"]
+position = Vector3(0.10506578, 2.385, -0.32335922)
+rotation = Vector3(0.56612426, 2.8274334, 0)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("CylinderMesh_14")
+
+[node name="Leaves4" parent="CinemaWalk/Bed1/FicusNitida0" type="MeshInstance3D"]
+position = Vector3(0.21013156, 3.17, -0.64671843)
+rotation = Vector3(0.55850536, 1.6231562, 0)
+script = ExtResource("16")
+material_override = SubResource("StandardMaterial3D_8")
+
+[node name="Limb5" parent="CinemaWalk/Bed1/FicusNitida0" type="MeshInstance3D"]
+position = Vector3(0, 2.73, 0)
+rotation = Vector3(0, 3.1415927, 0)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("CylinderMesh_15")
+
+[node name="Leaves5" parent="CinemaWalk/Bed1/FicusNitida0" type="MeshInstance3D"]
+position = Vector3(0, 3.86, -0)
+rotation = Vector3(0.6981317, 1.6231562, 0)
+script = ExtResource("16")
+material_override = SubResource("StandardMaterial3D_8")
+
+[node name="FicusNitida1" parent="CinemaWalk/Bed1" type="Node3D"]
+position = Vector3(151.55, 0.255, 85)
+rotation = Vector3(0, 3.281219, 0)
+
+[node name="Trunk" parent="CinemaWalk/Bed1/FicusNitida1" type="MeshInstance3D"]
+position = Vector3(0, 1.24, 0)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("CylinderMesh_9")
+
+[node name="Body" parent="CinemaWalk/Bed1/FicusNitida1" type="StaticBody3D"]
+collision_layer = 25
+collision_mask = 0
+
+[node name="Shape" parent="CinemaWalk/Bed1/FicusNitida1/Body" type="CollisionShape3D"]
+position = Vector3(0, 1.3, 0)
+shape = SubResource("BoxShape3D_10")
+
+[node name="Limb0" parent="CinemaWalk/Bed1/FicusNitida1" type="MeshInstance3D"]
+position = Vector3(0.34, 2.385, 0)
+rotation = Vector3(0.56612426, 1.5707963, 0)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("CylinderMesh_12")
+
+[node name="Leaves0" parent="CinemaWalk/Bed1/FicusNitida1" type="MeshInstance3D"]
+position = Vector3(0.68, 3.17, 0)
+rotation = Vector3(0, 2.1642083, 0)
+script = ExtResource("16")
+material_override = SubResource("StandardMaterial3D_8")
+
+[node name="Limb1" parent="CinemaWalk/Bed1/FicusNitida1" type="MeshInstance3D"]
+position = Vector3(0.10506578, 2.45, 0.32335922)
+rotation = Vector3(0.51554901, 0.31415927, 0)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("CylinderMesh_13")
+
+[node name="Leaves1" parent="CinemaWalk/Bed1/FicusNitida1" type="MeshInstance3D"]
+position = Vector3(0.21013156, 3.3, 0.64671843)
+rotation = Vector3(0.13962634, 2.1642083, 0)
+script = ExtResource("16")
+material_override = SubResource("StandardMaterial3D_8")
+
+[node name="Limb2" parent="CinemaWalk/Bed1/FicusNitida1" type="MeshInstance3D"]
+position = Vector3(-0.27506578, 2.32, 0.19984699)
+rotation = Vector3(0.62626144, -0.9424778, 0)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("CylinderMesh_11")
+
+[node name="Leaves2" parent="CinemaWalk/Bed1/FicusNitida1" type="MeshInstance3D"]
+position = Vector3(-0.55013156, 3.04, 0.39969397)
+rotation = Vector3(0.27925268, 2.1642083, 0)
+script = ExtResource("16")
+material_override = SubResource("StandardMaterial3D_8")
+
+[node name="Limb3" parent="CinemaWalk/Bed1/FicusNitida1" type="MeshInstance3D"]
+position = Vector3(-0.27506578, 2.385, -0.19984699)
+rotation = Vector3(0.56612426, -2.1991149, 0)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("CylinderMesh_12")
+
+[node name="Leaves3" parent="CinemaWalk/Bed1/FicusNitida1" type="MeshInstance3D"]
+position = Vector3(-0.55013156, 3.17, -0.39969397)
+rotation = Vector3(0.41887902, 2.1642083, 0)
+script = ExtResource("16")
+material_override = SubResource("StandardMaterial3D_8")
+
+[node name="Limb4" parent="CinemaWalk/Bed1/FicusNitida1" type="MeshInstance3D"]
+position = Vector3(0.10506578, 2.45, -0.32335922)
+rotation = Vector3(0.51554901, 2.8274334, 0)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("CylinderMesh_13")
+
+[node name="Leaves4" parent="CinemaWalk/Bed1/FicusNitida1" type="MeshInstance3D"]
+position = Vector3(0.21013156, 3.3, -0.64671843)
+rotation = Vector3(0.55850536, 2.1642083, 0)
+script = ExtResource("16")
+material_override = SubResource("StandardMaterial3D_8")
+
+[node name="Limb5" parent="CinemaWalk/Bed1/FicusNitida1" type="MeshInstance3D"]
+position = Vector3(0, 2.73, 0)
+rotation = Vector3(0, 3.1415927, 0)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("CylinderMesh_15")
+
+[node name="Leaves5" parent="CinemaWalk/Bed1/FicusNitida1" type="MeshInstance3D"]
+position = Vector3(0, 3.86, -0)
+rotation = Vector3(0.6981317, 2.1642083, 0)
+script = ExtResource("16")
+material_override = SubResource("StandardMaterial3D_8")
+
+[node name="FicusNitida2" parent="CinemaWalk/Bed1" type="Node3D"]
+position = Vector3(156.85, 0.255, 85)
+rotation = Vector3(0, 4.1015237, 0)
+
+[node name="Trunk" parent="CinemaWalk/Bed1/FicusNitida2" type="MeshInstance3D"]
+position = Vector3(0, 1.24, 0)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("CylinderMesh_9")
+
+[node name="Body" parent="CinemaWalk/Bed1/FicusNitida2" type="StaticBody3D"]
+collision_layer = 25
+collision_mask = 0
+
+[node name="Shape" parent="CinemaWalk/Bed1/FicusNitida2/Body" type="CollisionShape3D"]
+position = Vector3(0, 1.3, 0)
+shape = SubResource("BoxShape3D_10")
+
+[node name="Limb0" parent="CinemaWalk/Bed1/FicusNitida2" type="MeshInstance3D"]
+position = Vector3(0.34, 2.45, 0)
+rotation = Vector3(0.51554901, 1.5707963, 0)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("CylinderMesh_13")
+
+[node name="Leaves0" parent="CinemaWalk/Bed1/FicusNitida2" type="MeshInstance3D"]
+position = Vector3(0.68, 3.3, 0)
+rotation = Vector3(0, 2.7052603, 0)
+script = ExtResource("16")
+material_override = SubResource("StandardMaterial3D_8")
+
+[node name="Limb1" parent="CinemaWalk/Bed1/FicusNitida2" type="MeshInstance3D"]
+position = Vector3(0.10506578, 2.32, 0.32335922)
+rotation = Vector3(0.62626144, 0.31415927, 0)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("CylinderMesh_11")
+
+[node name="Leaves1" parent="CinemaWalk/Bed1/FicusNitida2" type="MeshInstance3D"]
+position = Vector3(0.21013156, 3.04, 0.64671843)
+rotation = Vector3(0.13962634, 2.7052603, 0)
+script = ExtResource("16")
+material_override = SubResource("StandardMaterial3D_8")
+
+[node name="Limb2" parent="CinemaWalk/Bed1/FicusNitida2" type="MeshInstance3D"]
+position = Vector3(-0.27506578, 2.385, 0.19984699)
+rotation = Vector3(0.56612426, -0.9424778, 0)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("CylinderMesh_14")
+
+[node name="Leaves2" parent="CinemaWalk/Bed1/FicusNitida2" type="MeshInstance3D"]
+position = Vector3(-0.55013156, 3.17, 0.39969397)
+rotation = Vector3(0.27925268, 2.7052603, 0)
+script = ExtResource("16")
+material_override = SubResource("StandardMaterial3D_8")
+
+[node name="Limb3" parent="CinemaWalk/Bed1/FicusNitida2" type="MeshInstance3D"]
+position = Vector3(-0.27506578, 2.45, -0.19984699)
+rotation = Vector3(0.51554901, -2.1991149, 0)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("CylinderMesh_13")
+
+[node name="Leaves3" parent="CinemaWalk/Bed1/FicusNitida2" type="MeshInstance3D"]
+position = Vector3(-0.55013156, 3.3, -0.39969397)
+rotation = Vector3(0.41887902, 2.7052603, 0)
+script = ExtResource("16")
+material_override = SubResource("StandardMaterial3D_8")
+
+[node name="Limb4" parent="CinemaWalk/Bed1/FicusNitida2" type="MeshInstance3D"]
+position = Vector3(0.10506578, 2.32, -0.32335922)
+rotation = Vector3(0.62626144, 2.8274334, 0)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("CylinderMesh_11")
+
+[node name="Leaves4" parent="CinemaWalk/Bed1/FicusNitida2" type="MeshInstance3D"]
+position = Vector3(0.21013156, 3.04, -0.64671843)
+rotation = Vector3(0.55850536, 2.7052603, 0)
+script = ExtResource("16")
+material_override = SubResource("StandardMaterial3D_8")
+
+[node name="Limb5" parent="CinemaWalk/Bed1/FicusNitida2" type="MeshInstance3D"]
+position = Vector3(0, 2.73, 0)
+rotation = Vector3(0, 3.1415927, 0)
+material_override = SubResource("StandardMaterial3D_7")
+mesh = SubResource("CylinderMesh_15")
+
+[node name="Leaves5" parent="CinemaWalk/Bed1/FicusNitida2" type="MeshInstance3D"]
+position = Vector3(0, 3.86, -0)
+rotation = Vector3(0.6981317, 2.7052603, 0)
+script = ExtResource("16")
+material_override = SubResource("StandardMaterial3D_8")
+
+[node name="Seat" parent="CinemaWalk/Bed1" type="MeshInstance3D"]
+position = Vector3(151.55, 0.64, 89.93)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = SubResource("BoxMesh_16")
+
+[node name="Body" parent="CinemaWalk/Bed1/Seat" type="StaticBody3D"]
+collision_layer = 25
+collision_mask = 0
+
+[node name="Shape" parent="CinemaWalk/Bed1/Seat/Body" type="CollisionShape3D"]
+shape = SubResource("BoxShape3D_17")
+
+[node name="Leg-1" parent="CinemaWalk/Bed1" type="MeshInstance3D"]
+position = Vector3(150.82, 0.39, 89.93)
+material_override = SubResource("StandardMaterial3D_2")
+mesh = SubResource("BoxMesh_18")
+
+[node name="Leg1" parent="CinemaWalk/Bed1" type="MeshInstance3D"]
+position = Vector3(152.28, 0.39, 89.93)
+material_override = SubResource("StandardMaterial3D_2")
+mesh = SubResource("BoxMesh_18")

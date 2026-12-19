@@ -58,6 +58,7 @@ def build(s):
 
     slab("Forecourt/Plaza",-45.5,-.5,-8,15.05,paving)
     slab("Forecourt/WestWalk",-47.15,-45.5,-8,15.05,brick)
+    s.instance("Platforms/Ends","res://scenes/world/raml/platform_ends.tscn")
     slab("Platforms/Bahri",-.5,50,-8,-1.47,brick)
     slab("Platforms/Saad",-.5,50,5.47,11.53,brick)
     for i,z in enumerate([-7.98,-1.47,5.47,11.53]):
@@ -78,6 +79,7 @@ def build(s):
     curb("Boundaries/EskandarEast",(53,-16.35),(82,-12.9),.5,.2,True)
     curb("Boundaries/HotelSide",(-103,-26.25),(-68,-22.65),.5,.2,True)
     curb("Boundaries/HotelReturn",(-103,-16.6),(-68,-13.1),.5,.2,True)
+    s.instance("Squares","res://scenes/world/raml/squares.tscn")
     for name,x1,x2,z,sign in [('BahriWest',-45,25,-27,1),('BahriEast',32,84,-27,1),
                               ('SaadWest',-45,0,28,-1),('SaadEast',9,84,28,-1),
                               ('Cecil',-103,-68,-35,1)]:
@@ -85,6 +87,8 @@ def build(s):
         slab('Walks/'+name,x1,x2,min(z,ze),max(z,ze),brick)
         curb('Curbs/'+name,(x1,ze),(x2,ze),.27,.205)
         for x,side in [(x1,'Left'),(x2,'Right')]:
+            if x==84: # The arc and return are built in squares.py.
+                continue
             zo=z-sign*11
             slab('Walks/'+name+side,x-(0 if side=='Right' else 1.6),
                  x+(0 if side=='Left' else 1.6),min(ze,zo),max(ze,zo),brick)
@@ -111,7 +115,7 @@ def build(s):
     for name,x,z,n,a in [('Plaza',-39,20.75,12,0),('Station',-5,20.75,12,0),
                          ('Saad',82,20.75,12,0),('Bahri',81,-18.8,12,0),
                          ('Hotel',-70,-27.55,11,0),('SafiyaSouth',-55.5,13.8,18,90),
-                         ('SafiyaNorth',-56,-10.1,19,90),('East',94,15,13,90),
+                         ('East',94,15,13,90),
                          ('West',94,-12,15,90),('NorthShops',28.5,-30,6,90),
                          ('SouthShops',4.5,30,8,90)]:
         zebra(name,x,z,n,a)
@@ -231,3 +235,24 @@ def overhead(s, lines, iron, wire, porcelain):
                 start=end
                 top=(x,y,z)
 
+
+
+def platform_ends(s):
+    # Both terminal platforms meet the plaza at grade on the west.
+    # Return each painted edge away from the rails at the east end.
+    brick=s.mat("Brick","df9a78",.92,pbr="paving",tile=1.65)
+    stone=s.mat("Stone","fff0d8",.82,pbr="limestone",tile=1.6)
+    black=s.mat("Tar","302f31",.83,pbr="plaster",tile=1.2)
+    for name,a,b in [("Bahri",-8.10,-1.35),("Saad",5.35,11.65)]:
+        s.group(name,(50,0,(a+b)/2))
+        half=(b-a)/2
+        def arc(side,r):
+            return [(r*sin(radians(i*9)),side*(half-.65+r*cos(radians(i*9)))) for i in range(11)]
+        def prism(key,points,material,h):
+            data=", ".join(f"{x:.6f},{-z:.6f}" for x,z in points)
+            s.node(name+"/"+key,"CSGPolygon3D",dict(polygon=f"PackedVector2Array({data})",
+                   depth=h+.04, material=material, use_collision="true",collision_layer=9),(0,h,0),(-90,0,0))
+        for side in [-1,1]:
+            prism("Return"+str(side),arc(side,.65)+arc(side,.41)[::-1],black,.207)
+        prism("Landing",arc(-1,.41)+[(.65,-half+.65),(.65,half-.65)]+arc(1,.41)[::-1],brick,.2)
+        s.box(name+"/Step",(.84,.05,0),(.38,.10,2*half-1.4),stone,collision=True)

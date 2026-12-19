@@ -1,5 +1,7 @@
 [gd_scene format=3 uid="uid://gm4tek7x0hwc"]
 
+[ext_resource type="PackedScene" path="res://scenes/world/raml/squares.tscn" id="squares"]
+[ext_resource type="PackedScene" path="res://scenes/world/raml/platform_ends.tscn" id="ends"]
 [ext_resource type="Texture2D" uid="uid://74ahd6tk050i" path="res://assets/textures/pbr/asphalt/albedo.jpg" id="1"]
 [ext_resource type="Texture2D" uid="uid://sm8w76h2u3yn" path="res://assets/textures/pbr/asphalt/rough.jpg" id="2"]
 [ext_resource type="Texture2D" uid="uid://die1mrgcbdnpe" path="res://assets/textures/pbr/asphalt/normal_gl.jpg" id="3"]
@@ -7601,18 +7603,6 @@ collision_mask = 0
 [node name="Shape" type="CollisionShape3D" parent="Walks/BahriEastLeft/Body" unique_id=869215945]
 shape = SubResource("BoxShape3D_53")
 
-[node name="BahriEastRight" type="MeshInstance3D" parent="Walks" unique_id=1892089984]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 84.8, 0.08, -31.65)
-material_override = SubResource("StandardMaterial3D_3")
-mesh = SubResource("BoxMesh_52")
-
-[node name="Body" type="StaticBody3D" parent="Walks/BahriEastRight" unique_id=438486288]
-collision_layer = 25
-collision_mask = 0
-
-[node name="Shape" type="CollisionShape3D" parent="Walks/BahriEastRight/Body" unique_id=1010455391]
-shape = SubResource("BoxShape3D_53")
-
 [node name="SaadWest" type="MeshInstance3D" parent="Walks" unique_id=2014590975]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -22.5, 0.08, 27.15)
 material_override = SubResource("StandardMaterial3D_3")
@@ -7671,18 +7661,6 @@ collision_layer = 25
 collision_mask = 0
 
 [node name="Shape" type="CollisionShape3D" parent="Walks/SaadEastLeft/Body" unique_id=1486906349]
-shape = SubResource("BoxShape3D_53")
-
-[node name="SaadEastRight" type="MeshInstance3D" parent="Walks" unique_id=816376822]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 84.8, 0.08, 32.65)
-material_override = SubResource("StandardMaterial3D_3")
-mesh = SubResource("BoxMesh_52")
-
-[node name="Body" type="StaticBody3D" parent="Walks/SaadEastRight" unique_id=233108461]
-collision_layer = 25
-collision_mask = 0
-
-[node name="Shape" type="CollisionShape3D" parent="Walks/SaadEastRight/Body" unique_id=1456392319]
 shape = SubResource("BoxShape3D_53")
 
 [node name="Cecil" type="MeshInstance3D" parent="Walks" unique_id=1946100673]
@@ -8680,87 +8658,6 @@ material_override = SubResource("StandardMaterial3D_5")
 cast_shadow = 0
 mesh = SubResource("BoxMesh_54")
 
-[node name="BahriEastRight" type="Node3D" parent="Curbs" unique_id=2055688335]
-transform = Transform3D(7.54979e-08, 0, 1, 0, 1, 0, -1, 0, 7.54979e-08, 85.6, 0, -25.3)
-
-[node name="Stone000" type="MeshInstance3D" parent="Curbs/BahriEastRight" unique_id=1058357197]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.48846155, 0.1, 0)
-material_override = SubResource("StandardMaterial3D_5")
-cast_shadow = 0
-mesh = SubResource("BoxMesh_54")
-
-[node name="Stone001" type="MeshInstance3D" parent="Curbs/BahriEastRight" unique_id=1610976170]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.4653846, 0.1, 0)
-material_override = SubResource("StandardMaterial3D_6")
-cast_shadow = 0
-mesh = SubResource("BoxMesh_54")
-
-[node name="Stone002" type="MeshInstance3D" parent="Curbs/BahriEastRight" unique_id=248150359]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.4423077, 0.1, 0)
-material_override = SubResource("StandardMaterial3D_5")
-cast_shadow = 0
-mesh = SubResource("BoxMesh_54")
-
-[node name="Stone003" type="MeshInstance3D" parent="Curbs/BahriEastRight" unique_id=1115803427]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.4192307, 0.1, 0)
-material_override = SubResource("StandardMaterial3D_6")
-cast_shadow = 0
-mesh = SubResource("BoxMesh_54")
-
-[node name="Stone004" type="MeshInstance3D" parent="Curbs/BahriEastRight" unique_id=2070791609]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.396154, 0.1, 0)
-material_override = SubResource("StandardMaterial3D_5")
-cast_shadow = 0
-mesh = SubResource("BoxMesh_54")
-
-[node name="Stone005" type="MeshInstance3D" parent="Curbs/BahriEastRight" unique_id=2014777806]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.373077, 0.1, 0)
-material_override = SubResource("StandardMaterial3D_6")
-cast_shadow = 0
-mesh = SubResource("BoxMesh_54")
-
-[node name="Stone006" type="MeshInstance3D" parent="Curbs/BahriEastRight" unique_id=953002722]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.35, 0.1, 0)
-material_override = SubResource("StandardMaterial3D_5")
-cast_shadow = 0
-mesh = SubResource("BoxMesh_54")
-
-[node name="Stone007" type="MeshInstance3D" parent="Curbs/BahriEastRight" unique_id=2014759074]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.326923, 0.1, 0)
-material_override = SubResource("StandardMaterial3D_6")
-cast_shadow = 0
-mesh = SubResource("BoxMesh_54")
-
-[node name="Stone008" type="MeshInstance3D" parent="Curbs/BahriEastRight" unique_id=833128922]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.303846, 0.1, 0)
-material_override = SubResource("StandardMaterial3D_5")
-cast_shadow = 0
-mesh = SubResource("BoxMesh_54")
-
-[node name="Stone009" type="MeshInstance3D" parent="Curbs/BahriEastRight" unique_id=1234914461]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9.280769, 0.1, 0)
-material_override = SubResource("StandardMaterial3D_6")
-cast_shadow = 0
-mesh = SubResource("BoxMesh_54")
-
-[node name="Stone010" type="MeshInstance3D" parent="Curbs/BahriEastRight" unique_id=895867212]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10.257692, 0.1, 0)
-material_override = SubResource("StandardMaterial3D_5")
-cast_shadow = 0
-mesh = SubResource("BoxMesh_54")
-
-[node name="Stone011" type="MeshInstance3D" parent="Curbs/BahriEastRight" unique_id=646577485]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11.234615, 0.1, 0)
-material_override = SubResource("StandardMaterial3D_6")
-cast_shadow = 0
-mesh = SubResource("BoxMesh_54")
-
-[node name="Stone012" type="MeshInstance3D" parent="Curbs/BahriEastRight" unique_id=1105108624]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12.211538, 0.1, 0)
-material_override = SubResource("StandardMaterial3D_5")
-cast_shadow = 0
-mesh = SubResource("BoxMesh_54")
-
 [node name="SaadWest" type="Node3D" parent="Curbs" unique_id=1917102907]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -45, 0, 26.3)
 
@@ -9707,87 +9604,6 @@ cast_shadow = 0
 mesh = SubResource("BoxMesh_54")
 
 [node name="Stone012" type="MeshInstance3D" parent="Curbs/SaadEastLeft" unique_id=1511680182]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12.211538, 0.1, 0)
-material_override = SubResource("StandardMaterial3D_5")
-cast_shadow = 0
-mesh = SubResource("BoxMesh_54")
-
-[node name="SaadEastRight" type="Node3D" parent="Curbs" unique_id=1022169712]
-transform = Transform3D(7.54979e-08, 0, -1, 0, 1, 0, 1, 0, 7.54979e-08, 85.6, 0, 26.3)
-
-[node name="Stone000" type="MeshInstance3D" parent="Curbs/SaadEastRight" unique_id=1081913338]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.48846155, 0.1, 0)
-material_override = SubResource("StandardMaterial3D_5")
-cast_shadow = 0
-mesh = SubResource("BoxMesh_54")
-
-[node name="Stone001" type="MeshInstance3D" parent="Curbs/SaadEastRight" unique_id=2045630149]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.4653846, 0.1, 0)
-material_override = SubResource("StandardMaterial3D_6")
-cast_shadow = 0
-mesh = SubResource("BoxMesh_54")
-
-[node name="Stone002" type="MeshInstance3D" parent="Curbs/SaadEastRight" unique_id=1909178492]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.4423077, 0.1, 0)
-material_override = SubResource("StandardMaterial3D_5")
-cast_shadow = 0
-mesh = SubResource("BoxMesh_54")
-
-[node name="Stone003" type="MeshInstance3D" parent="Curbs/SaadEastRight" unique_id=1453680835]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.4192307, 0.1, 0)
-material_override = SubResource("StandardMaterial3D_6")
-cast_shadow = 0
-mesh = SubResource("BoxMesh_54")
-
-[node name="Stone004" type="MeshInstance3D" parent="Curbs/SaadEastRight" unique_id=254144962]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.396154, 0.1, 0)
-material_override = SubResource("StandardMaterial3D_5")
-cast_shadow = 0
-mesh = SubResource("BoxMesh_54")
-
-[node name="Stone005" type="MeshInstance3D" parent="Curbs/SaadEastRight" unique_id=1284643508]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.373077, 0.1, 0)
-material_override = SubResource("StandardMaterial3D_6")
-cast_shadow = 0
-mesh = SubResource("BoxMesh_54")
-
-[node name="Stone006" type="MeshInstance3D" parent="Curbs/SaadEastRight" unique_id=77992220]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.35, 0.1, 0)
-material_override = SubResource("StandardMaterial3D_5")
-cast_shadow = 0
-mesh = SubResource("BoxMesh_54")
-
-[node name="Stone007" type="MeshInstance3D" parent="Curbs/SaadEastRight" unique_id=513018810]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.326923, 0.1, 0)
-material_override = SubResource("StandardMaterial3D_6")
-cast_shadow = 0
-mesh = SubResource("BoxMesh_54")
-
-[node name="Stone008" type="MeshInstance3D" parent="Curbs/SaadEastRight" unique_id=2138104959]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.303846, 0.1, 0)
-material_override = SubResource("StandardMaterial3D_5")
-cast_shadow = 0
-mesh = SubResource("BoxMesh_54")
-
-[node name="Stone009" type="MeshInstance3D" parent="Curbs/SaadEastRight" unique_id=7721991]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9.280769, 0.1, 0)
-material_override = SubResource("StandardMaterial3D_6")
-cast_shadow = 0
-mesh = SubResource("BoxMesh_54")
-
-[node name="Stone010" type="MeshInstance3D" parent="Curbs/SaadEastRight" unique_id=597890952]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10.257692, 0.1, 0)
-material_override = SubResource("StandardMaterial3D_5")
-cast_shadow = 0
-mesh = SubResource("BoxMesh_54")
-
-[node name="Stone011" type="MeshInstance3D" parent="Curbs/SaadEastRight" unique_id=1642286313]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11.234615, 0.1, 0)
-material_override = SubResource("StandardMaterial3D_6")
-cast_shadow = 0
-mesh = SubResource("BoxMesh_54")
-
-[node name="Stone012" type="MeshInstance3D" parent="Curbs/SaadEastRight" unique_id=2116425523]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12.211538, 0.1, 0)
 material_override = SubResource("StandardMaterial3D_5")
 cast_shadow = 0
@@ -11299,122 +11115,6 @@ mesh = SubResource("BoxMesh_73")
 
 [node name="Stripe17" type="MeshInstance3D" parent="Crossings/SafiyaSouth" unique_id=940890541]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 7.48)
-material_override = SubResource("StandardMaterial3D_7")
-cast_shadow = 0
-mesh = SubResource("BoxMesh_73")
-
-[node name="SafiyaNorth" type="Node3D" parent="Crossings" unique_id=466221276]
-transform = Transform3D(7.54979e-08, 0, 1, 0, 1, 0, -1, 0, 7.54979e-08, -56, 0.008, -10.1)
-
-[node name="Stripe00" type="MeshInstance3D" parent="Crossings/SafiyaNorth" unique_id=1788819619]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -7.92)
-material_override = SubResource("StandardMaterial3D_7")
-cast_shadow = 0
-mesh = SubResource("BoxMesh_73")
-
-[node name="Stripe01" type="MeshInstance3D" parent="Crossings/SafiyaNorth" unique_id=885601976]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -7.04)
-material_override = SubResource("StandardMaterial3D_7")
-cast_shadow = 0
-mesh = SubResource("BoxMesh_73")
-
-[node name="Stripe02" type="MeshInstance3D" parent="Crossings/SafiyaNorth" unique_id=1382833809]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -6.16)
-material_override = SubResource("StandardMaterial3D_7")
-cast_shadow = 0
-mesh = SubResource("BoxMesh_73")
-
-[node name="Stripe03" type="MeshInstance3D" parent="Crossings/SafiyaNorth" unique_id=219380975]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -5.28)
-material_override = SubResource("StandardMaterial3D_7")
-cast_shadow = 0
-mesh = SubResource("BoxMesh_73")
-
-[node name="Stripe04" type="MeshInstance3D" parent="Crossings/SafiyaNorth" unique_id=891077650]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -4.4)
-material_override = SubResource("StandardMaterial3D_7")
-cast_shadow = 0
-mesh = SubResource("BoxMesh_73")
-
-[node name="Stripe05" type="MeshInstance3D" parent="Crossings/SafiyaNorth" unique_id=1573571374]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -3.52)
-material_override = SubResource("StandardMaterial3D_7")
-cast_shadow = 0
-mesh = SubResource("BoxMesh_73")
-
-[node name="Stripe06" type="MeshInstance3D" parent="Crossings/SafiyaNorth" unique_id=193751154]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -2.64)
-material_override = SubResource("StandardMaterial3D_7")
-cast_shadow = 0
-mesh = SubResource("BoxMesh_73")
-
-[node name="Stripe07" type="MeshInstance3D" parent="Crossings/SafiyaNorth" unique_id=1846856487]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -1.76)
-material_override = SubResource("StandardMaterial3D_7")
-cast_shadow = 0
-mesh = SubResource("BoxMesh_73")
-
-[node name="Stripe08" type="MeshInstance3D" parent="Crossings/SafiyaNorth" unique_id=2111881791]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.88)
-material_override = SubResource("StandardMaterial3D_7")
-cast_shadow = 0
-mesh = SubResource("BoxMesh_73")
-
-[node name="Stripe09" type="MeshInstance3D" parent="Crossings/SafiyaNorth" unique_id=1476505333]
-material_override = SubResource("StandardMaterial3D_7")
-cast_shadow = 0
-mesh = SubResource("BoxMesh_73")
-
-[node name="Stripe10" type="MeshInstance3D" parent="Crossings/SafiyaNorth" unique_id=1117289009]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.88)
-material_override = SubResource("StandardMaterial3D_7")
-cast_shadow = 0
-mesh = SubResource("BoxMesh_73")
-
-[node name="Stripe11" type="MeshInstance3D" parent="Crossings/SafiyaNorth" unique_id=833703726]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 1.76)
-material_override = SubResource("StandardMaterial3D_7")
-cast_shadow = 0
-mesh = SubResource("BoxMesh_73")
-
-[node name="Stripe12" type="MeshInstance3D" parent="Crossings/SafiyaNorth" unique_id=1435665874]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 2.64)
-material_override = SubResource("StandardMaterial3D_7")
-cast_shadow = 0
-mesh = SubResource("BoxMesh_73")
-
-[node name="Stripe13" type="MeshInstance3D" parent="Crossings/SafiyaNorth" unique_id=882153079]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 3.52)
-material_override = SubResource("StandardMaterial3D_7")
-cast_shadow = 0
-mesh = SubResource("BoxMesh_73")
-
-[node name="Stripe14" type="MeshInstance3D" parent="Crossings/SafiyaNorth" unique_id=2006313718]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 4.4)
-material_override = SubResource("StandardMaterial3D_7")
-cast_shadow = 0
-mesh = SubResource("BoxMesh_73")
-
-[node name="Stripe15" type="MeshInstance3D" parent="Crossings/SafiyaNorth" unique_id=637234579]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 5.28)
-material_override = SubResource("StandardMaterial3D_7")
-cast_shadow = 0
-mesh = SubResource("BoxMesh_73")
-
-[node name="Stripe16" type="MeshInstance3D" parent="Crossings/SafiyaNorth" unique_id=1991287668]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 6.16)
-material_override = SubResource("StandardMaterial3D_7")
-cast_shadow = 0
-mesh = SubResource("BoxMesh_73")
-
-[node name="Stripe17" type="MeshInstance3D" parent="Crossings/SafiyaNorth" unique_id=1368866735]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 7.04)
-material_override = SubResource("StandardMaterial3D_7")
-cast_shadow = 0
-mesh = SubResource("BoxMesh_73")
-
-[node name="Stripe18" type="MeshInstance3D" parent="Crossings/SafiyaNorth" unique_id=237844937]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 7.92)
 material_override = SubResource("StandardMaterial3D_7")
 cast_shadow = 0
 mesh = SubResource("BoxMesh_73")
@@ -22115,3 +21815,7 @@ material_override = SubResource("StandardMaterial3D_8")
 cast_shadow = 0
 visibility_range_end = 155.0
 mesh = SubResource("CylinderMesh_378")
+
+[node name="Ends" parent="Platforms" instance=ExtResource("ends")]
+
+[node name="Squares" parent="." instance=ExtResource("squares")]

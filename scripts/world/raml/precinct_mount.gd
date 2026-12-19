@@ -35,6 +35,10 @@ static func _roads_outside(roads: Array) -> Array:
 	var outline := PackedVector2Array([FOOTPRINT.position, Vector2(110,-39),
 			FOOTPRINT.end, Vector2(-108,41)])
 	for road: Dictionary in roads:
+		# This spur runs under Little Venice and left an isolated curb in
+		# the junction. The pedestrian square now connects both frontages.
+		if road.road_id == "rd_178125342_0":
+			continue
 		var points := PackedVector2Array()
 		for point: Array in road.points_xyz:
 			points.append(_local(point))
@@ -63,9 +67,28 @@ static func mount(segment: Node3D, geo: Dictionary, placements: Dictionary) -> b
 	geo.tracks = []
 	geo.roads = _roads_outside(geo.roads)
 	geo.buildings = geo.buildings.filter(_old_building)
+	# Trim the overlapping background block at the landmark party wall.
+	for building: Dictionary in geo.buildings:
+		if building.building_id == "bldg_1135526849":
+			var outline := PackedVector2Array()
+			for pt: Array in building.polygon_xz:
+				outline.append(_local(pt))
+			var cuts := Geometry2D.clip_polygons(outline,PackedVector2Array([
+				Vector2(100,-76),Vector2(144,-76),Vector2(144,-25),Vector2(100,-25)]))
+			if cuts.size()==1:
+				building.polygon_xz = []
+				for pt: Vector2 in cuts[0]:
+					var p := _world(pt.x,0,pt.y)
+					building.polygon_xz.append([p[0],p[2]])
 	var remaining := []
 	for landmark: Dictionary in geo.landmarks:
 		match landmark.landmark_id:
+			"cinema_radio_facade":
+				# Keep the 35.6 x 52.6 m block parallel to the Raml grid,
+				# behind the south curb and east of the oblique cross street.
+				var center := _world(144, 0, 51)
+				landmark.origin_xz = [center[0],center[2]]
+				landmark.rotation_y_deg = HEADING
 			"raml_station_terminal", "cecil_hotel_arcade":
 				continue
 			"little_venice_corner":
