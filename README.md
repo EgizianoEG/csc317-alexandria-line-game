@@ -1,85 +1,29 @@
-# Alexandria Line: A Tram Driving Game
+# Alexandria Line
 
-**Course:** CSC317 Computer Graphics & Visualization — Project Proposal & Repository  
-**Team:**
-- Toqa Mohsen (`320210197`)
-- Abdulrahman Salem (`320240133`)
+Drive a three-car blue tram from Mahatet El Raml through Qaed Ibrahim to Azarita in Alexandria, Egypt. Choose a departure rail, line up the switches, stop accurately and board passengers. After a win, keep driving without a timetable.
 
-**Proposal Document:** [`docs/Alexandria Line Project Proposal-1.pdf`](docs/Alexandria%20Line%20Project%20Proposal-1.pdf)
+![Raml departure menu showing the three trams](docs/tram_preview/rail_selection.jpg)
 
----
+## First trip
 
-## 1. Game Description
+1. Open [project.godot](project.godot) in **Godot 4.8 Standard** and wait for the first import. The playable world is included. Blender, Python and map generation are optional for playing.
+2. Press **F5**. Select **Rail 1 · Tram 174**, then **Start driving**. Leave Q and E untouched for the direct Bahri service.
+3. Press **O**, wait for the boarding message, then press **O** again. Hold **W** once the doors close. Use **S** to brake.
+4. Aim for **0 m** on the station display and stop fully. Board at Qaed Ibrahim before continuing to Azarita. Aim for at least **140 points**.
+5. Choose **Keep driving** after winning. At the end of the line, close the doors and press **R** while stopped to drive from the other cab.
 
-**Alexandria Line** is a 3D tram driving game set in Alexandria, Egypt. The player is the driver of a city tram and must run a timetable along a stretch of the real route—accelerating smoothly, braking in time, opening the doors at each station, and stopping accurately at the platform.
+## Guides
 
-The route and surroundings are generated from real **OpenStreetMap** data, so the streets, buildings, and seafront follow the actual city. The game is a calm, skill-based driving challenge, scored on **punctuality**, **stopping accuracy**, and **passenger comfort**.
+- [Driving, controls, routes and scoring](docs/DRIVING.md)
+- [Development, verification and troubleshooting](docs/DEVELOPMENT.md)
+- [Raml editing](docs/RAML_EDITING.md) and [Qaed Ibrahim and Azarita editing](docs/EAST_EDITING.md)
+- [Map generation workflow](docs/MAP_GENERATION_E2E_WORKFLOW.md) and [asset credits](docs/CREDITS.md)
 
-Rather than building the entire network, the playable scope focuses on a **3 to 5 km** segment with **4 or 5 stations**.
+## Project and contributors
 
----
+CSC317 Computer Graphics & Visualization · [Original proposal](docs/Alexandria%20Line%20Project%20Proposal-1.pdf)
 
-## 2. Proposed Features
+- **Toqa Mohsen** (320210197) authored the driving, door, game rule, HUD and horn foundation in commit `d95e6ca`.
+- **Abdulrahman Salem** (320240133) developed the world, integrated the tram systems and extended the playable route.
 
-| Course Requirement | How the Game Covers It |
-| :--- | :--- |
-| **3D World** | A strip of the city 100 to 200 metres either side of the track, generated from OpenStreetMap, with hand-placed stations and landmarks |
-| **Camera** | Driver's cab view with mouse look, plus a chase camera and an orbit view toggle |
-| **Lighting** | Directional sun with a day-to-evening cycle, tram headlights and cab lights, and station lamps at night |
-| **Textures and Materials** | Textured tram body, rails, platforms, and building facades, plus glass with a transparent material |
-| **User Interaction** | Keyboard throttle and brake, mouse look, click to open doors, and key presses for horn and camera switching |
-| **Animation** | Moving tram along a curve, sliding doors, changing signals, and moving traffic and pedestrians |
-| **Game Mechanics** | Run a timetable, stop accurately at every station, and finish with a high score |
-
----
-
-## 3. Tools and Technologies
-
-- **Game Engine:** Godot 4.x with the **Compatibility (OpenGL)** renderer (subject to change)
-- **Language:** GDScript, plus Godot's shader language for small visual effects
-- **Map Data:** OpenStreetMap, imported with an existing Godot importer (such as `3D-OSM-GODOT` or `Osmundi`) and cleaned up by hand (building heights and track alignment corrected manually)
-- **Version Control:** Git and GitHub
-- **3D & Texture Assets:** Primitive meshes, free CC0 low-poly models (Kenney, Quaternius), free textures, and Blender for the tram model and small edits *(all third-party assets will be credited in the final report)*
-- **Audio:** Free sound effects for the tram, bell, doors, and city ambience
-
----
-
-## 4. Project Structure
-
-```text
-csc317-alexandria-line-game/
-├── project.godot          # Godot 4 project configuration (GL Compatibility)
-├── icon.svg               # Project icon
-├── README.md              # Project overview and documentation
-├── docs/                  # Proposal and course documentation
-├── addons/                # Godot plugins (e.g., OSM importers)
-├── assets/
-│   ├── audio/             # Tram, bell, door, and ambience SFX
-│   ├── map_data/          # OpenStreetMap (.osm) exports and city data
-│   ├── models/            # 3D models (tram, stations, buildings, props)
-│   └── textures/          # Materials and surface textures
-├── scenes/
-│   ├── main.tscn          # Root entry scene
-│   ├── tram/              # Tram, cab, and door scenes
-│   ├── ui/                # HUD, timetable, and scoring UI
-│   └── world/             # Track, stations, lighting, and city strip
-├── scripts/
-│   ├── main.gd            # Main scene controller
-│   ├── tram/              # Throttle, braking, curve movement, cameras
-│   ├── ui/                # Timetable, score, and HUD logic
-│   └── world/             # Day-evening cycle, signals, traffic/pedestrians
-└── shaders/               # Custom Godot shaders for visual effects
-```
-
----
-
-## 5. Getting Started
-
-1. Install **Godot 4.x** (Standard GDScript version).
-2. Clone this repository:
-   ```bash
-   git clone <repository-url>
-   cd csc317-alexandria-line-game
-   ```
-3. Open **Godot 4**, click **Import**, and select `project.godot` in the repository root.
-4. Run the project (`F5`) to launch `res://scenes/main.tscn`.
+The current prototype covers three stops. Passenger spaces are intentionally empty. The cab and vehicle meshes are procedural, and derailments are represented by a stopped tram and a result screen.

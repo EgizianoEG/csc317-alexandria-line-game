@@ -8,7 +8,7 @@ The pre-villa [compact audit](east_views/compact.json) peaked at 1,397 draws and
 
 The preview shares repeated parts, batches paving by finish and area, and combines sidewalk collision surfaces. Small details use shorter visibility distances. Cars, fences and fig crowns switch to simpler versions around 62 m from their group center. Sun shadows use two splits over 100 m. Play is capped at 40 FPS. This limits workload when the machine can exceed 40 FPS. Source meshes retain their detail.
 
-Open [main.tscn](../scenes/main.tscn) to drive the preview. F2 jumps to the Qaaed Ibrahim approach and F3 to Azarita. Use 1, 2 and 3 for cab, chase and orbit views. T toggles day and evening. W and S adjust speed through zero. Space stops. The preview follows the continuous Bahri route between Raml and Azarita in both directions, stopping at the outer ends. The turnaround and branching switches are outside this route.
+Open [main.tscn](../scenes/main.tscn) and press F5. See the [driving guide](DRIVING.md) for the three departure rails, junction choices, loop and cab reversal. The [developer guide](DEVELOPMENT.md) covers the runtime node tree and independent verification suites.
 
 ## Scene guide
 
@@ -37,11 +37,11 @@ Street curves stop at openings. An edit that changes a junction also needs a che
 
 ### Change the tracks or station locations
 
-From Qaaed toward Shatby, the order is **Qibly at Dental College → Champollion → Bahri**. The approved order supersedes the old 157 m spacing. The compiler now measures along each track from its own anchor. Azarita centers are provisionally 36 m from the crossing on opposite sides. Both Azarita decks are 48 × 2.8 m. Qaaed has one Bahri stop between the loop palms and the through track. The 21 m boarding edge uses metres 70–91 of the modeled track. Its ends recede up to 6.7 cm for tram clearance. The apron curves toward the island. The entire turnaround is embedded in asphalt. There is no crossing at this stop.
+From Qaaed toward Shatby, the order is **Qibly at Dental College → Champollion → Bahri**. The approved order supersedes the old 157 m spacing. The compiler now measures along each track from its own anchor. Azarita centers are provisionally 36 m from the crossing on opposite sides. Both Azarita decks are 48 × 2.8 m. Qaaed has one Bahri stop between the loop palms and the through track. The original 21 m anchor is retained in compiled placements. The authored boarding edge extends to 41.4 m toward the loop throat. The main controller adjusts the station sensor to match. The apron curves toward the island. The entire turnaround is embedded in asphalt. There is no crossing at this stop.
 
 Edit the curved coping, landing and two steps under Platform/WestEnd and Platform/EastEnd at Qaaed and Azarita. Raml has a single lower tread at the open end of each platform in [platform_ends.tscn](../scenes/world/raml/platform_ends.tscn). Its west end meets the plaza at grade.
 
-Use [compile_map.py](../tools/map_compiler/compile_map.py) for persistent stop locations. The [mount code](../scripts/world/east/mount.gd) reads the compiled centers and normals. Qaaed has one detection volume and Azarita has two. Treat the street origin and track origin separately. Street coordinates start at world (349.392, 4.166, −215.122) and follow the Bahri tangent. Rail paths use map X/Z at a base altitude of 4.166 m.
+Use [compile_map.py](../tools/map_compiler/compile_map.py) for persistent stop locations. The [mount code](../scripts/world/east/mount.gd) reads the compiled centers and normals. Qaaed has one detection volume. Azarita uses one active sensor that follows the selected platform. Treat the street origin and track origin separately. Street coordinates start at world (349.392, 4.166, −215.122) and follow the Bahri tangent. Rail paths use map X/Z at a base altitude of 4.166 m.
 
 At crossings, rail heads sit flush with the asphalt apart from a small rendering offset. Between station curbs and fences, the rails rise to 4.255 m over exposed sleepers. Azarita has vegetation between the rails. Adjust a Tie child’s Sleeper for individual offsets. Wire offsets move individual contact points. Check supports under Power, junctions, platforms and road heights after rail edits. Keep both sides of segment joins aligned. A map compile alone does not rewrite the authored curves.
 

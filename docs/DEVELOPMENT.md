@@ -1,0 +1,83 @@
+# Development and validation
+
+## Set up the project
+
+Use Godot 4.8 Standard. The checked-in project uses Forward Plus and caps play at 40 FPS. Open the repository containing `project.godot`. On the development PC this is `H:\Development\csc317-alexandria-line-game`. A checkout anywhere else works with the same relative paths.
+
+For CLI work, open PowerShell 7 in the project root. Install Python 3 for the map checks. Copy `.env.example` to `.env` if you want local tool paths. Keep this local file out of Git. Set the console executable explicitly or read it from your local configuration.
+
+```powershell
+$godot = ((Get-Content .env | Select-String '^GODOT_CONSOLE_BIN=').Line -split '=',2)[1]
+& $godot --headless --editor --path . --quit
+& $godot --path .
+```
+
+For a lower-cost rendering check use `& $godot --path . --rendering-method gl_compatibility --windowed --resolution 1280x720`. Godot may report unsupported Forward Plus effects in this mode. Record the renderer, resolution and hardware when comparing FPS.
+
+## Where changes belong
+
+| Responsibility | Files |
+| --- | --- |
+| Boot, menu pause, train selection, cameras and station events | [scenes/main.tscn](../scenes/main.tscn), [scripts/main.gd](../scripts/main.gd) |
+| Vehicle geometry, fleet assembly and crossover meshes | [scripts/procedural](../scripts/procedural) |
+| Movement, routing, doors, station detection body and horn | [scripts/tram](../scripts/tram) |
+| Departure controls, HUD, scoring and result overlays | [scripts/ui](../scripts/ui) |
+| Authored maps and shared resources | [scenes/world](../scenes/world), [assets/models/world](../assets/models/world) |
+| Segment generation and map validation | [scripts/world/gen](../scripts/world/gen), [tools/map_compiler](../tools/map_compiler) |
+| Compact gameplay bake and regression tests | [tools/east](../tools/east) |
+
+### Lifecycle
+
+1. The main scene loads the compact world, indexes track paths, builds three interactive cars and positions the two parked sets. The menu pauses the tree before the timetable advances.
+2. Starting a departure exchanges the active and parked representations. The selected bay becomes the route origin. The occupancy table protects the other two tracks. The Raml station sensor follows the chosen track.
+3. The driver advances the consist along the directed blocks in `rail_network.gd`. Positive IDs follow authored curves and negative IDs traverse them backwards. The occupied spans remain available until the last car clears the points. The renderer samples the same crossover geometry.
+4. The bogies follow rail height. The car bodies stay level at 4.255 m. The middle car carries the station detector. Its events reach the controller, which updates doors, score and HUD. Every doorway has two hinged pairs.
+5. The result screen pauses the tree. A win permits free driving. The driver can recover from a free-drive impact with the turnout request cleared. Play again reloads the scene.
+
+Inspect the **Remote** scene tree during F5. Look under `FrontCar`, `MiddleCar`, `RearCar`, `TramDriver`, `DrivingHUD`, `FoldingDoors` under the front car, and `StationDetector` under the middle car. The cab camera moves to the active cab when R is pressed. Keep node paths synchronized with gameplay tests and the visual audit.
+
+## Edit and rebuild
+
+For a driving rule, edit the appropriate script and run the gameplay suite. For a car body change, edit the procedural car builder. Keep door hinges, wheel positions, cab eyes, coupler offsets and collision limits consistent. Runtime-generated car parts are recreated on launch.
+
+For streets, platforms and buildings, open only the relevant editable source scenes. Follow [Raml editing](RAML_EDITING.md) and [Eastern editing](EAST_EDITING.md) for object pivots and Blender publishing. The source world is much heavier than the playable snapshot. Save individual scene edits before rebaking. Seed tools with `--publish` can replace manual work.
+
+If segment inputs or mounts changed, regenerate the affected wrappers first. This example regenerates all three. Omit this first command for a simple source-mesh rebake.
+
+```powershell
+& $godot --headless --path . --script res://scripts/world/gen/build_segment.gd -- --all --build-world
+& $godot --headless --path . --script res://tools/east/bake_preview.gd
+git status --short
+```
+
+Review changes to generated resources and the three `.scn` files under `scenes/world/preview`. Keep the corresponding source changes alongside them. Avoid hand-editing the binary snapshots. The [map generation workflow](MAP_GENERATION_E2E_WORKFLOW.md) covers the upstream data pipeline.
+
+Qaed Ibrahim has one 41.4 m Bahri boarding edge. The source generator extends the platform toward the loop throat. The runtime controller adjusts the detection volume from the original placement anchor. Keep these synchronized when moving the platform. The two Azarita decks share a runtime sensor that follows the served track.
+
+## Verify separately
+
+Run these commands in PowerShell from the project root. The script uses a fresh Godot process for each check.
+
+```powershell
+./tools/verify.ps1 -Godot $godot -Suite Editor
+./tools/verify.ps1 -Godot $godot -Suite Gameplay
+git diff --check
+```
+
+The editor suite imports the project, boots the main scene, parses the visual audit, loads the scripts under `scripts/` and `tools/`, checks key runtime node paths and runs the compiled-map verifier. Gameplay runs the station inspection, preview clearance sweep, network cases, turnout cases, departure selection and free-drive recovery. A warning, error, nonzero exit or missing success message fails verification. For an individual check, for example, run `& $godot --headless --path . --script res://tools/east/network_check.gd`.
+
+### Manual release check
+
+- At 960 × 540 and the intended demo resolution, confirm that all three selections and both buttons fit. Wait before starting and check the timetable remains paused.
+- Drive each departure, inspect opening doors and check the opposite side stays shut. Reopen within 20 seconds to check the cooldown.
+- Check the Raml crossover, Qaed loop and both Azarita transitions in cab and external views. Check that the train stays level, follows the rails and clears fences. Repeat with the opposite cab.
+- Check a successful run, an invalid turn and a parked-tram impact. Repeat the incident in free drive and verify that resuming works.
+- Capture FPS in the densest view. Headless clearance and memory measurements do not establish rendering performance. The optional rendered audit in `scripts/world/qa/render_qa_views.gd` writes screenshots and QA reports. Review the resulting Git diff before committing.
+
+## Troubleshooting and handoff
+
+- **Missing classes or dependencies** — finish the editor import first. Check the first parser error, then the path and the paired `.gd.uid` file.
+- **Old map still visible** — confirm the source scene was saved and the compact world rebaked in the correct checkout.
+- **Cannot accelerate** — wait for the doors to close fully, check the active cab and dismiss the menu or result screen.
+- **Shutdown leaks after an add-on update** — run `& $godot --headless --editor --path . --quit --verbose`. The local road generator changes make the connection helper reference counted and give lane-divider nodes a parent. Recheck those fixes when upgrading the add-on.
+- **Before sharing** — keep generated caches, private tool paths and scratch renders out of commits. Review `git status -sb` and `git diff --cached --stat`. Preserve the original history of Toqa Mohsen's commit with `git merge-base --is-ancestor d95e6ca main` (exit code 0). Avoid squashing away that commit when publishing.
