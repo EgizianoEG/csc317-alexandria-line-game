@@ -36,6 +36,14 @@ For a lower-cost rendering check use `& $godot --path . --rendering-method gl_co
 
 Inspect the **Remote** scene tree during F5. Look under `FrontCar`, `MiddleCar`, `RearCar`, `TramDriver`, `DrivingHUD`, `FoldingDoors` under the front car, and `StationDetector` under the middle car. The cab camera moves to the active cab when R is pressed. Keep node paths synchronized with gameplay tests and the visual audit.
 
+## Tram sound
+
+[TramAudio](../scripts/tram/tram_audio.gd) mixes continuous motion layers with positional impacts on the six bogies. It uses the occupied track spans for actual junctions. The door controller signals movement and final position separately so the latch follows the panels even after a reversal.
+
+Six stereo WAVs in `docs/references/audios/` supply the double horn, door closing and latch, two junction impacts, wheel rumble, braking and cab motor tone. The renderer trims, filters and downmixes the recordings. It crossfades the loops and adds harmonics to the cab sample. The motor follows a 205–384 Hz reference range across playable speeds. The speed mapping is approximate because the recording has no speed telemetry. Door opening and the bell use synthesis. The brake loop uses the final 7.86 to 9.10 second section to skip the earlier horn.
+
+Run `python -B tools/audio/render_tram.py` from the project root with the six source WAVs present, then let Godot reimport the results. The renderer uses the Python standard library. Playback uses only the rendered files in `assets/audio/tram/`. Run `tools/east/audio_check.gd` in the gameplay suite and listen in both cabs and exterior views after mixing changes.
+
 ## Edit and rebuild
 
 For a driving rule, edit the appropriate script and run the gameplay suite. For a car body change, edit the procedural car builder. Keep door hinges, wheel positions, cab eyes, coupler offsets and collision limits consistent. Runtime-generated car parts are recreated on launch.
@@ -64,7 +72,7 @@ Run these commands in PowerShell from the project root. The script uses a fresh 
 git diff --check
 ```
 
-The editor suite imports the project, boots the main scene, parses the visual audit, loads the scripts under `scripts/` and `tools/`, checks key runtime node paths and runs the compiled-map verifier. Gameplay runs the station inspection, preview clearance sweep, network cases, turnout cases, departure selection and free-drive recovery. A warning, error, nonzero exit or missing success message fails verification. For an individual check, for example, run `& $godot --headless --path . --script res://tools/east/network_check.gd`.
+The editor suite imports the project, boots the main scene, parses the visual audit, loads the scripts under `scripts/` and `tools/`, checks key runtime node paths and runs the compiled-map verifier. Gameplay runs the station inspection, preview clearance sweep, network cases, turnout cases, departure selection, tram audio and free-drive recovery. A warning, error, nonzero exit or missing success message fails verification. For an individual check, for example, run `& $godot --headless --path . --script res://tools/east/network_check.gd`.
 
 ### Manual release check
 

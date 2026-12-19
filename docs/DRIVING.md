@@ -23,7 +23,7 @@ Qaed Ibrahim has one Bahri platform. Qibly bypasses it, so take Bahri for the sc
 | Q / Left, E / Right | Queue left or right for the next junction. Repeat the same input to cancel. |
 | R | Change to the opposite cab and reverse travel direction while stopped with doors closed. Clears a queued turn. |
 | Mouse, Home | Look around from the fixed seat and recenter the view. |
-| Left click | Sound the horn. |
+| Left click / B | Sound the horn / ring the bell. |
 | Esc | Release or recapture the mouse. |
 | C or 1 / 2 / 3 | Cycle cameras or select cab, chase or orbit. |
 | P | Toggle perspective and orthographic projection. |
@@ -31,6 +31,10 @@ Qaed Ibrahim has one Bahri platform. Qibly bypasses it, so take Bahri for the sc
 | F1 / F2 / F3 | Developer shortcuts to the departure, mosque approach or Azarita approach. They do not reset the score or timetable. |
 
 ![Folding panels, central rail and boarding steps](tram_preview/doors.jpg)
+
+## Listen from the cab
+
+Hold W to hear the electric motor rise in pitch. Release it to coast and listen for the wheels. Brake with S to hear the brake shoes. A sharper clatter follows each bogie over the points. The folding doors hiss while moving and click when fully closed.
 
 ## Read the line
 
