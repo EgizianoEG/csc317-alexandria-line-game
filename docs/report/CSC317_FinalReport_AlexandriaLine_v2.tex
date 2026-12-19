@@ -1,0 +1,370 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=18mm,top=16mm,bottom=16mm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{graphicx}
+\usepackage{xcolor}
+\usepackage{helvet}
+\usepackage{amsmath}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{array}
+\usepackage{colortbl}
+\usepackage{enumitem}
+\usepackage{microtype}
+\usepackage{lastpage}
+
+\renewcommand{\familydefault}{\sfdefault}
+
+% Palette: Alexandria Tram Blue, Maritime Navy, Mediterranean Sand
+\definecolor{navy}{HTML}{102F4A}
+\definecolor{blue}{HTML}{005CA1}
+\definecolor{sand}{HTML}{D99427}
+\definecolor{ink}{HTML}{22313F}
+\definecolor{muted}{HTML}{526577}
+\definecolor{tint}{HTML}{F3F7FA}
+\definecolor{rulegray}{HTML}{D5E0EA}
+
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{4.5pt}
+\linespread{1.15}
+\setlist[itemize]{leftmargin=1.3em, itemsep=2.5pt, topsep=2pt, parsep=0pt}
+
+% Typography & layout helpers
+\newcommand{\code}[1]{\texttt{\small\color{navy}#1}}
+\newcommand{\key}[1]{{\setlength{\fboxsep}{1.5pt}\colorbox{tint}{\ttfamily\footnotesize\bfseries\color{navy}#1}}}
+
+\newcommand{\start}[2]{%
+  \noindent{\color{blue}\footnotesize\bfseries CSC317 \quad / \quad #1\hfill ALEXANDRIA LINE}\par
+  \vspace{-2pt}{\color{sand}\rule{\linewidth}{1.5pt}}\par\vspace{5pt}%
+  {\raggedright\color{navy}\fontsize{22}{25}\selectfont\bfseries #2\par}\vspace{4pt}%
+}
+
+\newcommand{\sub}[1]{%
+  \par\vspace{6pt}%
+  {\raggedright\color{blue}\normalsize\bfseries #1\par}%
+  \nopagebreak\vspace{1pt}%
+}
+
+\newcommand{\stephdr}[2]{%
+  \par\vspace{4pt}%
+  {\raggedright\colorbox{blue}{\strut\color{white}\footnotesize\bfseries\,#1\,}\hspace{6pt}%
+   {\color{navy}\normalsize\bfseries #2}\par}%
+  \nopagebreak\vspace{1.5pt}%
+}
+
+\newcommand{\pic}[2]{%
+  \par\vspace{2pt}%
+  \noindent\includegraphics[width=\linewidth]{../#1.jpg}\par
+  \vspace{2pt}%
+  {\raggedright\footnotesize\itshape\color{muted}#2\par}%
+  \vspace{2pt}%
+}
+
+\newcommand{\pair}[3]{%
+  \par\vspace{2pt}%
+  \noindent\includegraphics[width=.49\linewidth]{../#1.jpg}\hfill
+  \includegraphics[width=.49\linewidth]{../#2.jpg}\par
+  \vspace{2pt}%
+  {\raggedright\footnotesize\itshape\color{muted}#3\par}%
+  \vspace{2pt}%
+}
+
+\newcommand{\callout}[1]{%
+  \par\vspace{3pt}%
+  \noindent\colorbox{tint}{%
+    \begin{minipage}{\dimexpr\linewidth-2\fboxsep\relax}%
+      \vspace{2pt}#1\vspace{2pt}%
+    \end{minipage}%
+  }\par\vspace{3pt}%
+}
+
+\newcommand{\finish}[1]{%
+  \vfill
+  {\color{rulegray}\rule{\linewidth}{0.7pt}}\par\vspace{-2pt}
+  {\footnotesize\color{muted}#1\hfill\textbf{\color{navy}\thepage\ /\ \pageref{LastPage}}}%
+  \newpage
+}
+
+\newcolumntype{L}[1]{>{\raggedright\arraybackslash}p{#1}}
+\newcolumntype{Y}{>{\raggedright\arraybackslash}X}
+
+\begin{document}
+\color{ink}
+
+% =========================================================================
+% PAGE 1: COVER
+% =========================================================================
+{\footnotesize\bfseries\color{blue} CSC317 \quad / \quad COMPUTER GRAPHICS \& VISUALIZATION \hfill FINAL REPORT\par}
+\vspace{-2pt}{\color{sand}\rule{\linewidth}{1.5pt}}\par\vspace{8mm}
+
+{\raggedright\fontsize{38}{42}\selectfont\color{navy}\bfseries Alexandria Line\par}
+\vspace{2pt}
+{\raggedright\large\color{muted} A 3D tram driving game set in Alexandria, Egypt\par}
+
+\vspace{6mm}
+\noindent\includegraphics[width=\linewidth]{../tram_preview/exterior.jpg}\par
+\vspace{5mm}
+
+{\raggedright\large\bfseries\color{blue} Mahatet El Raml \quad $\to$ \quad Qaed Ibrahim \quad $\to$ \quad Azarita\par}
+\vspace{2pt}
+Drive a three-car blue tram through Alexandria. Pick a departure rail at Raml, stop beside the mosque, and reach Azarita on time. At every station, you have to judge braking distance, speed, and where the platform ends.
+
+\vspace{6mm}
+\callout{%
+  {\footnotesize\bfseries\color{blue} PROJECT TEAM}\par\vspace{4pt}
+  \renewcommand{\arraystretch}{1.25}
+  \begin{tabularx}{\linewidth}{@{}Y r@{}}
+    \textbf{\color{navy}Toqa Mohsen} & \code{320210197} \\
+    \textbf{\color{navy}Abdulrahman Salem} & \code{320240133} \\
+  \end{tabularx}
+}
+
+\finish{Alexandria Line \quad / \quad Playable alpha}
+
+% =========================================================================
+% PAGE 2: GAMEPLAY
+% =========================================================================
+\start{GAMEPLAY}{The scheduled run}
+At Mahatet El Raml, three trams wait on adjacent tracks. You pick one and run the whole service. The other two stay parked on their rails, so a wrong switch can send you straight toward an occupied track.
+
+\pic{tram_preview/rail_selection}{The departure menu picks both a tram and its starting rail. The timer starts when you select Start driving.}
+
+\sub{Route decisions and track layout}
+Tram 174 on Rail~1 follows the Bahri track straight to the only platform at Qaed Ibrahim. Drivers starting on Rails~2 and~3 have to queue a left turn before the shared crossover, because the Qibly track skips the mosque platform. Past Qaed Ibrahim, the approach to Azarita passes the Qibly platform beside the Dental College, crosses the street intersection, and reaches the Bahri platform.
+
+\sub{Schedule targets and scoring}
+Arrival targets are 75~seconds at Qaed Ibrahim and 140~seconds at Azarita. Two accurate, on-time stops earn 160~points before boarding bonuses. A win requires at least 140~points within 180~seconds; after that, you can keep driving in free drive.
+
+\vspace{2pt}
+\renewcommand{\arraystretch}{1.2}
+\begin{tabularx}{\linewidth}{@{}L{3.4cm} Y r@{}}
+  \toprule
+  \rowcolor{tint}\textbf{\color{navy}Criterion} & \textbf{\color{navy}Rule} & \textbf{\color{navy}Points} \\
+  \midrule
+  Stop accuracy & Error within 1\,m / within 3\,m / elsewhere in station & 50 / 30 / 10 \\
+  Punctuality & Up to 30\,pts per stop, minus 1\,pt per full second late & 0--30 \\
+  Passenger boarding & Opening doors fully at a platform (20\,s cooldown per station) & +10 \\
+  \bottomrule
+\end{tabularx}
+
+\finish{Game rules \quad / \quad Departure, route choice and scoring}
+
+% =========================================================================
+% PAGE 3: TOOLS AND FRAMEWORKS
+% =========================================================================
+\start{TOOLS AND FRAMEWORKS}{Building the corridor}
+The playable corridor runs about 713~metres along the direct Bahri track, with roughly 624~metres between the first and last station centres. The extra length leaves room for approaches and terminal moves.
+
+\pair{tram_preview/consist}{tram_preview/qaed}{The three-car tram from street level (left) and from above the curved single platform at Qaed Ibrahim (right).}
+
+\sub{From street data to a playable scene}
+Our Python map tools read OpenStreetMap data alongside project-specific track and placement files. The compiler writes rail geometry and object placements per segment, and we adjusted platforms, intersections, and landmarks against local references. At road crossings, the rails sit flush with the asphalt; on exposed stretches, sleepers and ballast show between the running rails.
+
+We modelled detailed environment pieces in Blender and grouped them into editable scene objects in Godot across three sections: the Raml terminus and the two inter-station links. Because of performance and hardware limits, once we accepted a section's final look, we lowered its detail and merged the scene objects into one uneditable mesh for the compact playable world.
+
+\sub{Tools we used}
+\vspace{1pt}
+\renewcommand{\arraystretch}{1.25}
+\begin{tabularx}{\linewidth}{@{}L{4.2cm} Y@{}}
+  \toprule
+  \rowcolor{tint}\textbf{\color{navy}Tool} & \textbf{\color{navy}What it handles} \\
+  \midrule
+  \textbf{Godot 4.8 Standard \& GDScript} & Forward+ 3D rendering, procedural tram assembly, rail network, cameras, input, door animation, audio, and scoring. \\
+  \textbf{Godot Shading Language} & Spatial shaders for facade finishes, seafront water, overhead catenary wires, and lamp glow. \\
+  \textbf{Python, NumPy \& Pillow} & Texture builder for scanned surfaces and reusable facade sheets; Python's \code{wave} module writes the audio samples. \\
+  \textbf{Blender \& Git} & Environment asset modelling in Blender and version control with Git. \\
+  \bottomrule
+\end{tabularx}
+
+\finish{Production files \quad / \quad \code{tools/map\_compiler} and \code{scripts/procedural}}
+
+% =========================================================================
+% PAGE 4: CAMERA TRANSFORMATIONS
+% =========================================================================
+\start{CAMERA TRANSFORMATIONS}{Seeing the line from the cab}
+\par\vspace{1pt}%
+{\centering\includegraphics[width=.75\linewidth]{../tram_preview/cab.jpg}\par}%
+\vspace{2pt}%
+{\raggedright\footnotesize\itshape\color{muted}The cab puts the driver behind the controls. Rails converge toward the horizon while the instrument panel stays fixed relative to the seat.\par}%
+\vspace{1pt}%
+
+\sub{From a local vertex to screen coordinates}
+For a local vertex $p$, the graphics pipeline computes its clip-space position as:
+\callout{\centering $p_{\text{clip}} = P \, V \, M \, p$}
+The model matrix $M$ combines a part's local transform with its car's pose on the track. The view matrix $V$ is the inverse of the active camera's world transform, and the projection matrix $P$ maps camera-space positions into clip space. Dividing by the homogeneous coordinate gives normalized device coordinates (NDC) for the viewport.
+
+A gauge and the cab camera share the same car transform, so their shared motion cancels in view space. When the tram rounds a bend, the panel stays still while the street turns across the windshield.
+
+\sub{Camera controls and projections}
+Switching cabs moves both the camera and headlights to the opposite end of the tram. In orthographic mode, parallel tracks stay parallel on screen.
+
+\vspace{1pt}
+\renewcommand{\arraystretch}{1.15}
+\begin{tabularx}{\linewidth}{@{}L{3.1cm} Y L{3.8cm}@{}}
+  \toprule
+  \rowcolor{tint}\textbf{\color{navy}Input} & \textbf{\color{navy}Action} & \textbf{\color{navy}Detail} \\
+  \midrule
+  \key{1} \key{2} \key{3} / \key{C} & Select or cycle cab, chase, and orbit views & Ortho sizes: 8, 25, 40 \\
+  \key{Mouse} / \key{Home} & Look around the cab / recenter forward view & Yaw $\pm 100^\circ$, pitch $-60^\circ$ to $+40^\circ$ \\
+  \key{P} & Toggle perspective and orthographic projection & Parallel lines stay parallel \\
+  \bottomrule
+\end{tabularx}
+
+\finish{Camera implementation \quad / \quad \code{scripts/main.gd}}
+
+% =========================================================================
+% PAGE 5: LIGHTING
+% =========================================================================
+\start{LIGHTING}{The same platform at two times}
+\pair{east_views/station_day}{east_views/station_evening}{Qaed Ibrahim by day (left) and in the evening (right). The platform edge and shelter give fixed points for comparing shadow angle and brightness.}
+
+\sub{Direct and ambient lighting}
+A directional sun light casts shadows from palms and shelters, while ambient sky light keeps shaded surfaces visible. Directional shadows reach 100~metres. The tram carries two warm spotlights, and station lamps mark platforms after dark. Press \key{T} to switch between day and evening.
+
+\vspace{2pt}
+\renewcommand{\arraystretch}{1.18}
+\begin{tabularx}{\linewidth}{@{}Y r r r@{}}
+  \toprule
+  \rowcolor{tint}\textbf{\color{navy}Light component} & \textbf{\color{navy}Day} & \textbf{\color{navy}Evening} & \textbf{\color{navy}Night} \\
+  \midrule
+  Directional sun energy & 0.94 & 0.66 & 0.18 \\
+  Ambient sky energy & 0.82 & 0.44 & 0.16 \\
+  \bottomrule
+\end{tabularx}
+
+\sub{Diffuse and specular shading}
+The diffuse factor $\max(0,\, N \cdot L)$ relates surface normal $N$ to light direction $L$, so a sunlit platform top reads brighter than a shaded vertical curb. Normal maps tilt $N$ per fragment so flat walls catch light like rough plaster.
+
+Godot's physically based renderer also computes a view-dependent specular term, and the facade shader uses Schlick-GGX. Rough plaster scatters reflected light across a wide area, while smoother surfaces form tighter highlights that shift as the camera moves even when the sun stays still.
+
+\pair{east_views/terminal_day}{east_views/terminal_evening}{At Mahatet El Raml, the lower evening sun throws long shadows across the track bed.}
+
+\finish{Lighting implementation \quad / \quad \code{scripts/world/environment\_rig.gd}}
+
+% =========================================================================
+% PAGE 6: MATERIALS AND SHADERS
+% =========================================================================
+\start{MATERIALS AND SHADERS}{Surface detail at street level}
+\pic{east_views/shelter_day}{The station shelter beside an exposed track bed. The curb pattern marks the platform edge while overhead wires stay visible against the sky.}
+
+\sub{Mapping a reusable facade atlas}
+The texture builder packs scanned plaster, concrete, and architectural details into one $2048 \times 2048$~pixel sheet. Mesh UV coordinates pick tiles from the atlas, and the facade shader reads colour, normal, packed surface properties, and an emission mask at the same UV position so every window lines up with its frame.
+
+The red channel of the packed map holds ambient occlusion. The shader writes roughness and perturbed normals for lighting, scales window and shop emission with the night setting, and reads vertex colours so multiple buildings can share one shader while varying their finish.
+
+\sub{Three materials with different jobs}
+\vspace{1pt}
+\renewcommand{\arraystretch}{1.25}
+\begin{tabularx}{\linewidth}{@{}L{3.3cm} Y@{}}
+  \toprule
+  \rowcolor{tint}\textbf{\color{navy}Material} & \textbf{\color{navy}Behaviour and parameters} \\
+  \midrule
+  \textbf{Tram glazing} & Blue-and-cream procedural body with transparent windows ($\alpha = 0.29$). You can see through the cabin while the glass keeps its tint. \\
+  \textbf{Overhead wire} & Two-sided shader draws narrow catenary ribbons from either direction (roughness $0.64$, metallic $0.42$) with shadows turned off. \\
+  \textbf{Seafront water} & Time displaces vertices and updates normals. A Fresnel term raises sky reflection at grazing angles, and a shore-distance mask puts moving foam along the seawall. \\
+  \bottomrule
+\end{tabularx}
+
+\finish{Shader sources \quad / \quad \code{alexandria\_facade}, \code{catenary\_wire} and \code{water\_seafront}}
+
+% =========================================================================
+% PAGE 7: ANIMATION AND PHYSICS
+% =========================================================================
+\start{ANIMATION AND PHYSICS}{How the tram follows a curve}
+The driver controller advances a distance $s$ along the active track. Holding \key{W} accelerates at $1.5\,\mathrm{m/s^2}$ up to $16.6\,\mathrm{m/s}$. Releasing \key{W} lets the tram coast, and \key{S} applies service braking at $2.0\,\mathrm{m/s^2}$.
+
+\sub{Judging stopping distance}
+At $36\,\mathrm{km/h}$ ($10\,\mathrm{m/s}$), constant service braking takes:
+\callout{\centering $d = \dfrac{v^2}{2a} = \dfrac{100}{4} = 25\,\mathrm{m}$}
+Waiting one extra second before braking adds about 10~metres. At that speed, a short delay costs most of your accuracy points.
+
+\sub{Six bogies and three car bodies}
+Car reference points sit $17.1\,\mathrm{m}$ apart along the rail path. For a car at distance $s$, the controller samples the track at $s + 4.6\,\mathrm{m}$ and $s - 4.6\,\mathrm{m}$. Their midpoint places the body and their horizontal difference sets its heading, while each bogie turns on its own to follow the local tangent.
+
+We hold the body at a fixed vertical coordinate and zero out the vertical part of its heading, so the cab stays level across gravel ballast and embedded street rails. A queued switch changes the path each car follows as it reaches the turnout.
+
+\pair{tram_preview/doors}{tram_preview/consist}{Left: a fully open doorway at the platform. Right: separate car bodies and bogies following the same curve.}
+
+\sub{Folding doors and synchronized audio}
+Each doorway has two pairs of panels driven by a 1-second smoothstep curve. Paired panels rotate in opposite directions up to $1.46\,\mathrm{rad}$ while sine and cosine offsets pull them inward. Only the platform side opens, and traction stays locked until the doors shut.
+
+A door signal plays the recorded latch sample. Each bogie triggers its own impact sound when it crosses a junction, so the gap between impacts shrinks as the tram speeds up.
+
+\finish{Motion implementation \quad / \quad \code{tram\_driver.gd}, \code{doors.gd} and \code{tram\_audio.gd}}
+
+% =========================================================================
+% PAGE 8: BUILD AND EXECUTION
+% =========================================================================
+\start{BUILD AND EXECUTION}{Running the game}
+
+\stephdr{1}{Prepare the project}
+Install Godot 4.8 Standard and clone the repository or extract the archive to a writable folder. Keep \code{project.godot} next to the \code{assets}, \code{scenes}, \code{scripts}, \code{shaders}, and \code{addons} folders. The playable world and processed audio are already included; Blender and Python are optional authoring tools.
+
+\stephdr{2}{Import and launch}
+In Godot's Project Manager, choose Import and pick \code{project.godot} in the repository root. Open the project, let asset imports and shader compilation finish, and press \key{F5} to launch \code{scenes/main.tscn} at the departure menu.
+
+From a terminal in the project root (with \code{godot} on \code{PATH}), import resources first and then start the game:
+\callout{%
+  \raggedright\ttfamily\small\color{navy}%
+  godot -{}-headless -{}-editor -{}-path . -{}-quit\\
+  godot -{}-path .
+}
+
+\stephdr{3}{Drive a complete service}
+Pick Rail~1 (Tram~174) and click Start driving. Press \key{O} at Raml, wait for the boarding message, and press \key{O} again to close the doors. Hold \key{W} to move and leave the junction request clear for the Bahri route. Brake with \key{S} as the station distance drops toward zero, board at Qaed Ibrahim, and continue to Azarita. Requesting an unavailable branch, hitting a buffer, or striking a parked tram ends the scheduled trip.
+
+\vspace{1pt}
+\renewcommand{\arraystretch}{1.12}
+\begin{tabularx}{\linewidth}{@{}L{2.5cm} Y L{2.3cm} Y@{}}
+  \toprule
+  \rowcolor{tint}\textbf{\color{navy}Key} & \textbf{\color{navy}Control} & \textbf{\color{navy}Key} & \textbf{\color{navy}Control} \\
+  \midrule
+  \key{W} / \key{S} & Accelerate / service brake & \key{Q} / \key{E} & Queue left / right turn (repeat to cancel) \\
+  \key{Space} & Emergency full stop & \key{O} & Open / close platform-side doors \\
+  \key{R} & Change cab (at rest, doors closed) & \key{T} & Toggle day / evening lighting \\
+  \bottomrule
+\end{tabularx}
+
+\stephdr{4}{Check the result or export a desktop build}
+After a win, pick Keep driving to explore without a timer. A crash or bad switch in free drive brings up Low score and lets you recover. Play again returns to the departure menu.
+
+For a standalone desktop build, install matching 4.8 export templates from the Editor menu, open Project $\to$ Export, add your desktop preset, and run Export Project. Keep any separate \code{.pck} file next to the executable when sharing the build.
+
+\finish{Entry point \quad / \quad \code{project.godot} \quad / \quad \code{scenes/main.tscn}}
+
+% =========================================================================
+% PAGE 9: TEAM AND EVALUATION
+% =========================================================================
+\start{TEAM AND EVALUATION}{Division of work and verification}
+
+\sub{Team contributions}
+\vspace{1pt}
+\renewcommand{\arraystretch}{1.28}
+\begin{tabularx}{\linewidth}{@{}L{4.1cm} Y@{}}
+  \toprule
+  \rowcolor{tint}\textbf{\color{navy}Member} & \textbf{\color{navy}Work completed} \\
+  \midrule
+  \textbf{\color{navy}Toqa Mohsen}\newline\code{320210197} & Built the original tram driving controls, passenger door logic, game rules, heads-up display, and horn. Together, these pieces form the loop of driving, stopping, opening the doors, and reading feedback. \\
+  \textbf{\color{navy}Abdulrahman Salem}\newline\code{320240133} & Built the corridor and surrounding city geometry, integrated the driving systems with the three-car blue tram, extended the route through Qaed Ibrahim to Azarita, and added track selection, reversible cabs, station interactions, sound, and the compact playable world. \\
+  \bottomrule
+\end{tabularx}
+
+\sub{Scope and alpha evaluation}
+Our original proposal described four or five stations across 3 to 5~kilometres. To finish a playable alpha before the deadline, we narrowed the route to three stops and focused on accuracy, punctuality, and boarding. In addition to the deadline constraint, performance and hardware resource limits led us to lower visual detail and merge environment objects into one uneditable mesh after accepting their final look. We left out passenger comfort scoring, moving street traffic, walking pedestrians, and passenger interiors.
+
+Even on the shorter corridor, the route choice still matters. Leaving on the Qibly track skips the only platform at Qaed Ibrahim, while queuing the crossover in time puts you back on the scheduled line.
+
+\sub{Verification}
+\begin{itemize}
+  \item Editor checks load the project and validate every script and node path.
+  \item The compact preview check sampled 2,327 tram body positions with zero failures.
+  \item Gameplay tests covered all three departure rails, junction routing, audio triggers, and free-drive recovery.
+  \item The 40~FPS cap is a project setting; actual frame rate depends on the computer running the game.
+\end{itemize}
+
+\sub{Sources and credits}
+Map data comes from OpenStreetMap contributors, and scanned surfaces include CC0 materials by Lennart Demes (ambientCG). Individual assets are listed in \code{docs/CREDITS.md}. All screenshots come from the project's tram preview and east corridor captures. The original CSC317 proposal and the driving and development guides sit in \code{docs/}.
+
+\finish{CSC317 \quad / \quad Computer Graphics \& Visualization}
+\end{document}

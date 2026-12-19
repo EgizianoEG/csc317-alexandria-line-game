@@ -18,7 +18,7 @@ The [original CSC317 proposal](docs/Alexandria%20Line%20Project%20Proposal-1.pdf
 
 ### Reduced or omitted for the demo
 
-We narrowed the scope to simplify the initial alpha demo and submit it on time.
+We narrowed the scope to simplify the initial alpha demo and submit it on time. In addition to the deadline constraint, performance and hardware resource limitations led us to lower visual detail and merge environment objects into a single uneditable mesh once their final look was accepted.
 
 | Proposed feature | What the alpha includes |
 | --- | --- |
