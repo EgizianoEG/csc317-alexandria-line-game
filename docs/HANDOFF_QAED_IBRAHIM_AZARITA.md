@@ -15,7 +15,7 @@ Use the **same local workspace**. Many project assets, scripts and generated sce
 Run [main.tscn](../scenes/main.tscn). **F1** returns to Raml, **F2** jumps to the mosque approach and **F3** to Azarita. **1 / 2 / 3** select cab, chase and orbit views. **T** switches between day and evening. The preview follows a single edge. Use separate camera placements to inspect the entire loop and side streets.
 
 | Area | Existing files and map anchors | First checks |
-|---|---|---|
+| --- | --- | --- |
 | Qaed Ibrahim | [Segment 01](../scenes/world/segments/seg_01_raml_to_qaed_ibrahim.tscn) spans route distances 165–410 m. [Mosque scene](../scenes/world/landmarks/el_qaed_ibrahim_mosque.tscn) has a compiled world X/Z origin of (267.5, −203.5). | Trace the two main tracks, `qaed_ibrahim_loop`, the three switch markers, both platform placements and `xing_qaed_ibrahim_plaza`. Compare the mosque footprint, minaret, entrances, roof, palm arrangement, paving, street edges and Corniche sightlines against the photos. |
 | Azarita | [Segment 02](../scenes/world/segments/seg_02_qaed_ibrahim_to_azarita.tscn) spans 410–710 m. [Shelter scene](../scenes/world/landmarks/azarita_station_shelter.tscn) has a compiled world X/Z origin of (491.2, −281.2). | Check both platforms, the shelter, `xing_champollion`, the adjoining blocks, pedestrian crossings, shopfronts and overhead wires. Inspect the approach in both directions. |
 

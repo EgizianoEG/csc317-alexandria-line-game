@@ -7,6 +7,7 @@ This document records the complete end-to-end (E2E) world-generation pipeline ex
 ## 1. Architecture & Engineering Rules
 
 ### 1.1 Coordinate System & Elevations
+
 - **Origin `(0, 0, 0)`:** Mahatet El Raml (`node 5149459855`: `lat0 = 31.2014345`, `lon0 = 29.9010964`).
 - **Projection:** Local Tangent ENU mapped to Godot Right-Handed Y-Up (`1.0 unit = 1.0 m`):
   - `+X` = East, `-Z` = North (Bahri / Seaward), `+Z` = South (Qibly / Inland), `+Y` = Up.
@@ -17,6 +18,7 @@ This document records the complete end-to-end (E2E) world-generation pipeline ex
   - Contact Wire Height: `5.70 m` above TOR (`[5.50, 6.00 m]`), messenger `+0.85 m` (`6.55 m` above TOR)
 
 ### 1.2 5-Layer Separation of Concerns
+
 1. **Data Layer (`assets/map_data/blueprints/*.json`, `scripts/data/*.gd`, `assets/map_data/specs/*.tres`):** Immutable engineering standards, route manifests, hero landmark definitions, `TramSpec`, `StationData`, `SegmentMetadata`.
 2. **Offline Compiler / Generator Layer (`tools/map_compiler/*.py`, `scripts/world/gen/*.gd`):** Runs only at build/compile time to fetch OSM, compile `.geo.json` / `.placements.json` / `.adjustments.json`, build textures/props/landmarks, and bake chunked `.res` + `.tscn` segments.
 3. **Domain / Simulation Layer (`scripts/world/*.gd`):** `TimeOfDayBus` (autoload), `EnvironmentRig`, `TrackGraphManager`, `TrackSwitch`, `ManualSwitchLever`, `TrafficOfficerController`, `StationZone`, `TramSpawnPoint`, `CorridorStreamer`, and `BakedMultiMeshInstance`.
@@ -24,6 +26,7 @@ This document records the complete end-to-end (E2E) world-generation pipeline ex
 5. **QA / Verification Layer (`scripts/world/qa/*.gd`):** Headless clearance/seam/contract/static-budget gates and live OpenGL 3.3 multi-camera rendering verification.
 
 ### 1.3 Physics Layers (`project.godot` `[layer_names/3d_physics]`)
+
 - **Layer 1 (`WorldStatic`, bit `1`):** Ground, roads, seawall/parapet, platforms, buildings, landmarks.
 - **Layer 2 (`TramBody`, bit `2`):** Rolling stock chassis/bogies.
 - **Layer 3 (`TramSensors`, bit `4`):** `StationZone` stop volumes (`monitoring = true`, `monitorable = false`).
@@ -31,6 +34,7 @@ This document records the complete end-to-end (E2E) world-generation pipeline ex
 - **Layer 5 (`CameraBlocker`, bit `16`):** Buildings, landmarks, platforms, and seawall/parapet. **Excluded** from catenary wires, masts, lamp cones, and palms so `ChaseSpringArm` (`collision_mask = 16`) glides without jitter.
 
 ### 1.4 Authentic Alexandria Operations
+
 - **Zero automated tram traffic lights or rail red/green signals** anywhere in the corridor.
 - **Manual Track-Switch Levers (`ManualSwitchLever`, group `"switch_levers"`):** Placed at all 7 topological switch nodes (`5810380947`, `5149459857`, `5810380937`, `1884999056`, `6446573608`, `6446573609`, `6446573597`).
 - **Traffic Officers (`TrafficOfficerController`, group `"traffic_officers"`):** Placed at major car-tram crossings (`xing_safeya_zaghloul`, `xing_qaed_ibrahim_plaza`, `xing_champollion`) to direct road vehicles only; tram movement remains under driver discretion.
@@ -51,6 +55,7 @@ This document records the complete end-to-end (E2E) world-generation pipeline ex
 ### Stage 1 — Parallel Batch 1: Visual Reference Audit & Live OSM Fetch
 
 #### Phase 0: Visual Reference Audit
+
 - **Input:** 10 historical and modern reference photographs in `docs/references/`.
 - **Output:** [`assets/map_data/blueprints/visual_reference_brief.json`](file:///g:/Coding/ACADEMIC/csc317-alexandria-line-game/assets/map_data/blueprints/visual_reference_brief.json)
 - **Extracted Ground Truth:**
@@ -58,11 +63,14 @@ This document records the complete end-to-end (E2E) world-generation pipeline ex
   - Observed floor counts and architectural proportions for Mahatet El Raml, Cecil Hotel (6 floors), El Qaed Ibrahim Mosque (~24 m prayer hall + octagonal *shakhsheekha* + ~60 m clock minaret + ~28–34 perimeter palms), and the Azarita corridor.
 
 #### Phase 1A: Live OSM Overpass Fetch & Topology Verification
+
 - **Script:** [`tools/map_compiler/fetch_osm.py`](file:///g:/Coding/ACADEMIC/csc317-alexandria-line-game/tools/map_compiler/fetch_osm.py)
 - **Command:**
+
   ```powershell
   py -3.13 tools/map_compiler/fetch_osm.py
   ```
+
 - **Outputs:**
   - [`assets/map_data/raw/alexandria_corridor.overpass.json`](file:///g:/Coding/ACADEMIC/csc317-alexandria-line-game/assets/map_data/raw/alexandria_corridor.overpass.json) (`13,414` elements via `maps.mail.ru` Overpass mirror)
   - [`assets/map_data/raw/topology_summary.json`](file:///g:/Coding/ACADEMIC/csc317-alexandria-line-game/assets/map_data/raw/topology_summary.json)
@@ -80,10 +88,12 @@ This document records the complete end-to-end (E2E) world-generation pipeline ex
   - [`tools/map_compiler/compile_map.py`](file:///g:/Coding/ACADEMIC/csc317-alexandria-line-game/tools/map_compiler/compile_map.py)
   - [`tools/map_compiler/verify_compiled.py`](file:///g:/Coding/ACADEMIC/csc317-alexandria-line-game/tools/map_compiler/verify_compiled.py)
 - **Commands:**
+
   ```powershell
   py -3.13 tools/map_compiler/compile_map.py
   py -3.13 tools/map_compiler/verify_compiled.py
   ```
+
 - **Operations Performed:**
   - Clips tracks, roads, and coastline `9557087` at exact perpendicular corridor spine planes (`s = -320.0, +165.0, +410.0, +710.0 m`) so adjacent segment boundaries share identical coordinates and tangents (`0.0000 mm` seam delta).
   - Applies asymmetric clipping: unclipped Bahri (`-Z`) + `250 m` offshore sea apron; Qibly (`+Z`) `0..60 m` full detail + `60..110 m` backdrop + cull `> 110 m`.
@@ -98,23 +108,28 @@ This document records the complete end-to-end (E2E) world-generation pipeline ex
 ### Stage 3 — Parallel Batch 2: Textures/Shaders, Props/Landmarks & Domain Contracts
 
 #### Phase 2A: CC0 PBR Sourcing, Trim-Sheets & Shaders
+
 - **Script:** [`tools/map_compiler/build_textures.py`](file:///g:/Coding/ACADEMIC/csc317-alexandria-line-game/tools/map_compiler/build_textures.py)
 - **Command:**
+
   ```powershell
   py -3.13 tools/map_compiler/build_textures.py
   ```
+
 - **Outputs:**
   - Downloads 6 CC0 photo-scanned PBR packs from ambientCG (`Asphalt033`, `Plaster001`, `Gravel022`, `Concrete034`, `PavingStones131`, `Bricks059`) and records full attribution in [`docs/CREDITS.md`](file:///g:/Coding/ACADEMIC/csc317-alexandria-line-game/docs/CREDITS.md).
   - Assembles `2048x2048` Albedo/Normal/ORM trim-sheets (`alexandria_facade_*`, `road_rail_*`, `corniche_stone_*`), `alexandria_facade_emissive_mask.png`, and `1024x256` bilingual Arabic/English station signs (`sign_raml_station.png`, `sign_qaed_ibrahim.png`, `sign_azarita.png`) in `assets/textures/world/`.
   - Authors 4 `gl_compatibility` shaders in `shaders/`: `water_seafront.gdshader`, `alexandria_facade.gdshader`, `lamp_cone_add.gdshader`, `catenary_wire.gdshader`.
 
 #### Phase 2B: Modular Prop Kit & Hero Landmark Builders
+
 - **Scripts:**
   - [`scripts/world/gen/prop_mesh_factory.gd`](file:///g:/Coding/ACADEMIC/csc317-alexandria-line-game/scripts/world/gen/prop_mesh_factory.gd)
   - [`scripts/world/gen/landmark_builder.gd`](file:///g:/Coding/ACADEMIC/csc317-alexandria-line-game/scripts/world/gen/landmark_builder.gd)
 - **Outputs (baked at Sync Gate 2):** 18 modular prop `.res` meshes in `assets/models/world/props/` and 6 hero landmark `.tscn` scenes in `scenes/world/landmarks/` with `WorldStatic + CameraBlocker` (`collision_layer = 17`) and `night_emissive_surfaces`.
 
 #### Phase 3A: World Domain Contract & Project Configuration
+
 - **Project Config:** [`project.godot`](file:///g:/Coding/ACADEMIC/csc317-alexandria-line-game/project.godot) (`TimeOfDayBus` autoload, 3D physics layers 1–5, `[shader_globals]` `tod_night_factor` & `tod_sun_dir`, `gl_compatibility`, `msaa_3d = 1`, `4096` shadow atlas).
 - **Data Layer:** `scripts/data/tram_spec.gd`, `station_data.gd`, `segment_metadata.gd` + `assets/map_data/specs/*.tres` (`kinki_sharyo_raml_3car.tres`, `tatra_yug_k1e6.tres`, `duewag_madina_yellow.tres`).
 - **Domain Controllers (`scripts/world/`):** `time_of_day_bus.gd`, `environment_rig.gd`, `track_graph_manager.gd`, `track_switch.gd`, `manual_switch_lever.gd`, `traffic_officer_controller.gd`, `station_zone.gd`, `tram_spawn_point.gd`, `corridor_streamer.gd`, `baked_multimesh_instance.gd`.
@@ -127,10 +142,12 @@ This document records the complete end-to-end (E2E) world-generation pipeline ex
   - [`scripts/world/gen/mesh_builders.gd`](file:///g:/Coding/ACADEMIC/csc317-alexandria-line-game/scripts/world/gen/mesh_builders.gd)
   - [`scripts/world/gen/build_segment.gd`](file:///g:/Coding/ACADEMIC/csc317-alexandria-line-game/scripts/world/gen/build_segment.gd)
 - **Commands:**
+
   ```powershell
   & "H:\Tools\Godot_v4.8-stable_win64_console.exe" --headless --path . --script res://scripts/world/gen/landmark_builder.gd
   & "H:\Tools\Godot_v4.8-stable_win64_console.exe" --headless --path . --script res://scripts/world/gen/build_segment.gd -- --all --build-world
   ```
+
 - **Passes Executed (A → F):**
   - **Pass A:** `100 m` chunked terrain, Corniche seawall, `0.60 m` parapet, and opaque Mediterranean sea apron (`+250 m` offshore with `COLOR.r` shore gradient).
   - **Pass B:** Chunked roads, granite-sett / ballasted track beds, brushed steel rails (`1.435 m` gauge), and decoupled `Path3D` (`Curve3D`) edges (`bake_interval = 0.5`, `0.25` on loop `687668606`).
@@ -147,12 +164,14 @@ This document records the complete end-to-end (E2E) world-generation pipeline ex
   - [`scripts/world/qa/run_qa_gates.gd`](file:///g:/Coding/ACADEMIC/csc317-alexandria-line-game/scripts/world/qa/run_qa_gates.gd) (Gates 1–4 static/geometric/contract checks)
   - [`scripts/world/qa/render_qa_views.gd`](file:///g:/Coding/ACADEMIC/csc317-alexandria-line-game/scripts/world/qa/render_qa_views.gd) (Gate 4 live OpenGL 3.3 metrics + Gate 5 Day `15:30` & Evening `19:45` multi-camera renders)
 - **Commands:**
+
   ```powershell
   & "H:\Tools\Godot_v4.8-stable_win64_console.exe" --headless --path . --script res://scripts/world/qa/run_qa_gates.gd
   & "H:\Tools\Godot_v4.8-stable_win64_console.exe" --path . --rendering-method gl_compatibility --windowed --resolution 1280x720 --script res://scripts/world/qa/render_qa_views.gd
   ```
 
 #### Key Issues Caught & Resolved During Self-Healing QA
+
 1. **Headless `MultiMesh` Transform Serialization:** Godot 4 `--headless` (`RendererDummy`) dropped GPU `MultiMesh` transform buffers when packing `.tscn` segments. **Fix:** Added [`BakedMultiMeshInstance`](file:///g:/Coding/ACADEMIC/csc317-alexandria-line-game/scripts/world/baked_multimesh_instance.gd) (`baked_transforms: Array[Transform3D]`) so all palms, lanterns, lamp cones, tetrapods, and vehicles re-upload cleanly at runtime.
 2. **OpenGL 3.3 Draw-Call Budget (`450 -> 192`):** Multi-surface props and 8–12 surface hero landmarks multiplied across 4 directional shadow splits pushed peak draws to `450` at Raml Station. **Fix:** Added `PropMeshFactory.merge_surface_into()` to consolidate opaque prop and landmark structural geometry into single vertex-colored PBR surfaces and disabled `cast_shadow` on small/low props (`bollards`, `awnings`, `tetrapods`, `parked_cars`, `switch_levers`, `traffic_officers`, `rooftop_clutter`), cutting peak OpenGL 3.3 draw calls to **`192`** (`< 260`).
 3. **Daylight Exposure & Per-Floor Facade Tiling:** Tuned `EnvironmentRig` day sun energy (`0.78`), ambient (`0.28`), and ACES exposure (`0.84`), switched `CorridorGround` to weathered paving (`#746D64`), and tiled upper building stories per `3.2 m` floor in `mesh_builders.gd`.
