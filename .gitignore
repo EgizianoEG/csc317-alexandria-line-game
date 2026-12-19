@@ -22,3 +22,11 @@ Thumbs.db
 
 # Local machine environment paths
 .env
+
+# Local Python, Blender and tool output
+__pycache__/
+*.py[cod]
+*.blend[0-9]*
+*.log
+*.orig
+*.swp
