@@ -48,7 +48,7 @@ Run `python -B tools/audio/render_tram.py` from the project root with the six so
 
 For a driving rule, edit the appropriate script and run the gameplay suite. For a car body change, edit the procedural car builder. Keep door hinges, wheel positions, cab eyes, coupler offsets and collision limits consistent. Runtime-generated car parts are recreated on launch.
 
-For streets, platforms and buildings, open only the relevant editable source scenes. Follow [Raml editing](RAML_EDITING.md) and [Eastern editing](EAST_EDITING.md) for object pivots and Blender publishing. The source world is much heavier than the playable snapshot. Save individual scene edits before rebaking. Seed tools with `--publish` can replace manual work.
+For streets, platforms and buildings, open only the relevant editable source scenes. Follow [Raml editing](RAML_EDITING.md) and [Eastern editing](EAST_EDITING.md) for object pivots and Blender publishing. Because of performance and hardware resource limitations (in addition to the submission deadline), the playable snapshot lowers visual detail and merges finalized objects into a single uneditable mesh after accepting their final look, making the source world much heavier than the playable snapshot. Save individual scene edits before rebaking. Seed tools with `--publish` can replace manual work.
 
 If segment inputs or mounts changed, regenerate the affected wrappers first. This example regenerates all three. Omit this first command for a simple source-mesh rebake.
 
