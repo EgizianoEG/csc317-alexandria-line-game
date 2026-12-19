@@ -3,7 +3,7 @@ extends CharacterBody3D
 # Physics body of the tram. The station platforms (StationZone) look for bodies
 # on physics layer 2 and read current_speed_mps and tram_spec from them.
 
-const TRAM_LENGTH_M := 22.5   # change this to the real length of the tram model
+const TRAM_LENGTH_M := 50.7
 
 var current_speed_mps := 0.0
 var tram_spec: TramSpec
@@ -19,7 +19,7 @@ func _init():
 func _ready():
 	var shape := CollisionShape3D.new()
 	var box := BoxShape3D.new()
-	box.size = Vector3(2.6, 3.4, TRAM_LENGTH_M)
+	box.size = Vector3(2.6, 3.4, 16.5)
 	shape.shape = box
 	shape.position = Vector3(0.0, 1.7, 0.0)
 	add_child(shape)

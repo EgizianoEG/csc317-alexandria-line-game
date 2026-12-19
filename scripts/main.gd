@@ -6,15 +6,13 @@ enum CameraMode { CAB, CHASE, ORBIT }
 const STATION_IDS := ["raml_station", "qaed_ibrahim", "azarita"]
 const STATION_NAMES := ["Mahatet El Raml", "El Qaed Ibrahim", "El Azarita"]
 const SCHEDULE := [0.0, 75.0, 140.0]   # seconds. Station 0 is the start, so no deadline.
-const START_OFFSET_M := 25.0           # start parked on the Raml platform
+const START_OFFSET_M := TramDriver.START # start parked on the Raml platform
 
 @onready var _world: Node3D = $AlexandriaWorld
 @onready var _rig: Node3D = $PreviewRig
 @onready var _cab_cam: Camera3D = $PreviewRig/CabCamera
 @onready var _chase_cam: Camera3D = $PreviewRig/ChasePivot/ChaseSpringArm/ChaseCamera
 @onready var _orbit_cam: Camera3D = $PreviewRig/OrbitCamera
-@onready var _tram_model: Node3D = get_node_or_null("PreviewRig/BlueRamlTram") as Node3D
-
 var _camera_mode: CameraMode = CameraMode.CAB
 var _graph: TrackGraphManager
 var driver: TramDriver
@@ -29,9 +27,13 @@ var _announced: Array = []
 var _headlights: Array = []
 var _inside := -1
 var _time_preset := "day"
+var _manual_time := false
 var _ortho := false
 var _yaw := 0.0
-var _pitch := -4.0
+var _pitch := -13.0
+var bahri_position: Vector3
+var bahri_stop: float
+var qibly := false
 
 func _ready() -> void:
 	_graph = _world.get_node_or_null("TrackGraphManager") as TrackGraphManager
@@ -40,7 +42,6 @@ func _ready() -> void:
 
 	# Physics body, so the station platforms can detect the tram
 	body = TramBody.new()
-	_rig.add_child(body)
 
 	# Driving along the track
 	driver = TramDriver.new()
@@ -48,6 +49,16 @@ func _ready() -> void:
 	driver.rig = _rig
 	driver.body = body
 	add_child(driver)
+	for i in 3:
+		var mount := _rig if i == 0 else Node3D.new()
+		if i > 0:
+			add_child(mount)
+		var car := preload("res://scripts/tram/blue_car.gd").new()
+		car.name = "BlueRamlTram"
+		mount.add_child(car)
+		car.build(i)
+		driver.cars.append(mount)
+	driver.cars[1].add_child(body)
 	driver.start(START_OFFSET_M)
 
 	hud = HudLayer.new()
@@ -61,9 +72,10 @@ func _ready() -> void:
 	rules.game_over.connect(_on_game_over)
 
 	doors = Doors.new()
-	doors.build_leaves = true
 	doors.tram = driver
 	_rig.add_child(doors)
+	for mount in driver.cars:
+		doors.leaves.append_array(mount.get_node("BlueRamlTram").leaves)
 	doors.opened.connect(_on_doors_opened)
 	doors.rejected.connect(_on_doors_rejected)
 
@@ -74,13 +86,16 @@ func _ready() -> void:
 	_boarded.fill(false)
 	_announced.resize(STATION_IDS.size())
 	_announced.fill(false)
-	_inside = 0   # we start parked on the first platform
+	_inside = 0
+	doors.in_station = true   # we start parked on the first platform
 	_connect_stations()
+	bahri_position = _graph.get_station('azarita').global_position
+	bahri_stop = _station_s[2]
 	_add_headlights()
 	add_child(Horn.new())
-	_cab_cam.position = Vector3(0.0, 2.35, 0.0)
-	_cab_cam.rotation_degrees = Vector3(-4.0, 0.0, 0.0)
-	_orbit_cam.position = Vector3(18.0, 14.0, -24.0)
+	_cab_cam.position = Vector3(-.33, 2.265, -6.84)
+	_cab_cam.rotation_degrees = Vector3(-13.0, 0.0, 0.0)
+	_orbit_cam.position = Vector3(17.0, 9.5, -16.0)
 	_apply_camera_mode()
 	Input.mouse_mode = Input.MOUSE_MODE_CAPTURED
 
@@ -101,7 +116,7 @@ func _connect_stations() -> void:
 func _add_headlights() -> void:
 	for x in [-0.8, 0.8]:
 		var sl := SpotLight3D.new()
-		sl.position = Vector3(x, 1.2, -7.3)
+		sl.position = Vector3(x, 1.2, -8.34)
 		sl.rotation_degrees = Vector3(-3.0, 0.0, 0.0)
 		sl.spot_range = 70.0
 		sl.spot_angle = 30.0
@@ -110,29 +125,50 @@ func _add_headlights() -> void:
 		sl.visible = false
 		_rig.add_child(sl)
 		_headlights.append(sl)
-	driver.traction_enabled = (not doors.is_open()) and _boarded[0]
+	TimeOfDayBus.time_changed.connect(_on_time_changed)
 
 func _process(_delta: float) -> void:
+	var serving_right: bool = driver.use_link[0] and not driver.use_link[1]
+	if qibly != serving_right:
+		qibly = serving_right
+		var zone := _graph.get_station("azarita")
+		zone.platform_side = "QIBLY" if qibly else "BAHRI"
+		zone.global_position = bahri_position
+		_station_s[2] = bahri_stop
+		if qibly:
+			zone.global_position = driver.parallel.to_global(driver.parallel.curve.sample_baked(162.504)) + Vector3.UP * 1.445
+			_station_s[2] = driver.total_length() - driver._lengths[2] + 162.504
+	doors.platform_sign = 1 if _inside == 2 and qibly else -1
 	doors.in_station = _inside >= 0
 	driver.traction_enabled = not doors.is_open()
+	if _camera_mode == CameraMode.CAB:
+		_cab_cam.position.x = clampf(_cab_cam.position.x + (int(Input.is_key_pressed(KEY_D))-int(Input.is_key_pressed(KEY_A))) * _delta, -.86, .86)
 
 	var idx := rules.next_station_index()
 	var next_text := "End of line"
 	if idx >= 0:
-		var dist := maxf(0.0, _station_s[idx] - driver.route_s())
+		var dist := maxf(0.0, _station_s[idx] + TramDriver.PITCH - driver.route_s())
 		next_text = "Next: %s  %d m" % [STATION_NAMES[idx], int(dist)]
-		
+
 		if dist < 80.0 and not _announced[idx]:
 			_announced[idx] = true
 			hud.show_message("Approaching: " + STATION_NAMES[idx], 3.0)
-		
+
 		hud.show_stats(rules.score, rules.time_to_deadline(idx), STATION_NAMES[idx])
 	else:
 		hud.show_stats(rules.score, 0.0, "")
-		
-	if not _boarded[0]:
+
+	if not _boarded[0] and _inside == 0:
 		next_text = "Open doors (O) to board passengers"
-	hud.show_status(driver.speed, next_text)
+	if driver.edge_index == 1 and driver._lengths[1] - driver.offset < 100:
+		next_text += "\nAzarita: Right for Qibly, Left for Bahri"
+	if driver.edge_index == 2 and driver.offset < driver.SWITCHES[1] + driver.RUN:
+		var remaining := driver.switch_distance()
+		var hint := "Locked"
+		if remaining > 0:
+			hint = ("Left for Bahri" if driver.use_link[0] else "Right for Qibly") + " (%d m)" % ceili(remaining)
+		next_text += "\n" + hint + "   Selected " + ("Qibly" if driver.right_requested else "Bahri")
+	hud.show_status(driver.speed, ("REV  " if driver.reverse else "") + next_text)
 
 	# The trip goes from day to evening to night
 	var frac := driver.route_s() / maxf(1.0, driver.total_length())
@@ -141,11 +177,11 @@ func _process(_delta: float) -> void:
 		want = "night"
 	elif frac > 0.33:
 		want = "evening"
-	if want != _time_preset:
+	if not _manual_time and want != _time_preset:
 		_time_preset = want
 		TimeOfDayBus.apply_preset(want)
 
-	_orbit_cam.look_at(_rig.global_position + Vector3(0.0, 2.5, 0.0), Vector3.UP)
+	_orbit_cam.look_at(driver.cars[1].global_position + Vector3(0.0, 2.5, 0.0), Vector3.UP)
 
 
 func _on_enter(_id: String, _tram: Node, i: int) -> void:
@@ -207,6 +243,28 @@ func _unhandled_input(event: InputEvent) -> void:
 	if not key_ev.pressed or key_ev.echo:
 		return
 	match key_ev.keycode:
+		KEY_RIGHT, KEY_LEFT:
+			if driver.edge_index < 2 or driver.switch_distance() > 0:
+				driver.right_requested = key_ev.keycode == KEY_RIGHT
+				hud.show_message("Qibly selected" if driver.right_requested else "Bahri selected", 2)
+			else:
+				hud.show_message("Switch locked", 2)
+		KEY_R:
+			if driver.speed == 0:
+				driver.reverse = not driver.reverse
+		KEY_HOME:
+			_yaw = 0
+			_pitch = -13
+			_cab_cam.rotation_degrees = Vector3(-13,0,0)
+			_cab_cam.position.x = -.33
+		KEY_F1, KEY_F2, KEY_F3:
+			driver.speed = 0
+			driver.reverse = false
+			driver.right_requested = false
+			var dest := START_OFFSET_M if key_ev.keycode == KEY_F1 else float(driver._lengths[0])
+			if key_ev.keycode == KEY_F3:
+				dest += driver._lengths[1]
+			driver.advance(dest - driver.route_s())
 		KEY_C:
 			_camera_mode = ((int(_camera_mode) + 1) % 3) as CameraMode
 			_apply_camera_mode()
@@ -220,6 +278,7 @@ func _unhandled_input(event: InputEvent) -> void:
 			_camera_mode = CameraMode.ORBIT
 			_apply_camera_mode()
 		KEY_T:
+			_manual_time = true
 			var next_preset: String = "evening" if TimeOfDayBus.night_factor < 0.3 else "day"
 			TimeOfDayBus.apply_preset(next_preset)
 		KEY_P:
@@ -247,11 +306,6 @@ func _apply_camera_mode() -> void:
 	_cab_cam.current = (_camera_mode == CameraMode.CAB)
 	_chase_cam.current = (_camera_mode == CameraMode.CHASE)
 	_orbit_cam.current = (_camera_mode == CameraMode.ORBIT)
-	if doors != null:
-		doors.visible = (_camera_mode != CameraMode.CAB)
-	if _tram_model != null:
-		_tram_model.visible = (_camera_mode != CameraMode.CAB)
-	
 # A yellow name sign floating above the station, so it is easy to see from far away
 func _add_sign(zone: Node3D, text: String) -> void:
 	var l := Label3D.new()

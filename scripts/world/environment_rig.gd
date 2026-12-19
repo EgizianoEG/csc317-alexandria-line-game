@@ -84,8 +84,8 @@ func _ensure_nodes() -> void:
 func _configure_static_rendering_constraints() -> void:
 	# Four cascades keep slim wires and platform edges legible at street level.
 	_sun_light.shadow_enabled = true
-	_sun_light.directional_shadow_mode = DirectionalLight3D.SHADOW_PARALLEL_4_SPLITS
-	_sun_light.directional_shadow_max_distance = 140.0
+	_sun_light.directional_shadow_mode = DirectionalLight3D.SHADOW_PARALLEL_2_SPLITS
+	_sun_light.directional_shadow_max_distance = 100.0
 	_sun_light.directional_shadow_blend_splits = true
 	_sun_light.shadow_bias = 0.03
 	_sun_light.shadow_normal_bias = 1.2

@@ -1,9 +1,7 @@
 [gd_scene format=3 uid="uid://bagxuopntnboe"]
 
 [ext_resource type="Script" uid="uid://bjpnmne3mm45t" path="res://scripts/main.gd" id="1_main"]
-[ext_resource type="PackedScene" path="res://scenes/world/alexandria_world.tscn" id="2_world"]
-[ext_resource type="PackedScene" uid="uid://cinu3bi04agqa" path="res://assets/models/world/hero_glb/blue_raml_tram.glb" id="3_tram"]
-
+[ext_resource type="PackedScene" path="res://scenes/world/preview_world.tscn" id="2_world"]
 [node name="Main" type="Node3D"]
 script = ExtResource("1_main")
 
@@ -11,20 +9,17 @@ script = ExtResource("1_main")
 
 [node name="PreviewRig" type="Node3D" parent="."]
 
-[node name="BlueRamlTram" parent="PreviewRig" instance=ExtResource("3_tram")]
-transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
-
 [node name="CabCamera" type="Camera3D" parent="PreviewRig"]
 current = true
 fov = 68.0
 far = 1400.0
 
 [node name="ChasePivot" type="Node3D" parent="PreviewRig"]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.8, 0)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 7.0, 34)
 
 [node name="ChaseSpringArm" type="SpringArm3D" parent="PreviewRig/ChasePivot"]
 collision_mask = 16
-spring_length = 14.0
+spring_length = 20.0
 margin = 0.35
 
 [node name="ChaseCamera" type="Camera3D" parent="PreviewRig/ChasePivot/ChaseSpringArm"]
