@@ -24,6 +24,7 @@ const MAX_PEDESTRIAN_HITS := 3
 var elapsed := 0.0
 var score := 0
 var finished := false
+var free_drive := false
 var resolved: Array = []
 var pedestrian_hits := 0
 
@@ -37,7 +38,7 @@ func _process(delta):
 	if finished:
 		return
 	elapsed += delta
-	if elapsed > SCHEDULE[SCHEDULE.size() - 1] + EXTRA_TIME:
+	if not free_drive and elapsed > SCHEDULE[SCHEDULE.size() - 1] + EXTRA_TIME:
 		_finish(false, "Out of time")
 
 
@@ -138,8 +139,24 @@ func _check_end() -> void:
 			_finish(false, "Score too low (need %d)" % WIN_SCORE)
 
 
+func continue_driving() -> void:
+	if not finished:
+		return
+	free_drive = true
+	finished = false
+	pedestrian_hits = 0
+
+
+func derail(reason: String) -> void:
+	if not finished:
+		_finish(false,reason)
+
+
 func _finish(won: bool, reason: String) -> void:
 	if finished:
 		return
 	finished = true
+	if free_drive and not won:
+		score = 0
+		score_changed.emit(score)
 	game_over.emit(won, reason)

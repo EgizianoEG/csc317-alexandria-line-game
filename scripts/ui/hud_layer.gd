@@ -28,7 +28,7 @@ func _ready():
 	add_child(stats)
 
 	msg = Label.new()
-	msg.position = Vector2(10, 70)
+	msg.position = Vector2(10, 102)
 	msg.add_theme_font_size_override("font_size", 18)
 	msg.add_theme_color_override("font_color", Color("ffe08a"))
 	msg.add_theme_color_override("font_outline_color", Color.BLACK)
@@ -60,4 +60,4 @@ func show_stats(score: int, secs_left: float, next_name: String):
 
 
 func show_status(speed: float, next_text: String):
-	label.text = "%d km/h\n%s\nW/S drive  O doors  C camera P proj T time" % [int(speed * 3.6), next_text]
+	label.text = "%d km/h    %d FPS\n%s\nW/S drive   O doors   R cab   C camera   Q/E toggle turn" % [roundi(speed * 3.6), Engine.get_frames_per_second(), next_text]

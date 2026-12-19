@@ -3,6 +3,7 @@ extends Node
 # Drives the tram along a chain of track edges (Path3D) with W/S control.
 
 signal route_finished
+signal derailed(reason: String)
 
 const MAX_SPEED := 16.6        # m/s
 const ACCEL := 1.5             # m/s^2 while W is held
@@ -27,12 +28,18 @@ var offset := 0.0               # metres along the current edge
 var reverse := false
 var cars: Array[Node3D] = []
 const PITCH := 17.1
-const START := 42.6
+const START := 45.5
 const SWITCHES := [28.0, 69.0]
 const RUN := 36.0
 # Switch centres at 46 and 87 m clear the existing overhead line supports.
-var use_link := [false, false]
-var right_requested := false
+var network := preload("res://scripts/tram/rail_network.gd").new()
+enum Turn { STRAIGHT, LEFT, RIGHT }
+var pending: int:
+	get: return network.pending
+	set(value): network.pending = value
+var lost := false
+var serving_qibly := false
+var qibly_edges: Array[Path3D] = []
 var parallel: Path3D
 var _finished := false
 var _lengths: Array = []
@@ -48,13 +55,18 @@ func start(start_offset: float) -> void:
 			_lengths.append(0.0)
 	edge_index = 0
 	offset = start_offset
-	parallel = graph.get_edge(ROUTE[2].replace("bahri", "qibly"))
+	qibly_edges.clear()
+	for id in ROUTE:
+		qibly_edges.append(graph.get_edge(id.replace("bahri", "qibly")))
+	parallel = qibly_edges[2]
+	network.setup(graph,ROUTE,_lengths,qibly_edges)
+	network.reset(start_offset)
 	_build_links()
 	_pose()
 
 
 func _physics_process(delta):
-	if graph == null or rig == null or _lengths.is_empty():
+	if lost or graph == null or rig == null or _lengths.is_empty():
 		return
 
 	# Speed control
@@ -71,32 +83,72 @@ func _physics_process(delta):
 	advance(speed * delta * (-1 if reverse else 1))
 
 
-func switch_distance() -> float:
-	return SWITCHES[1 if use_link[0] else 0] - 8.25 - offset
+func _entry(i: int, backwards: bool) -> float:
+	var nose := RUN + 2 * PITCH + 8.25 if backwards else -8.25
+	return float(_lengths[0]) + float(_lengths[1]) + SWITCHES[i] + nose
+
+
+func upcoming() -> int:
+	var event := network.upcoming(reverse)
+	if event.is_empty():
+		return -1
+	return ["Azarita west","Azarita east"].find(event.name) if event.name.begins_with("Azarita") else 2
+
+
+func toggle_turn(turn: Turn) -> void:
+	if upcoming() >= 0 and not lost:
+		pending = Turn.STRAIGHT if turn == pending else turn
+
+
+func switch_hint() -> String:
+	var event := network.upcoming(reverse)
+	if event.is_empty():
+		return ""
+	var options := "Straight"
+	if event.choices[1]:
+		options += " or Q left"
+	if event.choices[2]:
+		options += " or E right"
+	return "%s  %d m  |  %s  |  Queued: %s" % [event.name,ceili(event.distance),options,["Straight","Q left","E right"][pending]]
+
+
+func resume_drive() -> void:
+	speed = 0.0
+	body.current_speed_mps = 0.0
+	pending = Turn.STRAIGHT
+	if lost:
+		# Leave room to choose again without immediately hitting the same limit.
+		lost = false
+		network.failure = ""
+		advance(2.0 if reverse else -2.0)
+
+
+func jump(dest:float) -> void:
+	network.reset(dest)
+	advance(0)
 
 
 func advance(distance: float) -> void:
-	var end := total_length() - 8.25
-	var next := clampf(route_s() + distance, START, end)
-	var local := next - float(_lengths[0]) - float(_lengths[1])
-	# Commit before the nose enters. Each bogie uses the same decision even in reverse.
-	for i in 2:
-		if local + 8.25 < SWITCHES[i]:
-			use_link[i] = false
-		elif edge_index < 2 or offset + 8.25 < SWITCHES[i]:
-			use_link[i] = right_requested if i == 0 else use_link[0] and not right_requested
-	offset = next
+	if lost:
+		return
+	network.move_to(network.s+distance)
+	var lead: String = network.spans.back().key
+	serving_qibly = lead.begins_with("q") or lead in ["cross1","college"]
+	offset = network.progress()
 	edge_index = 0
 	while edge_index < 2 and offset > _lengths[edge_index]:
 		offset -= _lengths[edge_index]
 		edge_index += 1
-	if next <= START or next >= end:
-		speed = 0.0
-	if next >= end and not _finished:
-		_finished = true
-		route_finished.emit()
+	if network.stopped:
+		speed = 0
+	lost = not network.failure.is_empty()
 	body.current_speed_mps = speed
 	_pose()
+	if lost:
+		derailed.emit(network.failure)
+	elif network.stopped and not _finished:
+		_finished = true
+		route_finished.emit()
 
 
 # Distance travelled from the start of the route, in metres
@@ -140,22 +192,11 @@ func _link(s: float, i: int, active: bool) -> Vector3:
 	return a.lerp(b, t if i == 0 else 1.0 - t)
 
 
-func point(s: float) -> Vector3:
-	for i in 2:
-		if s <= _lengths[i]:
-			var e: Path3D = graph.get_edge(ROUTE[i])
-			return e.to_global(e.curve.sample_baked(s))
-		s -= _lengths[i]
-	if use_link[0] and s >= SWITCHES[1]:
-		return _link(s, 1, use_link[1])
-	return _link(s, 0, use_link[0])
-
-
 func _pose() -> void:
 	for i in cars.size():
-		var s := route_s() - i * PITCH
-		var a := point(s + BOGIE_SPACING / 2)
-		var b := point(s - BOGIE_SPACING / 2)
+		var s := network.s - i * PITCH
+		var a := network.point(s + BOGIE_SPACING / 2)
+		var b := network.point(s - BOGIE_SPACING / 2)
 		var center := (a + b) / 2
 		center.y = 4.255
 		var dir := a - b
@@ -165,14 +206,18 @@ func _pose() -> void:
 			var bogie := cars[i].get_node("BlueRamlTram/Bogie%d" % j) as Node3D
 			var d := s + (0.5 - j) * BOGIE_SPACING
 			bogie.global_position = a if j == 0 else b
-			bogie.look_at(bogie.global_position + (point(d + .5) - point(d - .5)) * Vector3(1,0,1))
+			bogie.look_at(bogie.global_position + (network.point(d + .5) - network.point(d - .5)) * Vector3(1,0,1))
 
 
 func _build_links() -> void:
 	var rails := MultiMesh.new()
 	rails.transform_format = MultiMesh.TRANSFORM_3D
 	rails.mesh = BoxMesh.new()
-	rails.instance_count = 2 * 80 * 3
+	var bends: Array[Curve3D] = [network.diamond,network.raml_left]
+	var pieces := 2 * 80 * 3
+	for bend in bends:
+		pieces += 2*ceili(bend.get_baked_length()/.45)
+	rails.instance_count = pieces
 	var metal := StandardMaterial3D.new()
 	metal.albedo_color = Color("918e88")
 	rails.mesh.material = metal
@@ -189,8 +234,21 @@ func _build_links() -> void:
 					size = Vector3(2.45,.08,.19)
 					shift.y = -.13
 				rails.set_instance_transform((i*80+k)*3+j,Transform3D(basis*Basis.from_scale(size),(a+b)/2+basis*shift))
+	var first := 2*80*3
+	for bend in bends:
+		var length := bend.get_baked_length()
+		var count := ceili(length/.45)
+		for k in count:
+			var a := bend.sample_baked(length*k/count)
+			var b := bend.sample_baked(length*(k+1)/count)
+			var basis := Basis.looking_at((b-a).normalized())
+			for j in 2:
+				var shift := Vector3((j-.5)*1.507,-.045,0)
+				var size := Vector3(.072,.09,a.distance_to(b)+.004)
+				rails.set_instance_transform(first+k*2+j,Transform3D(basis*Basis.from_scale(size),(a+b)/2+basis*shift))
+		first += count*2
 	var links := MultiMeshInstance3D.new()
-	links.name = "AzaritaCrossovers"
+	links.name = "TramCrossovers"
 	links.multimesh = rails
 	graph.add_child(links)
 	links.global_transform = Transform3D.IDENTITY

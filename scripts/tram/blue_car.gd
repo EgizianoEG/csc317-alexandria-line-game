@@ -36,14 +36,19 @@ func part(parent, color, x,y,z,w,h,d, axis := 0, angle := 0.0):
 	batches[key][1].append(Transform3D(basis * Basis.from_scale(Vector3(w,h,d)),Vector3(x,y,z)))
 
 func build(index:int):
-	part(self,BLACK,0,.71,0,2.36,.22,16.4)
+	part(self,BLACK,0,.71,0,1.24,.22,16.4)
+	for span in [[-8.2,-6.5],[-5.1,-1.2],[.2,5.3],[6.7,8.2]]:
+		for side in [-1,1]:
+			part(self,BLACK,side*.9,.71,(span[0]+span[1])/2,.56,.22,span[1]-span[0])
+	if index == 2:
+		rotation.y = PI
 	for z in [-4.6,4.6]:
 		var bogie := Node3D.new()
 		bogie.name = "Bogie0" if z < 0 else "Bogie1"
 		add_child(bogie)
-		part(bogie,BLACK,0,.46,0,2,.25,2.65)
+		part(bogie,BLACK,0,.46,-sign(z)*.82,2,.25,2.25)
 		for x in [-.718,.718]:
-			for axle in [-.91,.91]:
+			for axle in [-1.64,0] if z>0 else [0,1.64]:
 				part(bogie,BLACK,x,.34,axle,.68,.16,.68,2)
 	for z in [-2,0,2]:
 		part(self,METAL,0,.45,z,1.94,.37,1.6)
@@ -77,15 +82,28 @@ func build(index:int):
 				part(self,BLACK,x,1.94,mid,.05,.034,length)
 		for z in [-5.8,-.5,6.0]:
 			part(self,BLUE,x,3.14,z,.087,.1,1.4)
+			# Fixed threshold, two treads and the central handrail.
+			for step in 2:
+				part(self,METAL,side*(1.07-step*.30),.46+step*.18,z,.30,.09,1.39)
+				part(self,BLACK,side*(.93-step*.30),.55+step*.18,z,.035,.18,1.39)
+			part(self,METAL,side*.89,1.88,z,.037,2.39,.037)
 			for direction in [-1,1]:
-				var leaf := Node3D.new()
-				add_child(leaf)
-				leaf.position = Vector3(x,0,z+direction*.35)
-				leaves.append({"node":leaf,"dir":direction,"base_z":leaf.position.z})
-				part(leaf,BLUE,0,1.02,0,.09,1.22,.69)
-				part(leaf,CREAM,0,2.365,0,.09,1.47,.69)
-				for k in [-.17,.17]:
-					part(leaf,BLACK,side*.05,2.23,k,.018,.93,.22)
+				var pair := []
+				for panel in 2:
+					var leaf := Node3D.new()
+					add_child(leaf)
+					leaf.name = "Door%d_%s_%s_%d" % [roundi((z+6)*10),"L" if side<0 else "R","A" if direction<0 else "B",panel+1]
+					pair.append(leaf)
+					leaf.position = Vector3(x,0,z+direction*(.525-panel*.35))
+					# A narrow rubber strip along the folding seam of each panel.
+					part(leaf,BLACK,0,1.755,-direction*.171,.046,2.69,.007)
+					part(leaf,BLUE,0,1.02,0,.043,1.22,.342)
+					part(leaf,CREAM,0,2.89,0,.043,.42,.342)
+					part(leaf,GLASS,0,2.155,0,.019,1.05,.235)
+					for k in [-1,1]:
+						part(leaf,CREAM,0,2.155,k*.145,.043,1.05,.052)
+						part(leaf,BLACK,0,2.155,k*.115,.045,1.05,.012)
+				leaves.append({"pair":pair,"x":x,"z":z,"dir":direction,"side":side*(-1 if index==2 else 1)})
 		var end: float = side*8.107
 		part(self,GLASS,0,2.22,end,1.84,1.08,.025)
 		part(self,CREAM,0,2.22,end,.038,1.08,.085)
@@ -103,13 +121,13 @@ func build(index:int):
 			part(self,BLACK,u*.63,1.87,side*8.14,.022,.51,.023,0,sign(u)*.7)
 	for z in [-4.6,4.6]:
 		for side in [-1,1]:
-			for axle in [-.91,.91]:
+			for axle in [-1.64,0] if z>0 else [0,1.64]:
 				part(self,BLACK,side*1.11,.354,z+axle,.64,.11,.64,2)
 				part(self,METAL,side*1.17,.354,z+axle,.42,.08,.42,2)
 				part(self,BLACK,side*1.217,.354,z+axle,.21,.07,.21,2)
-			part(self,METAL,side*1.19,.395,z,.082,.135,2.01)
+			part(self,METAL,side*1.19,.395,z-sign(z)*.82,.082,.135,1.82)
 	shell()
-	if index == 0:
+	if index != 1:
 		cab()
 		for side in [-1,1]:
 			for level in [0,1]:
@@ -128,6 +146,24 @@ func build(index:int):
 	batches.clear()
 
 func cab():
+	var seat := Node3D.new()
+	seat.name = "DriverSeat"
+	add_child(seat)
+	part(seat,BLACK,-.33,1.03,-6.91,.18,.44,.18)
+	part(seat,"493831",-.33,1.29,-6.91,.5,.13,.48)
+	part(seat,"493831",-.33,1.61,-6.64,.5,.66,.10)
+	for side in [-1,1]:
+		part(seat,METAL,-.33+side*.25,1.4,-6.81,.028,.32,.03)
+		part(seat,BLACK,-.33+side*.25,1.56,-6.91,.05,.04,.30)
+		part(self,METAL,side*1.27,2.54,-7.76,.26,.025,.025)
+		part(self,BLACK,side*1.39,2.4,-7.76,.15,.29,.04)
+		part(self,"98b2bd",side*1.39,2.4,-7.731,.13,.26,.012)
+	for i in 7:
+		part(self,BLACK,-.55+i*.12,1.33,-7.805,.045,.025,.045,1)
+		part(self,METAL,-.55+i*.12,1.35,-7.77,.014,.055,.015)
+	for x in [-.55,.19]:
+		for y in [1.28,1.785]:
+			part(self,BLACK,x,y,-7.812,.014,.025,.014,1)
 	part(self,CREAM,0,1.96,-6.47,2.34,2.35,.055)
 	part(self,METAL,0,1.50,-8.07,2.3,.13,.13)
 	part(self,"5695bf",0,2.714,-8.055,1.84,.085,.02)
@@ -136,6 +172,9 @@ func cab():
 		var x := -.54+i*.175
 		part(self,BLACK,x,1.68,-7.81,.138,.025,.138,1)
 		part(self,CREAM,x,1.68,-7.791,.106,.025,.106,1)
+		for tick in 9:
+			var a := (tick-4)*.49
+			part(self,BLACK,x+.043*sin(a),1.68+.043*cos(a),-7.775,.003,.011,.004,0,-a)
 		part(self,BLACK,x,1.694,-7.77,.007,.05,.012,0,.35*i-.7)
 		part(self,BLACK,x,1.495,-7.8,.084,.025,.084,1)
 		part(self,"bf3430" if i == 1 else "568679",x,1.495,-7.78,.056,.025,.056,1)

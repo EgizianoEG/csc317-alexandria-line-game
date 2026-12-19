@@ -22,10 +22,13 @@ var doors: Doors
 var hud: HudLayer
 var _station_s: Array = []
 var _stopped: Array = []
+var last_boarding := {}
+const BOARDING_INTERVAL := 20.0
 var _boarded: Array = []
 var _announced: Array = []
 var _headlights: Array = []
 var _inside := -1
+var departure_bay := 1
 var _time_preset := "day"
 var _manual_time := false
 var _ortho := false
@@ -60,6 +63,14 @@ func _ready() -> void:
 		driver.cars.append(mount)
 	driver.cars[1].add_child(body)
 	driver.start(START_OFFSET_M)
+	_park_trams()
+	var qaed := _graph.get_station("qaed_ibrahim")
+	qaed.platform_length_m = 41.4
+	qaed.global_position = driver.network.sample("mosque",90.7-66.78)+Vector3.UP*1.445
+	for shape in qaed.get_children():
+		if shape is CollisionShape3D and shape.shape is BoxShape3D:
+			shape.shape = shape.shape.duplicate()
+			shape.shape.size.z = 41.4
 
 	hud = HudLayer.new()
 	add_child(hud)
@@ -70,6 +81,7 @@ func _ready() -> void:
 	rules.skip(0)
 	rules.message.connect(func(t): hud.show_message(t, 4.0))
 	rules.game_over.connect(_on_game_over)
+	driver.derailed.connect(rules.derail)
 
 	doors = Doors.new()
 	doors.tram = driver
@@ -97,7 +109,66 @@ func _ready() -> void:
 	_cab_cam.rotation_degrees = Vector3(-13.0, 0.0, 0.0)
 	_orbit_cam.position = Vector3(17.0, 9.5, -16.0)
 	_apply_camera_mode()
-	Input.mouse_mode = Input.MOUSE_MODE_CAPTURED
+	if get_tree().current_scene == self:
+		_show_menu()
+	else:
+		Input.mouse_mode = Input.MOUSE_MODE_CAPTURED
+
+
+func _show_menu() -> void:
+	var menu := preload("res://scripts/ui/departure_menu.gd").new()
+	menu.name = "DepartureMenu"
+	var view := Camera3D.new()
+	_rig.add_child(view)
+	view.position = Vector3(10,6,-15)
+	view.look_at(_rig.to_global(Vector3(2,1.5,13)))
+	view.current = true
+	hud.hide()
+	Input.mouse_mode = Input.MOUSE_MODE_VISIBLE
+	get_tree().paused = true
+	menu.departed.connect(func():
+		_take_departure(menu.selected_bay,menu.fleet)
+		view.queue_free()
+		_apply_camera_mode()
+		hud.show()
+		Input.mouse_mode = Input.MOUSE_MODE_CAPTURED
+	)
+	add_child(menu)
+
+
+# Called once from the paused departure menu. Keep the moving rig and its
+# cameras intact, exchanging the parked representation with the chosen set.
+func _take_departure(bay: int, fleet: Array) -> void:
+	if bay == 1:
+		return
+	departure_bay = bay
+	var net := driver.network
+	var key := "bay%d" % bay
+	var parked := get_node("ParkedBay%d" % bay) as Node3D
+	parked.name = "ParkedBay1"
+	for i in 3:
+		var active := driver.cars[i].get_node("BlueRamlTram") as Node3D
+		var static_car := parked.get_child(i) as Node3D
+		static_car.global_transform = active.global_transform
+		for j in 2:
+			static_car.get_node("Bogie%d"%j).global_transform = active.get_node("Bogie%d"%j).global_transform
+		_number_car(static_car,fleet[0]+i)
+		_number_car(active,fleet[bay-1]+i)
+	net.occupied["bay1"] = net.occupied[key]
+	net.occupied.erase(key)
+	net.departure = key
+	driver.jump(START_OFFSET_M)
+	var zone := _graph.get_station("raml_station")
+	zone.global_position += net.sample(key,25)-net.sample("bay1",25)
+	doors.platform_sign = 1 if bay == 2 else -1
+	hud.show_message("Tram %d   /   Rail %d" % [fleet[bay-1],bay],3)
+
+
+func _number_car(car: Node3D, number: int) -> void:
+	for item in car.get_children():
+		if item is Label3D and item.text.is_valid_int():
+			item.text = str(number)
+
 
 func _connect_stations() -> void:
 	for i in STATION_IDS.size():
@@ -128,7 +199,7 @@ func _add_headlights() -> void:
 	TimeOfDayBus.time_changed.connect(_on_time_changed)
 
 func _process(_delta: float) -> void:
-	var serving_right: bool = driver.use_link[0] and not driver.use_link[1]
+	var serving_right := driver.serving_qibly
 	if qibly != serving_right:
 		qibly = serving_right
 		var zone := _graph.get_station("azarita")
@@ -138,14 +209,11 @@ func _process(_delta: float) -> void:
 		if qibly:
 			zone.global_position = driver.parallel.to_global(driver.parallel.curve.sample_baked(162.504)) + Vector3.UP * 1.445
 			_station_s[2] = driver.total_length() - driver._lengths[2] + 162.504
-	doors.platform_sign = 1 if _inside == 2 and qibly else -1
+	doors.platform_sign = 1 if (_inside == 0 and departure_bay == 2) or (_inside == 2 and qibly) else -1
 	doors.in_station = _inside >= 0
 	driver.traction_enabled = not doors.is_open()
-	if _camera_mode == CameraMode.CAB:
-		_cab_cam.position.x = clampf(_cab_cam.position.x + (int(Input.is_key_pressed(KEY_D))-int(Input.is_key_pressed(KEY_A))) * _delta, -.86, .86)
-
 	var idx := rules.next_station_index()
-	var next_text := "End of line"
+	var next_text := "Free drive   /   R to change cab when stopped" if rules.free_drive else "End of line"
 	if idx >= 0:
 		var dist := maxf(0.0, _station_s[idx] + TramDriver.PITCH - driver.route_s())
 		next_text = "Next: %s  %d m" % [STATION_NAMES[idx], int(dist)]
@@ -160,14 +228,8 @@ func _process(_delta: float) -> void:
 
 	if not _boarded[0] and _inside == 0:
 		next_text = "Open doors (O) to board passengers"
-	if driver.edge_index == 1 and driver._lengths[1] - driver.offset < 100:
-		next_text += "\nAzarita: Right for Qibly, Left for Bahri"
-	if driver.edge_index == 2 and driver.offset < driver.SWITCHES[1] + driver.RUN:
-		var remaining := driver.switch_distance()
-		var hint := "Locked"
-		if remaining > 0:
-			hint = ("Left for Bahri" if driver.use_link[0] else "Right for Qibly") + " (%d m)" % ceili(remaining)
-		next_text += "\n" + hint + "   Selected " + ("Qibly" if driver.right_requested else "Bahri")
+	if driver.upcoming() >= 0:
+		next_text += "\n" + driver.switch_hint()
 	hud.show_status(driver.speed, ("REV  " if driver.reverse else "") + next_text)
 
 	# The trip goes from day to evening to night
@@ -186,6 +248,8 @@ func _process(_delta: float) -> void:
 
 func _on_enter(_id: String, _tram: Node, i: int) -> void:
 	_inside = i
+	if rules.free_drive:
+		_stopped[i] = false
 
 
 func _on_platform_stop(_id: String, error_m: float, _side: String, i: int) -> void:
@@ -200,13 +264,22 @@ func _on_leave(_id: String, i: int) -> void:
 		_inside = -1
 	if not _stopped[i]:
 		_stopped[i] = true
-		rules.station_missed(i)
+		if rules.free_drive:
+			rules.penalty("missed_station")
+		else:
+			rules.station_missed(i)
 
 
 func _on_doors_opened() -> void:
-	if _inside >= 0 and not _boarded[_inside]:
-		_boarded[_inside] = true
-		rules.bonus(10, "Passengers boarded")
+	if _inside < 0:
+		return
+	var remaining := BOARDING_INTERVAL - (rules.elapsed - float(last_boarding.get(_inside,-BOARDING_INTERVAL)))
+	if remaining > 0:
+		hud.show_message("Boarding available in %d s" % ceili(remaining),2)
+		return
+	last_boarding[_inside] = rules.elapsed
+	_boarded[_inside] = true
+	rules.bonus(10, "Passengers boarded")
 
 
 func _on_doors_rejected(reason: String) -> void:
@@ -225,7 +298,14 @@ func _on_game_over(won: bool, reason: String) -> void:
 	Input.mouse_mode = Input.MOUSE_MODE_VISIBLE
 	var end := EndScreen.new()
 	add_child(end)
-	end.show_result(won, reason, rules.score)
+	end.continued.connect(_continue_driving)
+	end.show_result(won, reason, rules.score, rules.free_drive)
+
+
+func _continue_driving() -> void:
+	rules.continue_driving()
+	driver.resume_drive()
+	hud.show_message("Free drive   /   No timetable",3)
 
 
 func _unhandled_input(event: InputEvent) -> void:
@@ -243,15 +323,15 @@ func _unhandled_input(event: InputEvent) -> void:
 	if not key_ev.pressed or key_ev.echo:
 		return
 	match key_ev.keycode:
-		KEY_RIGHT, KEY_LEFT:
-			if driver.edge_index < 2 or driver.switch_distance() > 0:
-				driver.right_requested = key_ev.keycode == KEY_RIGHT
-				hud.show_message("Qibly selected" if driver.right_requested else "Bahri selected", 2)
-			else:
-				hud.show_message("Switch locked", 2)
+		KEY_RIGHT, KEY_LEFT, KEY_Q, KEY_E:
+			driver.toggle_turn(TramDriver.Turn.RIGHT if key_ev.keycode in [KEY_RIGHT,KEY_E] else TramDriver.Turn.LEFT)
+			if driver.upcoming() < 0:
+				hud.show_message("No junction ahead",2)
 		KEY_R:
-			if driver.speed == 0:
-				driver.reverse = not driver.reverse
+			if driver.speed == 0 and not doors.is_open():
+				_select_cab(not driver.reverse)
+			else:
+				hud.show_message("Stop and close doors to switch cabs",2)
 		KEY_HOME:
 			_yaw = 0
 			_pitch = -13
@@ -259,12 +339,12 @@ func _unhandled_input(event: InputEvent) -> void:
 			_cab_cam.position.x = -.33
 		KEY_F1, KEY_F2, KEY_F3:
 			driver.speed = 0
-			driver.reverse = false
-			driver.right_requested = false
+			_select_cab(false)
+			driver.pending = 0
 			var dest := START_OFFSET_M if key_ev.keycode == KEY_F1 else float(driver._lengths[0])
 			if key_ev.keycode == KEY_F3:
 				dest += driver._lengths[1]
-			driver.advance(dest - driver.route_s())
+			driver.jump(dest)
 		KEY_C:
 			_camera_mode = ((int(_camera_mode) + 1) % 3) as CameraMode
 			_apply_camera_mode()
@@ -319,3 +399,70 @@ func _add_sign(zone: Node3D, text: String) -> void:
 	l.outline_modulate = Color.BLACK
 	l.no_depth_test = true
 	zone.add_child(l)
+
+
+func _select_cab(rear: bool) -> void:
+	driver.reverse = rear
+	driver.pending = TramDriver.Turn.STRAIGHT
+	var car := driver.cars[2 if rear else 0].get_node("BlueRamlTram")
+	_cab_cam.reparent(car,false)
+	for lamp in _headlights:
+		lamp.reparent(car,false)
+	_yaw = 0
+	_pitch = -13
+	_cab_cam.rotation_degrees = Vector3(_pitch,0,0)
+	_camera_mode = CameraMode.CAB
+	_apply_camera_mode()
+	hud.show_message("Rear cab" if rear else "Front cab",2)
+
+
+func _park_trams() -> void:
+	for bay in [2,3]:
+		var track := _graph.get_edge("seg_00_raml_terminus__raml_stub_bay_%d"%bay) as Path3D
+		var train := Node3D.new()
+		train.name = "ParkedBay%d"%bay
+		add_child(train)
+		for i in 3:
+			var car := driver.cars[i].get_node("BlueRamlTram").duplicate() as Node3D
+			train.add_child(car,true)
+			var d := TramDriver.START - i*TramDriver.PITCH
+			if i==0:
+				driver.network.occupied["bay%d"%bay] = d+driver.network.COUPLER
+			var a := track.to_global(track.curve.sample_baked(d+4.6))
+			var b := track.to_global(track.curve.sample_baked(d-4.6))
+			car.global_transform = Transform3D(Basis.looking_at((a-b).normalized()),(a+b)/2)*Transform3D(car.basis,Vector3.ZERO)
+			for j in 2:
+				var bogie := car.get_node("Bogie%d"%j) as Node3D
+				bogie.global_position = a if j==0 else b
+			_batch_parked_panels(car)
+			for item in car.get_children():
+				if item is Label3D and item.text.is_valid_int():
+					item.text = str(174+bay*3+i)
+				if item is GeometryInstance3D:
+					item.visibility_range_end = 240
+
+
+# Parked doors never move. Combine all instances of each paint finish per car.
+func _batch_parked_panels(car: Node3D) -> void:
+	var groups := {}
+	for node in car.find_children("*", "MultiMeshInstance3D", true, false):
+		var mm: MultiMesh = node.multimesh
+		if not mm.mesh is BoxMesh:
+			continue
+		var key: Color = mm.mesh.material.albedo_color
+		if not groups.has(key):
+			groups[key] = [mm.mesh, []]
+		var relative: Transform3D = car.global_transform.affine_inverse() * node.global_transform
+		for i in mm.instance_count:
+			groups[key][1].append(relative * mm.get_instance_transform(i))
+		node.free()
+	for group in groups.values():
+		var batch := MultiMeshInstance3D.new()
+		var mm := MultiMesh.new()
+		mm.transform_format = MultiMesh.TRANSFORM_3D
+		mm.mesh = group[0]
+		mm.instance_count = group[1].size()
+		for i in mm.instance_count:
+			mm.set_instance_transform(i,group[1][i])
+		batch.multimesh = mm
+		car.add_child(batch)
