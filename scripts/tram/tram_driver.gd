@@ -22,6 +22,7 @@ var graph: TrackGraphManager
 var rig: Node3D  # node that holds the tram model and the cameras
 var body: TramBody
 var speed := 0.0
+var power_applied := false
 var traction_enabled := true  # main turns this off while the doors are open
 var edge_index := 0
 var offset := 0.0  # metres along the current edge
@@ -70,10 +71,11 @@ func _physics_process(delta):
 	if lost or graph == null or rig == null or _lengths.is_empty():
 		return
 
-	# Speed control
+	power_applied = false
 	if Input.is_key_pressed(KEY_SPACE):
 		speed = 0
 	elif (Input.is_key_pressed(KEY_W) or Input.is_key_pressed(KEY_UP)) and traction_enabled:
+		power_applied = true
 		speed += ACCEL * delta
 	elif Input.is_key_pressed(KEY_S) or Input.is_key_pressed(KEY_DOWN):
 		speed -= BRAKE * delta

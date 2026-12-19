@@ -76,4 +76,7 @@ func _initialize():
 				"Wrong track after crossover"
 			)
 	print("Departure failures ", failures)
+	# Let the mixer release pending door sounds before engine shutdown.
+	current_scene.queue_free()
+	await create_timer(0.15, true, false, true).timeout
 	quit(1 if failures else 0)

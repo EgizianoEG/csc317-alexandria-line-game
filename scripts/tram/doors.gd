@@ -3,6 +3,8 @@ extends Node3D
 # Inward folding tram doors. Press O to open or close.
 # Opening is only allowed when the tram is stopped inside a station.
 
+signal motion_started(opening: bool)
+signal motion_finished(fully_open: bool)
 signal opened
 signal closed
 signal rejected(reason: String)  # "moving" or "not_in_station"
@@ -26,6 +28,9 @@ func _unhandled_input(event):
 func toggle():
 	if target > 0.5:  # open or opening -> close
 		target = 0.0
+		motion_started.emit(false)
+		if amount == 0.0:
+			motion_finished.emit(false)
 		return
 	var speed := float(tram.get("speed"))
 	if speed > STOP_SPEED:
@@ -35,6 +40,9 @@ func toggle():
 	else:
 		tram.traction_enabled = false
 		target = 1.0
+		motion_started.emit(true)
+		if amount == 1.0:
+			motion_finished.emit(true)
 
 
 # True while the doors are open or moving (the tram cannot drive then)
@@ -47,6 +55,8 @@ func _process(delta):
 		return
 	amount = move_toward(amount, target, delta / OPEN_TIME)
 	_update_leaves()
+	if amount == target:
+		motion_finished.emit(amount == 1.0)
 	if amount >= 1.0 and not _was_open:
 		_was_open = true
 		opened.emit()

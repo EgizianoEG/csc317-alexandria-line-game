@@ -109,6 +109,10 @@ func _ready() -> void:
 	var horn := Horn.new()
 	horn.name = "TramHorn"
 	add_child(horn)
+	var sound := preload("res://scripts/tram/tram_audio.gd").new()
+	sound.name = "TramAudio"
+	add_child(sound)
+	sound.setup(driver, doors)
 	_cab_cam.position = Vector3(-.33, 2.265, -6.84)
 	_cab_cam.rotation_degrees = Vector3(-13.0, 0.0, 0.0)
 	_orbit_cam.position = Vector3(17.0, 9.5, -16.0)

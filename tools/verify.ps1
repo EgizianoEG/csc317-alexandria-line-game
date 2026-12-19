@@ -36,6 +36,7 @@ try {
             network = "Network checks: 0 failures"
             turnout = "Turnout checks: 0 failures"
             departure = "Departure failures 0"
+            audio = "Tram audio failures 0"
             free_drive = "Free drive failures 0"
         }
         foreach ($test in $tests.Keys) {
