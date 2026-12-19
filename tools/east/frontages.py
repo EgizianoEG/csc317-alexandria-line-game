@@ -1,7 +1,7 @@
 """Photo-based frontage studies. Names of non-landmark shops are illustrative."""
 import json
 
-def build(s):
+def build(s, mosque=False):
     for name,color in [('Sand','d8bb9d'),('Ivory','ede2ce'),('Clay','c78869'),('Cream','e7cda9'),
                        ('Lintel','efe5d6'),('Shade','433833'),('Teal','1c5960'),('Blue','315674'),
                        ('Rust','a6462d'),('Canvas','d2b17a'),('Grille','86847f')]:
@@ -54,6 +54,12 @@ def build(s):
                     for j in range(4):
                         side=-1 if i==0 else 1
                         box(path+'Return'+str(j),(side*(width/2+.025),y+1.52,-2-3.8*j),(.08,1.96,1.44),'Glazing')
+    if mosque:
+        block('WestShops',-224,18.1,24,4,'Cream',-1)
+        block('LoopShops',-142,20.7,14,6,'Sand',-1)
+        return
+    block('ApproachSouth',14,21.4,22,5,'Ivory',-1)
+    block('ChampollionSouth',221,16.75,24,5,'Cream',-1)
     block('DentalCollege',150,19.35,73,7,'Sand',-1,True)
     block('WestCorner',178,-13.3,24,9,'Ivory')
     block('ChamplainShops',153,-13.4,24,7,'Clay')

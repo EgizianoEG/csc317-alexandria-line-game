@@ -30,17 +30,22 @@ func run() -> void:
 	sky.ambient_light_energy = .55
 	camera.environment = sky
 	for station in ["qaed_ibrahim","azarita"]:
-		for side in ["qibly","bahri"]:
+		for side in (["bahri"] if station=="qaed_ibrahim" else ["qibly","bahri"]):
 			var id := "%s_%s" % [station, side]
 			var scene := load("res://scenes/world/east/station_%s.tscn" % id) as PackedScene
 			var platform := scene.instantiate() as Node3D
 			root.add_child(platform)
-			check(platform.get_node("Platform/Coping").get_child_count() == 80, id+" coping count")
+			check(platform.get_node("Platform/Coping").get_child_count() == (69 if station=="qaed_ibrahim" else 80), id+" coping count")
+			for end in ["WestEnd","EastEnd"]:
+				var landing := platform.get_node("Platform/"+end)
+				check(landing.get_node("RoundedCoping").use_collision,id+" curved coping")
+				for i in [1,2]:
+					check(landing.has_node("Step%d/Body/Shape" % i),id+" step collision")
 			for part: MeshInstance3D in platform.find_children("*", "MeshInstance3D"):
 				check(part.mesh != null, id + str(part.get_path()))
 				var bounds := part.global_transform * part.get_aabb()
 				check(bounds.position.z >= -1.4002, id + " intrudes on boarding gap " + part.name)
-				check(bounds.end.z <= 1.4002, id + " protrudes into street " + part.name)
+				check(bounds.end.z <= (5.4 if station=="qaed_ibrahim" else 1.4002), id + " protrudes into street " + part.name)
 			if DisplayServer.get_name() != "headless" and side == "qibly":
 				for i in 4:
 					await process_frame

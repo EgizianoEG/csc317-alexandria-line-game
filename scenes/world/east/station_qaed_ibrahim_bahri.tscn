@@ -20,21 +20,17 @@
 
 [ext_resource type="Texture2D" path="res://assets/textures/pbr/limestone/normal_gl.jpg" id="10"]
 
-[ext_resource type="ArrayMesh" path="res://assets/models/world/east/station/terrace.obj" id="11"]
+[ext_resource type="ArrayMesh" path="res://assets/models/world/east/station/coping.obj" id="11"]
 
-[ext_resource type="ArrayMesh" path="res://assets/models/world/east/station/coping.obj" id="12"]
+[ext_resource type="ArrayMesh" path="res://assets/models/world/east/station/fascia.obj" id="12"]
 
-[ext_resource type="ArrayMesh" path="res://assets/models/world/east/station/fence.obj" id="13"]
+[ext_resource type="ArrayMesh" path="res://assets/models/world/east/station/column.obj" id="13"]
 
-[ext_resource type="ArrayMesh" path="res://assets/models/world/east/station/fascia.obj" id="14"]
+[ext_resource type="ArrayMesh" path="res://assets/models/world/east/station/lintel.obj" id="14"]
 
-[ext_resource type="ArrayMesh" path="res://assets/models/world/east/station/column.obj" id="15"]
+[ext_resource type="ArrayMesh" path="res://assets/models/world/east/station/bench.obj" id="15"]
 
-[ext_resource type="ArrayMesh" path="res://assets/models/world/east/station/lintel.obj" id="16"]
-
-[ext_resource type="ArrayMesh" path="res://assets/models/world/east/station/bench.obj" id="17"]
-
-[ext_resource type="ArrayMesh" path="res://assets/models/world/east/station/shutter.obj" id="18"]
+[ext_resource type="ArrayMesh" path="res://assets/models/world/east/station/shutter.obj" id="16"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_1"]
 resource_name = "Paving"
@@ -136,101 +132,452 @@ emission = Color(1.00000, 0.87059, 0.69804, 1)
 emission_energy_multiplier = 0.9
 
 [sub_resource type="BoxMesh" id="BoxMesh_13"]
-size = Vector3(48, 0.454, 2.54)
+size = Vector3(0.6, 0.49, 1.664155)
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_14"]
-size = Vector3(48, 0.508, 2.8)
+size = Vector3(0.6, 0.52, 1.664155)
 
 [sub_resource type="BoxMesh" id="BoxMesh_15"]
-size = Vector3(48, 0.188, 0.26)
+size = Vector3(0.6, 0.03, 1.404155)
 
 [sub_resource type="BoxMesh" id="BoxMesh_16"]
-size = Vector3(0.24, 1.16, 0.24)
+size = Vector3(0.6, 0.49, 1.712245)
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_17"]
-size = Vector3(0.24, 1.16, 0.24)
+size = Vector3(0.6, 0.52, 1.712245)
 
 [sub_resource type="BoxMesh" id="BoxMesh_18"]
-size = Vector3(0.26, 0.07, 0.26)
+size = Vector3(0.6, 0.03, 1.452245)
 
 [sub_resource type="BoxMesh" id="BoxMesh_19"]
-size = Vector3(1.76, 0.234, 0.18)
+size = Vector3(0.6, 0.49, 1.760335)
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_20"]
-size = Vector3(1.76, 0.98, 0.1)
+size = Vector3(0.6, 0.52, 1.760335)
 
 [sub_resource type="BoxMesh" id="BoxMesh_21"]
-size = Vector3(9.5, 0.34, 2.68)
+size = Vector3(0.6, 0.03, 1.500335)
 
-[sub_resource type="BoxShape3D" id="BoxShape3D_22"]
-size = Vector3(9.5, 0.34, 2.68)
+[sub_resource type="BoxMesh" id="BoxMesh_22"]
+size = Vector3(0.6, 0.49, 1.808425)
 
-[sub_resource type="BoxMesh" id="BoxMesh_23"]
-size = Vector3(9.52, 0.06, 2.7)
+[sub_resource type="BoxShape3D" id="BoxShape3D_23"]
+size = Vector3(0.6, 0.52, 1.808425)
 
-[sub_resource type="BoxShape3D" id="BoxShape3D_24"]
-size = Vector3(0.37, 2.62, 0.37)
+[sub_resource type="BoxMesh" id="BoxMesh_24"]
+size = Vector3(0.6, 0.03, 1.548425)
 
 [sub_resource type="BoxMesh" id="BoxMesh_25"]
-size = Vector3(0.4, 0.58, 0.31)
+size = Vector3(0.6, 0.49, 1.856515)
 
-[sub_resource type="BoxMesh" id="BoxMesh_26"]
-size = Vector3(0.27, 0.11, 0.009)
+[sub_resource type="BoxShape3D" id="BoxShape3D_26"]
+size = Vector3(0.6, 0.52, 1.856515)
 
 [sub_resource type="BoxMesh" id="BoxMesh_27"]
-size = Vector3(0.58, 2.62, 0.55)
+size = Vector3(0.6, 0.03, 1.596515)
 
-[sub_resource type="BoxShape3D" id="BoxShape3D_28"]
-size = Vector3(0.58, 2.62, 0.55)
+[sub_resource type="BoxMesh" id="BoxMesh_28"]
+size = Vector3(0.6, 0.49, 1.904605)
 
-[sub_resource type="BoxMesh" id="BoxMesh_29"]
-size = Vector3(3.64, 0.86, 0.24)
+[sub_resource type="BoxShape3D" id="BoxShape3D_29"]
+size = Vector3(0.6, 0.52, 1.904605)
 
-[sub_resource type="BoxShape3D" id="BoxShape3D_30"]
-size = Vector3(3.64, 0.86, 0.24)
+[sub_resource type="BoxMesh" id="BoxMesh_30"]
+size = Vector3(0.6, 0.03, 1.644605)
 
-[sub_resource type="BoxShape3D" id="BoxShape3D_31"]
-size = Vector3(2.24, 0.98, 0.59)
+[sub_resource type="BoxMesh" id="BoxMesh_31"]
+size = Vector3(0.6, 0.49, 1.952695)
 
-[sub_resource type="BoxMesh" id="BoxMesh_32"]
-size = Vector3(3.62, 2.46, 1.62)
+[sub_resource type="BoxShape3D" id="BoxShape3D_32"]
+size = Vector3(0.6, 0.52, 1.952695)
 
-[sub_resource type="BoxShape3D" id="BoxShape3D_33"]
-size = Vector3(3.62, 2.46, 1.62)
+[sub_resource type="BoxMesh" id="BoxMesh_33"]
+size = Vector3(0.6, 0.03, 1.692695)
 
 [sub_resource type="BoxMesh" id="BoxMesh_34"]
-size = Vector3(3.82, 0.14, 1.66)
+size = Vector3(0.6, 0.49, 2.000785)
 
-[sub_resource type="BoxMesh" id="BoxMesh_35"]
-size = Vector3(3.54, 0.09, 0.63)
+[sub_resource type="BoxShape3D" id="BoxShape3D_35"]
+size = Vector3(0.6, 0.52, 2.000785)
 
 [sub_resource type="BoxMesh" id="BoxMesh_36"]
-size = Vector3(3.54, 0.21, 0.04)
+size = Vector3(0.6, 0.03, 1.740785)
 
 [sub_resource type="BoxMesh" id="BoxMesh_37"]
+size = Vector3(0.6, 0.49, 2.048875)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_38"]
+size = Vector3(0.6, 0.52, 2.048875)
+
+[sub_resource type="BoxMesh" id="BoxMesh_39"]
+size = Vector3(0.6, 0.03, 1.788875)
+
+[sub_resource type="BoxMesh" id="BoxMesh_40"]
+size = Vector3(0.6, 0.49, 2.096965)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_41"]
+size = Vector3(0.6, 0.52, 2.096965)
+
+[sub_resource type="BoxMesh" id="BoxMesh_42"]
+size = Vector3(0.6, 0.03, 1.836965)
+
+[sub_resource type="BoxMesh" id="BoxMesh_43"]
+size = Vector3(0.6, 0.49, 2.145055)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_44"]
+size = Vector3(0.6, 0.52, 2.145055)
+
+[sub_resource type="BoxMesh" id="BoxMesh_45"]
+size = Vector3(0.6, 0.03, 1.885055)
+
+[sub_resource type="BoxMesh" id="BoxMesh_46"]
+size = Vector3(0.6, 0.49, 2.193145)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_47"]
+size = Vector3(0.6, 0.52, 2.193145)
+
+[sub_resource type="BoxMesh" id="BoxMesh_48"]
+size = Vector3(0.6, 0.03, 1.933145)
+
+[sub_resource type="BoxMesh" id="BoxMesh_49"]
+size = Vector3(0.6, 0.49, 2.241235)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_50"]
+size = Vector3(0.6, 0.52, 2.241235)
+
+[sub_resource type="BoxMesh" id="BoxMesh_51"]
+size = Vector3(0.6, 0.03, 1.981235)
+
+[sub_resource type="BoxMesh" id="BoxMesh_52"]
+size = Vector3(0.6, 0.49, 2.289325)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_53"]
+size = Vector3(0.6, 0.52, 2.289325)
+
+[sub_resource type="BoxMesh" id="BoxMesh_54"]
+size = Vector3(0.6, 0.03, 2.029325)
+
+[sub_resource type="BoxMesh" id="BoxMesh_55"]
+size = Vector3(0.6, 0.49, 2.3298)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_56"]
+size = Vector3(0.6, 0.52, 2.3298)
+
+[sub_resource type="BoxMesh" id="BoxMesh_57"]
+size = Vector3(0.6, 0.03, 2.0698)
+
+[sub_resource type="BoxMesh" id="BoxMesh_58"]
+size = Vector3(0.6, 0.49, 2.3514)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_59"]
+size = Vector3(0.6, 0.52, 2.3514)
+
+[sub_resource type="BoxMesh" id="BoxMesh_60"]
+size = Vector3(0.6, 0.03, 2.0914)
+
+[sub_resource type="BoxMesh" id="BoxMesh_61"]
+size = Vector3(0.6, 0.49, 2.373)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_62"]
+size = Vector3(0.6, 0.52, 2.373)
+
+[sub_resource type="BoxMesh" id="BoxMesh_63"]
+size = Vector3(0.6, 0.03, 2.113)
+
+[sub_resource type="BoxMesh" id="BoxMesh_64"]
+size = Vector3(0.6, 0.49, 2.3946)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_65"]
+size = Vector3(0.6, 0.52, 2.3946)
+
+[sub_resource type="BoxMesh" id="BoxMesh_66"]
+size = Vector3(0.6, 0.03, 2.1346)
+
+[sub_resource type="BoxMesh" id="BoxMesh_67"]
+size = Vector3(0.6, 0.49, 2.4162)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_68"]
+size = Vector3(0.6, 0.52, 2.4162)
+
+[sub_resource type="BoxMesh" id="BoxMesh_69"]
+size = Vector3(0.6, 0.03, 2.1562)
+
+[sub_resource type="BoxMesh" id="BoxMesh_70"]
+size = Vector3(0.6, 0.49, 2.4378)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_71"]
+size = Vector3(0.6, 0.52, 2.4378)
+
+[sub_resource type="BoxMesh" id="BoxMesh_72"]
+size = Vector3(0.6, 0.03, 2.1778)
+
+[sub_resource type="BoxMesh" id="BoxMesh_73"]
+size = Vector3(0.6, 0.49, 2.4594)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_74"]
+size = Vector3(0.6, 0.52, 2.4594)
+
+[sub_resource type="BoxMesh" id="BoxMesh_75"]
+size = Vector3(0.6, 0.03, 2.1994)
+
+[sub_resource type="BoxMesh" id="BoxMesh_76"]
+size = Vector3(0.6, 0.49, 2.481)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_77"]
+size = Vector3(0.6, 0.52, 2.481)
+
+[sub_resource type="BoxMesh" id="BoxMesh_78"]
+size = Vector3(0.6, 0.03, 2.221)
+
+[sub_resource type="BoxMesh" id="BoxMesh_79"]
+size = Vector3(0.6, 0.49, 2.5026)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_80"]
+size = Vector3(0.6, 0.52, 2.5026)
+
+[sub_resource type="BoxMesh" id="BoxMesh_81"]
+size = Vector3(0.6, 0.03, 2.2426)
+
+[sub_resource type="BoxMesh" id="BoxMesh_82"]
+size = Vector3(0.6, 0.49, 2.5242)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_83"]
+size = Vector3(0.6, 0.52, 2.5242)
+
+[sub_resource type="BoxMesh" id="BoxMesh_84"]
+size = Vector3(0.6, 0.03, 2.2642)
+
+[sub_resource type="BoxMesh" id="BoxMesh_85"]
+size = Vector3(0.6, 0.49, 2.5458)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_86"]
+size = Vector3(0.6, 0.52, 2.5458)
+
+[sub_resource type="BoxMesh" id="BoxMesh_87"]
+size = Vector3(0.6, 0.03, 2.2858)
+
+[sub_resource type="BoxMesh" id="BoxMesh_88"]
+size = Vector3(0.6, 0.49, 2.5674)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_89"]
+size = Vector3(0.6, 0.52, 2.5674)
+
+[sub_resource type="BoxMesh" id="BoxMesh_90"]
+size = Vector3(0.6, 0.03, 2.3074)
+
+[sub_resource type="BoxMesh" id="BoxMesh_91"]
+size = Vector3(0.6, 0.49, 2.589)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_92"]
+size = Vector3(0.6, 0.52, 2.589)
+
+[sub_resource type="BoxMesh" id="BoxMesh_93"]
+size = Vector3(0.6, 0.03, 2.329)
+
+[sub_resource type="BoxMesh" id="BoxMesh_94"]
+size = Vector3(0.6, 0.49, 2.6106)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_95"]
+size = Vector3(0.6, 0.52, 2.6106)
+
+[sub_resource type="BoxMesh" id="BoxMesh_96"]
+size = Vector3(0.6, 0.03, 2.3506)
+
+[sub_resource type="BoxMesh" id="BoxMesh_97"]
+size = Vector3(0.6, 0.49, 2.6322)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_98"]
+size = Vector3(0.6, 0.52, 2.6322)
+
+[sub_resource type="BoxMesh" id="BoxMesh_99"]
+size = Vector3(0.6, 0.03, 2.3722)
+
+[sub_resource type="BoxMesh" id="BoxMesh_100"]
+size = Vector3(0.6, 0.49, 2.6538)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_101"]
+size = Vector3(0.6, 0.52, 2.6538)
+
+[sub_resource type="BoxMesh" id="BoxMesh_102"]
+size = Vector3(0.6, 0.03, 2.3938)
+
+[sub_resource type="BoxMesh" id="BoxMesh_103"]
+size = Vector3(0.6, 0.49, 2.6754)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_104"]
+size = Vector3(0.6, 0.52, 2.6754)
+
+[sub_resource type="BoxMesh" id="BoxMesh_105"]
+size = Vector3(0.6, 0.03, 2.4154)
+
+[sub_resource type="BoxMesh" id="BoxMesh_106"]
+size = Vector3(0.6, 0.49, 2.697)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_107"]
+size = Vector3(0.6, 0.52, 2.697)
+
+[sub_resource type="BoxMesh" id="BoxMesh_108"]
+size = Vector3(0.6, 0.03, 2.437)
+
+[sub_resource type="BoxMesh" id="BoxMesh_109"]
+size = Vector3(0.6, 0.49, 2.7186)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_110"]
+size = Vector3(0.6, 0.52, 2.7186)
+
+[sub_resource type="BoxMesh" id="BoxMesh_111"]
+size = Vector3(0.6, 0.03, 2.4586)
+
+[sub_resource type="BoxMesh" id="BoxMesh_112"]
+size = Vector3(0.6, 0.49, 2.733)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_113"]
+size = Vector3(0.6, 0.52, 2.733)
+
+[sub_resource type="BoxMesh" id="BoxMesh_114"]
+size = Vector3(0.6, 0.03, 2.473)
+
+[sub_resource type="BoxMesh" id="BoxMesh_115"]
+size = Vector3(0.6, 0.49, 2.748)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_116"]
+size = Vector3(0.6, 0.52, 2.748)
+
+[sub_resource type="BoxMesh" id="BoxMesh_117"]
+size = Vector3(0.6, 0.03, 2.488)
+
+[sub_resource type="BoxMesh" id="BoxMesh_118"]
+size = Vector3(0.6, 0.49, 2.762)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_119"]
+size = Vector3(0.6, 0.52, 2.762)
+
+[sub_resource type="BoxMesh" id="BoxMesh_120"]
+size = Vector3(0.6, 0.03, 2.502)
+
+[sub_resource type="BoxMesh" id="BoxMesh_121"]
+size = Vector3(0.6, 0.49, 2.777)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_122"]
+size = Vector3(0.6, 0.52, 2.777)
+
+[sub_resource type="BoxMesh" id="BoxMesh_123"]
+size = Vector3(0.6, 0.03, 2.517)
+
+[sub_resource type="BoxMesh" id="BoxMesh_124"]
+size = Vector3(0.6, 0.49, 2.788)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_125"]
+size = Vector3(0.6, 0.52, 2.788)
+
+[sub_resource type="BoxMesh" id="BoxMesh_126"]
+size = Vector3(0.6, 0.03, 2.528)
+
+[sub_resource type="BoxMesh" id="BoxMesh_127"]
+size = Vector3(0.6, 0.49, 2.8)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_128"]
+size = Vector3(0.6, 0.52, 2.8)
+
+[sub_resource type="BoxMesh" id="BoxMesh_129"]
+size = Vector3(0.6, 0.03, 2.54)
+
+[sub_resource type="BoxMesh" id="BoxMesh_130"]
+size = Vector3(0.34, 0.27266667, 1)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_131"]
+size = Vector3(0.34, 0.27266667, 1)
+
+[sub_resource type="BoxMesh" id="BoxMesh_132"]
+size = Vector3(0.34, 0.13633333, 1)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_133"]
+size = Vector3(0.34, 0.13633333, 1)
+
+[sub_resource type="BoxMesh" id="BoxMesh_134"]
+size = Vector3(0.34, 0.27266667, 1.94)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_135"]
+size = Vector3(0.34, 0.27266667, 1.94)
+
+[sub_resource type="BoxMesh" id="BoxMesh_136"]
+size = Vector3(0.34, 0.13633333, 1.94)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_137"]
+size = Vector3(0.34, 0.13633333, 1.94)
+
+[sub_resource type="BoxMesh" id="BoxMesh_138"]
+size = Vector3(9.5, 0.34, 2.68)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_139"]
+size = Vector3(9.5, 0.34, 2.68)
+
+[sub_resource type="BoxMesh" id="BoxMesh_140"]
+size = Vector3(9.52, 0.06, 2.7)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_141"]
+size = Vector3(0.37, 2.62, 0.37)
+
+[sub_resource type="BoxMesh" id="BoxMesh_142"]
+size = Vector3(0.4, 0.58, 0.31)
+
+[sub_resource type="BoxMesh" id="BoxMesh_143"]
+size = Vector3(0.27, 0.11, 0.009)
+
+[sub_resource type="BoxMesh" id="BoxMesh_144"]
+size = Vector3(0.58, 2.62, 0.55)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_145"]
+size = Vector3(0.58, 2.62, 0.55)
+
+[sub_resource type="BoxMesh" id="BoxMesh_146"]
+size = Vector3(3.64, 0.86, 0.24)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_147"]
+size = Vector3(3.64, 0.86, 0.24)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_148"]
+size = Vector3(2.24, 0.98, 0.59)
+
+[sub_resource type="BoxMesh" id="BoxMesh_149"]
+size = Vector3(3.62, 2.46, 1.62)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_150"]
+size = Vector3(3.62, 2.46, 1.62)
+
+[sub_resource type="BoxMesh" id="BoxMesh_151"]
+size = Vector3(3.82, 0.14, 1.66)
+
+[sub_resource type="BoxMesh" id="BoxMesh_152"]
+size = Vector3(3.54, 0.09, 0.63)
+
+[sub_resource type="BoxMesh" id="BoxMesh_153"]
+size = Vector3(3.54, 0.21, 0.04)
+
+[sub_resource type="BoxMesh" id="BoxMesh_154"]
 size = Vector3(1.48, 0.08, 0.16)
 
-[sub_resource type="BoxMesh" id="BoxMesh_38"]
+[sub_resource type="BoxMesh" id="BoxMesh_155"]
 size = Vector3(0.06, 1.26, 0.05)
 
-[sub_resource type="CylinderMesh" id="CylinderMesh_39"]
+[sub_resource type="CylinderMesh" id="CylinderMesh_156"]
 bottom_radius = 0.125
 height = 0.06
 top_radius = 0.125
 radial_segments = 20
 rings = 1
 
-[sub_resource type="CylinderMesh" id="CylinderMesh_40"]
+[sub_resource type="CylinderMesh" id="CylinderMesh_157"]
 bottom_radius = 0.102
 height = 0.05
 top_radius = 0.102
 radial_segments = 20
 rings = 1
 
-[sub_resource type="BoxMesh" id="BoxMesh_41"]
+[sub_resource type="BoxMesh" id="BoxMesh_158"]
 size = Vector3(2.34, 0.335, 0.034)
 
-[sub_resource type="BoxMesh" id="BoxMesh_42"]
+[sub_resource type="BoxMesh" id="BoxMesh_159"]
 size = Vector3(2.29, 0.295, 0.01)
 
 [node name="QaedIbrahimBahri" type="Node3D"]
@@ -238,902 +585,1692 @@ script = ExtResource("1")
 
 [node name="Platform" parent="." type="Node3D"]
 
-[node name="Foundation" parent="Platform" type="MeshInstance3D"]
-position = Vector3(0, 0.039, 0.13)
+[node name="Base-34" parent="Platform" type="MeshInstance3D"]
+position = Vector3(-30.6, 0.045, 0.5679225)
 material_override = SubResource("StandardMaterial3D_3")
 mesh = SubResource("BoxMesh_13")
 
-[node name="Body" parent="Platform" type="StaticBody3D"]
+[node name="Body" parent="Platform/Base-34" type="StaticBody3D"]
 collision_layer = 25
 collision_mask = 0
 
-[node name="Shape" parent="Platform/Body" type="CollisionShape3D"]
-position = Vector3(0, 0.066, 0)
+[node name="Shape" parent="Platform/Base-34/Body" type="CollisionShape3D"]
+position = Vector3(0, 0.015, 0)
 shape = SubResource("BoxShape3D_14")
-
-[node name="Tiles00" parent="Platform" type="MeshInstance3D"]
-position = Vector3(-22, 0.32, 0.13)
-material_override = SubResource("StandardMaterial3D_1")
-mesh = ExtResource("11")
-
-[node name="Tiles01" parent="Platform" type="MeshInstance3D"]
-position = Vector3(-18, 0.32, 0.13)
-material_override = SubResource("StandardMaterial3D_1")
-mesh = ExtResource("11")
-
-[node name="Tiles02" parent="Platform" type="MeshInstance3D"]
-position = Vector3(-14, 0.32, 0.13)
-material_override = SubResource("StandardMaterial3D_1")
-mesh = ExtResource("11")
-
-[node name="Tiles03" parent="Platform" type="MeshInstance3D"]
-position = Vector3(-10, 0.32, 0.13)
-material_override = SubResource("StandardMaterial3D_1")
-mesh = ExtResource("11")
-
-[node name="Tiles04" parent="Platform" type="MeshInstance3D"]
-position = Vector3(-6, 0.32, 0.13)
-material_override = SubResource("StandardMaterial3D_1")
-mesh = ExtResource("11")
-
-[node name="Tiles05" parent="Platform" type="MeshInstance3D"]
-position = Vector3(-2, 0.32, 0.13)
-material_override = SubResource("StandardMaterial3D_1")
-mesh = ExtResource("11")
-
-[node name="Tiles06" parent="Platform" type="MeshInstance3D"]
-position = Vector3(2, 0.32, 0.13)
-material_override = SubResource("StandardMaterial3D_1")
-mesh = ExtResource("11")
-
-[node name="Tiles07" parent="Platform" type="MeshInstance3D"]
-position = Vector3(6, 0.32, 0.13)
-material_override = SubResource("StandardMaterial3D_1")
-mesh = ExtResource("11")
-
-[node name="Tiles08" parent="Platform" type="MeshInstance3D"]
-position = Vector3(10, 0.32, 0.13)
-material_override = SubResource("StandardMaterial3D_1")
-mesh = ExtResource("11")
-
-[node name="Tiles09" parent="Platform" type="MeshInstance3D"]
-position = Vector3(14, 0.32, 0.13)
-material_override = SubResource("StandardMaterial3D_1")
-mesh = ExtResource("11")
-
-[node name="Tiles10" parent="Platform" type="MeshInstance3D"]
-position = Vector3(18, 0.32, 0.13)
-material_override = SubResource("StandardMaterial3D_1")
-mesh = ExtResource("11")
-
-[node name="Tiles11" parent="Platform" type="MeshInstance3D"]
-position = Vector3(22, 0.32, 0.13)
-material_override = SubResource("StandardMaterial3D_1")
-mesh = ExtResource("11")
 
 [node name="Coping" parent="Platform" type="Node3D"]
 
-[node name="Block00" parent="Platform/Coping" type="MeshInstance3D"]
-position = Vector3(-23.7, 0.16, -1.27)
+[node name="Block-34" parent="Platform/Coping" type="MeshInstance3D"]
+position = Vector3(-30.6, 0.16, -0.134155)
 material_override = SubResource("StandardMaterial3D_5")
-mesh = ExtResource("12")
-
-[node name="Block01" parent="Platform/Coping" type="MeshInstance3D"]
-position = Vector3(-23.1, 0.16, -1.27)
-material_override = SubResource("StandardMaterial3D_4")
-mesh = ExtResource("12")
-
-[node name="Block02" parent="Platform/Coping" type="MeshInstance3D"]
-position = Vector3(-22.5, 0.16, -1.27)
-material_override = SubResource("StandardMaterial3D_5")
-mesh = ExtResource("12")
-
-[node name="Block03" parent="Platform/Coping" type="MeshInstance3D"]
-position = Vector3(-21.9, 0.16, -1.27)
-material_override = SubResource("StandardMaterial3D_4")
-mesh = ExtResource("12")
-
-[node name="Block04" parent="Platform/Coping" type="MeshInstance3D"]
-position = Vector3(-21.3, 0.16, -1.27)
-material_override = SubResource("StandardMaterial3D_5")
-mesh = ExtResource("12")
-
-[node name="Block05" parent="Platform/Coping" type="MeshInstance3D"]
-position = Vector3(-20.7, 0.16, -1.27)
-material_override = SubResource("StandardMaterial3D_4")
-mesh = ExtResource("12")
-
-[node name="Block06" parent="Platform/Coping" type="MeshInstance3D"]
-position = Vector3(-20.1, 0.16, -1.27)
-material_override = SubResource("StandardMaterial3D_5")
-mesh = ExtResource("12")
-
-[node name="Block07" parent="Platform/Coping" type="MeshInstance3D"]
-position = Vector3(-19.5, 0.16, -1.27)
-material_override = SubResource("StandardMaterial3D_4")
-mesh = ExtResource("12")
-
-[node name="Block08" parent="Platform/Coping" type="MeshInstance3D"]
-position = Vector3(-18.9, 0.16, -1.27)
-material_override = SubResource("StandardMaterial3D_5")
-mesh = ExtResource("12")
-
-[node name="Block09" parent="Platform/Coping" type="MeshInstance3D"]
-position = Vector3(-18.3, 0.16, -1.27)
-material_override = SubResource("StandardMaterial3D_4")
-mesh = ExtResource("12")
-
-[node name="Block10" parent="Platform/Coping" type="MeshInstance3D"]
-position = Vector3(-17.7, 0.16, -1.27)
-material_override = SubResource("StandardMaterial3D_5")
-mesh = ExtResource("12")
-
-[node name="Block11" parent="Platform/Coping" type="MeshInstance3D"]
-position = Vector3(-17.1, 0.16, -1.27)
-material_override = SubResource("StandardMaterial3D_4")
-mesh = ExtResource("12")
-
-[node name="Block12" parent="Platform/Coping" type="MeshInstance3D"]
-position = Vector3(-16.5, 0.16, -1.27)
-material_override = SubResource("StandardMaterial3D_5")
-mesh = ExtResource("12")
-
-[node name="Block13" parent="Platform/Coping" type="MeshInstance3D"]
-position = Vector3(-15.9, 0.16, -1.27)
-material_override = SubResource("StandardMaterial3D_4")
-mesh = ExtResource("12")
-
-[node name="Block14" parent="Platform/Coping" type="MeshInstance3D"]
-position = Vector3(-15.3, 0.16, -1.27)
-material_override = SubResource("StandardMaterial3D_5")
-mesh = ExtResource("12")
-
-[node name="Block15" parent="Platform/Coping" type="MeshInstance3D"]
-position = Vector3(-14.7, 0.16, -1.27)
-material_override = SubResource("StandardMaterial3D_4")
-mesh = ExtResource("12")
-
-[node name="Block16" parent="Platform/Coping" type="MeshInstance3D"]
-position = Vector3(-14.1, 0.16, -1.27)
-material_override = SubResource("StandardMaterial3D_5")
-mesh = ExtResource("12")
-
-[node name="Block17" parent="Platform/Coping" type="MeshInstance3D"]
-position = Vector3(-13.5, 0.16, -1.27)
-material_override = SubResource("StandardMaterial3D_4")
-mesh = ExtResource("12")
-
-[node name="Block18" parent="Platform/Coping" type="MeshInstance3D"]
-position = Vector3(-12.9, 0.16, -1.27)
-material_override = SubResource("StandardMaterial3D_5")
-mesh = ExtResource("12")
-
-[node name="Block19" parent="Platform/Coping" type="MeshInstance3D"]
-position = Vector3(-12.3, 0.16, -1.27)
-material_override = SubResource("StandardMaterial3D_4")
-mesh = ExtResource("12")
-
-[node name="Block20" parent="Platform/Coping" type="MeshInstance3D"]
-position = Vector3(-11.7, 0.16, -1.27)
-material_override = SubResource("StandardMaterial3D_5")
-mesh = ExtResource("12")
-
-[node name="Block21" parent="Platform/Coping" type="MeshInstance3D"]
-position = Vector3(-11.1, 0.16, -1.27)
-material_override = SubResource("StandardMaterial3D_4")
-mesh = ExtResource("12")
-
-[node name="Block22" parent="Platform/Coping" type="MeshInstance3D"]
-position = Vector3(-10.5, 0.16, -1.27)
-material_override = SubResource("StandardMaterial3D_5")
-mesh = ExtResource("12")
-
-[node name="Block23" parent="Platform/Coping" type="MeshInstance3D"]
-position = Vector3(-9.9, 0.16, -1.27)
-material_override = SubResource("StandardMaterial3D_4")
-mesh = ExtResource("12")
-
-[node name="Block24" parent="Platform/Coping" type="MeshInstance3D"]
-position = Vector3(-9.3, 0.16, -1.27)
-material_override = SubResource("StandardMaterial3D_5")
-mesh = ExtResource("12")
-
-[node name="Block25" parent="Platform/Coping" type="MeshInstance3D"]
-position = Vector3(-8.7, 0.16, -1.27)
-material_override = SubResource("StandardMaterial3D_4")
-mesh = ExtResource("12")
-
-[node name="Block26" parent="Platform/Coping" type="MeshInstance3D"]
-position = Vector3(-8.1, 0.16, -1.27)
-material_override = SubResource("StandardMaterial3D_5")
-mesh = ExtResource("12")
-
-[node name="Block27" parent="Platform/Coping" type="MeshInstance3D"]
-position = Vector3(-7.5, 0.16, -1.27)
-material_override = SubResource("StandardMaterial3D_4")
-mesh = ExtResource("12")
-
-[node name="Block28" parent="Platform/Coping" type="MeshInstance3D"]
-position = Vector3(-6.9, 0.16, -1.27)
-material_override = SubResource("StandardMaterial3D_5")
-mesh = ExtResource("12")
-
-[node name="Block29" parent="Platform/Coping" type="MeshInstance3D"]
-position = Vector3(-6.3, 0.16, -1.27)
-material_override = SubResource("StandardMaterial3D_4")
-mesh = ExtResource("12")
-
-[node name="Block30" parent="Platform/Coping" type="MeshInstance3D"]
-position = Vector3(-5.7, 0.16, -1.27)
-material_override = SubResource("StandardMaterial3D_5")
-mesh = ExtResource("12")
-
-[node name="Block31" parent="Platform/Coping" type="MeshInstance3D"]
-position = Vector3(-5.1, 0.16, -1.27)
-material_override = SubResource("StandardMaterial3D_4")
-mesh = ExtResource("12")
-
-[node name="Block32" parent="Platform/Coping" type="MeshInstance3D"]
-position = Vector3(-4.5, 0.16, -1.27)
-material_override = SubResource("StandardMaterial3D_5")
-mesh = ExtResource("12")
-
-[node name="Block33" parent="Platform/Coping" type="MeshInstance3D"]
-position = Vector3(-3.9, 0.16, -1.27)
-material_override = SubResource("StandardMaterial3D_4")
-mesh = ExtResource("12")
-
-[node name="Block34" parent="Platform/Coping" type="MeshInstance3D"]
-position = Vector3(-3.3, 0.16, -1.27)
-material_override = SubResource("StandardMaterial3D_5")
-mesh = ExtResource("12")
-
-[node name="Block35" parent="Platform/Coping" type="MeshInstance3D"]
-position = Vector3(-2.7, 0.16, -1.27)
-material_override = SubResource("StandardMaterial3D_4")
-mesh = ExtResource("12")
-
-[node name="Block36" parent="Platform/Coping" type="MeshInstance3D"]
-position = Vector3(-2.1, 0.16, -1.27)
-material_override = SubResource("StandardMaterial3D_5")
-mesh = ExtResource("12")
-
-[node name="Block37" parent="Platform/Coping" type="MeshInstance3D"]
-position = Vector3(-1.5, 0.16, -1.27)
-material_override = SubResource("StandardMaterial3D_4")
-mesh = ExtResource("12")
-
-[node name="Block38" parent="Platform/Coping" type="MeshInstance3D"]
-position = Vector3(-0.9, 0.16, -1.27)
-material_override = SubResource("StandardMaterial3D_5")
-mesh = ExtResource("12")
-
-[node name="Block39" parent="Platform/Coping" type="MeshInstance3D"]
-position = Vector3(-0.3, 0.16, -1.27)
-material_override = SubResource("StandardMaterial3D_4")
-mesh = ExtResource("12")
-
-[node name="Block40" parent="Platform/Coping" type="MeshInstance3D"]
-position = Vector3(0.3, 0.16, -1.27)
-material_override = SubResource("StandardMaterial3D_5")
-mesh = ExtResource("12")
-
-[node name="Block41" parent="Platform/Coping" type="MeshInstance3D"]
-position = Vector3(0.9, 0.16, -1.27)
-material_override = SubResource("StandardMaterial3D_4")
-mesh = ExtResource("12")
-
-[node name="Block42" parent="Platform/Coping" type="MeshInstance3D"]
-position = Vector3(1.5, 0.16, -1.27)
-material_override = SubResource("StandardMaterial3D_5")
-mesh = ExtResource("12")
-
-[node name="Block43" parent="Platform/Coping" type="MeshInstance3D"]
-position = Vector3(2.1, 0.16, -1.27)
-material_override = SubResource("StandardMaterial3D_4")
-mesh = ExtResource("12")
-
-[node name="Block44" parent="Platform/Coping" type="MeshInstance3D"]
-position = Vector3(2.7, 0.16, -1.27)
-material_override = SubResource("StandardMaterial3D_5")
-mesh = ExtResource("12")
-
-[node name="Block45" parent="Platform/Coping" type="MeshInstance3D"]
-position = Vector3(3.3, 0.16, -1.27)
-material_override = SubResource("StandardMaterial3D_4")
-mesh = ExtResource("12")
-
-[node name="Block46" parent="Platform/Coping" type="MeshInstance3D"]
-position = Vector3(3.9, 0.16, -1.27)
-material_override = SubResource("StandardMaterial3D_5")
-mesh = ExtResource("12")
-
-[node name="Block47" parent="Platform/Coping" type="MeshInstance3D"]
-position = Vector3(4.5, 0.16, -1.27)
-material_override = SubResource("StandardMaterial3D_4")
-mesh = ExtResource("12")
-
-[node name="Block48" parent="Platform/Coping" type="MeshInstance3D"]
-position = Vector3(5.1, 0.16, -1.27)
-material_override = SubResource("StandardMaterial3D_5")
-mesh = ExtResource("12")
-
-[node name="Block49" parent="Platform/Coping" type="MeshInstance3D"]
-position = Vector3(5.7, 0.16, -1.27)
-material_override = SubResource("StandardMaterial3D_4")
-mesh = ExtResource("12")
-
-[node name="Block50" parent="Platform/Coping" type="MeshInstance3D"]
-position = Vector3(6.3, 0.16, -1.27)
-material_override = SubResource("StandardMaterial3D_5")
-mesh = ExtResource("12")
-
-[node name="Block51" parent="Platform/Coping" type="MeshInstance3D"]
-position = Vector3(6.9, 0.16, -1.27)
-material_override = SubResource("StandardMaterial3D_4")
-mesh = ExtResource("12")
-
-[node name="Block52" parent="Platform/Coping" type="MeshInstance3D"]
-position = Vector3(7.5, 0.16, -1.27)
-material_override = SubResource("StandardMaterial3D_5")
-mesh = ExtResource("12")
-
-[node name="Block53" parent="Platform/Coping" type="MeshInstance3D"]
-position = Vector3(8.1, 0.16, -1.27)
-material_override = SubResource("StandardMaterial3D_4")
-mesh = ExtResource("12")
-
-[node name="Block54" parent="Platform/Coping" type="MeshInstance3D"]
-position = Vector3(8.7, 0.16, -1.27)
-material_override = SubResource("StandardMaterial3D_5")
-mesh = ExtResource("12")
-
-[node name="Block55" parent="Platform/Coping" type="MeshInstance3D"]
-position = Vector3(9.3, 0.16, -1.27)
-material_override = SubResource("StandardMaterial3D_4")
-mesh = ExtResource("12")
-
-[node name="Block56" parent="Platform/Coping" type="MeshInstance3D"]
-position = Vector3(9.9, 0.16, -1.27)
-material_override = SubResource("StandardMaterial3D_5")
-mesh = ExtResource("12")
-
-[node name="Block57" parent="Platform/Coping" type="MeshInstance3D"]
-position = Vector3(10.5, 0.16, -1.27)
-material_override = SubResource("StandardMaterial3D_4")
-mesh = ExtResource("12")
-
-[node name="Block58" parent="Platform/Coping" type="MeshInstance3D"]
-position = Vector3(11.1, 0.16, -1.27)
-material_override = SubResource("StandardMaterial3D_5")
-mesh = ExtResource("12")
-
-[node name="Block59" parent="Platform/Coping" type="MeshInstance3D"]
-position = Vector3(11.7, 0.16, -1.27)
-material_override = SubResource("StandardMaterial3D_4")
-mesh = ExtResource("12")
-
-[node name="Block60" parent="Platform/Coping" type="MeshInstance3D"]
-position = Vector3(12.3, 0.16, -1.27)
-material_override = SubResource("StandardMaterial3D_5")
-mesh = ExtResource("12")
-
-[node name="Block61" parent="Platform/Coping" type="MeshInstance3D"]
-position = Vector3(12.9, 0.16, -1.27)
-material_override = SubResource("StandardMaterial3D_4")
-mesh = ExtResource("12")
-
-[node name="Block62" parent="Platform/Coping" type="MeshInstance3D"]
-position = Vector3(13.5, 0.16, -1.27)
-material_override = SubResource("StandardMaterial3D_5")
-mesh = ExtResource("12")
-
-[node name="Block63" parent="Platform/Coping" type="MeshInstance3D"]
-position = Vector3(14.1, 0.16, -1.27)
-material_override = SubResource("StandardMaterial3D_4")
-mesh = ExtResource("12")
-
-[node name="Block64" parent="Platform/Coping" type="MeshInstance3D"]
-position = Vector3(14.7, 0.16, -1.27)
-material_override = SubResource("StandardMaterial3D_5")
-mesh = ExtResource("12")
-
-[node name="Block65" parent="Platform/Coping" type="MeshInstance3D"]
-position = Vector3(15.3, 0.16, -1.27)
-material_override = SubResource("StandardMaterial3D_4")
-mesh = ExtResource("12")
-
-[node name="Block66" parent="Platform/Coping" type="MeshInstance3D"]
-position = Vector3(15.9, 0.16, -1.27)
-material_override = SubResource("StandardMaterial3D_5")
-mesh = ExtResource("12")
-
-[node name="Block67" parent="Platform/Coping" type="MeshInstance3D"]
-position = Vector3(16.5, 0.16, -1.27)
-material_override = SubResource("StandardMaterial3D_4")
-mesh = ExtResource("12")
-
-[node name="Block68" parent="Platform/Coping" type="MeshInstance3D"]
-position = Vector3(17.1, 0.16, -1.27)
-material_override = SubResource("StandardMaterial3D_5")
-mesh = ExtResource("12")
-
-[node name="Block69" parent="Platform/Coping" type="MeshInstance3D"]
-position = Vector3(17.7, 0.16, -1.27)
-material_override = SubResource("StandardMaterial3D_4")
-mesh = ExtResource("12")
-
-[node name="Block70" parent="Platform/Coping" type="MeshInstance3D"]
-position = Vector3(18.3, 0.16, -1.27)
-material_override = SubResource("StandardMaterial3D_5")
-mesh = ExtResource("12")
-
-[node name="Block71" parent="Platform/Coping" type="MeshInstance3D"]
-position = Vector3(18.9, 0.16, -1.27)
-material_override = SubResource("StandardMaterial3D_4")
-mesh = ExtResource("12")
-
-[node name="Block72" parent="Platform/Coping" type="MeshInstance3D"]
-position = Vector3(19.5, 0.16, -1.27)
-material_override = SubResource("StandardMaterial3D_5")
-mesh = ExtResource("12")
-
-[node name="Block73" parent="Platform/Coping" type="MeshInstance3D"]
-position = Vector3(20.1, 0.16, -1.27)
-material_override = SubResource("StandardMaterial3D_4")
-mesh = ExtResource("12")
-
-[node name="Block74" parent="Platform/Coping" type="MeshInstance3D"]
-position = Vector3(20.7, 0.16, -1.27)
-material_override = SubResource("StandardMaterial3D_5")
-mesh = ExtResource("12")
-
-[node name="Block75" parent="Platform/Coping" type="MeshInstance3D"]
-position = Vector3(21.3, 0.16, -1.27)
-material_override = SubResource("StandardMaterial3D_4")
-mesh = ExtResource("12")
-
-[node name="Block76" parent="Platform/Coping" type="MeshInstance3D"]
-position = Vector3(21.9, 0.16, -1.27)
-material_override = SubResource("StandardMaterial3D_5")
-mesh = ExtResource("12")
-
-[node name="Block77" parent="Platform/Coping" type="MeshInstance3D"]
-position = Vector3(22.5, 0.16, -1.27)
-material_override = SubResource("StandardMaterial3D_4")
-mesh = ExtResource("12")
-
-[node name="Block78" parent="Platform/Coping" type="MeshInstance3D"]
-position = Vector3(23.1, 0.16, -1.27)
-material_override = SubResource("StandardMaterial3D_5")
-mesh = ExtResource("12")
-
-[node name="Block79" parent="Platform/Coping" type="MeshInstance3D"]
-position = Vector3(23.7, 0.16, -1.27)
-material_override = SubResource("StandardMaterial3D_4")
-mesh = ExtResource("12")
-
-[node name="KerbBase" parent="Platform" type="MeshInstance3D"]
-position = Vector3(0, -0.094, -1.27)
-material_override = SubResource("StandardMaterial3D_3")
+mesh = ExtResource("11")
+
+[node name="Slab-34" parent="Platform" type="MeshInstance3D"]
+position = Vector3(-30.6, 0.305, 0.6979225)
+material_override = SubResource("StandardMaterial3D_1")
 mesh = SubResource("BoxMesh_15")
 
-[node name="StreetEdge" parent="." type="Node3D"]
-position = Vector3(0, 0.32, 1.27)
-
-[node name="Post-12" parent="StreetEdge" type="MeshInstance3D"]
-position = Vector3(-12, 0.58, 0)
-material_override = SubResource("StandardMaterial3D_2")
+[node name="Base-33" parent="Platform" type="MeshInstance3D"]
+position = Vector3(-30, 0.045, 0.5438775)
+material_override = SubResource("StandardMaterial3D_3")
 mesh = SubResource("BoxMesh_16")
 
-[node name="Body" parent="StreetEdge/Post-12" type="StaticBody3D"]
+[node name="Body" parent="Platform/Base-33" type="StaticBody3D"]
 collision_layer = 25
 collision_mask = 0
 
-[node name="Shape" parent="StreetEdge/Post-12/Body" type="CollisionShape3D"]
+[node name="Shape" parent="Platform/Base-33/Body" type="CollisionShape3D"]
+position = Vector3(0, 0.015, 0)
 shape = SubResource("BoxShape3D_17")
 
-[node name="Cap" parent="StreetEdge/Post-12" type="MeshInstance3D"]
-position = Vector3(0, 0.615, 0)
-material_override = SubResource("StandardMaterial3D_3")
+[node name="Block-33" parent="Platform/Coping" type="MeshInstance3D"]
+position = Vector3(-30, 0.16, -0.182245)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = ExtResource("11")
+
+[node name="Slab-33" parent="Platform" type="MeshInstance3D"]
+position = Vector3(-30, 0.305, 0.6738775)
+material_override = SubResource("StandardMaterial3D_1")
 mesh = SubResource("BoxMesh_18")
 
-[node name="Post-14" parent="StreetEdge" type="MeshInstance3D"]
-position = Vector3(-14, 0.58, 0)
-material_override = SubResource("StandardMaterial3D_2")
-mesh = SubResource("BoxMesh_16")
-
-[node name="Body" parent="StreetEdge/Post-14" type="StaticBody3D"]
-collision_layer = 25
-collision_mask = 0
-
-[node name="Shape" parent="StreetEdge/Post-14/Body" type="CollisionShape3D"]
-shape = SubResource("BoxShape3D_17")
-
-[node name="Cap" parent="StreetEdge/Post-14" type="MeshInstance3D"]
-position = Vector3(0, 0.615, 0)
+[node name="Base-32" parent="Platform" type="MeshInstance3D"]
+position = Vector3(-29.4, 0.045, 0.5198325)
 material_override = SubResource("StandardMaterial3D_3")
-mesh = SubResource("BoxMesh_18")
-
-[node name="Fence-14" parent="StreetEdge" type="Node3D"]
-position = Vector3(-13, 0, 0)
-
-[node name="Sill" parent="StreetEdge/Fence-14" type="MeshInstance3D"]
-position = Vector3(0, 0.117, 0)
-material_override = SubResource("StandardMaterial3D_2")
 mesh = SubResource("BoxMesh_19")
 
-[node name="Ironwork" parent="StreetEdge/Fence-14" type="MeshInstance3D"]
-position = Vector3(0, 0.616, 0)
-material_override = SubResource("StandardMaterial3D_6")
-mesh = ExtResource("13")
-
-[node name="Body" parent="StreetEdge/Fence-14" type="StaticBody3D"]
+[node name="Body" parent="Platform/Base-32" type="StaticBody3D"]
 collision_layer = 25
 collision_mask = 0
 
-[node name="Shape" parent="StreetEdge/Fence-14/Body" type="CollisionShape3D"]
-position = Vector3(0, 0.49, 0)
+[node name="Shape" parent="Platform/Base-32/Body" type="CollisionShape3D"]
+position = Vector3(0, 0.015, 0)
 shape = SubResource("BoxShape3D_20")
 
-[node name="Post-16" parent="StreetEdge" type="MeshInstance3D"]
-position = Vector3(-16, 0.58, 0)
-material_override = SubResource("StandardMaterial3D_2")
-mesh = SubResource("BoxMesh_16")
+[node name="Block-32" parent="Platform/Coping" type="MeshInstance3D"]
+position = Vector3(-29.4, 0.16, -0.230335)
+material_override = SubResource("StandardMaterial3D_5")
+mesh = ExtResource("11")
 
-[node name="Body" parent="StreetEdge/Post-16" type="StaticBody3D"]
-collision_layer = 25
-collision_mask = 0
+[node name="Slab-32" parent="Platform" type="MeshInstance3D"]
+position = Vector3(-29.4, 0.305, 0.6498325)
+material_override = SubResource("StandardMaterial3D_1")
+mesh = SubResource("BoxMesh_21")
 
-[node name="Shape" parent="StreetEdge/Post-16/Body" type="CollisionShape3D"]
-shape = SubResource("BoxShape3D_17")
-
-[node name="Cap" parent="StreetEdge/Post-16" type="MeshInstance3D"]
-position = Vector3(0, 0.615, 0)
+[node name="Base-31" parent="Platform" type="MeshInstance3D"]
+position = Vector3(-28.8, 0.045, 0.4957875)
 material_override = SubResource("StandardMaterial3D_3")
-mesh = SubResource("BoxMesh_18")
+mesh = SubResource("BoxMesh_22")
 
-[node name="Fence-16" parent="StreetEdge" type="Node3D"]
-position = Vector3(-15, 0, 0)
-
-[node name="Sill" parent="StreetEdge/Fence-16" type="MeshInstance3D"]
-position = Vector3(0, 0.117, 0)
-material_override = SubResource("StandardMaterial3D_2")
-mesh = SubResource("BoxMesh_19")
-
-[node name="Ironwork" parent="StreetEdge/Fence-16" type="MeshInstance3D"]
-position = Vector3(0, 0.616, 0)
-material_override = SubResource("StandardMaterial3D_6")
-mesh = ExtResource("13")
-
-[node name="Body" parent="StreetEdge/Fence-16" type="StaticBody3D"]
+[node name="Body" parent="Platform/Base-31" type="StaticBody3D"]
 collision_layer = 25
 collision_mask = 0
 
-[node name="Shape" parent="StreetEdge/Fence-16/Body" type="CollisionShape3D"]
-position = Vector3(0, 0.49, 0)
-shape = SubResource("BoxShape3D_20")
+[node name="Shape" parent="Platform/Base-31/Body" type="CollisionShape3D"]
+position = Vector3(0, 0.015, 0)
+shape = SubResource("BoxShape3D_23")
 
-[node name="Post-18" parent="StreetEdge" type="MeshInstance3D"]
-position = Vector3(-18, 0.58, 0)
-material_override = SubResource("StandardMaterial3D_2")
-mesh = SubResource("BoxMesh_16")
+[node name="Block-31" parent="Platform/Coping" type="MeshInstance3D"]
+position = Vector3(-28.8, 0.16, -0.278425)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = ExtResource("11")
 
-[node name="Body" parent="StreetEdge/Post-18" type="StaticBody3D"]
-collision_layer = 25
-collision_mask = 0
+[node name="Slab-31" parent="Platform" type="MeshInstance3D"]
+position = Vector3(-28.8, 0.305, 0.6257875)
+material_override = SubResource("StandardMaterial3D_1")
+mesh = SubResource("BoxMesh_24")
 
-[node name="Shape" parent="StreetEdge/Post-18/Body" type="CollisionShape3D"]
-shape = SubResource("BoxShape3D_17")
-
-[node name="Cap" parent="StreetEdge/Post-18" type="MeshInstance3D"]
-position = Vector3(0, 0.615, 0)
+[node name="Base-30" parent="Platform" type="MeshInstance3D"]
+position = Vector3(-28.2, 0.045, 0.4717425)
 material_override = SubResource("StandardMaterial3D_3")
-mesh = SubResource("BoxMesh_18")
+mesh = SubResource("BoxMesh_25")
 
-[node name="Fence-18" parent="StreetEdge" type="Node3D"]
-position = Vector3(-17, 0, 0)
-
-[node name="Sill" parent="StreetEdge/Fence-18" type="MeshInstance3D"]
-position = Vector3(0, 0.117, 0)
-material_override = SubResource("StandardMaterial3D_2")
-mesh = SubResource("BoxMesh_19")
-
-[node name="Ironwork" parent="StreetEdge/Fence-18" type="MeshInstance3D"]
-position = Vector3(0, 0.616, 0)
-material_override = SubResource("StandardMaterial3D_6")
-mesh = ExtResource("13")
-
-[node name="Body" parent="StreetEdge/Fence-18" type="StaticBody3D"]
+[node name="Body" parent="Platform/Base-30" type="StaticBody3D"]
 collision_layer = 25
 collision_mask = 0
 
-[node name="Shape" parent="StreetEdge/Fence-18/Body" type="CollisionShape3D"]
-position = Vector3(0, 0.49, 0)
-shape = SubResource("BoxShape3D_20")
+[node name="Shape" parent="Platform/Base-30/Body" type="CollisionShape3D"]
+position = Vector3(0, 0.015, 0)
+shape = SubResource("BoxShape3D_26")
 
-[node name="Post-20" parent="StreetEdge" type="MeshInstance3D"]
-position = Vector3(-20, 0.58, 0)
-material_override = SubResource("StandardMaterial3D_2")
-mesh = SubResource("BoxMesh_16")
+[node name="Block-30" parent="Platform/Coping" type="MeshInstance3D"]
+position = Vector3(-28.2, 0.16, -0.326515)
+material_override = SubResource("StandardMaterial3D_5")
+mesh = ExtResource("11")
 
-[node name="Body" parent="StreetEdge/Post-20" type="StaticBody3D"]
-collision_layer = 25
-collision_mask = 0
+[node name="Slab-30" parent="Platform" type="MeshInstance3D"]
+position = Vector3(-28.2, 0.305, 0.6017425)
+material_override = SubResource("StandardMaterial3D_1")
+mesh = SubResource("BoxMesh_27")
 
-[node name="Shape" parent="StreetEdge/Post-20/Body" type="CollisionShape3D"]
-shape = SubResource("BoxShape3D_17")
-
-[node name="Cap" parent="StreetEdge/Post-20" type="MeshInstance3D"]
-position = Vector3(0, 0.615, 0)
+[node name="Base-29" parent="Platform" type="MeshInstance3D"]
+position = Vector3(-27.6, 0.045, 0.4476975)
 material_override = SubResource("StandardMaterial3D_3")
-mesh = SubResource("BoxMesh_18")
+mesh = SubResource("BoxMesh_28")
 
-[node name="Fence-20" parent="StreetEdge" type="Node3D"]
-position = Vector3(-19, 0, 0)
-
-[node name="Sill" parent="StreetEdge/Fence-20" type="MeshInstance3D"]
-position = Vector3(0, 0.117, 0)
-material_override = SubResource("StandardMaterial3D_2")
-mesh = SubResource("BoxMesh_19")
-
-[node name="Ironwork" parent="StreetEdge/Fence-20" type="MeshInstance3D"]
-position = Vector3(0, 0.616, 0)
-material_override = SubResource("StandardMaterial3D_6")
-mesh = ExtResource("13")
-
-[node name="Body" parent="StreetEdge/Fence-20" type="StaticBody3D"]
+[node name="Body" parent="Platform/Base-29" type="StaticBody3D"]
 collision_layer = 25
 collision_mask = 0
 
-[node name="Shape" parent="StreetEdge/Fence-20/Body" type="CollisionShape3D"]
-position = Vector3(0, 0.49, 0)
-shape = SubResource("BoxShape3D_20")
+[node name="Shape" parent="Platform/Base-29/Body" type="CollisionShape3D"]
+position = Vector3(0, 0.015, 0)
+shape = SubResource("BoxShape3D_29")
 
-[node name="Post-22" parent="StreetEdge" type="MeshInstance3D"]
-position = Vector3(-22, 0.58, 0)
-material_override = SubResource("StandardMaterial3D_2")
-mesh = SubResource("BoxMesh_16")
+[node name="Block-29" parent="Platform/Coping" type="MeshInstance3D"]
+position = Vector3(-27.6, 0.16, -0.374605)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = ExtResource("11")
 
-[node name="Body" parent="StreetEdge/Post-22" type="StaticBody3D"]
-collision_layer = 25
-collision_mask = 0
+[node name="Slab-29" parent="Platform" type="MeshInstance3D"]
+position = Vector3(-27.6, 0.305, 0.5776975)
+material_override = SubResource("StandardMaterial3D_1")
+mesh = SubResource("BoxMesh_30")
 
-[node name="Shape" parent="StreetEdge/Post-22/Body" type="CollisionShape3D"]
-shape = SubResource("BoxShape3D_17")
-
-[node name="Cap" parent="StreetEdge/Post-22" type="MeshInstance3D"]
-position = Vector3(0, 0.615, 0)
+[node name="Base-28" parent="Platform" type="MeshInstance3D"]
+position = Vector3(-27, 0.045, 0.4236525)
 material_override = SubResource("StandardMaterial3D_3")
-mesh = SubResource("BoxMesh_18")
+mesh = SubResource("BoxMesh_31")
 
-[node name="Fence-22" parent="StreetEdge" type="Node3D"]
-position = Vector3(-21, 0, 0)
-
-[node name="Sill" parent="StreetEdge/Fence-22" type="MeshInstance3D"]
-position = Vector3(0, 0.117, 0)
-material_override = SubResource("StandardMaterial3D_2")
-mesh = SubResource("BoxMesh_19")
-
-[node name="Ironwork" parent="StreetEdge/Fence-22" type="MeshInstance3D"]
-position = Vector3(0, 0.616, 0)
-material_override = SubResource("StandardMaterial3D_6")
-mesh = ExtResource("13")
-
-[node name="Body" parent="StreetEdge/Fence-22" type="StaticBody3D"]
+[node name="Body" parent="Platform/Base-28" type="StaticBody3D"]
 collision_layer = 25
 collision_mask = 0
 
-[node name="Shape" parent="StreetEdge/Fence-22/Body" type="CollisionShape3D"]
-position = Vector3(0, 0.49, 0)
-shape = SubResource("BoxShape3D_20")
+[node name="Shape" parent="Platform/Base-28/Body" type="CollisionShape3D"]
+position = Vector3(0, 0.015, 0)
+shape = SubResource("BoxShape3D_32")
 
-[node name="Post12" parent="StreetEdge" type="MeshInstance3D"]
-position = Vector3(12, 0.58, 0)
-material_override = SubResource("StandardMaterial3D_2")
-mesh = SubResource("BoxMesh_16")
+[node name="Block-28" parent="Platform/Coping" type="MeshInstance3D"]
+position = Vector3(-27, 0.16, -0.422695)
+material_override = SubResource("StandardMaterial3D_5")
+mesh = ExtResource("11")
 
-[node name="Body" parent="StreetEdge/Post12" type="StaticBody3D"]
-collision_layer = 25
-collision_mask = 0
+[node name="Slab-28" parent="Platform" type="MeshInstance3D"]
+position = Vector3(-27, 0.305, 0.5536525)
+material_override = SubResource("StandardMaterial3D_1")
+mesh = SubResource("BoxMesh_33")
 
-[node name="Shape" parent="StreetEdge/Post12/Body" type="CollisionShape3D"]
-shape = SubResource("BoxShape3D_17")
-
-[node name="Cap" parent="StreetEdge/Post12" type="MeshInstance3D"]
-position = Vector3(0, 0.615, 0)
+[node name="Base-27" parent="Platform" type="MeshInstance3D"]
+position = Vector3(-26.4, 0.045, 0.3996075)
 material_override = SubResource("StandardMaterial3D_3")
-mesh = SubResource("BoxMesh_18")
+mesh = SubResource("BoxMesh_34")
 
-[node name="Post14" parent="StreetEdge" type="MeshInstance3D"]
-position = Vector3(14, 0.58, 0)
-material_override = SubResource("StandardMaterial3D_2")
-mesh = SubResource("BoxMesh_16")
-
-[node name="Body" parent="StreetEdge/Post14" type="StaticBody3D"]
+[node name="Body" parent="Platform/Base-27" type="StaticBody3D"]
 collision_layer = 25
 collision_mask = 0
 
-[node name="Shape" parent="StreetEdge/Post14/Body" type="CollisionShape3D"]
-shape = SubResource("BoxShape3D_17")
+[node name="Shape" parent="Platform/Base-27/Body" type="CollisionShape3D"]
+position = Vector3(0, 0.015, 0)
+shape = SubResource("BoxShape3D_35")
 
-[node name="Cap" parent="StreetEdge/Post14" type="MeshInstance3D"]
-position = Vector3(0, 0.615, 0)
+[node name="Block-27" parent="Platform/Coping" type="MeshInstance3D"]
+position = Vector3(-26.4, 0.16, -0.470785)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = ExtResource("11")
+
+[node name="Slab-27" parent="Platform" type="MeshInstance3D"]
+position = Vector3(-26.4, 0.305, 0.5296075)
+material_override = SubResource("StandardMaterial3D_1")
+mesh = SubResource("BoxMesh_36")
+
+[node name="Base-26" parent="Platform" type="MeshInstance3D"]
+position = Vector3(-25.8, 0.045, 0.3755625)
 material_override = SubResource("StandardMaterial3D_3")
-mesh = SubResource("BoxMesh_18")
+mesh = SubResource("BoxMesh_37")
 
-[node name="Fence14" parent="StreetEdge" type="Node3D"]
-position = Vector3(13, 0, 0)
-
-[node name="Sill" parent="StreetEdge/Fence14" type="MeshInstance3D"]
-position = Vector3(0, 0.117, 0)
-material_override = SubResource("StandardMaterial3D_2")
-mesh = SubResource("BoxMesh_19")
-
-[node name="Ironwork" parent="StreetEdge/Fence14" type="MeshInstance3D"]
-position = Vector3(0, 0.616, 0)
-material_override = SubResource("StandardMaterial3D_6")
-mesh = ExtResource("13")
-
-[node name="Body" parent="StreetEdge/Fence14" type="StaticBody3D"]
+[node name="Body" parent="Platform/Base-26" type="StaticBody3D"]
 collision_layer = 25
 collision_mask = 0
 
-[node name="Shape" parent="StreetEdge/Fence14/Body" type="CollisionShape3D"]
-position = Vector3(0, 0.49, 0)
-shape = SubResource("BoxShape3D_20")
+[node name="Shape" parent="Platform/Base-26/Body" type="CollisionShape3D"]
+position = Vector3(0, 0.015, 0)
+shape = SubResource("BoxShape3D_38")
 
-[node name="Post16" parent="StreetEdge" type="MeshInstance3D"]
-position = Vector3(16, 0.58, 0)
-material_override = SubResource("StandardMaterial3D_2")
-mesh = SubResource("BoxMesh_16")
+[node name="Block-26" parent="Platform/Coping" type="MeshInstance3D"]
+position = Vector3(-25.8, 0.16, -0.518875)
+material_override = SubResource("StandardMaterial3D_5")
+mesh = ExtResource("11")
 
-[node name="Body" parent="StreetEdge/Post16" type="StaticBody3D"]
-collision_layer = 25
-collision_mask = 0
+[node name="Slab-26" parent="Platform" type="MeshInstance3D"]
+position = Vector3(-25.8, 0.305, 0.5055625)
+material_override = SubResource("StandardMaterial3D_1")
+mesh = SubResource("BoxMesh_39")
 
-[node name="Shape" parent="StreetEdge/Post16/Body" type="CollisionShape3D"]
-shape = SubResource("BoxShape3D_17")
-
-[node name="Cap" parent="StreetEdge/Post16" type="MeshInstance3D"]
-position = Vector3(0, 0.615, 0)
+[node name="Base-25" parent="Platform" type="MeshInstance3D"]
+position = Vector3(-25.2, 0.045, 0.3515175)
 material_override = SubResource("StandardMaterial3D_3")
-mesh = SubResource("BoxMesh_18")
+mesh = SubResource("BoxMesh_40")
 
-[node name="Fence16" parent="StreetEdge" type="Node3D"]
-position = Vector3(15, 0, 0)
-
-[node name="Sill" parent="StreetEdge/Fence16" type="MeshInstance3D"]
-position = Vector3(0, 0.117, 0)
-material_override = SubResource("StandardMaterial3D_2")
-mesh = SubResource("BoxMesh_19")
-
-[node name="Ironwork" parent="StreetEdge/Fence16" type="MeshInstance3D"]
-position = Vector3(0, 0.616, 0)
-material_override = SubResource("StandardMaterial3D_6")
-mesh = ExtResource("13")
-
-[node name="Body" parent="StreetEdge/Fence16" type="StaticBody3D"]
+[node name="Body" parent="Platform/Base-25" type="StaticBody3D"]
 collision_layer = 25
 collision_mask = 0
 
-[node name="Shape" parent="StreetEdge/Fence16/Body" type="CollisionShape3D"]
-position = Vector3(0, 0.49, 0)
-shape = SubResource("BoxShape3D_20")
+[node name="Shape" parent="Platform/Base-25/Body" type="CollisionShape3D"]
+position = Vector3(0, 0.015, 0)
+shape = SubResource("BoxShape3D_41")
 
-[node name="Post18" parent="StreetEdge" type="MeshInstance3D"]
-position = Vector3(18, 0.58, 0)
-material_override = SubResource("StandardMaterial3D_2")
-mesh = SubResource("BoxMesh_16")
+[node name="Block-25" parent="Platform/Coping" type="MeshInstance3D"]
+position = Vector3(-25.2, 0.16, -0.566965)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = ExtResource("11")
 
-[node name="Body" parent="StreetEdge/Post18" type="StaticBody3D"]
-collision_layer = 25
-collision_mask = 0
+[node name="Slab-25" parent="Platform" type="MeshInstance3D"]
+position = Vector3(-25.2, 0.305, 0.4815175)
+material_override = SubResource("StandardMaterial3D_1")
+mesh = SubResource("BoxMesh_42")
 
-[node name="Shape" parent="StreetEdge/Post18/Body" type="CollisionShape3D"]
-shape = SubResource("BoxShape3D_17")
-
-[node name="Cap" parent="StreetEdge/Post18" type="MeshInstance3D"]
-position = Vector3(0, 0.615, 0)
+[node name="Base-24" parent="Platform" type="MeshInstance3D"]
+position = Vector3(-24.6, 0.045, 0.3274725)
 material_override = SubResource("StandardMaterial3D_3")
-mesh = SubResource("BoxMesh_18")
+mesh = SubResource("BoxMesh_43")
 
-[node name="Fence18" parent="StreetEdge" type="Node3D"]
-position = Vector3(17, 0, 0)
-
-[node name="Sill" parent="StreetEdge/Fence18" type="MeshInstance3D"]
-position = Vector3(0, 0.117, 0)
-material_override = SubResource("StandardMaterial3D_2")
-mesh = SubResource("BoxMesh_19")
-
-[node name="Ironwork" parent="StreetEdge/Fence18" type="MeshInstance3D"]
-position = Vector3(0, 0.616, 0)
-material_override = SubResource("StandardMaterial3D_6")
-mesh = ExtResource("13")
-
-[node name="Body" parent="StreetEdge/Fence18" type="StaticBody3D"]
+[node name="Body" parent="Platform/Base-24" type="StaticBody3D"]
 collision_layer = 25
 collision_mask = 0
 
-[node name="Shape" parent="StreetEdge/Fence18/Body" type="CollisionShape3D"]
-position = Vector3(0, 0.49, 0)
-shape = SubResource("BoxShape3D_20")
+[node name="Shape" parent="Platform/Base-24/Body" type="CollisionShape3D"]
+position = Vector3(0, 0.015, 0)
+shape = SubResource("BoxShape3D_44")
 
-[node name="Post20" parent="StreetEdge" type="MeshInstance3D"]
-position = Vector3(20, 0.58, 0)
-material_override = SubResource("StandardMaterial3D_2")
-mesh = SubResource("BoxMesh_16")
+[node name="Block-24" parent="Platform/Coping" type="MeshInstance3D"]
+position = Vector3(-24.6, 0.16, -0.615055)
+material_override = SubResource("StandardMaterial3D_5")
+mesh = ExtResource("11")
 
-[node name="Body" parent="StreetEdge/Post20" type="StaticBody3D"]
-collision_layer = 25
-collision_mask = 0
+[node name="Slab-24" parent="Platform" type="MeshInstance3D"]
+position = Vector3(-24.6, 0.305, 0.4574725)
+material_override = SubResource("StandardMaterial3D_1")
+mesh = SubResource("BoxMesh_45")
 
-[node name="Shape" parent="StreetEdge/Post20/Body" type="CollisionShape3D"]
-shape = SubResource("BoxShape3D_17")
-
-[node name="Cap" parent="StreetEdge/Post20" type="MeshInstance3D"]
-position = Vector3(0, 0.615, 0)
+[node name="Base-23" parent="Platform" type="MeshInstance3D"]
+position = Vector3(-24, 0.045, 0.3034275)
 material_override = SubResource("StandardMaterial3D_3")
-mesh = SubResource("BoxMesh_18")
+mesh = SubResource("BoxMesh_46")
 
-[node name="Fence20" parent="StreetEdge" type="Node3D"]
-position = Vector3(19, 0, 0)
-
-[node name="Sill" parent="StreetEdge/Fence20" type="MeshInstance3D"]
-position = Vector3(0, 0.117, 0)
-material_override = SubResource("StandardMaterial3D_2")
-mesh = SubResource("BoxMesh_19")
-
-[node name="Ironwork" parent="StreetEdge/Fence20" type="MeshInstance3D"]
-position = Vector3(0, 0.616, 0)
-material_override = SubResource("StandardMaterial3D_6")
-mesh = ExtResource("13")
-
-[node name="Body" parent="StreetEdge/Fence20" type="StaticBody3D"]
+[node name="Body" parent="Platform/Base-23" type="StaticBody3D"]
 collision_layer = 25
 collision_mask = 0
 
-[node name="Shape" parent="StreetEdge/Fence20/Body" type="CollisionShape3D"]
-position = Vector3(0, 0.49, 0)
-shape = SubResource("BoxShape3D_20")
+[node name="Shape" parent="Platform/Base-23/Body" type="CollisionShape3D"]
+position = Vector3(0, 0.015, 0)
+shape = SubResource("BoxShape3D_47")
 
-[node name="Post22" parent="StreetEdge" type="MeshInstance3D"]
-position = Vector3(22, 0.58, 0)
-material_override = SubResource("StandardMaterial3D_2")
-mesh = SubResource("BoxMesh_16")
+[node name="Block-23" parent="Platform/Coping" type="MeshInstance3D"]
+position = Vector3(-24, 0.16, -0.663145)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = ExtResource("11")
 
-[node name="Body" parent="StreetEdge/Post22" type="StaticBody3D"]
-collision_layer = 25
-collision_mask = 0
+[node name="Slab-23" parent="Platform" type="MeshInstance3D"]
+position = Vector3(-24, 0.305, 0.4334275)
+material_override = SubResource("StandardMaterial3D_1")
+mesh = SubResource("BoxMesh_48")
 
-[node name="Shape" parent="StreetEdge/Post22/Body" type="CollisionShape3D"]
-shape = SubResource("BoxShape3D_17")
-
-[node name="Cap" parent="StreetEdge/Post22" type="MeshInstance3D"]
-position = Vector3(0, 0.615, 0)
+[node name="Base-22" parent="Platform" type="MeshInstance3D"]
+position = Vector3(-23.4, 0.045, 0.2793825)
 material_override = SubResource("StandardMaterial3D_3")
-mesh = SubResource("BoxMesh_18")
+mesh = SubResource("BoxMesh_49")
 
-[node name="Fence22" parent="StreetEdge" type="Node3D"]
-position = Vector3(21, 0, 0)
-
-[node name="Sill" parent="StreetEdge/Fence22" type="MeshInstance3D"]
-position = Vector3(0, 0.117, 0)
-material_override = SubResource("StandardMaterial3D_2")
-mesh = SubResource("BoxMesh_19")
-
-[node name="Ironwork" parent="StreetEdge/Fence22" type="MeshInstance3D"]
-position = Vector3(0, 0.616, 0)
-material_override = SubResource("StandardMaterial3D_6")
-mesh = ExtResource("13")
-
-[node name="Body" parent="StreetEdge/Fence22" type="StaticBody3D"]
+[node name="Body" parent="Platform/Base-22" type="StaticBody3D"]
 collision_layer = 25
 collision_mask = 0
 
-[node name="Shape" parent="StreetEdge/Fence22/Body" type="CollisionShape3D"]
-position = Vector3(0, 0.49, 0)
-shape = SubResource("BoxShape3D_20")
+[node name="Shape" parent="Platform/Base-22/Body" type="CollisionShape3D"]
+position = Vector3(0, 0.015, 0)
+shape = SubResource("BoxShape3D_50")
+
+[node name="Block-22" parent="Platform/Coping" type="MeshInstance3D"]
+position = Vector3(-23.4, 0.16, -0.711235)
+material_override = SubResource("StandardMaterial3D_5")
+mesh = ExtResource("11")
+
+[node name="Slab-22" parent="Platform" type="MeshInstance3D"]
+position = Vector3(-23.4, 0.305, 0.4093825)
+material_override = SubResource("StandardMaterial3D_1")
+mesh = SubResource("BoxMesh_51")
+
+[node name="Base-21" parent="Platform" type="MeshInstance3D"]
+position = Vector3(-22.8, 0.045, 0.2553375)
+material_override = SubResource("StandardMaterial3D_3")
+mesh = SubResource("BoxMesh_52")
+
+[node name="Body" parent="Platform/Base-21" type="StaticBody3D"]
+collision_layer = 25
+collision_mask = 0
+
+[node name="Shape" parent="Platform/Base-21/Body" type="CollisionShape3D"]
+position = Vector3(0, 0.015, 0)
+shape = SubResource("BoxShape3D_53")
+
+[node name="Block-21" parent="Platform/Coping" type="MeshInstance3D"]
+position = Vector3(-22.8, 0.16, -0.759325)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = ExtResource("11")
+
+[node name="Slab-21" parent="Platform" type="MeshInstance3D"]
+position = Vector3(-22.8, 0.305, 0.3853375)
+material_override = SubResource("StandardMaterial3D_1")
+mesh = SubResource("BoxMesh_54")
+
+[node name="Base-20" parent="Platform" type="MeshInstance3D"]
+position = Vector3(-22.2, 0.045, 0.2351)
+material_override = SubResource("StandardMaterial3D_3")
+mesh = SubResource("BoxMesh_55")
+
+[node name="Body" parent="Platform/Base-20" type="StaticBody3D"]
+collision_layer = 25
+collision_mask = 0
+
+[node name="Shape" parent="Platform/Base-20/Body" type="CollisionShape3D"]
+position = Vector3(0, 0.015, 0)
+shape = SubResource("BoxShape3D_56")
+
+[node name="Block-20" parent="Platform/Coping" type="MeshInstance3D"]
+position = Vector3(-22.2, 0.16, -0.7998)
+material_override = SubResource("StandardMaterial3D_5")
+mesh = ExtResource("11")
+
+[node name="Slab-20" parent="Platform" type="MeshInstance3D"]
+position = Vector3(-22.2, 0.305, 0.3651)
+material_override = SubResource("StandardMaterial3D_1")
+mesh = SubResource("BoxMesh_57")
+
+[node name="Base-19" parent="Platform" type="MeshInstance3D"]
+position = Vector3(-21.6, 0.045, 0.2243)
+material_override = SubResource("StandardMaterial3D_3")
+mesh = SubResource("BoxMesh_58")
+
+[node name="Body" parent="Platform/Base-19" type="StaticBody3D"]
+collision_layer = 25
+collision_mask = 0
+
+[node name="Shape" parent="Platform/Base-19/Body" type="CollisionShape3D"]
+position = Vector3(0, 0.015, 0)
+shape = SubResource("BoxShape3D_59")
+
+[node name="Block-19" parent="Platform/Coping" type="MeshInstance3D"]
+position = Vector3(-21.6, 0.16, -0.8214)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = ExtResource("11")
+
+[node name="Slab-19" parent="Platform" type="MeshInstance3D"]
+position = Vector3(-21.6, 0.305, 0.3543)
+material_override = SubResource("StandardMaterial3D_1")
+mesh = SubResource("BoxMesh_60")
+
+[node name="Base-18" parent="Platform" type="MeshInstance3D"]
+position = Vector3(-21, 0.045, 0.2135)
+material_override = SubResource("StandardMaterial3D_3")
+mesh = SubResource("BoxMesh_61")
+
+[node name="Body" parent="Platform/Base-18" type="StaticBody3D"]
+collision_layer = 25
+collision_mask = 0
+
+[node name="Shape" parent="Platform/Base-18/Body" type="CollisionShape3D"]
+position = Vector3(0, 0.015, 0)
+shape = SubResource("BoxShape3D_62")
+
+[node name="Block-18" parent="Platform/Coping" type="MeshInstance3D"]
+position = Vector3(-21, 0.16, -0.843)
+material_override = SubResource("StandardMaterial3D_5")
+mesh = ExtResource("11")
+
+[node name="Slab-18" parent="Platform" type="MeshInstance3D"]
+position = Vector3(-21, 0.305, 0.3435)
+material_override = SubResource("StandardMaterial3D_1")
+mesh = SubResource("BoxMesh_63")
+
+[node name="Base-17" parent="Platform" type="MeshInstance3D"]
+position = Vector3(-20.4, 0.045, 0.2027)
+material_override = SubResource("StandardMaterial3D_3")
+mesh = SubResource("BoxMesh_64")
+
+[node name="Body" parent="Platform/Base-17" type="StaticBody3D"]
+collision_layer = 25
+collision_mask = 0
+
+[node name="Shape" parent="Platform/Base-17/Body" type="CollisionShape3D"]
+position = Vector3(0, 0.015, 0)
+shape = SubResource("BoxShape3D_65")
+
+[node name="Block-17" parent="Platform/Coping" type="MeshInstance3D"]
+position = Vector3(-20.4, 0.16, -0.8646)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = ExtResource("11")
+
+[node name="Slab-17" parent="Platform" type="MeshInstance3D"]
+position = Vector3(-20.4, 0.305, 0.3327)
+material_override = SubResource("StandardMaterial3D_1")
+mesh = SubResource("BoxMesh_66")
+
+[node name="Base-16" parent="Platform" type="MeshInstance3D"]
+position = Vector3(-19.8, 0.045, 0.1919)
+material_override = SubResource("StandardMaterial3D_3")
+mesh = SubResource("BoxMesh_67")
+
+[node name="Body" parent="Platform/Base-16" type="StaticBody3D"]
+collision_layer = 25
+collision_mask = 0
+
+[node name="Shape" parent="Platform/Base-16/Body" type="CollisionShape3D"]
+position = Vector3(0, 0.015, 0)
+shape = SubResource("BoxShape3D_68")
+
+[node name="Block-16" parent="Platform/Coping" type="MeshInstance3D"]
+position = Vector3(-19.8, 0.16, -0.8862)
+material_override = SubResource("StandardMaterial3D_5")
+mesh = ExtResource("11")
+
+[node name="Slab-16" parent="Platform" type="MeshInstance3D"]
+position = Vector3(-19.8, 0.305, 0.3219)
+material_override = SubResource("StandardMaterial3D_1")
+mesh = SubResource("BoxMesh_69")
+
+[node name="Base-15" parent="Platform" type="MeshInstance3D"]
+position = Vector3(-19.2, 0.045, 0.1811)
+material_override = SubResource("StandardMaterial3D_3")
+mesh = SubResource("BoxMesh_70")
+
+[node name="Body" parent="Platform/Base-15" type="StaticBody3D"]
+collision_layer = 25
+collision_mask = 0
+
+[node name="Shape" parent="Platform/Base-15/Body" type="CollisionShape3D"]
+position = Vector3(0, 0.015, 0)
+shape = SubResource("BoxShape3D_71")
+
+[node name="Block-15" parent="Platform/Coping" type="MeshInstance3D"]
+position = Vector3(-19.2, 0.16, -0.9078)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = ExtResource("11")
+
+[node name="Slab-15" parent="Platform" type="MeshInstance3D"]
+position = Vector3(-19.2, 0.305, 0.3111)
+material_override = SubResource("StandardMaterial3D_1")
+mesh = SubResource("BoxMesh_72")
+
+[node name="Base-14" parent="Platform" type="MeshInstance3D"]
+position = Vector3(-18.6, 0.045, 0.1703)
+material_override = SubResource("StandardMaterial3D_3")
+mesh = SubResource("BoxMesh_73")
+
+[node name="Body" parent="Platform/Base-14" type="StaticBody3D"]
+collision_layer = 25
+collision_mask = 0
+
+[node name="Shape" parent="Platform/Base-14/Body" type="CollisionShape3D"]
+position = Vector3(0, 0.015, 0)
+shape = SubResource("BoxShape3D_74")
+
+[node name="Block-14" parent="Platform/Coping" type="MeshInstance3D"]
+position = Vector3(-18.6, 0.16, -0.9294)
+material_override = SubResource("StandardMaterial3D_5")
+mesh = ExtResource("11")
+
+[node name="Slab-14" parent="Platform" type="MeshInstance3D"]
+position = Vector3(-18.6, 0.305, 0.3003)
+material_override = SubResource("StandardMaterial3D_1")
+mesh = SubResource("BoxMesh_75")
+
+[node name="Base-13" parent="Platform" type="MeshInstance3D"]
+position = Vector3(-18, 0.045, 0.1595)
+material_override = SubResource("StandardMaterial3D_3")
+mesh = SubResource("BoxMesh_76")
+
+[node name="Body" parent="Platform/Base-13" type="StaticBody3D"]
+collision_layer = 25
+collision_mask = 0
+
+[node name="Shape" parent="Platform/Base-13/Body" type="CollisionShape3D"]
+position = Vector3(0, 0.015, 0)
+shape = SubResource("BoxShape3D_77")
+
+[node name="Block-13" parent="Platform/Coping" type="MeshInstance3D"]
+position = Vector3(-18, 0.16, -0.951)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = ExtResource("11")
+
+[node name="Slab-13" parent="Platform" type="MeshInstance3D"]
+position = Vector3(-18, 0.305, 0.2895)
+material_override = SubResource("StandardMaterial3D_1")
+mesh = SubResource("BoxMesh_78")
+
+[node name="Base-12" parent="Platform" type="MeshInstance3D"]
+position = Vector3(-17.4, 0.045, 0.1487)
+material_override = SubResource("StandardMaterial3D_3")
+mesh = SubResource("BoxMesh_79")
+
+[node name="Body" parent="Platform/Base-12" type="StaticBody3D"]
+collision_layer = 25
+collision_mask = 0
+
+[node name="Shape" parent="Platform/Base-12/Body" type="CollisionShape3D"]
+position = Vector3(0, 0.015, 0)
+shape = SubResource("BoxShape3D_80")
+
+[node name="Block-12" parent="Platform/Coping" type="MeshInstance3D"]
+position = Vector3(-17.4, 0.16, -0.9726)
+material_override = SubResource("StandardMaterial3D_5")
+mesh = ExtResource("11")
+
+[node name="Slab-12" parent="Platform" type="MeshInstance3D"]
+position = Vector3(-17.4, 0.305, 0.2787)
+material_override = SubResource("StandardMaterial3D_1")
+mesh = SubResource("BoxMesh_81")
+
+[node name="Base-11" parent="Platform" type="MeshInstance3D"]
+position = Vector3(-16.8, 0.045, 0.1379)
+material_override = SubResource("StandardMaterial3D_3")
+mesh = SubResource("BoxMesh_82")
+
+[node name="Body" parent="Platform/Base-11" type="StaticBody3D"]
+collision_layer = 25
+collision_mask = 0
+
+[node name="Shape" parent="Platform/Base-11/Body" type="CollisionShape3D"]
+position = Vector3(0, 0.015, 0)
+shape = SubResource("BoxShape3D_83")
+
+[node name="Block-11" parent="Platform/Coping" type="MeshInstance3D"]
+position = Vector3(-16.8, 0.16, -0.9942)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = ExtResource("11")
+
+[node name="Slab-11" parent="Platform" type="MeshInstance3D"]
+position = Vector3(-16.8, 0.305, 0.2679)
+material_override = SubResource("StandardMaterial3D_1")
+mesh = SubResource("BoxMesh_84")
+
+[node name="Base-10" parent="Platform" type="MeshInstance3D"]
+position = Vector3(-16.2, 0.045, 0.1271)
+material_override = SubResource("StandardMaterial3D_3")
+mesh = SubResource("BoxMesh_85")
+
+[node name="Body" parent="Platform/Base-10" type="StaticBody3D"]
+collision_layer = 25
+collision_mask = 0
+
+[node name="Shape" parent="Platform/Base-10/Body" type="CollisionShape3D"]
+position = Vector3(0, 0.015, 0)
+shape = SubResource("BoxShape3D_86")
+
+[node name="Block-10" parent="Platform/Coping" type="MeshInstance3D"]
+position = Vector3(-16.2, 0.16, -1.0158)
+material_override = SubResource("StandardMaterial3D_5")
+mesh = ExtResource("11")
+
+[node name="Slab-10" parent="Platform" type="MeshInstance3D"]
+position = Vector3(-16.2, 0.305, 0.2571)
+material_override = SubResource("StandardMaterial3D_1")
+mesh = SubResource("BoxMesh_87")
+
+[node name="Base-9" parent="Platform" type="MeshInstance3D"]
+position = Vector3(-15.6, 0.045, 0.1163)
+material_override = SubResource("StandardMaterial3D_3")
+mesh = SubResource("BoxMesh_88")
+
+[node name="Body" parent="Platform/Base-9" type="StaticBody3D"]
+collision_layer = 25
+collision_mask = 0
+
+[node name="Shape" parent="Platform/Base-9/Body" type="CollisionShape3D"]
+position = Vector3(0, 0.015, 0)
+shape = SubResource("BoxShape3D_89")
+
+[node name="Block-9" parent="Platform/Coping" type="MeshInstance3D"]
+position = Vector3(-15.6, 0.16, -1.0374)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = ExtResource("11")
+
+[node name="Slab-9" parent="Platform" type="MeshInstance3D"]
+position = Vector3(-15.6, 0.305, 0.2463)
+material_override = SubResource("StandardMaterial3D_1")
+mesh = SubResource("BoxMesh_90")
+
+[node name="Base-8" parent="Platform" type="MeshInstance3D"]
+position = Vector3(-15, 0.045, 0.1055)
+material_override = SubResource("StandardMaterial3D_3")
+mesh = SubResource("BoxMesh_91")
+
+[node name="Body" parent="Platform/Base-8" type="StaticBody3D"]
+collision_layer = 25
+collision_mask = 0
+
+[node name="Shape" parent="Platform/Base-8/Body" type="CollisionShape3D"]
+position = Vector3(0, 0.015, 0)
+shape = SubResource("BoxShape3D_92")
+
+[node name="Block-8" parent="Platform/Coping" type="MeshInstance3D"]
+position = Vector3(-15, 0.16, -1.059)
+material_override = SubResource("StandardMaterial3D_5")
+mesh = ExtResource("11")
+
+[node name="Slab-8" parent="Platform" type="MeshInstance3D"]
+position = Vector3(-15, 0.305, 0.2355)
+material_override = SubResource("StandardMaterial3D_1")
+mesh = SubResource("BoxMesh_93")
+
+[node name="Base-7" parent="Platform" type="MeshInstance3D"]
+position = Vector3(-14.4, 0.045, 0.0947)
+material_override = SubResource("StandardMaterial3D_3")
+mesh = SubResource("BoxMesh_94")
+
+[node name="Body" parent="Platform/Base-7" type="StaticBody3D"]
+collision_layer = 25
+collision_mask = 0
+
+[node name="Shape" parent="Platform/Base-7/Body" type="CollisionShape3D"]
+position = Vector3(0, 0.015, 0)
+shape = SubResource("BoxShape3D_95")
+
+[node name="Block-7" parent="Platform/Coping" type="MeshInstance3D"]
+position = Vector3(-14.4, 0.16, -1.0806)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = ExtResource("11")
+
+[node name="Slab-7" parent="Platform" type="MeshInstance3D"]
+position = Vector3(-14.4, 0.305, 0.2247)
+material_override = SubResource("StandardMaterial3D_1")
+mesh = SubResource("BoxMesh_96")
+
+[node name="Base-6" parent="Platform" type="MeshInstance3D"]
+position = Vector3(-13.8, 0.045, 0.0839)
+material_override = SubResource("StandardMaterial3D_3")
+mesh = SubResource("BoxMesh_97")
+
+[node name="Body" parent="Platform/Base-6" type="StaticBody3D"]
+collision_layer = 25
+collision_mask = 0
+
+[node name="Shape" parent="Platform/Base-6/Body" type="CollisionShape3D"]
+position = Vector3(0, 0.015, 0)
+shape = SubResource("BoxShape3D_98")
+
+[node name="Block-6" parent="Platform/Coping" type="MeshInstance3D"]
+position = Vector3(-13.8, 0.16, -1.1022)
+material_override = SubResource("StandardMaterial3D_5")
+mesh = ExtResource("11")
+
+[node name="Slab-6" parent="Platform" type="MeshInstance3D"]
+position = Vector3(-13.8, 0.305, 0.2139)
+material_override = SubResource("StandardMaterial3D_1")
+mesh = SubResource("BoxMesh_99")
+
+[node name="Base-5" parent="Platform" type="MeshInstance3D"]
+position = Vector3(-13.2, 0.045, 0.0731)
+material_override = SubResource("StandardMaterial3D_3")
+mesh = SubResource("BoxMesh_100")
+
+[node name="Body" parent="Platform/Base-5" type="StaticBody3D"]
+collision_layer = 25
+collision_mask = 0
+
+[node name="Shape" parent="Platform/Base-5/Body" type="CollisionShape3D"]
+position = Vector3(0, 0.015, 0)
+shape = SubResource("BoxShape3D_101")
+
+[node name="Block-5" parent="Platform/Coping" type="MeshInstance3D"]
+position = Vector3(-13.2, 0.16, -1.1238)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = ExtResource("11")
+
+[node name="Slab-5" parent="Platform" type="MeshInstance3D"]
+position = Vector3(-13.2, 0.305, 0.2031)
+material_override = SubResource("StandardMaterial3D_1")
+mesh = SubResource("BoxMesh_102")
+
+[node name="Base-4" parent="Platform" type="MeshInstance3D"]
+position = Vector3(-12.6, 0.045, 0.0623)
+material_override = SubResource("StandardMaterial3D_3")
+mesh = SubResource("BoxMesh_103")
+
+[node name="Body" parent="Platform/Base-4" type="StaticBody3D"]
+collision_layer = 25
+collision_mask = 0
+
+[node name="Shape" parent="Platform/Base-4/Body" type="CollisionShape3D"]
+position = Vector3(0, 0.015, 0)
+shape = SubResource("BoxShape3D_104")
+
+[node name="Block-4" parent="Platform/Coping" type="MeshInstance3D"]
+position = Vector3(-12.6, 0.16, -1.1454)
+material_override = SubResource("StandardMaterial3D_5")
+mesh = ExtResource("11")
+
+[node name="Slab-4" parent="Platform" type="MeshInstance3D"]
+position = Vector3(-12.6, 0.305, 0.1923)
+material_override = SubResource("StandardMaterial3D_1")
+mesh = SubResource("BoxMesh_105")
+
+[node name="Base-3" parent="Platform" type="MeshInstance3D"]
+position = Vector3(-12, 0.045, 0.0515)
+material_override = SubResource("StandardMaterial3D_3")
+mesh = SubResource("BoxMesh_106")
+
+[node name="Body" parent="Platform/Base-3" type="StaticBody3D"]
+collision_layer = 25
+collision_mask = 0
+
+[node name="Shape" parent="Platform/Base-3/Body" type="CollisionShape3D"]
+position = Vector3(0, 0.015, 0)
+shape = SubResource("BoxShape3D_107")
+
+[node name="Block-3" parent="Platform/Coping" type="MeshInstance3D"]
+position = Vector3(-12, 0.16, -1.167)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = ExtResource("11")
+
+[node name="Slab-3" parent="Platform" type="MeshInstance3D"]
+position = Vector3(-12, 0.305, 0.1815)
+material_override = SubResource("StandardMaterial3D_1")
+mesh = SubResource("BoxMesh_108")
+
+[node name="Base-2" parent="Platform" type="MeshInstance3D"]
+position = Vector3(-11.4, 0.045, 0.0407)
+material_override = SubResource("StandardMaterial3D_3")
+mesh = SubResource("BoxMesh_109")
+
+[node name="Body" parent="Platform/Base-2" type="StaticBody3D"]
+collision_layer = 25
+collision_mask = 0
+
+[node name="Shape" parent="Platform/Base-2/Body" type="CollisionShape3D"]
+position = Vector3(0, 0.015, 0)
+shape = SubResource("BoxShape3D_110")
+
+[node name="Block-2" parent="Platform/Coping" type="MeshInstance3D"]
+position = Vector3(-11.4, 0.16, -1.1886)
+material_override = SubResource("StandardMaterial3D_5")
+mesh = ExtResource("11")
+
+[node name="Slab-2" parent="Platform" type="MeshInstance3D"]
+position = Vector3(-11.4, 0.305, 0.1707)
+material_override = SubResource("StandardMaterial3D_1")
+mesh = SubResource("BoxMesh_111")
+
+[node name="Base-1" parent="Platform" type="MeshInstance3D"]
+position = Vector3(-10.8, 0.045, 0.0335)
+material_override = SubResource("StandardMaterial3D_3")
+mesh = SubResource("BoxMesh_112")
+
+[node name="Body" parent="Platform/Base-1" type="StaticBody3D"]
+collision_layer = 25
+collision_mask = 0
+
+[node name="Shape" parent="Platform/Base-1/Body" type="CollisionShape3D"]
+position = Vector3(0, 0.015, 0)
+shape = SubResource("BoxShape3D_113")
+
+[node name="Block-1" parent="Platform/Coping" type="MeshInstance3D"]
+position = Vector3(-10.8, 0.16, -1.203)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = ExtResource("11")
+
+[node name="Slab-1" parent="Platform" type="MeshInstance3D"]
+position = Vector3(-10.8, 0.305, 0.1635)
+material_override = SubResource("StandardMaterial3D_1")
+mesh = SubResource("BoxMesh_114")
+
+[node name="Base00" parent="Platform" type="MeshInstance3D"]
+position = Vector3(-10.2, 0.045, 0.0335)
+material_override = SubResource("StandardMaterial3D_3")
+mesh = SubResource("BoxMesh_112")
+
+[node name="Body" parent="Platform/Base00" type="StaticBody3D"]
+collision_layer = 25
+collision_mask = 0
+
+[node name="Shape" parent="Platform/Base00/Body" type="CollisionShape3D"]
+position = Vector3(0, 0.015, 0)
+shape = SubResource("BoxShape3D_113")
+
+[node name="Block00" parent="Platform/Coping" type="MeshInstance3D"]
+position = Vector3(-10.2, 0.16, -1.203)
+material_override = SubResource("StandardMaterial3D_5")
+mesh = ExtResource("11")
+
+[node name="Slab00" parent="Platform" type="MeshInstance3D"]
+position = Vector3(-10.2, 0.305, 0.1635)
+material_override = SubResource("StandardMaterial3D_1")
+mesh = SubResource("BoxMesh_114")
+
+[node name="Base01" parent="Platform" type="MeshInstance3D"]
+position = Vector3(-9.6, 0.045, 0.026)
+material_override = SubResource("StandardMaterial3D_3")
+mesh = SubResource("BoxMesh_115")
+
+[node name="Body" parent="Platform/Base01" type="StaticBody3D"]
+collision_layer = 25
+collision_mask = 0
+
+[node name="Shape" parent="Platform/Base01/Body" type="CollisionShape3D"]
+position = Vector3(0, 0.015, 0)
+shape = SubResource("BoxShape3D_116")
+
+[node name="Block01" parent="Platform/Coping" type="MeshInstance3D"]
+position = Vector3(-9.6, 0.16, -1.218)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = ExtResource("11")
+
+[node name="Slab01" parent="Platform" type="MeshInstance3D"]
+position = Vector3(-9.6, 0.305, 0.156)
+material_override = SubResource("StandardMaterial3D_1")
+mesh = SubResource("BoxMesh_117")
+
+[node name="Base02" parent="Platform" type="MeshInstance3D"]
+position = Vector3(-9, 0.045, 0.019)
+material_override = SubResource("StandardMaterial3D_3")
+mesh = SubResource("BoxMesh_118")
+
+[node name="Body" parent="Platform/Base02" type="StaticBody3D"]
+collision_layer = 25
+collision_mask = 0
+
+[node name="Shape" parent="Platform/Base02/Body" type="CollisionShape3D"]
+position = Vector3(0, 0.015, 0)
+shape = SubResource("BoxShape3D_119")
+
+[node name="Block02" parent="Platform/Coping" type="MeshInstance3D"]
+position = Vector3(-9, 0.16, -1.232)
+material_override = SubResource("StandardMaterial3D_5")
+mesh = ExtResource("11")
+
+[node name="Slab02" parent="Platform" type="MeshInstance3D"]
+position = Vector3(-9, 0.305, 0.149)
+material_override = SubResource("StandardMaterial3D_1")
+mesh = SubResource("BoxMesh_120")
+
+[node name="Base03" parent="Platform" type="MeshInstance3D"]
+position = Vector3(-8.4, 0.045, 0.0115)
+material_override = SubResource("StandardMaterial3D_3")
+mesh = SubResource("BoxMesh_121")
+
+[node name="Body" parent="Platform/Base03" type="StaticBody3D"]
+collision_layer = 25
+collision_mask = 0
+
+[node name="Shape" parent="Platform/Base03/Body" type="CollisionShape3D"]
+position = Vector3(0, 0.015, 0)
+shape = SubResource("BoxShape3D_122")
+
+[node name="Block03" parent="Platform/Coping" type="MeshInstance3D"]
+position = Vector3(-8.4, 0.16, -1.247)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = ExtResource("11")
+
+[node name="Slab03" parent="Platform" type="MeshInstance3D"]
+position = Vector3(-8.4, 0.305, 0.1415)
+material_override = SubResource("StandardMaterial3D_1")
+mesh = SubResource("BoxMesh_123")
+
+[node name="Base04" parent="Platform" type="MeshInstance3D"]
+position = Vector3(-7.8, 0.045, 0.006)
+material_override = SubResource("StandardMaterial3D_3")
+mesh = SubResource("BoxMesh_124")
+
+[node name="Body" parent="Platform/Base04" type="StaticBody3D"]
+collision_layer = 25
+collision_mask = 0
+
+[node name="Shape" parent="Platform/Base04/Body" type="CollisionShape3D"]
+position = Vector3(0, 0.015, 0)
+shape = SubResource("BoxShape3D_125")
+
+[node name="Block04" parent="Platform/Coping" type="MeshInstance3D"]
+position = Vector3(-7.8, 0.16, -1.258)
+material_override = SubResource("StandardMaterial3D_5")
+mesh = ExtResource("11")
+
+[node name="Slab04" parent="Platform" type="MeshInstance3D"]
+position = Vector3(-7.8, 0.305, 0.136)
+material_override = SubResource("StandardMaterial3D_1")
+mesh = SubResource("BoxMesh_126")
+
+[node name="Base05" parent="Platform" type="MeshInstance3D"]
+position = Vector3(-7.2, 0.045, 0)
+material_override = SubResource("StandardMaterial3D_3")
+mesh = SubResource("BoxMesh_127")
+
+[node name="Body" parent="Platform/Base05" type="StaticBody3D"]
+collision_layer = 25
+collision_mask = 0
+
+[node name="Shape" parent="Platform/Base05/Body" type="CollisionShape3D"]
+position = Vector3(0, 0.015, 0)
+shape = SubResource("BoxShape3D_128")
+
+[node name="Block05" parent="Platform/Coping" type="MeshInstance3D"]
+position = Vector3(-7.2, 0.16, -1.27)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = ExtResource("11")
+
+[node name="Slab05" parent="Platform" type="MeshInstance3D"]
+position = Vector3(-7.2, 0.305, 0.13)
+material_override = SubResource("StandardMaterial3D_1")
+mesh = SubResource("BoxMesh_129")
+
+[node name="Base06" parent="Platform" type="MeshInstance3D"]
+position = Vector3(-6.6, 0.045, 0)
+material_override = SubResource("StandardMaterial3D_3")
+mesh = SubResource("BoxMesh_127")
+
+[node name="Body" parent="Platform/Base06" type="StaticBody3D"]
+collision_layer = 25
+collision_mask = 0
+
+[node name="Shape" parent="Platform/Base06/Body" type="CollisionShape3D"]
+position = Vector3(0, 0.015, 0)
+shape = SubResource("BoxShape3D_128")
+
+[node name="Block06" parent="Platform/Coping" type="MeshInstance3D"]
+position = Vector3(-6.6, 0.16, -1.27)
+material_override = SubResource("StandardMaterial3D_5")
+mesh = ExtResource("11")
+
+[node name="Slab06" parent="Platform" type="MeshInstance3D"]
+position = Vector3(-6.6, 0.305, 0.13)
+material_override = SubResource("StandardMaterial3D_1")
+mesh = SubResource("BoxMesh_129")
+
+[node name="Base07" parent="Platform" type="MeshInstance3D"]
+position = Vector3(-6, 0.045, 0)
+material_override = SubResource("StandardMaterial3D_3")
+mesh = SubResource("BoxMesh_127")
+
+[node name="Body" parent="Platform/Base07" type="StaticBody3D"]
+collision_layer = 25
+collision_mask = 0
+
+[node name="Shape" parent="Platform/Base07/Body" type="CollisionShape3D"]
+position = Vector3(0, 0.015, 0)
+shape = SubResource("BoxShape3D_128")
+
+[node name="Block07" parent="Platform/Coping" type="MeshInstance3D"]
+position = Vector3(-6, 0.16, -1.27)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = ExtResource("11")
+
+[node name="Slab07" parent="Platform" type="MeshInstance3D"]
+position = Vector3(-6, 0.305, 0.13)
+material_override = SubResource("StandardMaterial3D_1")
+mesh = SubResource("BoxMesh_129")
+
+[node name="Base08" parent="Platform" type="MeshInstance3D"]
+position = Vector3(-5.4, 0.045, 0)
+material_override = SubResource("StandardMaterial3D_3")
+mesh = SubResource("BoxMesh_127")
+
+[node name="Body" parent="Platform/Base08" type="StaticBody3D"]
+collision_layer = 25
+collision_mask = 0
+
+[node name="Shape" parent="Platform/Base08/Body" type="CollisionShape3D"]
+position = Vector3(0, 0.015, 0)
+shape = SubResource("BoxShape3D_128")
+
+[node name="Block08" parent="Platform/Coping" type="MeshInstance3D"]
+position = Vector3(-5.4, 0.16, -1.27)
+material_override = SubResource("StandardMaterial3D_5")
+mesh = ExtResource("11")
+
+[node name="Slab08" parent="Platform" type="MeshInstance3D"]
+position = Vector3(-5.4, 0.305, 0.13)
+material_override = SubResource("StandardMaterial3D_1")
+mesh = SubResource("BoxMesh_129")
+
+[node name="Base09" parent="Platform" type="MeshInstance3D"]
+position = Vector3(-4.8, 0.045, 0)
+material_override = SubResource("StandardMaterial3D_3")
+mesh = SubResource("BoxMesh_127")
+
+[node name="Body" parent="Platform/Base09" type="StaticBody3D"]
+collision_layer = 25
+collision_mask = 0
+
+[node name="Shape" parent="Platform/Base09/Body" type="CollisionShape3D"]
+position = Vector3(0, 0.015, 0)
+shape = SubResource("BoxShape3D_128")
+
+[node name="Block09" parent="Platform/Coping" type="MeshInstance3D"]
+position = Vector3(-4.8, 0.16, -1.27)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = ExtResource("11")
+
+[node name="Slab09" parent="Platform" type="MeshInstance3D"]
+position = Vector3(-4.8, 0.305, 0.13)
+material_override = SubResource("StandardMaterial3D_1")
+mesh = SubResource("BoxMesh_129")
+
+[node name="Base10" parent="Platform" type="MeshInstance3D"]
+position = Vector3(-4.2, 0.045, 0)
+material_override = SubResource("StandardMaterial3D_3")
+mesh = SubResource("BoxMesh_127")
+
+[node name="Body" parent="Platform/Base10" type="StaticBody3D"]
+collision_layer = 25
+collision_mask = 0
+
+[node name="Shape" parent="Platform/Base10/Body" type="CollisionShape3D"]
+position = Vector3(0, 0.015, 0)
+shape = SubResource("BoxShape3D_128")
+
+[node name="Block10" parent="Platform/Coping" type="MeshInstance3D"]
+position = Vector3(-4.2, 0.16, -1.27)
+material_override = SubResource("StandardMaterial3D_5")
+mesh = ExtResource("11")
+
+[node name="Slab10" parent="Platform" type="MeshInstance3D"]
+position = Vector3(-4.2, 0.305, 0.13)
+material_override = SubResource("StandardMaterial3D_1")
+mesh = SubResource("BoxMesh_129")
+
+[node name="Base11" parent="Platform" type="MeshInstance3D"]
+position = Vector3(-3.6, 0.045, 0)
+material_override = SubResource("StandardMaterial3D_3")
+mesh = SubResource("BoxMesh_127")
+
+[node name="Body" parent="Platform/Base11" type="StaticBody3D"]
+collision_layer = 25
+collision_mask = 0
+
+[node name="Shape" parent="Platform/Base11/Body" type="CollisionShape3D"]
+position = Vector3(0, 0.015, 0)
+shape = SubResource("BoxShape3D_128")
+
+[node name="Block11" parent="Platform/Coping" type="MeshInstance3D"]
+position = Vector3(-3.6, 0.16, -1.27)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = ExtResource("11")
+
+[node name="Slab11" parent="Platform" type="MeshInstance3D"]
+position = Vector3(-3.6, 0.305, 0.13)
+material_override = SubResource("StandardMaterial3D_1")
+mesh = SubResource("BoxMesh_129")
+
+[node name="Base12" parent="Platform" type="MeshInstance3D"]
+position = Vector3(-3, 0.045, 0)
+material_override = SubResource("StandardMaterial3D_3")
+mesh = SubResource("BoxMesh_127")
+
+[node name="Body" parent="Platform/Base12" type="StaticBody3D"]
+collision_layer = 25
+collision_mask = 0
+
+[node name="Shape" parent="Platform/Base12/Body" type="CollisionShape3D"]
+position = Vector3(0, 0.015, 0)
+shape = SubResource("BoxShape3D_128")
+
+[node name="Block12" parent="Platform/Coping" type="MeshInstance3D"]
+position = Vector3(-3, 0.16, -1.27)
+material_override = SubResource("StandardMaterial3D_5")
+mesh = ExtResource("11")
+
+[node name="Slab12" parent="Platform" type="MeshInstance3D"]
+position = Vector3(-3, 0.305, 0.13)
+material_override = SubResource("StandardMaterial3D_1")
+mesh = SubResource("BoxMesh_129")
+
+[node name="Base13" parent="Platform" type="MeshInstance3D"]
+position = Vector3(-2.4, 0.045, 0)
+material_override = SubResource("StandardMaterial3D_3")
+mesh = SubResource("BoxMesh_127")
+
+[node name="Body" parent="Platform/Base13" type="StaticBody3D"]
+collision_layer = 25
+collision_mask = 0
+
+[node name="Shape" parent="Platform/Base13/Body" type="CollisionShape3D"]
+position = Vector3(0, 0.015, 0)
+shape = SubResource("BoxShape3D_128")
+
+[node name="Block13" parent="Platform/Coping" type="MeshInstance3D"]
+position = Vector3(-2.4, 0.16, -1.27)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = ExtResource("11")
+
+[node name="Slab13" parent="Platform" type="MeshInstance3D"]
+position = Vector3(-2.4, 0.305, 0.13)
+material_override = SubResource("StandardMaterial3D_1")
+mesh = SubResource("BoxMesh_129")
+
+[node name="Base14" parent="Platform" type="MeshInstance3D"]
+position = Vector3(-1.8, 0.045, 0)
+material_override = SubResource("StandardMaterial3D_3")
+mesh = SubResource("BoxMesh_127")
+
+[node name="Body" parent="Platform/Base14" type="StaticBody3D"]
+collision_layer = 25
+collision_mask = 0
+
+[node name="Shape" parent="Platform/Base14/Body" type="CollisionShape3D"]
+position = Vector3(0, 0.015, 0)
+shape = SubResource("BoxShape3D_128")
+
+[node name="Block14" parent="Platform/Coping" type="MeshInstance3D"]
+position = Vector3(-1.8, 0.16, -1.27)
+material_override = SubResource("StandardMaterial3D_5")
+mesh = ExtResource("11")
+
+[node name="Slab14" parent="Platform" type="MeshInstance3D"]
+position = Vector3(-1.8, 0.305, 0.13)
+material_override = SubResource("StandardMaterial3D_1")
+mesh = SubResource("BoxMesh_129")
+
+[node name="Base15" parent="Platform" type="MeshInstance3D"]
+position = Vector3(-1.2, 0.045, 0)
+material_override = SubResource("StandardMaterial3D_3")
+mesh = SubResource("BoxMesh_127")
+
+[node name="Body" parent="Platform/Base15" type="StaticBody3D"]
+collision_layer = 25
+collision_mask = 0
+
+[node name="Shape" parent="Platform/Base15/Body" type="CollisionShape3D"]
+position = Vector3(0, 0.015, 0)
+shape = SubResource("BoxShape3D_128")
+
+[node name="Block15" parent="Platform/Coping" type="MeshInstance3D"]
+position = Vector3(-1.2, 0.16, -1.27)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = ExtResource("11")
+
+[node name="Slab15" parent="Platform" type="MeshInstance3D"]
+position = Vector3(-1.2, 0.305, 0.13)
+material_override = SubResource("StandardMaterial3D_1")
+mesh = SubResource("BoxMesh_129")
+
+[node name="Base16" parent="Platform" type="MeshInstance3D"]
+position = Vector3(-0.6, 0.045, 0)
+material_override = SubResource("StandardMaterial3D_3")
+mesh = SubResource("BoxMesh_127")
+
+[node name="Body" parent="Platform/Base16" type="StaticBody3D"]
+collision_layer = 25
+collision_mask = 0
+
+[node name="Shape" parent="Platform/Base16/Body" type="CollisionShape3D"]
+position = Vector3(0, 0.015, 0)
+shape = SubResource("BoxShape3D_128")
+
+[node name="Block16" parent="Platform/Coping" type="MeshInstance3D"]
+position = Vector3(-0.6, 0.16, -1.27)
+material_override = SubResource("StandardMaterial3D_5")
+mesh = ExtResource("11")
+
+[node name="Slab16" parent="Platform" type="MeshInstance3D"]
+position = Vector3(-0.6, 0.305, 0.13)
+material_override = SubResource("StandardMaterial3D_1")
+mesh = SubResource("BoxMesh_129")
+
+[node name="Base17" parent="Platform" type="MeshInstance3D"]
+position = Vector3(0, 0.045, 0)
+material_override = SubResource("StandardMaterial3D_3")
+mesh = SubResource("BoxMesh_127")
+
+[node name="Body" parent="Platform/Base17" type="StaticBody3D"]
+collision_layer = 25
+collision_mask = 0
+
+[node name="Shape" parent="Platform/Base17/Body" type="CollisionShape3D"]
+position = Vector3(0, 0.015, 0)
+shape = SubResource("BoxShape3D_128")
+
+[node name="Block17" parent="Platform/Coping" type="MeshInstance3D"]
+position = Vector3(0, 0.16, -1.27)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = ExtResource("11")
+
+[node name="Slab17" parent="Platform" type="MeshInstance3D"]
+position = Vector3(0, 0.305, 0.13)
+material_override = SubResource("StandardMaterial3D_1")
+mesh = SubResource("BoxMesh_129")
+
+[node name="Base18" parent="Platform" type="MeshInstance3D"]
+position = Vector3(0.6, 0.045, 0)
+material_override = SubResource("StandardMaterial3D_3")
+mesh = SubResource("BoxMesh_127")
+
+[node name="Body" parent="Platform/Base18" type="StaticBody3D"]
+collision_layer = 25
+collision_mask = 0
+
+[node name="Shape" parent="Platform/Base18/Body" type="CollisionShape3D"]
+position = Vector3(0, 0.015, 0)
+shape = SubResource("BoxShape3D_128")
+
+[node name="Block18" parent="Platform/Coping" type="MeshInstance3D"]
+position = Vector3(0.6, 0.16, -1.27)
+material_override = SubResource("StandardMaterial3D_5")
+mesh = ExtResource("11")
+
+[node name="Slab18" parent="Platform" type="MeshInstance3D"]
+position = Vector3(0.6, 0.305, 0.13)
+material_override = SubResource("StandardMaterial3D_1")
+mesh = SubResource("BoxMesh_129")
+
+[node name="Base19" parent="Platform" type="MeshInstance3D"]
+position = Vector3(1.2, 0.045, 0)
+material_override = SubResource("StandardMaterial3D_3")
+mesh = SubResource("BoxMesh_127")
+
+[node name="Body" parent="Platform/Base19" type="StaticBody3D"]
+collision_layer = 25
+collision_mask = 0
+
+[node name="Shape" parent="Platform/Base19/Body" type="CollisionShape3D"]
+position = Vector3(0, 0.015, 0)
+shape = SubResource("BoxShape3D_128")
+
+[node name="Block19" parent="Platform/Coping" type="MeshInstance3D"]
+position = Vector3(1.2, 0.16, -1.27)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = ExtResource("11")
+
+[node name="Slab19" parent="Platform" type="MeshInstance3D"]
+position = Vector3(1.2, 0.305, 0.13)
+material_override = SubResource("StandardMaterial3D_1")
+mesh = SubResource("BoxMesh_129")
+
+[node name="Base20" parent="Platform" type="MeshInstance3D"]
+position = Vector3(1.8, 0.045, 0)
+material_override = SubResource("StandardMaterial3D_3")
+mesh = SubResource("BoxMesh_127")
+
+[node name="Body" parent="Platform/Base20" type="StaticBody3D"]
+collision_layer = 25
+collision_mask = 0
+
+[node name="Shape" parent="Platform/Base20/Body" type="CollisionShape3D"]
+position = Vector3(0, 0.015, 0)
+shape = SubResource("BoxShape3D_128")
+
+[node name="Block20" parent="Platform/Coping" type="MeshInstance3D"]
+position = Vector3(1.8, 0.16, -1.27)
+material_override = SubResource("StandardMaterial3D_5")
+mesh = ExtResource("11")
+
+[node name="Slab20" parent="Platform" type="MeshInstance3D"]
+position = Vector3(1.8, 0.305, 0.13)
+material_override = SubResource("StandardMaterial3D_1")
+mesh = SubResource("BoxMesh_129")
+
+[node name="Base21" parent="Platform" type="MeshInstance3D"]
+position = Vector3(2.4, 0.045, 0)
+material_override = SubResource("StandardMaterial3D_3")
+mesh = SubResource("BoxMesh_127")
+
+[node name="Body" parent="Platform/Base21" type="StaticBody3D"]
+collision_layer = 25
+collision_mask = 0
+
+[node name="Shape" parent="Platform/Base21/Body" type="CollisionShape3D"]
+position = Vector3(0, 0.015, 0)
+shape = SubResource("BoxShape3D_128")
+
+[node name="Block21" parent="Platform/Coping" type="MeshInstance3D"]
+position = Vector3(2.4, 0.16, -1.27)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = ExtResource("11")
+
+[node name="Slab21" parent="Platform" type="MeshInstance3D"]
+position = Vector3(2.4, 0.305, 0.13)
+material_override = SubResource("StandardMaterial3D_1")
+mesh = SubResource("BoxMesh_129")
+
+[node name="Base22" parent="Platform" type="MeshInstance3D"]
+position = Vector3(3, 0.045, 0)
+material_override = SubResource("StandardMaterial3D_3")
+mesh = SubResource("BoxMesh_127")
+
+[node name="Body" parent="Platform/Base22" type="StaticBody3D"]
+collision_layer = 25
+collision_mask = 0
+
+[node name="Shape" parent="Platform/Base22/Body" type="CollisionShape3D"]
+position = Vector3(0, 0.015, 0)
+shape = SubResource("BoxShape3D_128")
+
+[node name="Block22" parent="Platform/Coping" type="MeshInstance3D"]
+position = Vector3(3, 0.16, -1.27)
+material_override = SubResource("StandardMaterial3D_5")
+mesh = ExtResource("11")
+
+[node name="Slab22" parent="Platform" type="MeshInstance3D"]
+position = Vector3(3, 0.305, 0.13)
+material_override = SubResource("StandardMaterial3D_1")
+mesh = SubResource("BoxMesh_129")
+
+[node name="Base23" parent="Platform" type="MeshInstance3D"]
+position = Vector3(3.6, 0.045, 0)
+material_override = SubResource("StandardMaterial3D_3")
+mesh = SubResource("BoxMesh_127")
+
+[node name="Body" parent="Platform/Base23" type="StaticBody3D"]
+collision_layer = 25
+collision_mask = 0
+
+[node name="Shape" parent="Platform/Base23/Body" type="CollisionShape3D"]
+position = Vector3(0, 0.015, 0)
+shape = SubResource("BoxShape3D_128")
+
+[node name="Block23" parent="Platform/Coping" type="MeshInstance3D"]
+position = Vector3(3.6, 0.16, -1.27)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = ExtResource("11")
+
+[node name="Slab23" parent="Platform" type="MeshInstance3D"]
+position = Vector3(3.6, 0.305, 0.13)
+material_override = SubResource("StandardMaterial3D_1")
+mesh = SubResource("BoxMesh_129")
+
+[node name="Base24" parent="Platform" type="MeshInstance3D"]
+position = Vector3(4.2, 0.045, 0)
+material_override = SubResource("StandardMaterial3D_3")
+mesh = SubResource("BoxMesh_127")
+
+[node name="Body" parent="Platform/Base24" type="StaticBody3D"]
+collision_layer = 25
+collision_mask = 0
+
+[node name="Shape" parent="Platform/Base24/Body" type="CollisionShape3D"]
+position = Vector3(0, 0.015, 0)
+shape = SubResource("BoxShape3D_128")
+
+[node name="Block24" parent="Platform/Coping" type="MeshInstance3D"]
+position = Vector3(4.2, 0.16, -1.27)
+material_override = SubResource("StandardMaterial3D_5")
+mesh = ExtResource("11")
+
+[node name="Slab24" parent="Platform" type="MeshInstance3D"]
+position = Vector3(4.2, 0.305, 0.13)
+material_override = SubResource("StandardMaterial3D_1")
+mesh = SubResource("BoxMesh_129")
+
+[node name="Base25" parent="Platform" type="MeshInstance3D"]
+position = Vector3(4.8, 0.045, 0)
+material_override = SubResource("StandardMaterial3D_3")
+mesh = SubResource("BoxMesh_127")
+
+[node name="Body" parent="Platform/Base25" type="StaticBody3D"]
+collision_layer = 25
+collision_mask = 0
+
+[node name="Shape" parent="Platform/Base25/Body" type="CollisionShape3D"]
+position = Vector3(0, 0.015, 0)
+shape = SubResource("BoxShape3D_128")
+
+[node name="Block25" parent="Platform/Coping" type="MeshInstance3D"]
+position = Vector3(4.8, 0.16, -1.27)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = ExtResource("11")
+
+[node name="Slab25" parent="Platform" type="MeshInstance3D"]
+position = Vector3(4.8, 0.305, 0.13)
+material_override = SubResource("StandardMaterial3D_1")
+mesh = SubResource("BoxMesh_129")
+
+[node name="Base26" parent="Platform" type="MeshInstance3D"]
+position = Vector3(5.4, 0.045, 0)
+material_override = SubResource("StandardMaterial3D_3")
+mesh = SubResource("BoxMesh_127")
+
+[node name="Body" parent="Platform/Base26" type="StaticBody3D"]
+collision_layer = 25
+collision_mask = 0
+
+[node name="Shape" parent="Platform/Base26/Body" type="CollisionShape3D"]
+position = Vector3(0, 0.015, 0)
+shape = SubResource("BoxShape3D_128")
+
+[node name="Block26" parent="Platform/Coping" type="MeshInstance3D"]
+position = Vector3(5.4, 0.16, -1.27)
+material_override = SubResource("StandardMaterial3D_5")
+mesh = ExtResource("11")
+
+[node name="Slab26" parent="Platform" type="MeshInstance3D"]
+position = Vector3(5.4, 0.305, 0.13)
+material_override = SubResource("StandardMaterial3D_1")
+mesh = SubResource("BoxMesh_129")
+
+[node name="Base27" parent="Platform" type="MeshInstance3D"]
+position = Vector3(6, 0.045, 0)
+material_override = SubResource("StandardMaterial3D_3")
+mesh = SubResource("BoxMesh_127")
+
+[node name="Body" parent="Platform/Base27" type="StaticBody3D"]
+collision_layer = 25
+collision_mask = 0
+
+[node name="Shape" parent="Platform/Base27/Body" type="CollisionShape3D"]
+position = Vector3(0, 0.015, 0)
+shape = SubResource("BoxShape3D_128")
+
+[node name="Block27" parent="Platform/Coping" type="MeshInstance3D"]
+position = Vector3(6, 0.16, -1.27)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = ExtResource("11")
+
+[node name="Slab27" parent="Platform" type="MeshInstance3D"]
+position = Vector3(6, 0.305, 0.13)
+material_override = SubResource("StandardMaterial3D_1")
+mesh = SubResource("BoxMesh_129")
+
+[node name="Base28" parent="Platform" type="MeshInstance3D"]
+position = Vector3(6.6, 0.045, 0)
+material_override = SubResource("StandardMaterial3D_3")
+mesh = SubResource("BoxMesh_127")
+
+[node name="Body" parent="Platform/Base28" type="StaticBody3D"]
+collision_layer = 25
+collision_mask = 0
+
+[node name="Shape" parent="Platform/Base28/Body" type="CollisionShape3D"]
+position = Vector3(0, 0.015, 0)
+shape = SubResource("BoxShape3D_128")
+
+[node name="Block28" parent="Platform/Coping" type="MeshInstance3D"]
+position = Vector3(6.6, 0.16, -1.27)
+material_override = SubResource("StandardMaterial3D_5")
+mesh = ExtResource("11")
+
+[node name="Slab28" parent="Platform" type="MeshInstance3D"]
+position = Vector3(6.6, 0.305, 0.13)
+material_override = SubResource("StandardMaterial3D_1")
+mesh = SubResource("BoxMesh_129")
+
+[node name="Base29" parent="Platform" type="MeshInstance3D"]
+position = Vector3(7.2, 0.045, 0)
+material_override = SubResource("StandardMaterial3D_3")
+mesh = SubResource("BoxMesh_127")
+
+[node name="Body" parent="Platform/Base29" type="StaticBody3D"]
+collision_layer = 25
+collision_mask = 0
+
+[node name="Shape" parent="Platform/Base29/Body" type="CollisionShape3D"]
+position = Vector3(0, 0.015, 0)
+shape = SubResource("BoxShape3D_128")
+
+[node name="Block29" parent="Platform/Coping" type="MeshInstance3D"]
+position = Vector3(7.2, 0.16, -1.27)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = ExtResource("11")
+
+[node name="Slab29" parent="Platform" type="MeshInstance3D"]
+position = Vector3(7.2, 0.305, 0.13)
+material_override = SubResource("StandardMaterial3D_1")
+mesh = SubResource("BoxMesh_129")
+
+[node name="Base30" parent="Platform" type="MeshInstance3D"]
+position = Vector3(7.8, 0.045, 0.006)
+material_override = SubResource("StandardMaterial3D_3")
+mesh = SubResource("BoxMesh_124")
+
+[node name="Body" parent="Platform/Base30" type="StaticBody3D"]
+collision_layer = 25
+collision_mask = 0
+
+[node name="Shape" parent="Platform/Base30/Body" type="CollisionShape3D"]
+position = Vector3(0, 0.015, 0)
+shape = SubResource("BoxShape3D_125")
+
+[node name="Block30" parent="Platform/Coping" type="MeshInstance3D"]
+position = Vector3(7.8, 0.16, -1.258)
+material_override = SubResource("StandardMaterial3D_5")
+mesh = ExtResource("11")
+
+[node name="Slab30" parent="Platform" type="MeshInstance3D"]
+position = Vector3(7.8, 0.305, 0.136)
+material_override = SubResource("StandardMaterial3D_1")
+mesh = SubResource("BoxMesh_126")
+
+[node name="Base31" parent="Platform" type="MeshInstance3D"]
+position = Vector3(8.4, 0.045, 0.0115)
+material_override = SubResource("StandardMaterial3D_3")
+mesh = SubResource("BoxMesh_121")
+
+[node name="Body" parent="Platform/Base31" type="StaticBody3D"]
+collision_layer = 25
+collision_mask = 0
+
+[node name="Shape" parent="Platform/Base31/Body" type="CollisionShape3D"]
+position = Vector3(0, 0.015, 0)
+shape = SubResource("BoxShape3D_122")
+
+[node name="Block31" parent="Platform/Coping" type="MeshInstance3D"]
+position = Vector3(8.4, 0.16, -1.247)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = ExtResource("11")
+
+[node name="Slab31" parent="Platform" type="MeshInstance3D"]
+position = Vector3(8.4, 0.305, 0.1415)
+material_override = SubResource("StandardMaterial3D_1")
+mesh = SubResource("BoxMesh_123")
+
+[node name="Base32" parent="Platform" type="MeshInstance3D"]
+position = Vector3(9, 0.045, 0.019)
+material_override = SubResource("StandardMaterial3D_3")
+mesh = SubResource("BoxMesh_118")
+
+[node name="Body" parent="Platform/Base32" type="StaticBody3D"]
+collision_layer = 25
+collision_mask = 0
+
+[node name="Shape" parent="Platform/Base32/Body" type="CollisionShape3D"]
+position = Vector3(0, 0.015, 0)
+shape = SubResource("BoxShape3D_119")
+
+[node name="Block32" parent="Platform/Coping" type="MeshInstance3D"]
+position = Vector3(9, 0.16, -1.232)
+material_override = SubResource("StandardMaterial3D_5")
+mesh = ExtResource("11")
+
+[node name="Slab32" parent="Platform" type="MeshInstance3D"]
+position = Vector3(9, 0.305, 0.149)
+material_override = SubResource("StandardMaterial3D_1")
+mesh = SubResource("BoxMesh_120")
+
+[node name="Base33" parent="Platform" type="MeshInstance3D"]
+position = Vector3(9.6, 0.045, 0.026)
+material_override = SubResource("StandardMaterial3D_3")
+mesh = SubResource("BoxMesh_115")
+
+[node name="Body" parent="Platform/Base33" type="StaticBody3D"]
+collision_layer = 25
+collision_mask = 0
+
+[node name="Shape" parent="Platform/Base33/Body" type="CollisionShape3D"]
+position = Vector3(0, 0.015, 0)
+shape = SubResource("BoxShape3D_116")
+
+[node name="Block33" parent="Platform/Coping" type="MeshInstance3D"]
+position = Vector3(9.6, 0.16, -1.218)
+material_override = SubResource("StandardMaterial3D_4")
+mesh = ExtResource("11")
+
+[node name="Slab33" parent="Platform" type="MeshInstance3D"]
+position = Vector3(9.6, 0.305, 0.156)
+material_override = SubResource("StandardMaterial3D_1")
+mesh = SubResource("BoxMesh_117")
+
+[node name="Base34" parent="Platform" type="MeshInstance3D"]
+position = Vector3(10.2, 0.045, 0.0335)
+material_override = SubResource("StandardMaterial3D_3")
+mesh = SubResource("BoxMesh_112")
+
+[node name="Body" parent="Platform/Base34" type="StaticBody3D"]
+collision_layer = 25
+collision_mask = 0
+
+[node name="Shape" parent="Platform/Base34/Body" type="CollisionShape3D"]
+position = Vector3(0, 0.015, 0)
+shape = SubResource("BoxShape3D_113")
+
+[node name="Block34" parent="Platform/Coping" type="MeshInstance3D"]
+position = Vector3(10.2, 0.16, -1.203)
+material_override = SubResource("StandardMaterial3D_5")
+mesh = ExtResource("11")
+
+[node name="Slab34" parent="Platform" type="MeshInstance3D"]
+position = Vector3(10.2, 0.305, 0.1635)
+material_override = SubResource("StandardMaterial3D_1")
+mesh = SubResource("BoxMesh_114")
+
+[node name="LoopApron" parent="Platform" type="CSGPolygon3D"]
+position = Vector3(0, 0.32, 0)
+rotation = Vector3(-1.5707963, 0, 0)
+polygon = PackedVector2Array(-10.5,-1.4, -10.5,-2.4, -10,-3.4, -8,-4.1, -4,-4.8, 1,-5.25, 4,-5.95, 6,-6.8, 7.3,-7.7, 8,-7.4, 8.35,-6.6, 9.2,-5.3, 10,-3.8, 10.5,-1.4)
+depth = 0.53
+material = SubResource("StandardMaterial3D_1")
+use_collision = true
+
+[node name="WestEnd" parent="Platform" type="Node3D"]
+position = Vector3(-30.9, 0, 1.16)
+
+[node name="RoundedCoping" parent="Platform/WestEnd" type="CSGPolygon3D"]
+position = Vector3(0, 0.32, 0)
+rotation = Vector3(-1.5707963, 0, 0)
+polygon = PackedVector2Array(-0.000000,1.333000, -0.093861,1.325613, -0.185410,1.303634, -0.272394,1.267604, -0.352671,1.218410, -0.424264,1.157264, -0.485410,1.085671, -0.534604,1.005394, -0.570634,0.918410, -0.592613,0.826861, -0.600000,0.733000, -0.340000,0.733000, -0.335814,0.786188, -0.323359,0.838066, -0.302942,0.887357, -0.275066,0.932847, -0.240416,0.973416, -0.199847,1.008066, -0.154357,1.035942, -0.105066,1.056359, -0.053188,1.068814, -0.000000,1.073000)
+depth = 0.46
+material = SubResource("StandardMaterial3D_4")
+use_collision = true
+collision_layer = 25
+
+[node name="Landing" parent="Platform/WestEnd" type="CSGPolygon3D"]
+position = Vector3(0, 0.32, 0)
+rotation = Vector3(-1.5707963, 0, 0)
+polygon = PackedVector2Array(-0.000000,1.073000, -0.053188,1.068814, -0.105066,1.056359, -0.154357,1.035942, -0.199847,1.008066, -0.240416,0.973416, -0.275066,0.932847, -0.302942,0.887357, -0.323359,0.838066, -0.335814,0.786188, -0.340000,0.733000, -0.600000,0.733000, -0.600000,-0.240000, 0.000000,-0.240000)
+depth = 0.46
+material = SubResource("StandardMaterial3D_1")
+use_collision = true
+collision_layer = 25
+
+[node name="Step1" parent="Platform/WestEnd" type="MeshInstance3D"]
+position = Vector3(-0.77, 0.047333333, -0.26)
+material_override = SubResource("StandardMaterial3D_3")
+mesh = SubResource("BoxMesh_130")
+
+[node name="Body" parent="Platform/WestEnd/Step1" type="StaticBody3D"]
+collision_layer = 25
+collision_mask = 0
+
+[node name="Shape" parent="Platform/WestEnd/Step1/Body" type="CollisionShape3D"]
+shape = SubResource("BoxShape3D_131")
+
+[node name="Step2" parent="Platform/WestEnd" type="MeshInstance3D"]
+position = Vector3(-1.11, -0.020833333, -0.26)
+material_override = SubResource("StandardMaterial3D_3")
+mesh = SubResource("BoxMesh_132")
+
+[node name="Body" parent="Platform/WestEnd/Step2" type="StaticBody3D"]
+collision_layer = 25
+collision_mask = 0
+
+[node name="Shape" parent="Platform/WestEnd/Step2/Body" type="CollisionShape3D"]
+shape = SubResource("BoxShape3D_133")
+
+[node name="EastEnd" parent="Platform" type="Node3D"]
+position = Vector3(10.5, 0, 0)
+
+[node name="RoundedCoping" parent="Platform/EastEnd" type="CSGPolygon3D"]
+position = Vector3(0, 0.32, 0)
+rotation = Vector3(-1.5707963, 0, 0)
+polygon = PackedVector2Array(0.000000,1.333000, 0.093861,1.325613, 0.185410,1.303634, 0.272394,1.267604, 0.352671,1.218410, 0.424264,1.157264, 0.485410,1.085671, 0.534604,1.005394, 0.570634,0.918410, 0.592613,0.826861, 0.600000,0.733000, 0.340000,0.733000, 0.335814,0.786188, 0.323359,0.838066, 0.302942,0.887357, 0.275066,0.932847, 0.240416,0.973416, 0.199847,1.008066, 0.154357,1.035942, 0.105066,1.056359, 0.053188,1.068814, 0.000000,1.073000)
+depth = 0.46
+material = SubResource("StandardMaterial3D_4")
+use_collision = true
+collision_layer = 25
+
+[node name="Landing" parent="Platform/EastEnd" type="CSGPolygon3D"]
+position = Vector3(0, 0.32, 0)
+rotation = Vector3(-1.5707963, 0, 0)
+polygon = PackedVector2Array(0.000000,1.073000, 0.053188,1.068814, 0.105066,1.056359, 0.154357,1.035942, 0.199847,1.008066, 0.240416,0.973416, 0.275066,0.932847, 0.302942,0.887357, 0.323359,0.838066, 0.335814,0.786188, 0.340000,0.733000, 0.600000,0.733000, 0.600000,-1.400000, 0.000000,-1.400000)
+depth = 0.46
+material = SubResource("StandardMaterial3D_1")
+use_collision = true
+collision_layer = 25
+
+[node name="Step1" parent="Platform/EastEnd" type="MeshInstance3D"]
+position = Vector3(0.77, 0.047333333, 0.34)
+material_override = SubResource("StandardMaterial3D_3")
+mesh = SubResource("BoxMesh_134")
+
+[node name="Body" parent="Platform/EastEnd/Step1" type="StaticBody3D"]
+collision_layer = 25
+collision_mask = 0
+
+[node name="Shape" parent="Platform/EastEnd/Step1/Body" type="CollisionShape3D"]
+shape = SubResource("BoxShape3D_135")
+
+[node name="Step2" parent="Platform/EastEnd" type="MeshInstance3D"]
+position = Vector3(1.11, -0.020833333, 0.34)
+material_override = SubResource("StandardMaterial3D_3")
+mesh = SubResource("BoxMesh_136")
+
+[node name="Body" parent="Platform/EastEnd/Step2" type="StaticBody3D"]
+collision_layer = 25
+collision_mask = 0
+
+[node name="Shape" parent="Platform/EastEnd/Step2/Body" type="CollisionShape3D"]
+shape = SubResource("BoxShape3D_137")
 
 [node name="Shelter" parent="." type="Node3D"]
 position = Vector3(0, 0.32, 0)
@@ -1141,49 +2278,49 @@ position = Vector3(0, 0.32, 0)
 [node name="Canopy" parent="Shelter" type="MeshInstance3D"]
 position = Vector3(0, 2.79, 0.05)
 material_override = SubResource("StandardMaterial3D_2")
-mesh = SubResource("BoxMesh_21")
+mesh = SubResource("BoxMesh_138")
 
 [node name="Body" parent="Shelter/Canopy" type="StaticBody3D"]
 collision_layer = 25
 collision_mask = 0
 
 [node name="Shape" parent="Shelter/Canopy/Body" type="CollisionShape3D"]
-shape = SubResource("BoxShape3D_22")
+shape = SubResource("BoxShape3D_139")
 
 [node name="Cap" parent="Shelter" type="MeshInstance3D"]
 position = Vector3(0, 2.99, 0.05)
 material_override = SubResource("StandardMaterial3D_11")
-mesh = SubResource("BoxMesh_23")
+mesh = SubResource("BoxMesh_140")
 
 [node name="Fascia-2" parent="Shelter" type="MeshInstance3D"]
 position = Vector3(-3.78, 2.78, -1.308)
 material_override = SubResource("StandardMaterial3D_8")
-mesh = ExtResource("14")
+mesh = ExtResource("12")
 
 [node name="Fascia-1" parent="Shelter" type="MeshInstance3D"]
 position = Vector3(-1.89, 2.78, -1.308)
 material_override = SubResource("StandardMaterial3D_8")
-mesh = ExtResource("14")
+mesh = ExtResource("12")
 
 [node name="Fascia0" parent="Shelter" type="MeshInstance3D"]
 position = Vector3(0, 2.78, -1.308)
 material_override = SubResource("StandardMaterial3D_8")
-mesh = ExtResource("14")
+mesh = ExtResource("12")
 
 [node name="Fascia1" parent="Shelter" type="MeshInstance3D"]
 position = Vector3(1.89, 2.78, -1.308)
 material_override = SubResource("StandardMaterial3D_8")
-mesh = ExtResource("14")
+mesh = ExtResource("12")
 
 [node name="Fascia2" parent="Shelter" type="MeshInstance3D"]
 position = Vector3(3.78, 2.78, -1.308)
 material_override = SubResource("StandardMaterial3D_8")
-mesh = ExtResource("14")
+mesh = ExtResource("12")
 
 [node name="Column-1" parent="Shelter" type="MeshInstance3D"]
 position = Vector3(-4.24, 0, -0.14)
 material_override = SubResource("StandardMaterial3D_2")
-mesh = ExtResource("15")
+mesh = ExtResource("13")
 
 [node name="Body" parent="Shelter/Column-1" type="StaticBody3D"]
 collision_layer = 25
@@ -1191,22 +2328,22 @@ collision_mask = 0
 
 [node name="Shape" parent="Shelter/Column-1/Body" type="CollisionShape3D"]
 position = Vector3(0, 1.31, 0)
-shape = SubResource("BoxShape3D_24")
+shape = SubResource("BoxShape3D_141")
 
 [node name="Bin" parent="Shelter/Column-1" type="MeshInstance3D"]
 position = Vector3(-0.38, 1.04, 0)
 material_override = SubResource("StandardMaterial3D_10")
-mesh = SubResource("BoxMesh_25")
+mesh = SubResource("BoxMesh_142")
 
 [node name="Slot" parent="Shelter/Column-1" type="MeshInstance3D"]
 position = Vector3(-0.38, 1.22, -0.157)
 material_override = SubResource("StandardMaterial3D_5")
-mesh = SubResource("BoxMesh_26")
+mesh = SubResource("BoxMesh_143")
 
 [node name="Column1" parent="Shelter" type="MeshInstance3D"]
 position = Vector3(4.24, 0, -0.14)
 material_override = SubResource("StandardMaterial3D_2")
-mesh = ExtResource("15")
+mesh = ExtResource("13")
 
 [node name="Body" parent="Shelter/Column1" type="StaticBody3D"]
 collision_layer = 25
@@ -1214,53 +2351,53 @@ collision_mask = 0
 
 [node name="Shape" parent="Shelter/Column1/Body" type="CollisionShape3D"]
 position = Vector3(0, 1.31, 0)
-shape = SubResource("BoxShape3D_24")
+shape = SubResource("BoxShape3D_141")
 
 [node name="Bin" parent="Shelter/Column1" type="MeshInstance3D"]
 position = Vector3(0.38, 1.04, 0)
 material_override = SubResource("StandardMaterial3D_10")
-mesh = SubResource("BoxMesh_25")
+mesh = SubResource("BoxMesh_142")
 
 [node name="Slot" parent="Shelter/Column1" type="MeshInstance3D"]
 position = Vector3(0.38, 1.22, -0.157)
 material_override = SubResource("StandardMaterial3D_5")
-mesh = SubResource("BoxMesh_26")
+mesh = SubResource("BoxMesh_143")
 
 [node name="Pier-1" parent="Shelter" type="MeshInstance3D"]
 position = Vector3(-4.22, 1.31, 1.08)
 material_override = SubResource("StandardMaterial3D_2")
-mesh = SubResource("BoxMesh_27")
+mesh = SubResource("BoxMesh_144")
 
 [node name="Body" parent="Shelter/Pier-1" type="StaticBody3D"]
 collision_layer = 25
 collision_mask = 0
 
 [node name="Shape" parent="Shelter/Pier-1/Body" type="CollisionShape3D"]
-shape = SubResource("BoxShape3D_28")
+shape = SubResource("BoxShape3D_145")
 
 [node name="Pier0" parent="Shelter" type="MeshInstance3D"]
 position = Vector3(0, 1.31, 1.08)
 material_override = SubResource("StandardMaterial3D_2")
-mesh = SubResource("BoxMesh_27")
+mesh = SubResource("BoxMesh_144")
 
 [node name="Body" parent="Shelter/Pier0" type="StaticBody3D"]
 collision_layer = 25
 collision_mask = 0
 
 [node name="Shape" parent="Shelter/Pier0/Body" type="CollisionShape3D"]
-shape = SubResource("BoxShape3D_28")
+shape = SubResource("BoxShape3D_145")
 
 [node name="Pier1" parent="Shelter" type="MeshInstance3D"]
 position = Vector3(4.22, 1.31, 1.08)
 material_override = SubResource("StandardMaterial3D_2")
-mesh = SubResource("BoxMesh_27")
+mesh = SubResource("BoxMesh_144")
 
 [node name="Body" parent="Shelter/Pier1" type="StaticBody3D"]
 collision_layer = 25
 collision_mask = 0
 
 [node name="Shape" parent="Shelter/Pier1/Body" type="CollisionShape3D"]
-shape = SubResource("BoxShape3D_28")
+shape = SubResource("BoxShape3D_145")
 
 [node name="Bay-1" parent="Shelter" type="Node3D"]
 position = Vector3(-2.11, 0, 0)
@@ -1268,24 +2405,24 @@ position = Vector3(-2.11, 0, 0)
 [node name="Lintel" parent="Shelter/Bay-1" type="MeshInstance3D"]
 position = Vector3(0, 2.2, 1.08)
 material_override = SubResource("StandardMaterial3D_2")
-mesh = ExtResource("16")
+mesh = ExtResource("14")
 
 [node name="Sill" parent="Shelter/Bay-1" type="MeshInstance3D"]
 position = Vector3(0, 0.43, 1.08)
 material_override = SubResource("StandardMaterial3D_3")
-mesh = SubResource("BoxMesh_29")
+mesh = SubResource("BoxMesh_146")
 
 [node name="Body" parent="Shelter/Bay-1/Sill" type="StaticBody3D"]
 collision_layer = 25
 collision_mask = 0
 
 [node name="Shape" parent="Shelter/Bay-1/Sill/Body" type="CollisionShape3D"]
-shape = SubResource("BoxShape3D_30")
+shape = SubResource("BoxShape3D_147")
 
 [node name="Bench" parent="Shelter/Bay-1" type="MeshInstance3D"]
 position = Vector3(0, 0, 0.65)
 material_override = SubResource("StandardMaterial3D_6")
-mesh = ExtResource("17")
+mesh = ExtResource("15")
 
 [node name="Body" parent="Shelter/Bay-1/Bench" type="StaticBody3D"]
 collision_layer = 25
@@ -1293,82 +2430,7 @@ collision_mask = 0
 
 [node name="Shape" parent="Shelter/Bay-1/Bench/Body" type="CollisionShape3D"]
 position = Vector3(0, 0.49, 0)
-shape = SubResource("BoxShape3D_31")
-
-[node name="Kiosk-9" parent="." type="Node3D"]
-position = Vector3(-9, 0.32, 0.57)
-
-[node name="Walls" parent="Kiosk-9" type="MeshInstance3D"]
-position = Vector3(0, 1.23, 0)
-material_override = SubResource("StandardMaterial3D_2")
-mesh = SubResource("BoxMesh_32")
-
-[node name="Body" parent="Kiosk-9/Walls" type="StaticBody3D"]
-collision_layer = 25
-collision_mask = 0
-
-[node name="Shape" parent="Kiosk-9/Walls/Body" type="CollisionShape3D"]
-shape = SubResource("BoxShape3D_33")
-
-[node name="Cornice" parent="Kiosk-9" type="MeshInstance3D"]
-position = Vector3(0, 2.53, 0)
-material_override = SubResource("StandardMaterial3D_3")
-mesh = SubResource("BoxMesh_34")
-
-[node name="Awning" parent="Kiosk-9" type="MeshInstance3D"]
-position = Vector3(0, 2.32, -1.1)
-rotation = Vector3(-0.2268928, 0, 0)
-material_override = SubResource("StandardMaterial3D_11")
-mesh = SubResource("BoxMesh_35")
-
-[node name="Valance" parent="Kiosk-9" type="MeshInstance3D"]
-position = Vector3(0, 2.15, -1.39)
-material_override = SubResource("StandardMaterial3D_11")
-mesh = SubResource("BoxMesh_36")
-
-[node name="Window-1" parent="Kiosk-9" type="Node3D"]
-position = Vector3(-0.82, 0.84, -0.835)
-
-[node name="Shutter" parent="Kiosk-9/Window-1" type="MeshInstance3D"]
-material_override = SubResource("StandardMaterial3D_7")
-mesh = ExtResource("18")
-
-[node name="Counter" parent="Kiosk-9/Window-1" type="MeshInstance3D"]
-position = Vector3(0, -0.04, -0.052)
-material_override = SubResource("StandardMaterial3D_3")
-mesh = SubResource("BoxMesh_37")
-
-[node name="Jamb-1" parent="Kiosk-9/Window-1" type="MeshInstance3D"]
-position = Vector3(-0.71, 0.63, 0)
-material_override = SubResource("StandardMaterial3D_8")
-mesh = SubResource("BoxMesh_38")
-
-[node name="Jamb1" parent="Kiosk-9/Window-1" type="MeshInstance3D"]
-position = Vector3(0.71, 0.63, 0)
-material_override = SubResource("StandardMaterial3D_8")
-mesh = SubResource("BoxMesh_38")
-
-[node name="Window1" parent="Kiosk-9" type="Node3D"]
-position = Vector3(0.82, 0.84, -0.835)
-
-[node name="Shutter" parent="Kiosk-9/Window1" type="MeshInstance3D"]
-material_override = SubResource("StandardMaterial3D_7")
-mesh = ExtResource("18")
-
-[node name="Counter" parent="Kiosk-9/Window1" type="MeshInstance3D"]
-position = Vector3(0, -0.04, -0.052)
-material_override = SubResource("StandardMaterial3D_3")
-mesh = SubResource("BoxMesh_37")
-
-[node name="Jamb-1" parent="Kiosk-9/Window1" type="MeshInstance3D"]
-position = Vector3(-0.71, 0.63, 0)
-material_override = SubResource("StandardMaterial3D_8")
-mesh = SubResource("BoxMesh_38")
-
-[node name="Jamb1" parent="Kiosk-9/Window1" type="MeshInstance3D"]
-position = Vector3(0.71, 0.63, 0)
-material_override = SubResource("StandardMaterial3D_8")
-mesh = SubResource("BoxMesh_38")
+shape = SubResource("BoxShape3D_148")
 
 [node name="Bay1" parent="Shelter" type="Node3D"]
 position = Vector3(2.11, 0, 0)
@@ -1376,24 +2438,24 @@ position = Vector3(2.11, 0, 0)
 [node name="Lintel" parent="Shelter/Bay1" type="MeshInstance3D"]
 position = Vector3(0, 2.2, 1.08)
 material_override = SubResource("StandardMaterial3D_2")
-mesh = ExtResource("16")
+mesh = ExtResource("14")
 
 [node name="Sill" parent="Shelter/Bay1" type="MeshInstance3D"]
 position = Vector3(0, 0.43, 1.08)
 material_override = SubResource("StandardMaterial3D_3")
-mesh = SubResource("BoxMesh_29")
+mesh = SubResource("BoxMesh_146")
 
 [node name="Body" parent="Shelter/Bay1/Sill" type="StaticBody3D"]
 collision_layer = 25
 collision_mask = 0
 
 [node name="Shape" parent="Shelter/Bay1/Sill/Body" type="CollisionShape3D"]
-shape = SubResource("BoxShape3D_30")
+shape = SubResource("BoxShape3D_147")
 
 [node name="Bench" parent="Shelter/Bay1" type="MeshInstance3D"]
 position = Vector3(0, 0, 0.65)
 material_override = SubResource("StandardMaterial3D_6")
-mesh = ExtResource("17")
+mesh = ExtResource("15")
 
 [node name="Body" parent="Shelter/Bay1/Bench" type="StaticBody3D"]
 collision_layer = 25
@@ -1401,112 +2463,112 @@ collision_mask = 0
 
 [node name="Shape" parent="Shelter/Bay1/Bench/Body" type="CollisionShape3D"]
 position = Vector3(0, 0.49, 0)
-shape = SubResource("BoxShape3D_31")
+shape = SubResource("BoxShape3D_148")
 
-[node name="Kiosk9" parent="." type="Node3D"]
-position = Vector3(9, 0.32, 0.57)
+[node name="Kiosk2" parent="." type="Node3D"]
+position = Vector3(2, 0.32, 3.94)
 
-[node name="Walls" parent="Kiosk9" type="MeshInstance3D"]
+[node name="Walls" parent="Kiosk2" type="MeshInstance3D"]
 position = Vector3(0, 1.23, 0)
 material_override = SubResource("StandardMaterial3D_2")
-mesh = SubResource("BoxMesh_32")
+mesh = SubResource("BoxMesh_149")
 
-[node name="Body" parent="Kiosk9/Walls" type="StaticBody3D"]
+[node name="Body" parent="Kiosk2/Walls" type="StaticBody3D"]
 collision_layer = 25
 collision_mask = 0
 
-[node name="Shape" parent="Kiosk9/Walls/Body" type="CollisionShape3D"]
-shape = SubResource("BoxShape3D_33")
+[node name="Shape" parent="Kiosk2/Walls/Body" type="CollisionShape3D"]
+shape = SubResource("BoxShape3D_150")
 
-[node name="Cornice" parent="Kiosk9" type="MeshInstance3D"]
+[node name="Cornice" parent="Kiosk2" type="MeshInstance3D"]
 position = Vector3(0, 2.53, 0)
 material_override = SubResource("StandardMaterial3D_3")
-mesh = SubResource("BoxMesh_34")
+mesh = SubResource("BoxMesh_151")
 
-[node name="Awning" parent="Kiosk9" type="MeshInstance3D"]
+[node name="Awning" parent="Kiosk2" type="MeshInstance3D"]
 position = Vector3(0, 2.32, -1.1)
 rotation = Vector3(-0.2268928, 0, 0)
 material_override = SubResource("StandardMaterial3D_9")
-mesh = SubResource("BoxMesh_35")
+mesh = SubResource("BoxMesh_152")
 
-[node name="Valance" parent="Kiosk9" type="MeshInstance3D"]
+[node name="Valance" parent="Kiosk2" type="MeshInstance3D"]
 position = Vector3(0, 2.15, -1.39)
 material_override = SubResource("StandardMaterial3D_9")
-mesh = SubResource("BoxMesh_36")
+mesh = SubResource("BoxMesh_153")
 
-[node name="Window-1" parent="Kiosk9" type="Node3D"]
+[node name="Window-1" parent="Kiosk2" type="Node3D"]
 position = Vector3(-0.82, 0.84, -0.835)
 
-[node name="Shutter" parent="Kiosk9/Window-1" type="MeshInstance3D"]
+[node name="Shutter" parent="Kiosk2/Window-1" type="MeshInstance3D"]
 material_override = SubResource("StandardMaterial3D_7")
-mesh = ExtResource("18")
+mesh = ExtResource("16")
 
-[node name="Counter" parent="Kiosk9/Window-1" type="MeshInstance3D"]
+[node name="Counter" parent="Kiosk2/Window-1" type="MeshInstance3D"]
 position = Vector3(0, -0.04, -0.052)
 material_override = SubResource("StandardMaterial3D_3")
-mesh = SubResource("BoxMesh_37")
+mesh = SubResource("BoxMesh_154")
 
-[node name="Jamb-1" parent="Kiosk9/Window-1" type="MeshInstance3D"]
+[node name="Jamb-1" parent="Kiosk2/Window-1" type="MeshInstance3D"]
 position = Vector3(-0.71, 0.63, 0)
 material_override = SubResource("StandardMaterial3D_8")
-mesh = SubResource("BoxMesh_38")
+mesh = SubResource("BoxMesh_155")
 
-[node name="Jamb1" parent="Kiosk9/Window-1" type="MeshInstance3D"]
+[node name="Jamb1" parent="Kiosk2/Window-1" type="MeshInstance3D"]
 position = Vector3(0.71, 0.63, 0)
 material_override = SubResource("StandardMaterial3D_8")
-mesh = SubResource("BoxMesh_38")
+mesh = SubResource("BoxMesh_155")
 
-[node name="Window1" parent="Kiosk9" type="Node3D"]
+[node name="Window1" parent="Kiosk2" type="Node3D"]
 position = Vector3(0.82, 0.84, -0.835)
 
-[node name="Shutter" parent="Kiosk9/Window1" type="MeshInstance3D"]
+[node name="Shutter" parent="Kiosk2/Window1" type="MeshInstance3D"]
 material_override = SubResource("StandardMaterial3D_7")
-mesh = ExtResource("18")
+mesh = ExtResource("16")
 
-[node name="Counter" parent="Kiosk9/Window1" type="MeshInstance3D"]
+[node name="Counter" parent="Kiosk2/Window1" type="MeshInstance3D"]
 position = Vector3(0, -0.04, -0.052)
 material_override = SubResource("StandardMaterial3D_3")
-mesh = SubResource("BoxMesh_37")
+mesh = SubResource("BoxMesh_154")
 
-[node name="Jamb-1" parent="Kiosk9/Window1" type="MeshInstance3D"]
+[node name="Jamb-1" parent="Kiosk2/Window1" type="MeshInstance3D"]
 position = Vector3(-0.71, 0.63, 0)
 material_override = SubResource("StandardMaterial3D_8")
-mesh = SubResource("BoxMesh_38")
+mesh = SubResource("BoxMesh_155")
 
-[node name="Jamb1" parent="Kiosk9/Window1" type="MeshInstance3D"]
+[node name="Jamb1" parent="Kiosk2/Window1" type="MeshInstance3D"]
 position = Vector3(0.71, 0.63, 0)
 material_override = SubResource("StandardMaterial3D_8")
-mesh = SubResource("BoxMesh_38")
+mesh = SubResource("BoxMesh_155")
 
 [node name="Lamp-1" parent="Shelter" type="MeshInstance3D"]
 position = Vector3(-2.1, 2.59, -0.11)
 material_override = SubResource("StandardMaterial3D_8")
-mesh = SubResource("CylinderMesh_39")
+mesh = SubResource("CylinderMesh_156")
 
 [node name="Lens" parent="Shelter/Lamp-1" type="MeshInstance3D"]
 position = Vector3(0, -0.055, 0)
 material_override = SubResource("StandardMaterial3D_12")
-mesh = SubResource("CylinderMesh_40")
+mesh = SubResource("CylinderMesh_157")
 
 [node name="Lamp1" parent="Shelter" type="MeshInstance3D"]
 position = Vector3(2.1, 2.59, -0.11)
 material_override = SubResource("StandardMaterial3D_8")
-mesh = SubResource("CylinderMesh_39")
+mesh = SubResource("CylinderMesh_156")
 
 [node name="Lens" parent="Shelter/Lamp1" type="MeshInstance3D"]
 position = Vector3(0, -0.055, 0)
 material_override = SubResource("StandardMaterial3D_12")
-mesh = SubResource("CylinderMesh_40")
+mesh = SubResource("CylinderMesh_157")
 
 [node name="Enamel" parent="Shelter" type="MeshInstance3D"]
 position = Vector3(0, 2.79, -1.343)
 material_override = SubResource("StandardMaterial3D_3")
-mesh = SubResource("BoxMesh_41")
+mesh = SubResource("BoxMesh_158")
 
 [node name="Blue" parent="Shelter/Enamel" type="MeshInstance3D"]
 position = Vector3(0, 0, -0.021)
 material_override = SubResource("StandardMaterial3D_9")
-mesh = SubResource("BoxMesh_42")
+mesh = SubResource("BoxMesh_159")
 
 [node name="Name" parent="Shelter/Enamel" type="Label3D"]
 position = Vector3(0, 0, -0.028)

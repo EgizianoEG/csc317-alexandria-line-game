@@ -33,15 +33,37 @@ func realign() -> void:
 		for part: MeshInstance3D in anchor.get_children():
 			if part.has_meta("section"):
 				var section: Vector3 = part.get_meta("section")
-				_slab(part, a, b, inv.basis * _side(lo), inv.basis * _side(hi), section)
+				_slab(part, a, b, inv.basis * _side(lo), inv.basis * _side(hi), section, lo, length-hi)
 			elif part.name == &"Panel":
 				part.scale.x = a.distance_to(b) / 2.5
 				var shape := BoxShape3D.new()
 				shape.size = Vector3(2.5, .98, .09)
 				part.get_node("Body/Shape").shape = shape
 
-func _slab(part: MeshInstance3D, a: Vector3, b: Vector3, na: Vector3, nb: Vector3, section: Vector3) -> void:
-	var v := PackedVector3Array([a+na*section.x, b+nb*section.x, b+nb*section.y, a+na*section.y])
+# For a return, the face and rear of the curb follow concentric arcs.
+# Preserve the back of the paving against the building line.
+func _corner(normal: Vector3, offset: float, distance: float, radius: float, direction: float) -> Vector3:
+	var side: float = get_meta("returns",Vector3.ZERO).z
+	if radius <= 0 or distance >= radius or absf(offset) > .24:
+		return normal * offset
+	var along := Vector3.UP.cross(normal)
+	var x := clampf(1.0-distance/radius,0,1)
+	var inner := radius - absf(offset)
+	return normal * side * (radius-inner*sqrt(1-x*x)) + along * direction * x * absf(offset)
+
+func _slab(part: MeshInstance3D, a: Vector3, b: Vector3, na: Vector3, nb: Vector3, section: Vector3, lo: float, remaining: float) -> void:
+	var r: Vector3 = get_meta("returns",Vector3.ZERO)
+	var length := curve.get_baked_length()
+	var left := lo < length*.5
+	var right := remaining < length*.5
+	var v := PackedVector3Array()
+	for offset: float in [section.x, section.y]:
+		var p := a + _corner(na,offset,minf(lo,length-lo),r.x if left else r.y,1 if left else -1)
+		var q := b + _corner(nb,offset,minf(remaining,length-remaining),r.y if right else r.x,-1 if right else 1)
+		if v.is_empty():
+			v.append_array([p,q])
+		else:
+			v.append_array([q,p])
 	for i in 4:
 		v.append(v[i] + Vector3.UP * section.z)
 	var st := SurfaceTool.new()

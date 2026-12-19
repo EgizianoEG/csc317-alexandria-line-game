@@ -70,17 +70,17 @@ size = Vector3(2.32, 0.047, 0.235)
 
 [sub_resource type="Curve3D" id="Route0"]
 bake_interval = 0.14
-_data = {"points": PackedVector3Array(-0.00000000, 0.00000000, 0.00000000, 0.62360234, 0.00000000, -0.37499822, 129.46630000, 0.00400000, -105.95670000, -0.63411007, 0.00000000, 0.35694280, 1.10874147, 0.00000000, -0.62411449, 131.33710000, 0.00000000, -107.08170000, -1.11883962, 0.00000000, 0.60582542, 1.11416396, 0.00000000, -0.60329366, 134.69361887, 0.00000000, -108.89917626, -1.11416396, 0.00000000, 0.60329366, 0.15620188, 0.00000000, -0.08457965, 138.03519436, 0.08900000, -110.70856104, -0.15805162, 0.00000000, 0.08107054, 2.70162531, 0.00000000, -1.38576385, 138.50380000, 0.08900000, -110.96230000, -2.81020436, 0.00000000, 1.14972702, 5.10840322, 0.00000000, -2.08997940, 146.61410000, 0.08900000, -115.10900000, -5.19971594, 0.00000000, 1.85114869, 1.19362807, 0.00000000, -0.42494303, 162.21324782, 0.08900000, -120.66244607, -1.19362807, 0.00000000, 0.42494303, 1.90151656, 0.00000000, -0.67695811, 165.79315031, 0.00000000, -121.93692566, -1.89946461, 0.00000000, 0.68269445, 1.92752488, 0.00000000, -0.69277971, 171.49770000, 0.00000000, -123.96780000, -1.92545576, 0.00000000, 0.69850987, 1.19106008, 0.00000000, -0.43208846, 177.27406727, 0.00000000, -126.06332960, -1.19106008, 0.00000000, 0.43208846, 0.75204224, 0.00000000, -0.27282316, 180.84626789, 0.08900000, -127.35923960, -0.75204224, 0.00000000, 0.27282316, 1.19106008, 0.00000000, -0.43208846, 183.10239460, 0.08900000, -128.17770908, -1.19106008, 0.00000000, 0.43208846, 1.49153493, 0.00000000, -0.54109364, 186.67459521, 0.00000000, -129.47361908, -1.46643442, 0.00000000, 0.60582907, 2.23049751, 0.00000000, -0.92148699, 191.14920000, 0.00000000, -131.09690000, -2.20307012, 0.00000000, 0.98526111, 1.15661671, 0.00000000, -0.51726428, 197.75841035, 0.00000000, -134.05268333, -1.15661671, 0.00000000, 0.51726428, 1.64316261, 0.00000000, -0.73485824, 201.22730920, 0.08900000, -135.60405072, -1.64316261, 0.00000000, 0.73485824, 1.15661671, 0.00000000, -0.51726428, 206.15679703, 0.08900000, -137.80862543, -1.15661671, 0.00000000, 0.51726428, 1.22080137, 0.00000000, -0.54596906, 209.62569588, 0.00000000, -139.35999282, -1.20627271, 0.00000000, 0.57735982, 1.19907167, 0.00000000, -0.57391318, 213.28810000, 0.00000000, -140.99790000, -1.18373359, 0.00000000, 0.60491653, 1.12823296, 0.00000000, -0.57655437, 216.83930076, 0.00000000, -142.81264960, -1.12823296, 0.00000000, 0.57655437, 4.27423697, 0.00000000, -2.18423861, 220.22307170, 0.08900000, -144.54183850, -4.27423697, 0.00000000, 2.18423861, 1.12823296, 0.00000000, -0.57655437, 233.04578261, 0.08900000, -151.09455434, -1.12823296, 0.00000000, 0.57655437, 3.92268215, 0.00000000, -2.00458559, 236.42955354, 0.00000000, -152.82374324, -3.91749829, 0.00000000, 2.01469744, 1.12180761, 0.00000000, -0.57692505, 248.19760000, 0.00000000, -158.83750000, -1.11656520, 0.00000000, 0.58700679, 1.12147653, 0.00000000, -0.58958880, 251.54729561, 0.00000000, -160.59852038, -1.12147653, 0.00000000, 0.58958880, 31.91709907, 0.00000000, -16.77963271, 254.91080280, 0.08900000, -162.36680187, -31.91709907, 0.00000000, 16.77963271, 0.00000000, 0.00000000, -0.00000000, 350.66210000, 0.08900000, -212.70570000), "tilts": PackedFloat32Array(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)}
+_data = {"points": PackedVector3Array(-0.00000000, 0.00000000, 0.00000000, 0.62360234, 0.00000000, -0.37499822, 129.46630000, 0.00400000, -105.95670000, -0.63411007, 0.00000000, 0.35694280, 1.10874147, 0.00000000, -0.62411449, 131.33710000, 0.00000000, -107.08170000, -1.11883962, 0.00000000, 0.60582542, 1.11416396, 0.00000000, -0.60329366, 134.69361887, 0.00000000, -108.89917626, -1.11416396, 0.00000000, 0.60329366, 0.15620188, 0.00000000, -0.08457965, 138.03519436, 0.08900000, -110.70856104, -0.15805162, 0.00000000, 0.08107054, 2.70162531, 0.00000000, -1.38576385, 138.50380000, 0.08900000, -110.96230000, -2.81020436, 0.00000000, 1.14972702, 5.10840322, 0.00000000, -2.08997940, 146.61410000, 0.08900000, -115.10900000, -5.19971594, 0.00000000, 1.85114869, 1.19362807, 0.00000000, -0.42494303, 162.21324782, 0.08900000, -120.66244607, -1.19362807, 0.00000000, 0.42494303, 1.90151656, 0.00000000, -0.67695811, 165.79315031, 0.00000000, -121.93692566, -1.89946461, 0.00000000, 0.68269445, 1.92752488, 0.00000000, -0.69277971, 171.49770000, 0.00000000, -123.96780000, -1.92545576, 0.00000000, 0.69850987, 1.19106008, 0.00000000, -0.43208846, 177.27406727, 0.00000000, -126.06332960, -1.19106008, 0.00000000, 0.43208846, 0.75204224, 0.00000000, -0.27282316, 180.84626789, 0.08900000, -127.35923960, -0.75204224, 0.00000000, 0.27282316, 1.19106008, 0.00000000, -0.43208846, 183.10239460, 0.08900000, -128.17770908, -1.19106008, 0.00000000, 0.43208846, 1.49153493, 0.00000000, -0.54109364, 186.67459521, 0.00000000, -129.47361908, -1.46643442, 0.00000000, 0.60582907, 0.864197085, 0.00000000, -0.386486983, 191.14920000, 0.00000000, -131.09690000, -0.864197085, 0.00000000, 0.386486983, 1.612733467, 0.00000000, -0.721250500, 193.741791256, 0.089000000, -132.256360949, -1.612733467, 0.00000000, 0.721250500, 3.408040973, 0.00000000, -1.524150417, 198.579991656, 0.089000000, -134.420112449, -3.408040973, 0.00000000, 1.524150417, 0.273860435, 0.00000000, -0.122476373, 208.80411457407692, 0.089000000, -138.99256370146153, -0.273860435, 0.00000000, 0.122476373, 1.220801373, 0.00000000, -0.545969060, 209.62569588, 0.089000000, -139.35999282, -1.220801373, 0.00000000, 0.545969060, 1.2171573333333374, 0.00000000, -0.5443399999999959, 213.28810000, 0.089000000, -140.99790000, -1.2171573333333374, 0.00000000, 0.5443399999999959, 1.1562994666666668, 0.00000000, -0.5171230000000074, 216.939572, 0.089000000, -142.63091999999997, -1.1562994666666668, 0.00000000, 0.5171230000000074, 4.212437403333335, 0.00000000, -2.3040884466666682, 220.4084704, 0.08900000, -144.182289, -4.212437403333335, 0.00000000, 2.3040884466666682, 1.12823296, 0.00000000, -0.57655437, 233.04578261, 0.08900000, -151.09455434, -1.12823296, 0.00000000, 0.57655437, 3.92268215, 0.00000000, -2.00458559, 236.42955354, 0.00000000, -152.82374324, -3.91749829, 0.00000000, 2.01469744, 1.12180761, 0.00000000, -0.57692505, 248.19760000, 0.00000000, -158.83750000, -1.11656520, 0.00000000, 0.58700679, 1.12147653, 0.00000000, -0.58958880, 251.54729561, 0.00000000, -160.59852038, -1.12147653, 0.00000000, 0.58958880, 31.91709907, 0.00000000, -16.77963271, 254.91080280, 0.08900000, -162.36680187, -31.91709907, 0.00000000, 16.77963271, 0.00000000, 0.00000000, -0.00000000, 350.66210000, 0.08900000, -212.70570000), "tilts": PackedFloat32Array(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)}
 point_count = 27
 
 [sub_resource type="Curve3D" id="Route1"]
 bake_interval = 0.14
-_data = {"points": PackedVector3Array(-0.00000000, 0.00000000, 0.00000000, 1.35777503, 0.00000000, -0.76541885, 131.53330000, 0.00400000, -102.34620000, -1.36671762, 0.00000000, 0.74933520, 0.38699160, 0.00000000, -0.21217728, 135.60660000, 0.00000000, -104.64250000, -0.39550946, 0.00000000, 0.19584169, 1.13544008, 0.00000000, -0.56222804, 136.79312837, 0.00000000, -105.23002508, -1.13544008, 0.00000000, 0.56222804, 2.78342842, 0.00000000, -1.37825107, 140.19851475, 0.08900000, -106.91624679, -2.86663851, 0.00000000, 1.19558916, 5.40909879, 0.00000000, -2.25597327, 148.54880000, 0.08900000, -111.05100000, -5.48315286, 0.00000000, 2.06949266, 1.18539348, 0.00000000, -0.44740009, 164.99825859, 0.08900000, -117.25947797, -1.18539348, 0.00000000, 0.44740009, 1.88997864, 0.00000000, -0.71332991, 168.55346407, 0.00000000, -118.60131028, -1.88654099, 0.00000000, 0.72237242, 1.88010302, 0.00000000, -0.71990726, 174.22340000, 0.00000000, -120.74130000, -1.87662203, 0.00000000, 0.72893318, 1.18104664, 0.00000000, -0.45875198, 179.85326610, 0.00000000, -122.92809953, -1.18104664, 0.00000000, 0.45875198, 2.42358900, 0.00000000, -0.94139065, 183.39543464, 0.08900000, -124.30397817, -2.42358900, 0.00000000, 0.94139065, 1.18104664, 0.00000000, -0.45875198, 190.66620164, 0.08900000, -127.12815011, -1.18104664, 0.00000000, 0.45875198, 1.13094327, 0.00000000, -0.43929042, 194.20837018, 0.00000000, -128.50402875, -1.12909798, 0.00000000, 0.44401184, 1.04236894, 0.00000000, -0.40990610, 197.60120000, 0.00000000, -129.82190000, -1.04050312, 0.00000000, 0.41461945, 0.57345410, 0.00000000, -0.22850986, 200.72270936, 0.00000000, -131.06575836, -0.56844976, 0.00000000, 0.24068908, 0.59828787, 0.00000000, -0.25332293, 202.44260000, 0.04336196, -131.75110000, -0.59303135, 0.00000000, 0.26539537, 1.00404209, 0.00000000, -0.44933227, 204.22120628, 0.08900000, -132.54706783, -1.00404209, 0.00000000, 0.44933227, 1.15648674, 0.00000000, -0.51755481, 207.23333254, 0.08900000, -133.89506464, -1.15648674, 0.00000000, 0.51755481, 1.22741948, 0.00000000, -0.54929887, 210.70184156, 0.00000000, -135.44730339, -1.19931652, 0.00000000, 0.60821682, 1.20872406, 0.00000000, -0.61298773, 214.38410000, 0.00000000, -137.09520000, -1.17780601, 0.00000000, 0.67047804, 1.10110329, 0.00000000, -0.62681424, 217.91751803, 0.00000000, -139.10663413, -1.10110329, 0.00000000, 0.62681424, 0.84415924, 0.00000000, -0.48054623, 221.21992228, 0.08900000, -140.98656131, -0.86187309, 0.00000000, 0.44800031, 42.95553333, 0.00000000, -22.28646667, 223.75240000, 0.08900000, -142.42820000, -42.95553333, 0.00000000, 22.28646667, 0.00000000, 0.00000000, 0.00000000, 352.61900000, 0.08900000, -209.28760000), "tilts": PackedFloat32Array(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)}
+_data = {"points": PackedVector3Array(-0.00000000, 0.00000000, 0.00000000, 1.35777503, 0.00000000, -0.76541885, 131.53330000, 0.00400000, -102.34620000, -1.36671762, 0.00000000, 0.74933520, 0.38699160, 0.00000000, -0.21217728, 135.60660000, 0.00000000, -104.64250000, -0.39550946, 0.00000000, 0.19584169, 1.13544008, 0.00000000, -0.56222804, 136.79312837, 0.00000000, -105.23002508, -1.13544008, 0.00000000, 0.56222804, 2.78342842, 0.00000000, -1.37825107, 140.19851475, 0.08900000, -106.91624679, -2.86663851, 0.00000000, 1.19558916, 5.40909879, 0.00000000, -2.25597327, 148.54880000, 0.08900000, -111.05100000, -5.48315286, 0.00000000, 2.06949266, 1.18539348, 0.00000000, -0.44740009, 164.99825859, 0.08900000, -117.25947797, -1.18539348, 0.00000000, 0.44740009, 1.88997864, 0.00000000, -0.71332991, 168.55346407, 0.00000000, -118.60131028, -1.88654099, 0.00000000, 0.72237242, 1.88010302, 0.00000000, -0.71990726, 174.22340000, 0.00000000, -120.74130000, -1.87662203, 0.00000000, 0.72893318, 1.18104664, 0.00000000, -0.45875198, 179.85326610, 0.00000000, -122.92809953, -1.18104664, 0.00000000, 0.45875198, 2.42358900, 0.00000000, -0.94139065, 183.39543464, 0.08900000, -124.30397817, -2.42358900, 0.00000000, 0.94139065, 1.18104664, 0.00000000, -0.45875198, 190.66620164, 0.08900000, -127.12815011, -1.18104664, 0.00000000, 0.45875198, 1.13094327, 0.00000000, -0.43929042, 194.20837018, 0.00000000, -128.50402875, -1.12909798, 0.00000000, 0.44401184, 1.04236894, 0.00000000, -0.40990610, 197.60120000, 0.00000000, -129.82190000, -1.04050312, 0.00000000, 0.41461945, 0.57345410, 0.00000000, -0.22850986, 200.72270936, 0.00000000, -131.06575836, -0.56844976, 0.00000000, 0.24068908, 0.59828787, 0.00000000, -0.25332293, 202.44260000, 0.089000000, -131.75110000, -0.59303135, 0.00000000, 0.26539537, 1.00404209, 0.00000000, -0.44933227, 204.22120628, 0.089000000, -132.54706783, -1.00404209, 0.00000000, 0.44933227, 1.15648674, 0.00000000, -0.51755481, 207.23333254, 0.089000000, -133.89506464, -1.15648674, 0.00000000, 0.51755481, 1.22741948, 0.00000000, -0.54929887, 210.70184156, 0.089000000, -135.44730339, -1.19931652, 0.00000000, 0.60821682, 1.20872406, 0.00000000, -0.61298773, 214.38410000, 0.089000000, -137.09520000, -1.17780601, 0.00000000, 0.67047804, 1.10110329, 0.00000000, -0.62681424, 217.91751803, 0.089000000, -139.10663413, -1.10110329, 0.00000000, 0.62681424, 0.84415924, 0.00000000, -0.48054623, 221.21992228, 0.08900000, -140.98656131, -0.86187309, 0.00000000, 0.44800031, 42.95553333, 0.00000000, -22.28646667, 223.75240000, 0.08900000, -142.42820000, -42.95553333, 0.00000000, 22.28646667, 0.00000000, 0.00000000, 0.00000000, 352.61900000, 0.08900000, -209.28760000), "tilts": PackedFloat32Array(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)}
 point_count = 23
 
 [sub_resource type="Curve3D" id="Route2"]
 bake_interval = 0.14
-_data = {"points": PackedVector3Array(0.00000000, 0.00000000, -0.00000000, -4.26592686, 0.00000000, 0.76134474, 248.19760000, 0.00000000, -158.83750000, 4.26592686, 0.00000000, -0.76134474, -0.76628322, 0.00000000, 0.13675942, 235.39981942, 0.00000000, -156.55346579, 0.77566617, 0.00000000, -0.06507775, -0.48691197, 0.00000000, 0.04085151, 233.10160000, 0.05467724, -156.14330000, 0.48760241, 0.00000000, 0.03155946, -1.73943127, 0.00000000, -0.11258253, 231.63919382, 0.08900000, -156.23795242, 1.73576238, 0.00000000, 0.15945200, -2.50803713, 0.00000000, -0.23039532, 226.42090000, 0.08900000, -156.57570000, 2.48951222, 0.00000000, 0.38165584, -2.83850287, 0.00000000, -0.43515802, 218.91100000, 0.08900000, -157.40720000, 2.82062378, 0.00000000, 0.53901998, -1.14428994, 0.00000000, -0.21867331, 210.44912865, 0.08900000, -159.02425993, 1.14197362, 0.00000000, 0.23046416, -0.10000115, 0.00000000, -0.02018145, 207.01720000, 0.00716609, -159.68010000, 0.09692800, 0.00000000, 0.03181957, -1.31043191, 0.00000000, -0.43018916, 206.72649572, 0.00000000, -159.77553253, 1.32203235, 0.00000000, 0.39309663, -1.23403292, 0.00000000, -0.36693064, 202.79520000, 0.00000000, -161.06610000, 1.24454622, 0.00000000, 0.32951486, -0.59811776, 0.00000000, -0.15836189, 199.06156134, 0.00000000, -162.05464458, 0.60525190, 0.00000000, 0.12842694, -0.63416776, 0.00000000, -0.13456252, 197.26770000, 0.04346181, -162.52960000, 0.63983885, 0.00000000, 0.10431713, -1.03766990, 0.00000000, -0.16917814, 195.34870969, 0.08900000, -162.84246559, 1.04684451, 0.00000000, 0.09745063, -1.37072484, 0.00000000, -0.12760061, 192.23570000, 0.08900000, -163.35000000, 1.37549896, 0.00000000, -0.05631261, -1.25168642, 0.00000000, 0.05124375, 188.10910000, 0.08900000, -163.51640000, 1.21439619, 0.00000000, -0.30754953, -1.21047745, 0.00000000, 0.30655710, 184.38270000, 0.08900000, -163.02850000, 1.10392491, 0.00000000, -0.58359465, -1.10707321, 0.00000000, 0.58525901, 180.88510000, 0.08900000, -161.68690000, 0.93684943, 0.00000000, -0.83093463, -0.93493876, 0.00000000, 0.82923997, 177.79730000, 0.08900000, -159.54710000, 0.70430288, 0.00000000, -1.03233079, -0.74892135, 0.00000000, 1.09773025, 175.30990000, 0.08900000, -156.74200000, 0.45634634, 0.00000000, -1.24805565, -0.45663732, 0.00000000, 1.24885147, 173.47050000, 0.08900000, -153.20510000, 0.14845085, 0.00000000, -1.32140455, -0.12668940, 0.00000000, 1.12769949, 172.59370000, 0.08900000, -149.31350000, -0.14346048, 0.00000000, -1.12568887, 0.14416800, 0.00000000, 1.13124057, 172.65090000, 0.08900000, -145.90960000, -0.44264201, 0.00000000, -1.05097939, 0.65358516, 0.00000000, 1.55182862, 173.45140000, 0.08900000, -142.58340000, -1.03308384, 0.00000000, -1.32969297, 0.86976132, 0.00000000, 1.11947885, 175.91030000, 0.08900000, -138.17070000, -1.05707119, 0.00000000, -0.94462593, 0.25816626, 0.00000000, 0.23070399, 179.08151356, 0.08900000, -135.33682222, -0.31623045, 0.00000000, -0.14096967, 0.84100665, 0.00000000, 0.37490516, 179.85580000, 0.06467956, -134.64490000, -0.87845378, 0.00000000, -0.27598013, 2.88625373, 0.00000000, 0.90676220, 182.49043881, 0.00000000, -133.81718660, -2.92483251, 0.00000000, -0.77332598, 2.11942684, 0.00000000, 0.56037664, 191.14920000, 0.00000000, -131.09690000, -2.15066667, 0.00000000, -0.42500000, 0.00000000, 0.00000000, 0.00000000, 197.60120000, 0.00000000, -129.82190000), "tilts": PackedFloat32Array(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)}
+_data = {"points": PackedVector3Array(0.00000000, 0.00000000, -0.00000000, -4.26592686, 0.00000000, 0.76134474, 248.19760000, 0.00000000, -158.83750000, 4.26592686, 0.00000000, -0.76134474, -0.76628322, 0.00000000, 0.13675942, 235.39981942, 0.00000000, -156.55346579, 0.77566617, 0.00000000, -0.06507775, -0.48691197, 0.00000000, 0.04085151, 233.10160000, 0.00000000, -156.14330000, 0.48760241, 0.00000000, 0.03155946, -1.73943127, 0.00000000, -0.11258253, 231.63919382, 0.00000000, -156.23795242, 1.73576238, 0.00000000, 0.15945200, -2.50803713, 0.00000000, -0.23039532, 226.42090000, 0.00000000, -156.57570000, 2.48951222, 0.00000000, 0.38165584, -2.83850287, 0.00000000, -0.43515802, 218.91100000, 0.00000000, -157.40720000, 2.82062378, 0.00000000, 0.53901998, -1.14428994, 0.00000000, -0.21867331, 210.44912865, 0.00000000, -159.02425993, 1.14197362, 0.00000000, 0.23046416, -0.10000115, 0.00000000, -0.02018145, 207.01720000, 0.00000000, -159.68010000, 0.09692800, 0.00000000, 0.03181957, -1.31043191, 0.00000000, -0.43018916, 206.72649572, 0.00000000, -159.77553253, 1.32203235, 0.00000000, 0.39309663, -1.23403292, 0.00000000, -0.36693064, 202.79520000, 0.00000000, -161.06610000, 1.24454622, 0.00000000, 0.32951486, -0.59811776, 0.00000000, -0.15836189, 199.06156134, 0.00000000, -162.05464458, 0.60525190, 0.00000000, 0.12842694, -0.63416776, 0.00000000, -0.13456252, 197.26770000, 0.00000000, -162.52960000, 0.63983885, 0.00000000, 0.10431713, -1.03766990, 0.00000000, -0.16917814, 195.34870969, 0.00000000, -162.84246559, 1.04684451, 0.00000000, 0.09745063, -1.37072484, 0.00000000, -0.12760061, 192.23570000, 0.00000000, -163.35000000, 1.37549896, 0.00000000, -0.05631261, -1.25168642, 0.00000000, 0.05124375, 188.10910000, 0.00000000, -163.51640000, 1.21439619, 0.00000000, -0.30754953, -1.21047745, 0.00000000, 0.30655710, 184.38270000, 0.00000000, -163.02850000, 1.10392491, 0.00000000, -0.58359465, -1.10707321, 0.00000000, 0.58525901, 180.88510000, 0.00000000, -161.68690000, 0.93684943, 0.00000000, -0.83093463, -0.93493876, 0.00000000, 0.82923997, 177.79730000, 0.00000000, -159.54710000, 0.70430288, 0.00000000, -1.03233079, -0.74892135, 0.00000000, 1.09773025, 175.30990000, 0.00000000, -156.74200000, 0.45634634, 0.00000000, -1.24805565, -0.45663732, 0.00000000, 1.24885147, 173.47050000, 0.00000000, -153.20510000, 0.14845085, 0.00000000, -1.32140455, -0.12668940, 0.00000000, 1.12769949, 172.59370000, 0.00000000, -149.31350000, -0.14346048, 0.00000000, -1.12568887, 0.14416800, 0.00000000, 1.13124057, 172.65090000, 0.00000000, -145.90960000, -0.44264201, 0.00000000, -1.05097939, 0.65358516, 0.00000000, 1.55182862, 173.45140000, 0.00000000, -142.58340000, -1.03308384, 0.00000000, -1.32969297, 0.86976132, 0.00000000, 1.11947885, 175.91030000, 0.00000000, -138.17070000, -1.05707119, 0.00000000, -0.94462593, 0.25816626, 0.00000000, 0.23070399, 179.08151356, 0.00000000, -135.33682222, -0.31623045, 0.00000000, -0.14096967, 0.84100665, 0.00000000, 0.37490516, 179.85580000, 0.00000000, -134.64490000, -0.87845378, 0.00000000, -0.27598013, 2.88625373, 0.00000000, 0.90676220, 182.49043881, 0.00000000, -133.81718660, -2.92483251, 0.00000000, -0.77332598, 2.11942684, 0.00000000, 0.56037664, 191.14920000, 0.00000000, -131.09690000, -2.15066667, 0.00000000, -0.42500000, 0.00000000, 0.00000000, 0.00000000, 197.60120000, 0.00000000, -129.82190000), "tilts": PackedFloat32Array(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)}
 point_count = 29
 
 [node name="EastRail01" type="Node3D"]
@@ -559,6 +559,123 @@ position = Vector3(0, -0.0665, 0)
 mesh = SubResource("Tie")
 cast_shadow = 0
 
+[node name="Tie_97" type="PathFollow3D" parent="seg_01_raml_to_qaed_ibrahim__bahri_main_trunk"]
+progress = 68.250
+loop = false
+
+[node name="Sleeper" type="MeshInstance3D" parent="seg_01_raml_to_qaed_ibrahim__bahri_main_trunk/Tie_97"]
+position = Vector3(0, -0.0665, 0)
+mesh = SubResource("Tie")
+cast_shadow = 0
+
+[node name="Tie_98" type="PathFollow3D" parent="seg_01_raml_to_qaed_ibrahim__bahri_main_trunk"]
+progress = 68.950
+loop = false
+
+[node name="Sleeper" type="MeshInstance3D" parent="seg_01_raml_to_qaed_ibrahim__bahri_main_trunk/Tie_98"]
+position = Vector3(0, -0.0665, 0)
+mesh = SubResource("Tie")
+cast_shadow = 0
+
+[node name="Tie_99" type="PathFollow3D" parent="seg_01_raml_to_qaed_ibrahim__bahri_main_trunk"]
+progress = 69.650
+loop = false
+
+[node name="Sleeper" type="MeshInstance3D" parent="seg_01_raml_to_qaed_ibrahim__bahri_main_trunk/Tie_99"]
+position = Vector3(0, -0.0665, 0)
+mesh = SubResource("Tie")
+cast_shadow = 0
+
+[node name="Tie_100" type="PathFollow3D" parent="seg_01_raml_to_qaed_ibrahim__bahri_main_trunk"]
+progress = 70.350
+loop = false
+
+[node name="Sleeper" type="MeshInstance3D" parent="seg_01_raml_to_qaed_ibrahim__bahri_main_trunk/Tie_100"]
+position = Vector3(0, -0.0665, 0)
+mesh = SubResource("Tie")
+cast_shadow = 0
+
+[node name="Tie_101" type="PathFollow3D" parent="seg_01_raml_to_qaed_ibrahim__bahri_main_trunk"]
+progress = 71.050
+loop = false
+
+[node name="Sleeper" type="MeshInstance3D" parent="seg_01_raml_to_qaed_ibrahim__bahri_main_trunk/Tie_101"]
+position = Vector3(0, -0.0665, 0)
+mesh = SubResource("Tie")
+cast_shadow = 0
+
+[node name="Tie_102" type="PathFollow3D" parent="seg_01_raml_to_qaed_ibrahim__bahri_main_trunk"]
+progress = 71.750
+loop = false
+
+[node name="Sleeper" type="MeshInstance3D" parent="seg_01_raml_to_qaed_ibrahim__bahri_main_trunk/Tie_102"]
+position = Vector3(0, -0.0665, 0)
+mesh = SubResource("Tie")
+cast_shadow = 0
+
+[node name="Tie_103" type="PathFollow3D" parent="seg_01_raml_to_qaed_ibrahim__bahri_main_trunk"]
+progress = 72.450
+loop = false
+
+[node name="Sleeper" type="MeshInstance3D" parent="seg_01_raml_to_qaed_ibrahim__bahri_main_trunk/Tie_103"]
+position = Vector3(0, -0.0665, 0)
+mesh = SubResource("Tie")
+cast_shadow = 0
+
+[node name="Tie_104" type="PathFollow3D" parent="seg_01_raml_to_qaed_ibrahim__bahri_main_trunk"]
+progress = 73.150
+loop = false
+
+[node name="Sleeper" type="MeshInstance3D" parent="seg_01_raml_to_qaed_ibrahim__bahri_main_trunk/Tie_104"]
+position = Vector3(0, -0.0665, 0)
+mesh = SubResource("Tie")
+cast_shadow = 0
+
+[node name="Tie_105" type="PathFollow3D" parent="seg_01_raml_to_qaed_ibrahim__bahri_main_trunk"]
+progress = 73.850
+loop = false
+
+[node name="Sleeper" type="MeshInstance3D" parent="seg_01_raml_to_qaed_ibrahim__bahri_main_trunk/Tie_105"]
+position = Vector3(0, -0.0665, 0)
+mesh = SubResource("Tie")
+cast_shadow = 0
+
+[node name="Tie_106" type="PathFollow3D" parent="seg_01_raml_to_qaed_ibrahim__bahri_main_trunk"]
+progress = 74.550
+loop = false
+
+[node name="Sleeper" type="MeshInstance3D" parent="seg_01_raml_to_qaed_ibrahim__bahri_main_trunk/Tie_106"]
+position = Vector3(0, -0.0665, 0)
+mesh = SubResource("Tie")
+cast_shadow = 0
+
+[node name="Tie_107" type="PathFollow3D" parent="seg_01_raml_to_qaed_ibrahim__bahri_main_trunk"]
+progress = 75.250
+loop = false
+
+[node name="Sleeper" type="MeshInstance3D" parent="seg_01_raml_to_qaed_ibrahim__bahri_main_trunk/Tie_107"]
+position = Vector3(0, -0.0665, 0)
+mesh = SubResource("Tie")
+cast_shadow = 0
+
+[node name="Tie_108" type="PathFollow3D" parent="seg_01_raml_to_qaed_ibrahim__bahri_main_trunk"]
+progress = 75.950
+loop = false
+
+[node name="Sleeper" type="MeshInstance3D" parent="seg_01_raml_to_qaed_ibrahim__bahri_main_trunk/Tie_108"]
+position = Vector3(0, -0.0665, 0)
+mesh = SubResource("Tie")
+cast_shadow = 0
+
+[node name="Tie_109" type="PathFollow3D" parent="seg_01_raml_to_qaed_ibrahim__bahri_main_trunk"]
+progress = 76.650
+loop = false
+
+[node name="Sleeper" type="MeshInstance3D" parent="seg_01_raml_to_qaed_ibrahim__bahri_main_trunk/Tie_109"]
+position = Vector3(0, -0.0665, 0)
+mesh = SubResource("Tie")
+cast_shadow = 0
+
 [node name="Tie_110" type="PathFollow3D" parent="seg_01_raml_to_qaed_ibrahim__bahri_main_trunk"]
 progress = 77.350
 loop = false
@@ -645,6 +762,186 @@ progress = 83.650
 loop = false
 
 [node name="Sleeper" type="MeshInstance3D" parent="seg_01_raml_to_qaed_ibrahim__bahri_main_trunk/Tie_119"]
+position = Vector3(0, -0.0665, 0)
+mesh = SubResource("Tie")
+cast_shadow = 0
+
+[node name="Tie_120" type="PathFollow3D" parent="seg_01_raml_to_qaed_ibrahim__bahri_main_trunk"]
+progress = 84.350
+loop = false
+
+[node name="Sleeper" type="MeshInstance3D" parent="seg_01_raml_to_qaed_ibrahim__bahri_main_trunk/Tie_120"]
+position = Vector3(0, -0.0665, 0)
+mesh = SubResource("Tie")
+cast_shadow = 0
+
+[node name="Tie_121" type="PathFollow3D" parent="seg_01_raml_to_qaed_ibrahim__bahri_main_trunk"]
+progress = 85.050
+loop = false
+
+[node name="Sleeper" type="MeshInstance3D" parent="seg_01_raml_to_qaed_ibrahim__bahri_main_trunk/Tie_121"]
+position = Vector3(0, -0.0665, 0)
+mesh = SubResource("Tie")
+cast_shadow = 0
+
+[node name="Tie_122" type="PathFollow3D" parent="seg_01_raml_to_qaed_ibrahim__bahri_main_trunk"]
+progress = 85.750
+loop = false
+
+[node name="Sleeper" type="MeshInstance3D" parent="seg_01_raml_to_qaed_ibrahim__bahri_main_trunk/Tie_122"]
+position = Vector3(0, -0.0665, 0)
+mesh = SubResource("Tie")
+cast_shadow = 0
+
+[node name="Tie_123" type="PathFollow3D" parent="seg_01_raml_to_qaed_ibrahim__bahri_main_trunk"]
+progress = 86.450
+loop = false
+
+[node name="Sleeper" type="MeshInstance3D" parent="seg_01_raml_to_qaed_ibrahim__bahri_main_trunk/Tie_123"]
+position = Vector3(0, -0.0665, 0)
+mesh = SubResource("Tie")
+cast_shadow = 0
+
+[node name="Tie_124" type="PathFollow3D" parent="seg_01_raml_to_qaed_ibrahim__bahri_main_trunk"]
+progress = 87.150
+loop = false
+
+[node name="Sleeper" type="MeshInstance3D" parent="seg_01_raml_to_qaed_ibrahim__bahri_main_trunk/Tie_124"]
+position = Vector3(0, -0.0665, 0)
+mesh = SubResource("Tie")
+cast_shadow = 0
+
+[node name="Tie_125" type="PathFollow3D" parent="seg_01_raml_to_qaed_ibrahim__bahri_main_trunk"]
+progress = 87.850
+loop = false
+
+[node name="Sleeper" type="MeshInstance3D" parent="seg_01_raml_to_qaed_ibrahim__bahri_main_trunk/Tie_125"]
+position = Vector3(0, -0.0665, 0)
+mesh = SubResource("Tie")
+cast_shadow = 0
+
+[node name="Tie_126" type="PathFollow3D" parent="seg_01_raml_to_qaed_ibrahim__bahri_main_trunk"]
+progress = 88.550
+loop = false
+
+[node name="Sleeper" type="MeshInstance3D" parent="seg_01_raml_to_qaed_ibrahim__bahri_main_trunk/Tie_126"]
+position = Vector3(0, -0.0665, 0)
+mesh = SubResource("Tie")
+cast_shadow = 0
+
+[node name="Tie_127" type="PathFollow3D" parent="seg_01_raml_to_qaed_ibrahim__bahri_main_trunk"]
+progress = 89.250
+loop = false
+
+[node name="Sleeper" type="MeshInstance3D" parent="seg_01_raml_to_qaed_ibrahim__bahri_main_trunk/Tie_127"]
+position = Vector3(0, -0.0665, 0)
+mesh = SubResource("Tie")
+cast_shadow = 0
+
+[node name="Tie_128" type="PathFollow3D" parent="seg_01_raml_to_qaed_ibrahim__bahri_main_trunk"]
+progress = 89.950
+loop = false
+
+[node name="Sleeper" type="MeshInstance3D" parent="seg_01_raml_to_qaed_ibrahim__bahri_main_trunk/Tie_128"]
+position = Vector3(0, -0.0665, 0)
+mesh = SubResource("Tie")
+cast_shadow = 0
+
+[node name="Tie_129" type="PathFollow3D" parent="seg_01_raml_to_qaed_ibrahim__bahri_main_trunk"]
+progress = 90.650
+loop = false
+
+[node name="Sleeper" type="MeshInstance3D" parent="seg_01_raml_to_qaed_ibrahim__bahri_main_trunk/Tie_129"]
+position = Vector3(0, -0.0665, 0)
+mesh = SubResource("Tie")
+cast_shadow = 0
+
+[node name="Tie_130" type="PathFollow3D" parent="seg_01_raml_to_qaed_ibrahim__bahri_main_trunk"]
+progress = 91.350
+loop = false
+
+[node name="Sleeper" type="MeshInstance3D" parent="seg_01_raml_to_qaed_ibrahim__bahri_main_trunk/Tie_130"]
+position = Vector3(0, -0.0665, 0)
+mesh = SubResource("Tie")
+cast_shadow = 0
+
+[node name="Tie_131" type="PathFollow3D" parent="seg_01_raml_to_qaed_ibrahim__bahri_main_trunk"]
+progress = 92.050
+loop = false
+
+[node name="Sleeper" type="MeshInstance3D" parent="seg_01_raml_to_qaed_ibrahim__bahri_main_trunk/Tie_131"]
+position = Vector3(0, -0.0665, 0)
+mesh = SubResource("Tie")
+cast_shadow = 0
+
+[node name="Tie_132" type="PathFollow3D" parent="seg_01_raml_to_qaed_ibrahim__bahri_main_trunk"]
+progress = 92.750
+loop = false
+
+[node name="Sleeper" type="MeshInstance3D" parent="seg_01_raml_to_qaed_ibrahim__bahri_main_trunk/Tie_132"]
+position = Vector3(0, -0.0665, 0)
+mesh = SubResource("Tie")
+cast_shadow = 0
+
+[node name="Tie_133" type="PathFollow3D" parent="seg_01_raml_to_qaed_ibrahim__bahri_main_trunk"]
+progress = 93.450
+loop = false
+
+[node name="Sleeper" type="MeshInstance3D" parent="seg_01_raml_to_qaed_ibrahim__bahri_main_trunk/Tie_133"]
+position = Vector3(0, -0.0665, 0)
+mesh = SubResource("Tie")
+cast_shadow = 0
+
+[node name="Tie_134" type="PathFollow3D" parent="seg_01_raml_to_qaed_ibrahim__bahri_main_trunk"]
+progress = 94.150
+loop = false
+
+[node name="Sleeper" type="MeshInstance3D" parent="seg_01_raml_to_qaed_ibrahim__bahri_main_trunk/Tie_134"]
+position = Vector3(0, -0.0665, 0)
+mesh = SubResource("Tie")
+cast_shadow = 0
+
+[node name="Tie_135" type="PathFollow3D" parent="seg_01_raml_to_qaed_ibrahim__bahri_main_trunk"]
+progress = 94.850
+loop = false
+
+[node name="Sleeper" type="MeshInstance3D" parent="seg_01_raml_to_qaed_ibrahim__bahri_main_trunk/Tie_135"]
+position = Vector3(0, -0.0665, 0)
+mesh = SubResource("Tie")
+cast_shadow = 0
+
+[node name="Tie_136" type="PathFollow3D" parent="seg_01_raml_to_qaed_ibrahim__bahri_main_trunk"]
+progress = 95.550
+loop = false
+
+[node name="Sleeper" type="MeshInstance3D" parent="seg_01_raml_to_qaed_ibrahim__bahri_main_trunk/Tie_136"]
+position = Vector3(0, -0.0665, 0)
+mesh = SubResource("Tie")
+cast_shadow = 0
+
+[node name="Tie_137" type="PathFollow3D" parent="seg_01_raml_to_qaed_ibrahim__bahri_main_trunk"]
+progress = 96.250
+loop = false
+
+[node name="Sleeper" type="MeshInstance3D" parent="seg_01_raml_to_qaed_ibrahim__bahri_main_trunk/Tie_137"]
+position = Vector3(0, -0.0665, 0)
+mesh = SubResource("Tie")
+cast_shadow = 0
+
+[node name="Tie_138" type="PathFollow3D" parent="seg_01_raml_to_qaed_ibrahim__bahri_main_trunk"]
+progress = 96.950
+loop = false
+
+[node name="Sleeper" type="MeshInstance3D" parent="seg_01_raml_to_qaed_ibrahim__bahri_main_trunk/Tie_138"]
+position = Vector3(0, -0.0665, 0)
+mesh = SubResource("Tie")
+cast_shadow = 0
+
+[node name="Tie_139" type="PathFollow3D" parent="seg_01_raml_to_qaed_ibrahim__bahri_main_trunk"]
+progress = 97.650
+loop = false
+
+[node name="Sleeper" type="MeshInstance3D" parent="seg_01_raml_to_qaed_ibrahim__bahri_main_trunk/Tie_139"]
 position = Vector3(0, -0.0665, 0)
 mesh = SubResource("Tie")
 cast_shadow = 0
@@ -2805,6 +3102,15 @@ position = Vector3(0, -0.0665, 0)
 mesh = SubResource("Tie")
 cast_shadow = 0
 
+[node name="Tie_110" type="PathFollow3D" parent="seg_01_raml_to_qaed_ibrahim__qibly_main_trunk"]
+progress = 77.350
+loop = false
+
+[node name="Sleeper" type="MeshInstance3D" parent="seg_01_raml_to_qaed_ibrahim__qibly_main_trunk/Tie_110"]
+position = Vector3(0, -0.0665, 0)
+mesh = SubResource("Tie")
+cast_shadow = 0
+
 [node name="Tie_111" type="PathFollow3D" parent="seg_01_raml_to_qaed_ibrahim__qibly_main_trunk"]
 progress = 78.050
 loop = false
@@ -2873,6 +3179,177 @@ progress = 82.950
 loop = false
 
 [node name="Sleeper" type="MeshInstance3D" parent="seg_01_raml_to_qaed_ibrahim__qibly_main_trunk/Tie_118"]
+position = Vector3(0, -0.0665, 0)
+mesh = SubResource("Tie")
+cast_shadow = 0
+
+[node name="Tie_119" type="PathFollow3D" parent="seg_01_raml_to_qaed_ibrahim__qibly_main_trunk"]
+progress = 83.650
+loop = false
+
+[node name="Sleeper" type="MeshInstance3D" parent="seg_01_raml_to_qaed_ibrahim__qibly_main_trunk/Tie_119"]
+position = Vector3(0, -0.0665, 0)
+mesh = SubResource("Tie")
+cast_shadow = 0
+
+[node name="Tie_120" type="PathFollow3D" parent="seg_01_raml_to_qaed_ibrahim__qibly_main_trunk"]
+progress = 84.350
+loop = false
+
+[node name="Sleeper" type="MeshInstance3D" parent="seg_01_raml_to_qaed_ibrahim__qibly_main_trunk/Tie_120"]
+position = Vector3(0, -0.0665, 0)
+mesh = SubResource("Tie")
+cast_shadow = 0
+
+[node name="Tie_121" type="PathFollow3D" parent="seg_01_raml_to_qaed_ibrahim__qibly_main_trunk"]
+progress = 85.050
+loop = false
+
+[node name="Sleeper" type="MeshInstance3D" parent="seg_01_raml_to_qaed_ibrahim__qibly_main_trunk/Tie_121"]
+position = Vector3(0, -0.0665, 0)
+mesh = SubResource("Tie")
+cast_shadow = 0
+
+[node name="Tie_122" type="PathFollow3D" parent="seg_01_raml_to_qaed_ibrahim__qibly_main_trunk"]
+progress = 85.750
+loop = false
+
+[node name="Sleeper" type="MeshInstance3D" parent="seg_01_raml_to_qaed_ibrahim__qibly_main_trunk/Tie_122"]
+position = Vector3(0, -0.0665, 0)
+mesh = SubResource("Tie")
+cast_shadow = 0
+
+[node name="Tie_123" type="PathFollow3D" parent="seg_01_raml_to_qaed_ibrahim__qibly_main_trunk"]
+progress = 86.450
+loop = false
+
+[node name="Sleeper" type="MeshInstance3D" parent="seg_01_raml_to_qaed_ibrahim__qibly_main_trunk/Tie_123"]
+position = Vector3(0, -0.0665, 0)
+mesh = SubResource("Tie")
+cast_shadow = 0
+
+[node name="Tie_124" type="PathFollow3D" parent="seg_01_raml_to_qaed_ibrahim__qibly_main_trunk"]
+progress = 87.150
+loop = false
+
+[node name="Sleeper" type="MeshInstance3D" parent="seg_01_raml_to_qaed_ibrahim__qibly_main_trunk/Tie_124"]
+position = Vector3(0, -0.0665, 0)
+mesh = SubResource("Tie")
+cast_shadow = 0
+
+[node name="Tie_125" type="PathFollow3D" parent="seg_01_raml_to_qaed_ibrahim__qibly_main_trunk"]
+progress = 87.850
+loop = false
+
+[node name="Sleeper" type="MeshInstance3D" parent="seg_01_raml_to_qaed_ibrahim__qibly_main_trunk/Tie_125"]
+position = Vector3(0, -0.0665, 0)
+mesh = SubResource("Tie")
+cast_shadow = 0
+
+[node name="Tie_126" type="PathFollow3D" parent="seg_01_raml_to_qaed_ibrahim__qibly_main_trunk"]
+progress = 88.550
+loop = false
+
+[node name="Sleeper" type="MeshInstance3D" parent="seg_01_raml_to_qaed_ibrahim__qibly_main_trunk/Tie_126"]
+position = Vector3(0, -0.0665, 0)
+mesh = SubResource("Tie")
+cast_shadow = 0
+
+[node name="Tie_127" type="PathFollow3D" parent="seg_01_raml_to_qaed_ibrahim__qibly_main_trunk"]
+progress = 89.250
+loop = false
+
+[node name="Sleeper" type="MeshInstance3D" parent="seg_01_raml_to_qaed_ibrahim__qibly_main_trunk/Tie_127"]
+position = Vector3(0, -0.0665, 0)
+mesh = SubResource("Tie")
+cast_shadow = 0
+
+[node name="Tie_128" type="PathFollow3D" parent="seg_01_raml_to_qaed_ibrahim__qibly_main_trunk"]
+progress = 89.950
+loop = false
+
+[node name="Sleeper" type="MeshInstance3D" parent="seg_01_raml_to_qaed_ibrahim__qibly_main_trunk/Tie_128"]
+position = Vector3(0, -0.0665, 0)
+mesh = SubResource("Tie")
+cast_shadow = 0
+
+[node name="Tie_129" type="PathFollow3D" parent="seg_01_raml_to_qaed_ibrahim__qibly_main_trunk"]
+progress = 90.650
+loop = false
+
+[node name="Sleeper" type="MeshInstance3D" parent="seg_01_raml_to_qaed_ibrahim__qibly_main_trunk/Tie_129"]
+position = Vector3(0, -0.0665, 0)
+mesh = SubResource("Tie")
+cast_shadow = 0
+
+[node name="Tie_130" type="PathFollow3D" parent="seg_01_raml_to_qaed_ibrahim__qibly_main_trunk"]
+progress = 91.350
+loop = false
+
+[node name="Sleeper" type="MeshInstance3D" parent="seg_01_raml_to_qaed_ibrahim__qibly_main_trunk/Tie_130"]
+position = Vector3(0, -0.0665, 0)
+mesh = SubResource("Tie")
+cast_shadow = 0
+
+[node name="Tie_131" type="PathFollow3D" parent="seg_01_raml_to_qaed_ibrahim__qibly_main_trunk"]
+progress = 92.050
+loop = false
+
+[node name="Sleeper" type="MeshInstance3D" parent="seg_01_raml_to_qaed_ibrahim__qibly_main_trunk/Tie_131"]
+position = Vector3(0, -0.0665, 0)
+mesh = SubResource("Tie")
+cast_shadow = 0
+
+[node name="Tie_132" type="PathFollow3D" parent="seg_01_raml_to_qaed_ibrahim__qibly_main_trunk"]
+progress = 92.750
+loop = false
+
+[node name="Sleeper" type="MeshInstance3D" parent="seg_01_raml_to_qaed_ibrahim__qibly_main_trunk/Tie_132"]
+position = Vector3(0, -0.0665, 0)
+mesh = SubResource("Tie")
+cast_shadow = 0
+
+[node name="Tie_133" type="PathFollow3D" parent="seg_01_raml_to_qaed_ibrahim__qibly_main_trunk"]
+progress = 93.450
+loop = false
+
+[node name="Sleeper" type="MeshInstance3D" parent="seg_01_raml_to_qaed_ibrahim__qibly_main_trunk/Tie_133"]
+position = Vector3(0, -0.0665, 0)
+mesh = SubResource("Tie")
+cast_shadow = 0
+
+[node name="Tie_134" type="PathFollow3D" parent="seg_01_raml_to_qaed_ibrahim__qibly_main_trunk"]
+progress = 94.150
+loop = false
+
+[node name="Sleeper" type="MeshInstance3D" parent="seg_01_raml_to_qaed_ibrahim__qibly_main_trunk/Tie_134"]
+position = Vector3(0, -0.0665, 0)
+mesh = SubResource("Tie")
+cast_shadow = 0
+
+[node name="Tie_135" type="PathFollow3D" parent="seg_01_raml_to_qaed_ibrahim__qibly_main_trunk"]
+progress = 94.850
+loop = false
+
+[node name="Sleeper" type="MeshInstance3D" parent="seg_01_raml_to_qaed_ibrahim__qibly_main_trunk/Tie_135"]
+position = Vector3(0, -0.0665, 0)
+mesh = SubResource("Tie")
+cast_shadow = 0
+
+[node name="Tie_136" type="PathFollow3D" parent="seg_01_raml_to_qaed_ibrahim__qibly_main_trunk"]
+progress = 95.550
+loop = false
+
+[node name="Sleeper" type="MeshInstance3D" parent="seg_01_raml_to_qaed_ibrahim__qibly_main_trunk/Tie_136"]
+position = Vector3(0, -0.0665, 0)
+mesh = SubResource("Tie")
+cast_shadow = 0
+
+[node name="Tie_137" type="PathFollow3D" parent="seg_01_raml_to_qaed_ibrahim__qibly_main_trunk"]
+progress = 96.250
+loop = false
+
+[node name="Sleeper" type="MeshInstance3D" parent="seg_01_raml_to_qaed_ibrahim__qibly_main_trunk/Tie_137"]
 position = Vector3(0, -0.0665, 0)
 mesh = SubResource("Tie")
 cast_shadow = 0

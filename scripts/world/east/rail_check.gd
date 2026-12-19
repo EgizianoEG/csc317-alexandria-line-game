@@ -34,16 +34,26 @@ func _platform(edge: Path3D, p: Dictionary) -> void:
 	var center := Vector3(p.center_xyz[0],p.center_xyz[1],p.center_xyz[2])
 	var normal := Vector3(p.outward_normal_xz[0],0,p.outward_normal_xz[1])
 	var half := float(p.length_m) / 2
+	var coping: Node3D
+	var station: Node3D
+	if p.station_id == "qaed_ibrahim":
+		station = load("res://scenes/world/east/station_qaed_ibrahim_bahri.tscn").instantiate()
+		coping = station.get_node("Platform/Coping")
 	for i in roundi(20 * half) + 1:
 		var s := float(p.served_offset_m) + i * .1 - half
 		var pt := edge.to_global(edge.curve.sample_baked(s,true))
 		var gap := (center - pt).dot(normal) - float(p.width_m) * .5 - 1.25
+		if coping:
+			var block := coping.get_child(clampi(floori(i / 6.0),0,coping.get_child_count()-1)) as Node3D
+			gap += block.position.z + 1.27
 		_samples += 1
 		_min_gap = minf(_min_gap,gap)
 		_max_gap = maxf(_max_gap,gap)
 		if gap < .05 or gap > .15 or absf(pt.y - center.y) > .002:
 			_expect(false, "%s edge gap %.4f at %.2f, rail level %.4f" % [edge.name, gap, s, pt.y])
-			return
+			break
+	if station:
+		station.free()
 	if p.station_id == "azarita":
 		var crossing := edge.curve.get_closest_offset(Vector3(527.702,0,-303.505))
 		var approach := 1.0 if p.side == "BAHRI" else -1.0
@@ -83,7 +93,11 @@ func _check() -> void:
 					_platform(edge,p)
 			var crossings := [Vector2(527.702,-303.505)]
 			if number == "01":
-				crossings = [Vector2(172.861,-122.355),Vector2(214,-139)] if edge.get_meta("role") != "qaed_ibrahim_loop" else [Vector2(202.795,-161.066)]
+				crossings = [Vector2(172.861,-122.355)]
+				if edge.get_meta("role") == "qaed_ibrahim_loop":
+					crossings = []
+					for pt in edge.curve.get_baked_points():
+						_expect(absf(pt.y)<.001,"Turnaround rail above asphalt")
 			for crossing: Vector2 in crossings:
 				var s := edge.curve.get_closest_offset(Vector3(crossing.x,0,crossing.y))
 				var radius := 5.6 if number == "02" else (3.7 if crossing.x < 180 else 1.8)

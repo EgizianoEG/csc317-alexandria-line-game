@@ -34,6 +34,8 @@ static func _clip(roads: Array, rect: Rect2) -> Array:
 	return output
 
 static func keep_building(b: Dictionary) -> bool:
+	if b.building_id in ["bldg_1071669685","bldg_1071669686"]:
+		return false # The two Bahri parcels now have authored surfaces.
 	for pt: Array in b.polygon_xz:
 		var p := local_point(pt)
 		if PLAZA.has_point(p) or Rect2(110,18,80,8).has_point(p) or Rect2(208,-16,46,6).has_point(p):
@@ -85,8 +87,26 @@ static func mount(root: Node3D, geo: Dictionary, placements: Dictionary) -> bool
 	placements.catenary_masts = [] # Street/Power owns the individual supports.
 	geo.landmarks = geo.landmarks.filter(func(lm): return lm.landmark_id not in ["el_qaed_ibrahim_mosque","azarita_station_shelter"])
 	geo.buildings = geo.buildings.filter(keep_building)
+	# Superseded service paths and dead ends beneath the two plazas.
+	if qaed:
+		geo.roads = geo.roads.filter(func(r): return r.road_id not in ["rd_1284300557_0","rd_1284300565_0",
+			"rd_1284300573_0","rd_741608974_0","rd_907678168_0","rd_1297666508_0","rd_1297666510_0"])
 	for rect: Rect2 in [WEST,EAST,PLAZA,CROSSING] + FRONTAGES:
 		geo.roads = _clip(geo.roads,rect)
+	if qaed:
+		# The raised terrace owns this edge. A second generated sidewalk
+		# would leave a short freestanding tile at the clipped road end.
+		for road: Dictionary in geo.roads:
+			if road.road_id == "rd_1497205041_0":
+				road["authored_sidewalk"] = true
 	for key in ["palms","streetlamps","parked_cars","bollards","awnings","rooftop_clutter"]:
 		placements[key] = placements[key].filter(_outside)
+		if qaed and key == "parked_cars":
+			# Keep the landings and the cross street clear of parked vehicles.
+			placements[key] = placements[key].filter(func(car):
+				var pt := local_point(car.pos_xyz)
+				return pt.distance_to(Vector2(-126,-75))>4 and pt.distance_to(Vector2(-151,-42))>4 and pt.distance_to(Vector2(-157,-33))>4)
+		if qaed and key in ["awnings","rooftop_clutter"]:
+			placements[key] = placements[key].filter(func(prop):
+				return not Rect2(-202,-116,155,65).has_point(local_point(prop.pos_xyz)))
 	return true
