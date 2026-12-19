@@ -5,13 +5,13 @@ extends Node3D
 
 signal opened
 signal closed
-signal rejected(reason: String)   # "moving" or "not_in_station"
+signal rejected(reason: String)  # "moving" or "not_in_station"
 
-const OPEN_TIME := 1.0       # seconds to open fully
-const STOP_SPEED := 0.0      # below this speed the tram counts as stopped
-var tram: Node = null        # set by main, we read its speed
-var in_station := false      # set by main every frame
-var amount := 0.0            # 0 = closed, 1 = fully open
+const OPEN_TIME := 1.0  # seconds to open fully
+const STOP_SPEED := 0.0  # below this speed the tram counts as stopped
+var tram: Node = null  # set by main, we read its speed
+var in_station := false  # set by main every frame
+var amount := 0.0  # 0 = closed, 1 = fully open
 var target := 0.0
 var leaves: Array = []
 var _was_open := false
@@ -24,7 +24,7 @@ func _unhandled_input(event):
 
 
 func toggle():
-	if target > 0.5:          # open or opening -> close
+	if target > 0.5:  # open or opening -> close
 		target = 0.0
 		return
 	var speed := float(tram.get("speed"))
@@ -56,12 +56,11 @@ func _process(delta):
 
 
 func _update_leaves():
-
 	for door in leaves:
-		var angle := smoothstep(0,1,amount)*1.46 if door.side == platform_sign else 0.0
+		var angle := smoothstep(0, 1, amount) * 1.46 if door.side == platform_sign else 0.0
 		var inward := -signf(door.x)
 		for i in 2:
 			var leaf: Node3D = door.pair[i]
-			leaf.position.x = door.x + inward*.175*sin(angle)
-			leaf.position.z = door.z + door.dir*(.7-(i+.5)*.35*cos(angle))
-			leaf.rotation.y = -inward*door.dir*angle*(1 if i==0 else -1)
+			leaf.position.x = door.x + inward * .175 * sin(angle)
+			leaf.position.z = door.z + door.dir * (.7 - (i + .5) * .35 * cos(angle))
+			leaf.rotation.y = -inward * door.dir * angle * (1 if i == 0 else -1)

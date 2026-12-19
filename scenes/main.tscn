@@ -7,25 +7,25 @@ script = ExtResource("1_main")
 
 [node name="AlexandriaWorld" parent="." instance=ExtResource("2_world")]
 
-[node name="PreviewRig" type="Node3D" parent="."]
+[node name="FrontCar" type="Node3D" parent="."]
 
-[node name="CabCamera" type="Camera3D" parent="PreviewRig"]
+[node name="CabCamera" type="Camera3D" parent="FrontCar"]
 current = true
 fov = 68.0
 far = 1400.0
 
-[node name="ChasePivot" type="Node3D" parent="PreviewRig"]
+[node name="ChasePivot" type="Node3D" parent="FrontCar"]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 7.0, 34)
 
-[node name="ChaseSpringArm" type="SpringArm3D" parent="PreviewRig/ChasePivot"]
+[node name="ChaseSpringArm" type="SpringArm3D" parent="FrontCar/ChasePivot"]
 collision_mask = 16
 spring_length = 20.0
 margin = 0.35
 
-[node name="ChaseCamera" type="Camera3D" parent="PreviewRig/ChasePivot/ChaseSpringArm"]
+[node name="ChaseCamera" type="Camera3D" parent="FrontCar/ChasePivot/ChaseSpringArm"]
 fov = 65.0
 far = 1400.0
 
-[node name="OrbitCamera" type="Camera3D" parent="PreviewRig"]
+[node name="OrbitCamera" type="Camera3D" parent="FrontCar"]
 fov = 60.0
 far = 1600.0

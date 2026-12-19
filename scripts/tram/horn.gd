@@ -2,6 +2,7 @@ class_name Horn
 extends AudioStreamPlayer
 # Tram horn: click the left mouse button. The sound is generated in code.
 
+
 func _ready():
 	stream = _make_tone()
 	volume_db = -4.0

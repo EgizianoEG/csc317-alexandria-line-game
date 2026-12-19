@@ -25,22 +25,24 @@ func _run_visual_audit() -> void:
 
 	var main_inst: Node = packed_main.instantiate()
 	root.add_child(main_inst)
+	# Hold the live driver and automatic camera updates during fixed shots.
+	main_inst.process_mode = Node.PROCESS_MODE_DISABLED
+	main_inst.hud.hide()
 	for _k: int in range(6):
 		await process_frame
 
 	var world: Node = main_inst.get_node_or_null("AlexandriaWorld")
 	var tgm: TrackGraphManager = world.get_node_or_null("TrackGraphManager") as TrackGraphManager
-	var cab_cam: Camera3D = main_inst.get_node_or_null("PreviewRig/CabCamera") as Camera3D
-	var chase_cam: Camera3D = main_inst.get_node_or_null("PreviewRig/ChasePivot/ChaseSpringArm/ChaseCamera") as Camera3D
-	var orbit_cam: Camera3D = main_inst.get_node_or_null("PreviewRig/OrbitCamera") as Camera3D
-	var preview_rig: Node3D = main_inst.get_node_or_null("PreviewRig") as Node3D
-	var tram_model: Node3D = main_inst.get_node_or_null("PreviewRig/BlueRamlTram") as Node3D
+	var cab_cam: Camera3D = main_inst.get_node_or_null("FrontCar/CabCamera") as Camera3D
+	var chase_cam: Camera3D = main_inst.get_node_or_null("FrontCar/ChasePivot/ChaseSpringArm/ChaseCamera") as Camera3D
+	var orbit_cam: Camera3D = main_inst.get_node_or_null("FrontCar/OrbitCamera") as Camera3D
+	var preview_rig: Node3D = main_inst.get_node_or_null("FrontCar") as Node3D
 
 	var viewpoints: Array = [
 		{
 			"id": "raml_station",
 			"edge_id": "seg_00_raml_terminus__bahri_main_trunk",
-			"offset_m": 18.0,
+			"offset_m": TramDriver.START,
 			"orbit_offset": Vector3(-36.0, 22.0, -34.0),
 			"orbit_target_offset": Vector3(14.0, 4.0, -10.0),
 		},
@@ -86,13 +88,17 @@ func _run_visual_audit() -> void:
 			await process_frame
 
 		for vp: Dictionary in viewpoints:
-			var sample: Dictionary = tgm.sample_bogie_transforms(String(vp["edge_id"]), float(vp["offset_m"]), 9.2)
-			if not bool(sample.get("valid", false)):
-				push_error("Invalid sample for %s" % vp["id"])
-				continue
-			preview_rig.global_transform = sample["center"] as Transform3D
-			cab_cam.position = Vector3(0.0, 2.35, 0.0)
-			cab_cam.rotation_degrees = Vector3(-4.0, 0.0, 0.0)
+			for i in 3:
+				var sample := tgm.sample_bogie_transforms(vp.edge_id, vp.offset_m - i * TramDriver.PITCH, TramDriver.BOGIE_SPACING)
+				if not sample.valid:
+					push_error("Invalid sample for %s" % vp.id)
+					quit(1)
+					return
+				var car: Node3D = main_inst.driver.cars[i]
+				var forward: Vector3 = sample.front.origin - sample.rear.origin
+				forward.y = 0
+				car.global_transform = Transform3D(Basis.looking_at(forward.normalized()), sample.center.origin)
+				car.global_position.y = 4.255
 
 			var cam_specs: Array = [
 				{"cam_name": "cab", "cam": cab_cam},
@@ -108,8 +114,6 @@ func _run_visual_audit() -> void:
 					orbit_cam.global_position = base_pos + (vp["orbit_offset"] as Vector3)
 					orbit_cam.look_at(base_pos + (vp["orbit_target_offset"] as Vector3), Vector3.UP)
 
-				if tram_model != null:
-					tram_model.visible = (cname != "cab")
 				cam.current = true
 				for _w: int in range(4):
 					await process_frame
