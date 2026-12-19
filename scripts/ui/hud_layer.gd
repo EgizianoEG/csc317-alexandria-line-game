@@ -10,6 +10,7 @@ var msg_time := 0.0
 
 func _ready():
 	label = Label.new()
+	label.name = "SpeedAndRoute"
 	label.position = Vector2(10, 6)
 	label.add_theme_font_size_override("font_size", 14)
 	label.add_theme_color_override("font_outline_color", Color.BLACK)
@@ -17,6 +18,7 @@ func _ready():
 	add_child(label)
 
 	stats = Label.new()
+	stats.name = "ScoreAndTime"
 	stats.set_anchors_and_offsets_preset(Control.PRESET_TOP_RIGHT)
 	stats.offset_left = -200
 	stats.offset_right = -10
@@ -28,6 +30,7 @@ func _ready():
 	add_child(stats)
 
 	msg = Label.new()
+	msg.name = "Notification"
 	msg.position = Vector2(10, 102)
 	msg.add_theme_font_size_override("font_size", 18)
 	msg.add_theme_color_override("font_color", Color("ffe08a"))
@@ -60,4 +63,7 @@ func show_stats(score: int, secs_left: float, next_name: String):
 
 
 func show_status(speed: float, next_text: String):
-	label.text = "%d km/h    %d FPS\n%s\nW/S drive   O doors   R cab   C camera   Q/E toggle turn" % [roundi(speed * 3.6), Engine.get_frames_per_second(), next_text]
+	label.text = (
+		"%d km/h    %d FPS\n%s\nW/S drive   O doors   R cab   C camera   Q/E toggle turn"
+		% [roundi(speed * 3.6), Engine.get_frames_per_second(), next_text]
+	)

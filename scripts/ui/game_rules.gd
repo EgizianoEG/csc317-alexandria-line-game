@@ -7,11 +7,11 @@ signal score_changed(score: int)
 signal message(text: String)
 signal game_over(won: bool, reason: String)
 
-var SCHEDULE: Array = [30.0, 65.0, 100.0]   # seconds from the start for each station
-const EXTRA_TIME := 40.0          # extra time after the last station
-const WIN_SCORE := 140            # max is 240 (3 stations x 80)
+var SCHEDULE: Array = [30.0, 65.0, 100.0]  # seconds from the start for each station
+const EXTRA_TIME := 40.0  # extra time after the last station
+const WIN_SCORE := 140  # max is 240 (3 stations x 80)
 const STOP_POINTS := {"Perfect": 50, "Good": 30, "Okay": 10}
-const ONTIME_POINTS := 30         # loses 1 point per second late
+const ONTIME_POINTS := 30  # loses 1 point per second late
 const PENALTIES := {
 	"pedestrian": 50,
 	"car": 30,
@@ -149,7 +149,7 @@ func continue_driving() -> void:
 
 func derail(reason: String) -> void:
 	if not finished:
-		_finish(false,reason)
+		_finish(false, reason)
 
 
 func _finish(won: bool, reason: String) -> void:

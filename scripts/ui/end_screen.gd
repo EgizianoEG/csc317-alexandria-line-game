@@ -2,26 +2,31 @@ class_name EndScreen
 extends CanvasLayer
 signal continued
 
+
 func show_result(won: bool, reason: String, score: int, free_drive := false) -> void:
-	process_mode = Node.PROCESS_MODE_ALWAYS   # keeps working while the game is paused
+	process_mode = Node.PROCESS_MODE_ALWAYS  # keeps working while the game is paused
 	layer = 10
 	get_tree().paused = true
 	Input.mouse_mode = Input.MOUSE_MODE_VISIBLE
 
 	var bg := ColorRect.new()
+	bg.name = "Backdrop"
 	bg.color = Color(0, 0, 0, 0.7)
 	bg.set_anchors_preset(Control.PRESET_FULL_RECT)
 	add_child(bg)
 
 	var center := CenterContainer.new()
+	center.name = "ResultCenter"
 	center.set_anchors_preset(Control.PRESET_FULL_RECT)
 	add_child(center)
 
 	var box := VBoxContainer.new()
+	box.name = "ResultPanel"
 	box.add_theme_constant_override("separation", 12)
 	center.add_child(box)
 
 	var title := Label.new()
+	title.name = "Outcome"
 	title.text = "YOU WIN" if won else ("LOW SCORE" if free_drive else "YOU LOSE")
 	title.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
 	title.add_theme_font_size_override("font_size", 40)
@@ -29,6 +34,7 @@ func show_result(won: bool, reason: String, score: int, free_drive := false) -> 
 	box.add_child(title)
 
 	var info := Label.new()
+	info.name = "ScoreSummary"
 	info.text = "%s\nFinal score: %d" % [reason, score]
 	if free_drive:
 		info.text = reason + "\nScore reset to 0"
@@ -40,12 +46,13 @@ func show_result(won: bool, reason: String, score: int, free_drive := false) -> 
 		var resume := Button.new()
 		resume.name = "KeepDriving"
 		resume.text = "Keep driving"
-		resume.custom_minimum_size = Vector2(220,48)
-		resume.pressed.connect(_on_continue,CONNECT_ONE_SHOT)
+		resume.custom_minimum_size = Vector2(220, 48)
+		resume.pressed.connect(_on_continue, CONNECT_ONE_SHOT)
 		box.add_child(resume)
 		resume.grab_focus()
 
 	var btn := Button.new()
+	btn.name = "PlayAgain"
 	btn.text = "Play again"
 	btn.custom_minimum_size = Vector2(180, 44)
 	btn.pressed.connect(_on_restart)
