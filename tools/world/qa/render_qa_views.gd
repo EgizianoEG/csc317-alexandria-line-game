@@ -80,10 +80,7 @@ func _run_visual_audit() -> void:
 	var peak_tris: int = 0
 	var shots: Array = []
 
-	var bus: Node = root.get_node_or_null("TimeOfDayBus")
-	for preset: String in ["day", "evening"]:
-		if bus != null:
-			bus.call("apply_preset", preset)
+	for preset: String in ["day"]:
 		for _f: int in range(4):
 			await process_frame
 

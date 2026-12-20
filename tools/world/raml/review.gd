@@ -77,8 +77,6 @@ func _review() -> void:
 		var output := "res://.godot/raml_views/"
 		DirAccess.make_dir_recursive_absolute(ProjectSettings.globalize_path(output))
 		for key: String in VIEWS:
-			if key=="evening":
-				root.get_node("TimeOfDayBus").apply_preset("evening")
 			camera.global_position = zone.to_global(VIEWS[key][0])
 			var up := -zone.global_basis.z if key == "roof" else Vector3.UP
 			camera.look_at(zone.to_global(VIEWS[key][1]),up)

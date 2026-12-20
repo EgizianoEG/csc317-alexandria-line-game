@@ -37,13 +37,11 @@ func review() -> void:
 		"station":[Vector3(-148,2.1,3),Vector3(-162,1.1,-2)],
 		"shelter":[Vector3(150,1.8,4),Vector3(162,1.8,10)],
 		"crossing":[Vector3(197,1.65,-10),Vector3(168,3,11)]}
-	for preset in ["day","evening"]:
-		root.get_node("TimeOfDayBus").apply_preset(preset)
-		for key in views:
-			camera.position = Mount.ORIGIN + views[key][0].rotated(Vector3.UP,Mount.YAW)
-			camera.look_at(Mount.ORIGIN + views[key][1].rotated(Vector3.UP,Mount.YAW))
-			for i in 4:
-				await process_frame
-			root.get_texture().get_image().save_jpg(OUT+key+"_"+preset+".jpg",.94)
-			print(key," ",preset)
+	for key in views:
+		camera.position = Mount.ORIGIN + views[key][0].rotated(Vector3.UP,Mount.YAW)
+		camera.look_at(Mount.ORIGIN + views[key][1].rotated(Vector3.UP,Mount.YAW))
+		for i in 4:
+			await process_frame
+		root.get_texture().get_image().save_jpg(OUT+key+"_day.jpg",.94)
+		print(key," day")
 	quit()

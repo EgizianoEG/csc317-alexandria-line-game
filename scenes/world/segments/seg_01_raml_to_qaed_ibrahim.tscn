@@ -67,12 +67,8 @@
 [ext_resource type="ArrayMesh" path="res://assets/models/world/props/rooftop_ac_unit.res" id="65_msl37"]
 [ext_resource type="ArrayMesh" path="res://assets/models/world/props/parked_car_taxi.res" id="66_wknef"]
 [ext_resource type="ArrayMesh" path="res://assets/models/world/props/parked_car_sedan.res" id="67_qnx86"]
-[ext_resource type="Script" path="res://scripts/world/track_switch.gd" id="68_23fyr"]
-[ext_resource type="Script" path="res://scripts/world/manual_switch_lever.gd" id="69_xpl3v"]
 [ext_resource type="ArrayMesh" path="res://assets/models/world/props/switch_lever_base.res" id="70_oc7by"]
 [ext_resource type="ArrayMesh" path="res://assets/models/world/props/switch_lever_arm.res" id="71_ywuqy"]
-[ext_resource type="Script" path="res://scripts/world/traffic_officer_controller.gd" id="72_3c4y8"]
-[ext_resource type="Script" path="res://scripts/world/tram_spawn_point.gd" id="73_ugsny"]
 
 [sub_resource type="ConcavePolygonShape3D" id="ConcavePolygonShape3D_16muy"]
 data = PackedVector3Array(75.148, 3.8, -200.834, 85.811, 3.8, -210.161, 88.79208, 4.13, -204.95396, 75.148, 3.8, -200.834, 88.79208, 4.13, -204.95396, 78.12909, 4.13, -195.62697, 78.12909, 4.13, -195.62697, 88.79208, 4.13, -204.95396, 212.38335, 4.13, 10.921059, 78.12909, 4.13, -195.62697, 212.38335, 4.13, 10.921059, 200.33096, 4.13, 17.821213, 85.811, 3.8, -210.161, 94.863, 3.8, -218.45, 97.844086, 4.13, -213.24297, 85.811, 3.8, -210.161, 97.844086, 4.13, -213.24297, 88.79208, 4.13, -204.95396, 88.79208, 4.13, -204.95396, 97.844086, 4.13, -213.24297, 222.77486, 4.13, 4.9717865, 88.79208, 4.13, -204.95396, 222.77486, 4.13, 4.9717865, 212.38335, 4.13, 10.921059, 94.863, 3.8, -218.45, 103.915, 3.8, -226.739, 106.89609, 4.13, -221.53197, 94.863, 3.8, -218.45, 106.89609, 4.13, -221.53197, 97.844086, 4.13, -213.24297, 97.844086, 4.13, -213.24297, 106.89609, 4.13, -221.53197, 233.16638, 4.13, -0.9774933, 97.844086, 4.13, -213.24297, 233.16638, 4.13, -0.9774933, 222.77486, 4.13, 4.9717865, 103.915, 3.8, -226.739, 112.966, 3.8, -235.028, 115.94709, 4.13, -229.82097, 103.915, 3.8, -226.739, 115.94709, 4.13, -229.82097, 106.89609, 4.13, -221.53197, 106.89609, 4.13, -221.53197, 115.94709, 4.13, -229.82097, 243.55716, 4.13, -6.926346, 106.89609, 4.13, -221.53197, 243.55716, 4.13, -6.926346, 233.16638, 4.13, -0.9774933, 112.966, 3.8, -235.028, 122.018, 3.8, -243.317, 124.999084, 4.13, -238.10997, 112.966, 3.8, -235.028, 124.999084, 4.13, -238.10997, 115.94709, 4.13, -229.82097, 115.94709, 4.13, -229.82097, 124.999084, 4.13, -238.10997, 253.94867, 4.13, -12.875626, 115.94709, 4.13, -229.82097, 253.94867, 4.13, -12.875626, 243.55716, 4.13, -6.926346, 122.018, 3.8, -243.317, 131.07, 3.8, -251.605, 134.0511, 4.13, -246.39796, 122.018, 3.8, -243.317, 134.0511, 4.13, -246.39796, 124.999084, 4.13, -238.10997, 124.999084, 4.13, -238.10997, 134.0511, 4.13, -246.39796, 264.33978, 4.13, -18.824661, 124.999084, 4.13, -238.10997, 264.33978, 4.13, -18.824661, 253.94867, 4.13, -12.875626, 131.07, 3.8, -251.605, 139.657, 3.8, -259.63, 142.63809, 4.13, -254.42297, 131.07, 3.8, -251.605, 142.63809, 4.13, -254.42297, 134.0511, 4.13, -246.39796, 134.0511, 4.13, -246.39796, 142.63809, 4.13, -254.42297, 274.26724, 4.13, -24.50827, 134.0511, 4.13, -246.39796, 274.26724, 4.13, -24.50827, 264.33978, 4.13, -18.824661, 139.657, 3.8, -259.63, 148.244, 3.8, -267.654, 151.2251, 4.13, -262.44696, 139.657, 3.8, -259.63, 151.2251, 4.13, -262.44696, 142.63809, 4.13, -254.42297, 142.63809, 4.13, -254.42297, 151.2251, 4.13, -262.44696, 284.19427, 4.13, -30.191628, 142.63809, 4.13, -254.42297, 284.19427, 4.13, -30.191628, 274.26724, 4.13, -24.50827, 148.244, 3.8, -267.654, 150.76988, 3.8, -270.01456, 153.75098, 4.13, -264.80753, 148.244, 3.8, -267.654, 153.75098, 4.13, -264.80753, 151.2251, 4.13, -262.44696, 151.2251, 4.13, -262.44696, 153.75098, 4.13, -264.80753, 287.11447, 4.13, -31.863472, 151.2251, 4.13, -262.44696, 287.11447, 4.13, -31.863472, 284.19427, 4.13, -30.191628)
@@ -1104,20 +1100,8 @@ baked_transforms = Array[Transform3D]([Transform3D(0.66939664, 0, -0.7429052, 0,
 
 [node name="OperationsAndSpawns" type="Node3D" parent="." unique_id=763424114]
 
-[node name="TrackSwitch_SwQaedLoopWestBahri" type="Node3D" parent="OperationsAndSpawns" unique_id=1555583057]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 191.149, 4.2, -131.097)
-script = ExtResource("68_23fyr")
-switch_id = "sw_qaed_loop_west_bahri"
-osm_node_id = 6446573608
-straight_edge_id = "seg_01_raml_to_qaed_ibrahim__bahri_main_trunk"
-diverging_edge_id = "seg_01_raml_to_qaed_ibrahim__qaed_ibrahim_loop"
-metadata/junction_name = "El Qaed Ibrahim West Loop-to-Bahri Merge"
-
 [node name="ManualSwitchLever_SwQaedLoopWestBahri" type="Node3D" parent="OperationsAndSpawns" unique_id=1781828321]
 transform = Transform3D(-0.49688336, 0, 0.86781734, 0, 1, 0, -0.86781734, 0, -0.49688336, 191.149, 4.2, -133.547)
-script = ExtResource("69_xpl3v")
-switch_id = "sw_qaed_loop_west_bahri"
-target_switch_path = NodePath("../TrackSwitch_SwQaedLoopWestBahri")
 
 [node name="Base" type="MeshInstance3D" parent="OperationsAndSpawns/ManualSwitchLever_SwQaedLoopWestBahri" unique_id=1694278685]
 cast_shadow = 0
@@ -1130,20 +1114,8 @@ cast_shadow = 0
 visibility_range_end = 260.0
 mesh = ExtResource("71_ywuqy")
 
-[node name="TrackSwitch_SwQaedLoopWestQibly" type="Node3D" parent="OperationsAndSpawns" unique_id=1663171083]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 197.601, 4.2, -129.822)
-script = ExtResource("68_23fyr")
-switch_id = "sw_qaed_loop_west_qibly"
-osm_node_id = 6446573609
-straight_edge_id = "seg_01_raml_to_qaed_ibrahim__bahri_main_trunk"
-diverging_edge_id = "seg_01_raml_to_qaed_ibrahim__qaed_ibrahim_loop"
-metadata/junction_name = "El Qaed Ibrahim West Loop-to-Qibly Turnout"
-
 [node name="ManualSwitchLever_SwQaedLoopWestQibly" type="Node3D" parent="OperationsAndSpawns" unique_id=464403135]
 transform = Transform3D(-0.49688336, 0, 0.86781734, 0, 1, 0, -0.86781734, 0, -0.49688336, 198.235, 4.2, -127.455)
-script = ExtResource("69_xpl3v")
-switch_id = "sw_qaed_loop_west_qibly"
-target_switch_path = NodePath("../TrackSwitch_SwQaedLoopWestQibly")
 
 [node name="Base" type="MeshInstance3D" parent="OperationsAndSpawns/ManualSwitchLever_SwQaedLoopWestQibly" unique_id=2075452719]
 cast_shadow = 0
@@ -1156,20 +1128,8 @@ cast_shadow = 0
 visibility_range_end = 260.0
 mesh = ExtResource("71_ywuqy")
 
-[node name="TrackSwitch_SwQaedLoopEastEntry" type="Node3D" parent="OperationsAndSpawns" unique_id=1975869450]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 248.198, 4.2, -158.837)
-script = ExtResource("68_23fyr")
-switch_id = "sw_qaed_loop_east_entry"
-osm_node_id = 6446573597
-straight_edge_id = "seg_01_raml_to_qaed_ibrahim__bahri_main_trunk"
-diverging_edge_id = "seg_01_raml_to_qaed_ibrahim__qaed_ibrahim_loop"
-metadata/junction_name = "El Qaed Ibrahim East Turning Loop Entry"
-
 [node name="ManualSwitchLever_SwQaedLoopEastEntry" type="Node3D" parent="OperationsAndSpawns" unique_id=947283483]
 transform = Transform3D(-0.49688336, 0, 0.86781734, 0, 1, 0, -0.86781734, 0, -0.49688336, 247.563, 4.2, -161.204)
-script = ExtResource("69_xpl3v")
-switch_id = "sw_qaed_loop_east_entry"
-target_switch_path = NodePath("../TrackSwitch_SwQaedLoopEastEntry")
 
 [node name="Base" type="MeshInstance3D" parent="OperationsAndSpawns/ManualSwitchLever_SwQaedLoopEastEntry" unique_id=227784949]
 cast_shadow = 0
@@ -1181,19 +1141,3 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.22, 0)
 cast_shadow = 0
 visibility_range_end = 260.0
 mesh = ExtResource("71_ywuqy")
-
-[node name="TrafficOfficer_XingQaedIbrahimPlaza" type="Node3D" parent="OperationsAndSpawns" unique_id=2113116519]
-transform = Transform3D(-0.49688336, 0, 0.86781734, 0, 1, 0, -0.86781734, 0, -0.49688336, 172.079, 4.2, -126.786)
-script = ExtResource("72_3c4y8")
-crossing_id = "xing_qaed_ibrahim_plaza"
-crossing_name_en = "El Qaed Ibrahim West Plaza Crossing"
-crossing_name_ar = "تقاطع ميدان القائد إبراهيم"
-
-[node name="Spawn_SpawnQaedWestboundNpc" type="Marker3D" parent="OperationsAndSpawns" unique_id=301649185]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 280, 4.2, -172)
-script = ExtResource("73_ugsny")
-spawn_id = "spawn_qaed_westbound_npc"
-route_id = "raml_blue_return"
-edge_id = "seg_01_raml_to_qaed_ibrahim__qibly_main_trunk"
-start_offset_m = 120.0
-direction = -1

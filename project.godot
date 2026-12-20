@@ -17,10 +17,6 @@ config/features=PackedStringArray("4.8", "Forward Plus")
 run/max_fps=40
 config/icon="res://icon.svg"
 
-[autoload]
-
-TimeOfDayBus="*res://scripts/world/time_of_day_bus.gd"
-
 [layer_names]
 
 3d_physics/layer_1="WorldStatic"

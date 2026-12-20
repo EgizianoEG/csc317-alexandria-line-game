@@ -516,7 +516,7 @@ func _build_one_segment(seg_id: String, builders: Variant) -> bool:
 	_spawn_multimesh(props_grp, root, "ParkedTaxis", PROP_DIR + "parked_car_taxi.res", taxis, 180.0, false, false)
 	_spawn_multimesh(props_grp, root, "ParkedSedans", PROP_DIR + "parked_car_sedan.res", sedans, 180.0, false, false)
 
-	# Pass F: Domain Switches + ManualSwitchLevers + TrafficOfficerControllers + TramSpawnPoints
+	# Pass F: Static decorative switch lever props
 	var ops_grp := Node3D.new()
 	ops_grp.name = "OperationsAndSpawns"
 	_add_owned(root, ops_grp, root)
@@ -525,25 +525,12 @@ func _build_one_segment(seg_id: String, builders: Variant) -> bool:
 	var arm_mesh: Mesh = load(PROP_DIR + "switch_lever_arm.res") as Mesh
 	for sw_d: Dictionary in placements.get("switch_levers", []):
 		var sw_id: String = String(sw_d["switch_id"])
-		var ts := TrackSwitch.new()
-		ts.name = "TrackSwitch_" + _to_pascal_case(sw_id)
-		ts.switch_id = sw_id
-		ts.osm_node_id = int(sw_d.get("osm_node_id", 0))
-		ts.set_meta("junction_name", String(sw_d.get("junction_name", sw_id)))
-		ts.straight_edge_id = "%s__bahri_main_trunk" % seg_id
-		ts.diverging_edge_id = "%s__qaed_ibrahim_loop" % seg_id if seg_id == "seg_01_raml_to_qaed_ibrahim" else "%s__raml_stub_bay_2" % seg_id
-		var sp_arr: Array = sw_d["switch_pos_xyz"]
-		ts.position = Vector3(float(sp_arr[0]), float(sp_arr[1]), float(sp_arr[2]))
-		_add_owned(ops_grp, ts, root)
-
-		var lever := ManualSwitchLever.new()
+		var lever := Node3D.new()
 		lever.name = "ManualSwitchLever_" + _to_pascal_case(sw_id)
-		lever.switch_id = sw_id
 		var lp_arr: Array = sw_d["lever_pos_xyz"]
 		lever.position = Vector3(float(lp_arr[0]), float(lp_arr[1]), float(lp_arr[2]))
 		lever.rotation.y = float(sw_d.get("yaw_rad", 0.0))
 		_add_owned(ops_grp, lever, root)
-		lever.target_switch_path = NodePath("../" + ts.name)
 
 		var mi_base := MeshInstance3D.new()
 		mi_base.name = "Base"
@@ -561,32 +548,6 @@ func _build_one_segment(seg_id: String, builders: Variant) -> bool:
 		mi_arm.visibility_range_end = 260.0
 		mi_arm.visibility_range_fade_mode = GeometryInstance3D.VISIBILITY_RANGE_FADE_DISABLED
 		_add_owned(lever, mi_arm, root)
-
-	# Keep logical crossing controllers without kiosks or officer meshes.
-	for off_d: Dictionary in placements.get("traffic_officers", []):
-		var cid: String = String(off_d["crossing_id"])
-		var ctrl := TrafficOfficerController.new()
-		ctrl.name = "TrafficOfficer_" + _to_pascal_case(cid)
-		ctrl.crossing_id = cid
-		ctrl.crossing_name_en = String(off_d.get("name_en", cid))
-		ctrl.crossing_name_ar = String(off_d.get("name_ar", cid))
-		var op_arr: Array = off_d["officer_pos_xyz"]
-		ctrl.position = Vector3(float(op_arr[0]), float(op_arr[1]), float(op_arr[2]))
-		ctrl.rotation.y = float(off_d.get("yaw_rad", 0.0))
-		_add_owned(ops_grp, ctrl, root)
-
-	for sp_d: Dictionary in placements.get("spawn_points", []):
-		var sp := TramSpawnPoint.new()
-		sp.name = "Spawn_" + _to_pascal_case(String(sp_d["spawn_id"]))
-		sp.spawn_id = String(sp_d["spawn_id"])
-		sp.route_id = String(sp_d["route_id"])
-		sp.edge_id = String(sp_d["edge_id"])
-		sp.start_offset_m = float(sp_d["start_offset_m"])
-		sp.direction = int(sp_d["direction"])
-		sp.line_type = String(sp_d["line_type"])
-		var pos_arr: Array = sp_d["pos_xyz"]
-		sp.position = Vector3(float(pos_arr[0]), float(pos_arr[1]), float(pos_arr[2]))
-		_add_owned(ops_grp, sp, root)
 
 	var packed_seg := PackedScene.new()
 	var err: Error = packed_seg.pack(root)
@@ -614,7 +575,7 @@ func _build_alexandria_world_scene(seg_ids: Array[String]) -> void:
 	tgm.name = "TrackGraphManager"
 	_add_owned(world, tgm, world)
 
-	var streamer := CorridorStreamer.new()
+	var streamer := Node3D.new()
 	streamer.name = "CorridorStreamer"
 	_add_owned(world, streamer, world)
 
@@ -628,7 +589,6 @@ func _build_alexandria_world_scene(seg_ids: Array[String]) -> void:
 		inst.owner = world
 
 	tgm.search_root_path = NodePath("../CorridorStreamer")
-	streamer.track_graph_manager_path = NodePath("../TrackGraphManager")
 
 	var packed_world := PackedScene.new()
 	packed_world.pack(world)

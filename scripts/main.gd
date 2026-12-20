@@ -39,7 +39,6 @@ func _ready() -> void:
 	_graph = _world.get_node_or_null("TrackGraphManager") as TrackGraphManager
 	# Track paths must be indexed before the driver can measure curves or resolve switches.
 	_graph.rebuild_index()
-	TimeOfDayBus.apply_preset("day")
 
 	_setup_train()
 	hud = hud_scene.instantiate()

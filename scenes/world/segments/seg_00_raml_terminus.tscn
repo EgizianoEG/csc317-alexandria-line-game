@@ -101,12 +101,8 @@
 [ext_resource type="ArrayMesh" path="res://assets/models/world/props/rooftop_ac_unit.res" id="99_r8fc8"]
 [ext_resource type="ArrayMesh" path="res://assets/models/world/props/parked_car_taxi.res" id="100_odji7"]
 [ext_resource type="ArrayMesh" path="res://assets/models/world/props/parked_car_sedan.res" id="101_i78yn"]
-[ext_resource type="Script" path="res://scripts/world/track_switch.gd" id="102_j1oru"]
-[ext_resource type="Script" path="res://scripts/world/manual_switch_lever.gd" id="103_lin0s"]
 [ext_resource type="ArrayMesh" path="res://assets/models/world/props/switch_lever_base.res" id="104_na7vu"]
 [ext_resource type="ArrayMesh" path="res://assets/models/world/props/switch_lever_arm.res" id="105_76iv2"]
-[ext_resource type="Script" path="res://scripts/world/traffic_officer_controller.gd" id="106_lq0l8"]
-[ext_resource type="Script" path="res://scripts/world/tram_spawn_point.gd" id="107_e3ew4"]
 
 [sub_resource type="ConcavePolygonShape3D" id="ConcavePolygonShape3D_tn2t3"]
 data = PackedVector3Array(-348.683, 3.8, 35.022, -337.644, 3.8, 31.379, -334.66293, 4.13, 36.586025, -348.683, 3.8, 35.022, -334.66293, 4.13, 36.586025, -345.70193, 4.13, 40.229023, -345.70193, 4.13, 40.229023, -334.66293, 4.13, 36.586025, -210.6864, 4.13, 253.134, -345.70193, 4.13, 40.229023, -210.6864, 4.13, 253.134, -220.5711, 4.13, 258.79312, -337.644, 3.8, 31.379, -326.606, 3.8, 27.736, -323.6249, 4.13, 32.943024, -337.644, 3.8, 31.379, -323.6249, 4.13, 32.943024, -334.66293, 4.13, 36.586025, -334.66293, 4.13, 36.586025, -323.6249, 4.13, 32.943024, -200.80237, 4.13, 247.47528, -334.66293, 4.13, 36.586025, -200.80237, 4.13, 247.47528, -210.6864, 4.13, 253.134, -326.606, 3.8, 27.736, -315.567, 3.8, 24.093, -312.5859, 4.13, 29.300026, -326.606, 3.8, 27.736, -312.5859, 4.13, 29.300026, -323.6249, 4.13, 32.943024, -323.6249, 4.13, 32.943024, -312.5859, 4.13, 29.300026, -190.91763, 4.13, 241.81613, -323.6249, 4.13, 32.943024, -190.91763, 4.13, 241.81613, -200.80237, 4.13, 247.47528, -315.567, 3.8, 24.093, -312.927, 3.8, 23.538, -309.94592, 4.13, 28.745026, -315.567, 3.8, 24.093, -309.94592, 4.13, 28.745026, -312.5859, 4.13, 29.300026, -312.5859, 4.13, 29.300026, -309.94592, 4.13, 28.745026, -188.69006, 4.13, 240.5408, -312.5859, 4.13, 29.300026, -188.69006, 4.13, 240.5408, -190.91763, 4.13, 241.81613, -312.927, 3.8, 23.538, -310.326, 3.8, 23.339, -307.3449, 4.13, 28.546024, -312.927, 3.8, 23.538, -307.3449, 4.13, 28.546024, -309.94592, 4.13, 28.745026, -309.94592, 4.13, 28.745026, -307.3449, 4.13, 28.546024, -186.64532, 4.13, 239.37018, -309.94592, 4.13, 28.745026, -186.64532, 4.13, 239.37018, -188.69006, 4.13, 240.5408, -310.326, 3.8, 23.339, -307.505, 3.8, 23.505, -304.52393, 4.13, 28.712025, -310.326, 3.8, 23.339, -304.52393, 4.13, 28.712025, -307.3449, 4.13, 28.546024, -307.3449, 4.13, 28.546024, -304.52393, 4.13, 28.712025, -184.59229, 4.13, 238.1948, -307.3449, 4.13, 28.546024, -184.59229, 4.13, 238.1948, -186.64532, 4.13, 239.37018, -307.505, 3.8, 23.505, -304.531, 3.8, 24.126, -301.54993, 4.13, 29.333023, -307.505, 3.8, 23.505, -301.54993, 4.13, 29.333023, -304.52393, 4.13, 28.712025, -304.52393, 4.13, 28.712025, -301.54993, 4.13, 29.333023, -182.62024, 4.13, 237.06577, -304.52393, 4.13, 28.712025, -182.62024, 4.13, 237.06577, -184.59229, 4.13, 238.1948, -304.531, 3.8, 24.126, -301.443, 3.8, 24.315, -298.4619, 4.13, 29.522026, -304.531, 3.8, 24.126, -298.4619, 4.13, 29.522026, -301.54993, 4.13, 29.333023, -301.54993, 4.13, 29.333023, -298.4619, 4.13, 29.522026, -180.376, 4.13, 235.78091, -301.54993, 4.13, 29.333023, -180.376, 4.13, 235.78091, -182.62024, 4.13, 237.06577, -301.443, 3.8, 24.315, -298.432, 3.8, 24.06, -295.45093, 4.13, 29.267025, -301.443, 3.8, 24.315, -295.45093, 4.13, 29.267025, -298.4619, 4.13, 29.522026, -298.4619, 4.13, 29.522026, -295.45093, 4.13, 29.267025, -177.99835, 4.13, 234.41968, -298.4619, 4.13, 29.522026, -177.99835, 4.13, 234.41968, -180.376, 4.13, 235.78091, -298.432, 3.8, 24.06, -296.259, 3.8, 23.605, -293.27792, 4.13, 28.812023, -298.432, 3.8, 24.06, -293.27792, 4.13, 28.812023, -295.45093, 4.13, 29.267025, -295.45093, 4.13, 29.267025, -293.27792, 4.13, 28.812023, -176.16556, 4.13, 233.37036, -295.45093, 4.13, 29.267025, -176.16556, 4.13, 233.37036, -177.99835, 4.13, 234.41968, -296.259, 3.8, 23.605, -294.029, 3.8, 22.884, -291.0479, 4.13, 28.091026, -296.259, 3.8, 23.605, -291.0479, 4.13, 28.091026, -293.27792, 4.13, 28.812023, -293.27792, 4.13, 28.812023, -291.0479, 4.13, 28.091026, -174.17519, 4.13, 232.23087, -293.27792, 4.13, 28.812023, -174.17519, 4.13, 232.23087, -176.16556, 4.13, 233.37036, -294.029, 3.8, 22.884, -281.897, 3.8, 18.135, -278.91592, 4.13, 23.342026, -294.029, 3.8, 22.884, -278.91592, 4.13, 23.342026, -291.0479, 4.13, 28.091026, -291.0479, 4.13, 28.091026, -278.91592, 4.13, 23.342026, -162.9904, 4.13, 225.82742, -291.0479, 4.13, 28.091026, -162.9904, 4.13, 225.82742, -174.17519, 4.13, 232.23087, -281.897, 3.8, 18.135, -269.765, 3.8, 13.386, -266.78394, 4.13, 18.593025, -281.897, 3.8, 18.135, -266.78394, 4.13, 18.593025, -278.91592, 4.13, 23.342026, -278.91592, 4.13, 23.342026, -266.78394, 4.13, 18.593025, -151.8056, 4.13, 219.42398, -278.91592, 4.13, 23.342026, -151.8056, 4.13, 219.42398, -162.9904, 4.13, 225.82742, -269.765, 3.8, 13.386, -257.633, 3.8, 8.637, -254.6519, 4.13, 13.844025, -269.765, 3.8, 13.386, -254.6519, 4.13, 13.844025, -266.78394, 4.13, 18.593025, -266.78394, 4.13, 18.593025, -254.6519, 4.13, 13.844025, -140.62077, 4.13, 213.02051, -266.78394, 4.13, 18.593025, -140.62077, 4.13, 213.02051, -151.8056, 4.13, 219.42398, -257.633, 3.8, 8.637, -250.361, 3.8, 5.4893265, -247.3799, 4.13, 10.696351, -257.633, 3.8, 8.637, -247.3799, 4.13, 10.696351, -254.6519, 4.13, 13.844025, -254.6519, 4.13, 13.844025, -247.3799, 4.13, 10.696351, -133.7867, 4.13, 209.10791, -254.6519, 4.13, 13.844025, -133.7867, 4.13, 209.10791, -140.62077, 4.13, 213.02051)
@@ -1729,20 +1725,8 @@ baked_transforms = Array[Transform3D]([Transform3D(-0.3425255, 0, 0.93950856, 0,
 
 [node name="OperationsAndSpawns" type="Node3D" parent="." unique_id=912239184]
 
-[node name="TrackSwitch_SwRamlStubSouth" type="Node3D" parent="OperationsAndSpawns" unique_id=84908271]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 87.42301, 4.17, -66.88211)
-script = ExtResource("102_j1oru")
-switch_id = "sw_raml_stub_south"
-osm_node_id = 5810380947
-straight_edge_id = "seg_00_raml_terminus__bahri_main_trunk"
-diverging_edge_id = "seg_00_raml_terminus__raml_stub_bay_2"
-metadata/junction_name = "Mahatet El Raml South Stub Turnout"
-
 [node name="ManualSwitchLever_SwRamlStubSouth" type="Node3D" parent="OperationsAndSpawns" unique_id=346658837]
 transform = Transform3D(-0.49688336, 0, 0.86781734, 0, 1, 0, -0.86781734, 0, -0.49688336, 89.01321, 4.17, -64.95305)
-script = ExtResource("103_lin0s")
-switch_id = "sw_raml_stub_south"
-target_switch_path = NodePath("../TrackSwitch_SwRamlStubSouth")
 
 [node name="Base" type="MeshInstance3D" parent="OperationsAndSpawns/ManualSwitchLever_SwRamlStubSouth" unique_id=523851087]
 cast_shadow = 0
@@ -1755,20 +1739,8 @@ cast_shadow = 0
 visibility_range_end = 260.0
 mesh = ExtResource("105_76iv2")
 
-[node name="TrackSwitch_SwRamlThroatWest" type="Node3D" parent="OperationsAndSpawns" unique_id=1832143098]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 81.792206, 4.17, -67.42429)
-script = ExtResource("102_j1oru")
-switch_id = "sw_raml_throat_west"
-osm_node_id = 5149459857
-straight_edge_id = "seg_00_raml_terminus__bahri_main_trunk"
-diverging_edge_id = "seg_00_raml_terminus__raml_stub_bay_2"
-metadata/junction_name = "Mahatet El Raml West Throat Diamond/Turnout"
-
 [node name="ManualSwitchLever_SwRamlThroatWest" type="Node3D" parent="OperationsAndSpawns" unique_id=1594833339]
 transform = Transform3D(-0.49688336, 0, 0.86781734, 0, 1, 0, -0.86781734, 0, -0.49688336, 76.24999, 4.17, -72.5754)
-script = ExtResource("103_lin0s")
-switch_id = "sw_raml_throat_west"
-target_switch_path = NodePath("../TrackSwitch_SwRamlThroatWest")
 
 [node name="Base" type="MeshInstance3D" parent="OperationsAndSpawns/ManualSwitchLever_SwRamlThroatWest" unique_id=597339292]
 cast_shadow = 0
@@ -1781,20 +1753,8 @@ cast_shadow = 0
 visibility_range_end = 260.0
 mesh = ExtResource("105_76iv2")
 
-[node name="TrackSwitch_SwRamlThroatBahriEast" type="Node3D" parent="OperationsAndSpawns" unique_id=566220499]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 104.94094, 4.17, -86.50664)
-script = ExtResource("102_j1oru")
-switch_id = "sw_raml_throat_bahri_east"
-osm_node_id = 5810380937
-straight_edge_id = "seg_00_raml_terminus__bahri_main_trunk"
-diverging_edge_id = "seg_00_raml_terminus__raml_stub_bay_2"
-metadata/junction_name = "Mahatet El Raml East Bahri Mainline Junction"
-
 [node name="ManualSwitchLever_SwRamlThroatBahriEast" type="Node3D" parent="OperationsAndSpawns" unique_id=27374646]
 transform = Transform3D(-0.49688336, 0, 0.86781734, 0, 1, 0, -0.86781734, 0, -0.49688336, 104.894, 4.17, -89.707855)
-script = ExtResource("103_lin0s")
-switch_id = "sw_raml_throat_bahri_east"
-target_switch_path = NodePath("../TrackSwitch_SwRamlThroatBahriEast")
 
 [node name="Base" type="MeshInstance3D" parent="OperationsAndSpawns/ManualSwitchLever_SwRamlThroatBahriEast" unique_id=1266716641]
 cast_shadow = 0
@@ -1807,20 +1767,8 @@ cast_shadow = 0
 visibility_range_end = 260.0
 mesh = ExtResource("105_76iv2")
 
-[node name="TrackSwitch_SwRamlThroatQiblyEast" type="Node3D" parent="OperationsAndSpawns" unique_id=2072863292]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 107.48525, 4.17, -83.420135)
-script = ExtResource("102_j1oru")
-switch_id = "sw_raml_throat_qibly_east"
-osm_node_id = 1884999056
-straight_edge_id = "seg_00_raml_terminus__bahri_main_trunk"
-diverging_edge_id = "seg_00_raml_terminus__raml_stub_bay_2"
-metadata/junction_name = "Mahatet El Raml East Qibly Mainline Junction"
-
 [node name="ManualSwitchLever_SwRamlThroatQiblyEast" type="Node3D" parent="OperationsAndSpawns" unique_id=1014087677]
 transform = Transform3D(-0.49688336, 0, 0.86781734, 0, 1, 0, -0.86781734, 0, -0.49688336, 110.6187, 4.17, -82.76324)
-script = ExtResource("103_lin0s")
-switch_id = "sw_raml_throat_qibly_east"
-target_switch_path = NodePath("../TrackSwitch_SwRamlThroatQiblyEast")
 
 [node name="Base" type="MeshInstance3D" parent="OperationsAndSpawns/ManualSwitchLever_SwRamlThroatQiblyEast" unique_id=1376949170]
 cast_shadow = 0
@@ -1832,35 +1780,3 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.22, 0)
 cast_shadow = 0
 visibility_range_end = 260.0
 mesh = ExtResource("105_76iv2")
-
-[node name="TrafficOfficer_XingSafeyaZaghloul" type="Node3D" parent="OperationsAndSpawns" unique_id=1338307326]
-transform = Transform3D(-0.49688336, 0, 0.86781734, 0, 1, 0, -0.86781734, 0, -0.49688336, -62.924107, 4.17, 22.711376)
-script = ExtResource("106_lq0l8")
-crossing_id = "xing_safeya_zaghloul"
-crossing_name_en = "Safeya Zaghloul Street Crossing"
-crossing_name_ar = "تقاطع شارع صفية زغلول"
-
-[node name="Spawn_SpawnRamlBahriEastbound" type="Marker3D" parent="OperationsAndSpawns" unique_id=357007619]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 21.201, 4.2, -18.29)
-script = ExtResource("107_e3ew4")
-spawn_id = "spawn_raml_bahri_eastbound"
-route_id = "raml_blue_main"
-edge_id = "seg_00_raml_terminus__bahri_main_trunk"
-start_offset_m = 28.0
-
-[node name="Spawn_SpawnRamlQiblyBay2" type="Marker3D" parent="OperationsAndSpawns" unique_id=378920464]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 20, 4.2, -15)
-script = ExtResource("107_e3ew4")
-spawn_id = "spawn_raml_qibly_bay2"
-route_id = "raml_blue_bay2"
-edge_id = "seg_00_raml_terminus__raml_stub_bay_2"
-start_offset_m = 25.0
-
-[node name="Spawn_SpawnMadinaWestApproach" type="Marker3D" parent="OperationsAndSpawns" unique_id=135348116]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -200, 4.2, 130)
-script = ExtResource("107_e3ew4")
-spawn_id = "spawn_madina_west_approach"
-route_id = "madina_yellow_city"
-edge_id = "seg_00_raml_terminus__city_tram_west_qibly"
-start_offset_m = 40.0
-line_type = "MADINA"

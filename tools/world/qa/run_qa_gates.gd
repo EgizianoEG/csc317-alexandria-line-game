@@ -16,20 +16,6 @@ const SEGMENTS: Array[String] = [
 ]
 
 const EXPECTED_STATIONS: Array[String] = ["raml_station", "qaed_ibrahim", "azarita"]
-const EXPECTED_SWITCHES: Array[String] = [
-	"sw_raml_stub_south",
-	"sw_raml_throat_west",
-	"sw_raml_throat_bahri_east",
-	"sw_raml_throat_qibly_east",
-	"sw_qaed_loop_west_bahri",
-	"sw_qaed_loop_west_qibly",
-	"sw_qaed_loop_east_entry",
-]
-const EXPECTED_OFFICERS: Array[String] = [
-	"xing_safeya_zaghloul",
-	"xing_qaed_ibrahim_plaza",
-	"xing_champollion",
-]
 
 
 func _init() -> void:
@@ -102,13 +88,9 @@ func _run_all_gates() -> void:
 		float(gate2["max_pos_delta_mm"]),
 		float(gate2["max_angle_delta_deg"]),
 	])
-	print("  Gate 3 contract: %s (stations=%d/3, switches=%d/7, levers=%d/7, officers=%d/3, spawns=%d)" % [
+	print("  Gate 3 contract: %s (stations=%d/3)" % [
 		"PASS" if gate3["pass"] else "FAIL",
 		int(gate3["stations_resolved"]),
-		int(gate3["switches_resolved"]),
-		int(gate3["levers_resolved"]),
-		int(gate3["officers_resolved"]),
-		int(gate3["spawn_points_count"]),
 	])
 	print("  Gate 4 static: %s (dir_lights=%d, shadowed_local=%d, max_lights_aabb=%d, line_meshes=%d)" % [
 		"PASS" if gate4["pass"] else "FAIL",
@@ -384,30 +366,6 @@ func _verify_gate3_contract(world: Node, tgm: TrackGraphManager) -> Dictionary:
 		else:
 			errors.append("Missing StationZone: %s" % sid)
 
-	var sw_ok: int = 0
-	var lv_ok: int = 0
-	for sw_id: String in EXPECTED_SWITCHES:
-		if tgm.get_switch(sw_id) != null:
-			sw_ok += 1
-		else:
-			errors.append("Missing TrackSwitch: %s" % sw_id)
-		var lever: ManualSwitchLever = tgm.get_switch_lever(sw_id)
-		if lever != null:
-			lv_ok += 1
-		else:
-			errors.append("Missing ManualSwitchLever: %s" % sw_id)
-
-	var off_ok: int = 0
-	for cid: String in EXPECTED_OFFICERS:
-		if tgm.get_traffic_officer(cid) != null:
-			off_ok += 1
-		else:
-			errors.append("Missing TrafficOfficerController: %s" % cid)
-
-	var spawns: Array[TramSpawnPoint] = tgm.get_spawn_points()
-	if spawns.is_empty():
-		errors.append("No TramSpawnPoints resolved")
-
 	# Verify CameraBlocker is excluded from thin wires/props
 	var bad_cam_blockers: int = 0
 	var nodes_to_check: Array[Node] = [world]
@@ -426,10 +384,6 @@ func _verify_gate3_contract(world: Node, tgm: TrackGraphManager) -> Dictionary:
 		"pass": errors.is_empty(),
 		"errors": errors,
 		"stations_resolved": st_ok,
-		"switches_resolved": sw_ok,
-		"levers_resolved": lv_ok,
-		"officers_resolved": off_ok,
-		"spawn_points_count": spawns.size(),
 		"bad_camera_blockers": bad_cam_blockers,
 	}
 
