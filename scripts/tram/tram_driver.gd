@@ -105,7 +105,7 @@ func point(at: float) -> Vector3:
 	return rails[2].to_global(rails[2].curve.sample_baked(rails[2].curve.get_baked_length()))
 
 
-## Place each rigid car between its two bogies and steer each bogie along its local tangent.
+## Place each rigid car between its two bogies with both bogies aligned to the body.
 func _pose() -> void:
 	for i in cars.size():
 		# Each car follows the same path, one car spacing behind the previous one.
@@ -122,13 +122,6 @@ func _pose() -> void:
 		heading.y = 0
 		cars[i].global_transform = Transform3D(Basis.looking_at(heading.normalized()), center)
 
-		_place_bogie(cars[i].get_node("BlueRamlTram/Bogie0"), front, front_distance)
-		_place_bogie(cars[i].get_node("BlueRamlTram/Bogie1"), rear, rear_distance)
-
-
-## The track tangent at each wheel assembly can differ from the car's overall heading.
-func _place_bogie(bogie: Node3D, position_on_rail: Vector3, distance: float) -> void:
-	var tangent := point(distance + .5) - point(distance - .5)
-	tangent.y = 0
-	bogie.global_position = position_on_rail
-	bogie.look_at(position_on_rail + tangent)
+		# Keep wheel height on the rails. Both bogies inherit the car rotation.
+		cars[i].get_node("BlueRamlTram/Bogie0").global_position = front
+		cars[i].get_node("BlueRamlTram/Bogie1").global_position = rear

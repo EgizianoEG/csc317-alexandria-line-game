@@ -74,10 +74,10 @@ func _setup_train() -> void:
 	CrossoverMesh.build(_graph, driver)
 
 
-## Bind the active car panels and let the door controller handle animation.
+## Bind the active car panels and let the door controller switch panel visibility.
 func _setup_doors() -> void:
 	doors = Doors.new()
-	doors.name = "FoldingDoors"
+	doors.name = "PassengerDoors"
 	doors.tram = driver
 	_rig.add_child(doors)
 	for mount in driver.cars:
@@ -168,7 +168,6 @@ func _start_trip() -> void:
 
 ## Show the next boarding target and the one switch choice.
 func _process(_delta: float) -> void:
-	driver.traction_enabled = not doors.is_open()
 	if rules.finished:
 		return
 	var next := rules.next_stop

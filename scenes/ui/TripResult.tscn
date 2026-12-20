@@ -29,11 +29,11 @@ theme_override_font_sizes/font_size = 40
 text = "YOU WIN"
 horizontal_alignment = 1
 
-[node name="ScoreSummary" type="Label" parent="ResultCenter/ResultPanel" unique_id=1722177254]
+[node name="TripSummary" type="Label" parent="ResultCenter/ResultPanel" unique_id=1722177254]
 layout_mode = 2
 theme_override_font_sizes/font_size = 20
 text = "{reason}
-Stations served   {score} / 3"
+Stations served   {served} / 3"
 horizontal_alignment = 1
 
 [node name="PlayAgain" type="Button" parent="ResultCenter/ResultPanel" unique_id=1234332206]

@@ -12,7 +12,7 @@ var msg_time := 0.0
 ## Cache the authored label formats before clearing editor preview text.
 func _ready():
 	label = $SpeedAndRoute
-	stats = $ScoreAndTime
+	stats = $StationsServed
 	msg = $Notification
 	status_format = label.text
 	msg.text = ""

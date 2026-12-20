@@ -34,7 +34,7 @@ func run() -> void:
 		"TramDriver",
 		"DrivingHUD/SpeedAndRoute",
 		"DepartureMenu/DeparturePanel/Choices/StartDriving",
-		"FrontCar/FoldingDoors",
+		"FrontCar/PassengerDoors",
 		"AlexandriaWorld/TrackGraphManager/TramCrossovers"
 	]:
 		if not current_scene.has_node(path):

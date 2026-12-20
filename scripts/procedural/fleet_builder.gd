@@ -2,33 +2,27 @@ extends RefCounted
 ## Assemble the one playable train.
 
 
-## Attach saved or generated cars to the three mounts the driver positions along the rails.
+## Attach saved cars to the three mounts the driver positions along the rails.
 static func assemble(
-	parent: Node3D, driver: TramDriver, rig: Node3D, scene: PackedScene = null
+	parent: Node3D, driver: TramDriver, rig: Node3D, scene: PackedScene
 ) -> void:
-	var consist := scene.instantiate() if scene else null
+	var consist := scene.instantiate()
 	for i in 3:
 		var mount := rig if i == 0 else Node3D.new()
 		if i > 0:
 			mount.name = "MiddleCar" if i == 1 else "RearCar"
 			parent.add_child(mount)
-		var car: Node3D
-		if consist:
-			car = consist.get_node(["FrontCar", "MiddleCar", "RearCar"][i])
-			# Detach the scene ownership link before freeing the temporary assembly root.
-			car.owner = null
-			consist.remove_child(car)
-			# The rig already handles the separation shown in the editor preview.
-			car.position.z -= i * TramDriver.PITCH
-			_batch_editor_meshes(car)
-		else:
-			car = preload("res://scripts/procedural/blue_car.gd").new()
-			car.build(i)
+		var car := consist.get_node(["FrontCar", "MiddleCar", "RearCar"][i])
+		# Detach the scene ownership link before freeing the temporary assembly root.
+		car.owner = null
+		consist.remove_child(car)
+		# The rig already handles the separation shown in the editor preview.
+		car.position.z -= i * TramDriver.PITCH
+		_batch_editor_meshes(car)
 		car.name = "BlueRamlTram"
 		mount.add_child(car)
 		driver.cars.append(mount)
-	if consist:
-		consist.free()
+	consist.free()
 
 
 ## Convert eligible static parts to instances in their parent's coordinates during play.

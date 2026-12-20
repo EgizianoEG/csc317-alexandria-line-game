@@ -17,7 +17,7 @@ text = "{speed} km/h    {fps} FPS
 {route}
 W/S drive   O doors   C camera   Space stop"
 
-[node name="ScoreAndTime" type="Label" parent="." unique_id=1306559654]
+[node name="StationsServed" type="Label" parent="." unique_id=1306559654]
 anchors_preset = 1
 anchor_left = 1.0
 anchor_right = 1.0

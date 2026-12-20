@@ -1,7 +1,7 @@
 extends SceneTree
 ## Generate editable defaults. Never overwrite the authored scenes.
 
-const CarBuilder = preload("res://scripts/procedural/blue_car.gd")
+const CarBuilder = preload("res://tools/blue_car.gd")
 const OUTPUT = "res://generated_defaults/"
 const CARS = ["FrontCar", "MiddleCar", "RearCar"]
 

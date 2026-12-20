@@ -29,8 +29,12 @@ func setup(tram: TramDriver, doors: Doors) -> void:
 	door_stop = _player("DoorStop", -11)
 	bell = _player("Bell", -10)
 	bell.stream = BELL
-	doors.motion_started.connect(_move_doors)
-	doors.motion_finished.connect(_seat_doors)
+	# Let the final boarding sound finish even when the result screen pauses play.
+	door_air.process_mode = Node.PROCESS_MODE_ALWAYS
+	door_stop.process_mode = Node.PROCESS_MODE_ALWAYS
+	doors.opened.connect(_move_doors.bind(true))
+	doors.closed.connect(_move_doors.bind(false))
+	door_air.finished.connect(_seat_doors)
 
 
 ## Create a non-spatial player for sounds mixed directly into the driver's audio.
@@ -64,10 +68,9 @@ func _move_doors(opening: bool) -> void:
 	door_air.play()
 
 
-## Stop the actuator at either endpoint and play the latch only after full closure.
-func _seat_doors(opened: bool) -> void:
-	door_air.stop()
-	if opened:
+## Play the latch after the closing recording finishes.
+func _seat_doors() -> void:
+	if door_air.stream != CLOSE:
 		return
 	door_stop.stream = LATCH
 	door_stop.play()

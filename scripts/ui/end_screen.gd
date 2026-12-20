@@ -7,7 +7,7 @@ extends CanvasLayer
 
 
 ## Pause play and configure the overlay for a win or missed platform.
-func show_result(won: bool, reason: String, score: int) -> void:
+func show_result(won: bool, reason: String, served: int) -> void:
 	get_tree().paused = true
 	Input.mouse_mode = Input.MOUSE_MODE_VISIBLE
 	var panel := $ResultCenter/ResultPanel
@@ -15,8 +15,8 @@ func show_result(won: bool, reason: String, score: int) -> void:
 	if not won:
 		title.text = loss_title
 		title.add_theme_color_override("font_color", loss_color)
-	var info := panel.get_node("ScoreSummary") as Label
-	info.text = info.text.format({"reason": reason, "score": score})
+	var info := panel.get_node("TripSummary") as Label
+	info.text = info.text.format({"reason": reason, "served": served})
 	var restart := panel.get_node("PlayAgain") as Button
 	restart.pressed.connect(_on_restart)
 	restart.grab_focus()
