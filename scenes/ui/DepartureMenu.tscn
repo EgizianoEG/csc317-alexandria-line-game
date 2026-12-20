@@ -102,61 +102,10 @@ text = "Raml   -   Qaed Ibrahim   -   Azarita"
 layout_mode = 2
 theme_override_colors/font_color = Color(0.8627451, 0.90588236, 0.93333334, 1)
 theme_override_font_sizes/font_size = 14
-text = "W / S    Drive and brake      O    Doors
-Q / E    Toggle turn             R    Change cab
-C           Camera                    Mouse    Look"
-
-[node name="DepartureRails" type="HBoxContainer" parent="DeparturePanel/Choices" unique_id=844852117]
-layout_mode = 2
-
-[node name="Bay1" type="Button" parent="DeparturePanel/Choices/DepartureRails" unique_id=87193578]
-custom_minimum_size = Vector2(0, 54)
-layout_mode = 2
-size_flags_horizontal = 3
-theme_override_colors/font_pressed_color = Color(0.03137255, 0.11372549, 0.20784314, 1)
-theme_override_colors/font_hover_pressed_color = Color(0.03137255, 0.11372549, 0.20784314, 1)
-theme_override_font_sizes/font_size = 14
-theme_override_styles/normal = SubResource("StyleBoxFlat_ifjp4")
-theme_override_styles/pressed = SubResource("StyleBoxFlat_kerd8")
-theme_override_styles/hover = SubResource("StyleBoxFlat_17t4k")
-theme_override_styles/hover_pressed = SubResource("StyleBoxFlat_sr7n4")
-toggle_mode = true
-button_pressed = true
-button_group = SubResource("ButtonGroup_1v05q")
-text = "Rail 1
-Tram 174"
-
-[node name="Bay2" type="Button" parent="DeparturePanel/Choices/DepartureRails" unique_id=1000554480]
-custom_minimum_size = Vector2(0, 54)
-layout_mode = 2
-size_flags_horizontal = 3
-theme_override_colors/font_pressed_color = Color(0.03137255, 0.11372549, 0.20784314, 1)
-theme_override_colors/font_hover_pressed_color = Color(0.03137255, 0.11372549, 0.20784314, 1)
-theme_override_font_sizes/font_size = 14
-theme_override_styles/normal = SubResource("StyleBoxFlat_vhlw3")
-theme_override_styles/pressed = SubResource("StyleBoxFlat_r5ypf")
-theme_override_styles/hover = SubResource("StyleBoxFlat_dft0q")
-theme_override_styles/hover_pressed = SubResource("StyleBoxFlat_d8cta")
-toggle_mode = true
-button_group = SubResource("ButtonGroup_1v05q")
-text = "Rail 2
-Tram 180"
-
-[node name="Bay3" type="Button" parent="DeparturePanel/Choices/DepartureRails" unique_id=369581638]
-custom_minimum_size = Vector2(0, 54)
-layout_mode = 2
-size_flags_horizontal = 3
-theme_override_colors/font_pressed_color = Color(0.03137255, 0.11372549, 0.20784314, 1)
-theme_override_colors/font_hover_pressed_color = Color(0.03137255, 0.11372549, 0.20784314, 1)
-theme_override_font_sizes/font_size = 14
-theme_override_styles/normal = SubResource("StyleBoxFlat_ohqme")
-theme_override_styles/pressed = SubResource("StyleBoxFlat_qjlqr")
-theme_override_styles/hover = SubResource("StyleBoxFlat_yljbq")
-theme_override_styles/hover_pressed = SubResource("StyleBoxFlat_oilu0")
-toggle_mode = true
-button_group = SubResource("ButtonGroup_1v05q")
-text = "Rail 3
-Tram 183"
+text = "Stop and open doors at all three stations.
+W / S   Drive and brake     Space   Stop     O   Doors
+C   Camera     Mouse   Look     B   Bell
+Azarita only     Q   Straight to Bahri     E   Right to Qibly"
 
 [node name="StartDriving" type="Button" parent="DeparturePanel/Choices" unique_id=1027050588]
 custom_minimum_size = Vector2(0, 40)

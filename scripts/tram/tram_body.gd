@@ -12,7 +12,7 @@ var tram_spec: TramSpec
 ## Advertise the train on physics layer 2 and provide its full length for platform alignment.
 func _init():
 	collision_layer = 2  # layer 2 = TramBody
-	# The station area scans for this body. RailNetwork handles buffers and parked trains.
+	# The station area scans for this body.
 	collision_mask = 0  # it does not need to collide with anything
 	tram_spec = TramSpec.new()
 	tram_spec.car_lengths_m = PackedFloat32Array([TRAM_LENGTH_M])

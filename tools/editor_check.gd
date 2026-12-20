@@ -33,7 +33,7 @@ func run() -> void:
 		"RearCar/BlueRamlTram",
 		"TramDriver",
 		"DrivingHUD/SpeedAndRoute",
-		"DepartureMenu/DeparturePanel/Choices/DepartureRails/Bay3",
+		"DepartureMenu/DeparturePanel/Choices/StartDriving",
 		"FrontCar/FoldingDoors",
 		"AlexandriaWorld/TrackGraphManager/TramCrossovers"
 	]:

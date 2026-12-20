@@ -32,13 +32,7 @@ try {
     if ($Suite -ne "Editor") {
         $tests = [ordered]@{
             station = "Inspected azarita_bahri"
-            preview = "Compact preview .* 0 failures"
-            network = "Network checks: 0 failures"
-            turnout = "Turnout checks: 0 failures"
-            editable = "Editable scene failures 0"
-            departure = "Departure failures 0"
-            audio = "Tram audio failures 0"
-            free_drive = "Free drive failures 0"
+            demo = "Demo checks passed"
         }
         foreach ($test in $tests.Keys) {
             Invoke-GodotCheck $test @("--script","res://tools/east/${test}_check.gd","--quit-after","600") $tests[$test]

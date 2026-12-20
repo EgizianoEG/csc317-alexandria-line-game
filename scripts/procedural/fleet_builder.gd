@@ -1,5 +1,5 @@
 extends RefCounted
-## Build the interactive consist and two lightweight parked copies.
+## Assemble the one playable train.
 
 
 ## Attach saved or generated cars to the three mounts the driver positions along the rails.
@@ -65,66 +65,3 @@ static func _batch_editor_meshes(car: Node3D) -> void:
 		batch.layers = key[3]
 		batch.name = "PaintBatch"
 		key[0].add_child(batch, true)
-
-
-## Copy the train onto the two unselected rails and register their front couplers as obstacles.
-static func park(parent: Node3D, driver: TramDriver) -> void:
-	for bay in [2, 3]:
-		var track := driver.graph.get_edge("seg_00_raml_terminus__raml_stub_bay_%d" % bay) as Path3D
-		var train := Node3D.new()
-		train.name = "ParkedBay%d" % bay
-		parent.add_child(train)
-		for i in 3:
-			var car := driver.cars[i].get_node("BlueRamlTram").duplicate(0) as Node3D
-			car.name = ["FrontCar", "MiddleCar", "RearCar"][i]
-			train.add_child(car)
-			var d := TramDriver.START - i * TramDriver.PITCH
-			if i == 0:
-				driver.network.occupied["bay%d" % bay] = d + driver.network.COUPLER
-			var a := track.to_global(track.curve.sample_baked(d + 4.6))
-			var b := track.to_global(track.curve.sample_baked(d - 4.6))
-			car.global_transform = (
-				Transform3D(Basis.looking_at((a - b).normalized()), (a + b) / 2)
-				* Transform3D(car.basis, Vector3.ZERO)
-			)
-			for j in 2:
-				var bogie := car.get_node("Bogie%d" % j) as Node3D
-				bogie.global_position = a if j == 0 else b
-			_batch_parked_panels(car)
-			for item in car.get_children():
-				if item is Label3D and item.text.is_valid_int():
-					item.text = str(174 + bay * 3 + i)
-				if item is GeometryInstance3D:
-					item.visibility_range_end = 240
-
-
-## Combine stationary panels in car space because parked doors never animate.
-static func _batch_parked_panels(car: Node3D) -> void:
-	var groups := {}
-	for node in car.find_children("*", "MultiMeshInstance3D", true, false):
-		var mm: MultiMesh = node.multimesh
-		if not mm or not mm.mesh is BoxMesh or not node.is_visible_in_tree():
-			continue
-		var key := [mm.mesh, node.cast_shadow, node.layers]
-		if not groups.has(key):
-			groups[key] = [mm.mesh, []]
-		# Inverse car transform times child world transform maps each panel into car-local
-		# coordinates.
-		var relative: Transform3D = car.global_transform.affine_inverse() * node.global_transform
-		for i in mm.instance_count:
-			groups[key][1].append(relative * mm.get_instance_transform(i))
-		node.free()
-	for key in groups:
-		var group: Array = groups[key]
-		var batch := MultiMeshInstance3D.new()
-		batch.cast_shadow = key[1]
-		batch.layers = key[2]
-		batch.name = "PanelBatch%d" % car.get_child_count()
-		var mm := MultiMesh.new()
-		mm.transform_format = MultiMesh.TRANSFORM_3D
-		mm.mesh = group[0]
-		mm.instance_count = group[1].size()
-		for i in mm.instance_count:
-			mm.set_instance_transform(i, group[1][i])
-		batch.multimesh = mm
-		car.add_child(batch)

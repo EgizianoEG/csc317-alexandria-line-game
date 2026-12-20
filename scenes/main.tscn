@@ -34,7 +34,3 @@ margin = 0.35
 [node name="ChaseCamera" type="Camera3D" parent="FrontCar/ChasePivot/ChaseSpringArm"]
 fov = 65.0
 far = 1400.0
-
-[node name="OrbitCamera" type="Camera3D" parent="FrontCar"]
-fov = 60.0
-far = 1600.0

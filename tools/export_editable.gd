@@ -2,7 +2,6 @@ extends SceneTree
 ## Generate editable defaults. Never overwrite the authored scenes.
 
 const CarBuilder = preload("res://scripts/procedural/blue_car.gd")
-const UI = preload("res://scripts/procedural/ui_builder.gd")
 const OUTPUT = "res://generated_defaults/"
 const CARS = ["FrontCar", "MiddleCar", "RearCar"]
 
@@ -12,13 +11,13 @@ func _initialize() -> void:
 	run.call_deferred()
 
 
-## Generate car and UI defaults in a separate folder to protect authored scenes.
+## Generate car defaults in a separate folder to protect authored scenes.
 func run() -> void:
 	if DirAccess.dir_exists_absolute(OUTPUT):
 		push_error("Move the previous generated_defaults folder before regenerating.")
 		quit(1)
 		return
-	for folder in ["tram", "ui"]:
+	for folder in ["tram"]:
 		if DirAccess.make_dir_recursive_absolute(OUTPUT + folder) != OK:
 			quit(1)
 			return
@@ -45,22 +44,7 @@ func run() -> void:
 				piece.position -= pivot
 		if not save_scene(car, "tram/" + CARS[index]):
 			return
-	var menu := preload("res://scripts/ui/departure_menu.gd").new()
-	menu.name = "DepartureMenu"
-	UI.menu(menu, menu.fleet)
-	if not save_scene(menu, "ui/DepartureMenu"):
-		return
-	var hud := HudLayer.new()
-	hud.name = "DrivingHUD"
-	UI.hud(hud)
-	if not save_scene(hud, "ui/DrivingHUD"):
-		return
-	var result := EndScreen.new()
-	result.name = "TripResult"
-	UI.result(result)
-	if save_scene(result, "ui/TripResult"):
-		print("Generated editable scenes under ", OUTPUT)
-		quit()
+	quit()
 
 
 ## Give every descendant an owner so PackedScene includes it when saving.
