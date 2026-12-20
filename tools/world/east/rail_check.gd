@@ -1,6 +1,6 @@
 extends SceneTree
 ## Headless checks of the authored rail surfaces, not only compiler metadata.
-## godot --headless --path . --script res://scripts/world/east/rail_check.gd
+## godot --headless --path . --script res://tools/world/east/rail_check.gd
 
 var _failures := 0
 var _sections := 0

@@ -103,10 +103,10 @@ Your mission is to generate a **geographically accurate, blueprint-compliant, hi
 ### A. Strict 5-Layer Separation of Concerns
 Every file must belong to exactly one architectural layer (no mixing offline compilers, simulation math, and rendering/UI in the same script):
 1. **Data Layer (`assets/map_data/blueprints/*.json`, `scripts/data/*.gd`):** Immutable engineering standards, route manifests, landmarks, and typed `Resource` definitions. Zero scene-tree or rendering logic.
-2. **Offline Compiler / Generator Layer (`tools/map_compiler/*.py`, `scripts/world/gen/*.gd`):** Runs ONLY at build/compile time to emit `.geo.json`, `.placements.json`, and baked `.tscn` segments. Never loaded during gameplay.
+2. **Offline Compiler / Generator Layer (`tools/map_compiler/*.py`, `tools/world/gen/*.gd`):** Runs ONLY at build/compile time to emit `.geo.json`, `.placements.json`, and baked `.tscn` segments. Never loaded during gameplay.
 3. **Domain / Simulation Layer (`scripts/world/track_graph_manager.gd`, `scripts/world/manual_switch_lever.gd`, `scripts/world/traffic_officer_controller.gd`, `scripts/world/time_of_day_bus.gd`, `scripts/tram/`, `scripts/ui/timetable_manager.gd`):** Pure state machines, track-graph queries, speed limits, manual switch-lever interlocking, traffic-officer road-yield logic, and scoring math. Communicates upward exclusively via typed signals.
 4. **Presentation / View Layer (`scenes/world/`, `scenes/tram/`, `scenes/ui/`, `shaders/`):** Meshes, materials, animations, audio, and cameras. Subscribes to domain signals; never mutates simulation state directly.
-5. **QA / Verification Layer (`scripts/world/qa/*.gd`):** Headless automated gates and visual audit runners; zero runtime dependency.
+5. **QA / Verification Layer (`tools/world/qa/*.gd`):** Headless automated gates and visual audit runners; zero runtime dependency.
 
 ### B. Physics Collision Layers & Camera/Gameplay Readiness (`project.godot` `[layer_names/3d_physics]`)
 Every generated segment MUST emit proper `StaticBody3D` / `CollisionShape3D` and `Area3D` nodes on standardized physics layers so **Driver Cab**, **Chase (`SpringArm3D`)**, **Orbit**, **NPC Traffic**, and **Pedestrians** work out of the box without clipping:
@@ -176,7 +176,7 @@ Spawn specialist subagents using **explicit parallel batches** wherever file own
 - **Owns:** `scripts/world/*.gd`, `scenes/world/segments/*.tscn`, `scenes/world/alexandria_world.tscn`, `scenes/main.tscn` (world mount only)
 - **Tasks:**
   1. Implement `TrackGraphManager`, `TrackSwitch`, `ManualSwitchLever` (interactable by driver or switchman NPC, animating both lever arm and rail point blades), `StationZone`, `TrafficOfficerController` (coordinates road-car stop-bars and hand gestures while leaving tram movement to driver discretion), `EnvironmentRig`, `CorridorStreamer`, and `TimeOfDayBus` (register autoload + shader globals in `project.godot`).
-  2. Run Godot headless builder (`H:\Tools\Godot_v4.8-stable_win64_console.exe --headless --script res://scripts/world/gen/build_segment.gd -- --segment <seg_id>`) executing Passes **A → F** per `TARGET_SEGMENT`:
+  2. Run Godot headless builder (`H:\Tools\Godot_v4.8-stable_win64_console.exe --headless --script res://tools/world/gen/build_segment.gd -- --segment <seg_id>`) executing Passes **A → F** per `TARGET_SEGMENT`:
      - Dual-key suppress OSM buildings matching `landmarks.json`.
      - Batch terrain, roads, rails, wires, and 3D-detailed buildings (with balconies/cornices/colonnades) into `80–120 m` `ArrayMesh` chunks (`<= 4` materials/chunk).
      - Populate per-segment `MultiMeshInstance3D` containers with explicit `custom_aabb` and `VISIBILITY_RANGE_FADE_DISABLED` + hysteresis margins.
@@ -186,7 +186,7 @@ Spawn specialist subagents using **explicit parallel batches** wherever file own
 - **Exit Gate:** Headless scene load reports `0` errors/warnings; all stations (`raml_station`, `qaed_ibrahim`, `azarita`), 7 switches with manual levers, and traffic-officer crossing controllers resolve via `TrackGraphManager`.
 
 ### Phase 4 — Automated 5-Gate QA Verifier Agent (Self-Healing Loop)
-- **Owns:** `scripts/world/qa/*.gd`, `assets/map_data/qa/qa_report_<seg_id>.json`, `assets/map_data/qa/screenshots/*.png`
+- **Owns:** `tools/world/qa/*.gd`, `assets/map_data/qa/qa_report_<seg_id>.json`, `assets/map_data/qa/screenshots/*.png`
 - **Tasks:**
   1. Run via `H:\Tools\Godot_v4.8-stable_win64_console.exe`:
      - **Gate 1:** `0.5 m` dynamic clearance sweep (`>= 1.80 m` solid, `>= 1.95 m` poles, `>= 2.20 m` buildings, wire `[5.50, 6.00 m]`).

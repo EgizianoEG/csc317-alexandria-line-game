@@ -20,10 +20,10 @@ This document records the complete end-to-end (E2E) world-generation pipeline ex
 ### 1.2 5-Layer Separation of Concerns
 
 1. **Data Layer (`assets/map_data/blueprints/*.json`, `scripts/data/*.gd`, `assets/map_data/specs/*.tres`):** Immutable engineering standards, route manifests, hero landmark definitions, `TramSpec`, `StationData`, `SegmentMetadata`.
-2. **Offline Compiler / Generator Layer (`tools/map_compiler/*.py`, `scripts/world/gen/*.gd`):** Runs only at build/compile time to fetch OSM, compile `.geo.json` / `.placements.json` / `.adjustments.json`, build textures/props/landmarks, and bake chunked `.res` + `.tscn` segments.
+2. **Offline Compiler / Generator Layer (`tools/map_compiler/*.py`, `tools/world/gen/*.gd`):** Runs only at build/compile time to fetch OSM, compile `.geo.json` / `.placements.json` / `.adjustments.json`, build textures/props/landmarks, and bake chunked `.res` + `.tscn` segments.
 3. **Domain / Simulation Layer (`scripts/world/*.gd`):** `TimeOfDayBus` (autoload), `EnvironmentRig`, `TrackGraphManager`, `TrackSwitch`, `ManualSwitchLever`, `TrafficOfficerController`, `StationZone`, `TramSpawnPoint`, `CorridorStreamer`, and `BakedMultiMeshInstance`.
 4. **Presentation / View Layer (`scenes/world/`, `shaders/`, `assets/textures/world/`, `assets/models/world/`):** Chunked `ArrayMesh`es (`<= 4` materials/chunk), `gl_compatibility` shaders, hero landmark scenes, and `MultiMesh` props.
-5. **QA / Verification Layer (`scripts/world/qa/*.gd`):** Headless clearance/seam/contract/static-budget gates and live OpenGL 3.3 multi-camera rendering verification.
+5. **QA / Verification Layer (`tools/world/qa/*.gd`):** Headless clearance/seam/contract/static-budget gates and live OpenGL 3.3 multi-camera rendering verification.
 
 ### 1.3 Physics Layers (`project.godot` `[layer_names/3d_physics]`)
 
@@ -124,8 +124,8 @@ This document records the complete end-to-end (E2E) world-generation pipeline ex
 #### Phase 2B: Modular Prop Kit & Hero Landmark Builders
 
 - **Scripts:**
-  - [`scripts/world/gen/prop_mesh_factory.gd`](file:///g:/Coding/ACADEMIC/csc317-alexandria-line-game/scripts/world/gen/prop_mesh_factory.gd)
-  - [`scripts/world/gen/landmark_builder.gd`](file:///g:/Coding/ACADEMIC/csc317-alexandria-line-game/scripts/world/gen/landmark_builder.gd)
+  - [`tools/world/gen/prop_mesh_factory.gd`](file:///g:/Coding/ACADEMIC/csc317-alexandria-line-game/tools/world/gen/prop_mesh_factory.gd)
+  - [`tools/world/gen/landmark_builder.gd`](file:///g:/Coding/ACADEMIC/csc317-alexandria-line-game/tools/world/gen/landmark_builder.gd)
 - **Outputs (baked at Sync Gate 2):** 18 modular prop `.res` meshes in `assets/models/world/props/` and 6 hero landmark `.tscn` scenes in `scenes/world/landmarks/` with `WorldStatic + CameraBlocker` (`collision_layer = 17`) and `night_emissive_surfaces`.
 
 #### Phase 3A: World Domain Contract & Project Configuration
@@ -139,13 +139,13 @@ This document records the complete end-to-end (E2E) world-generation pipeline ex
 ### Stage 4 — Sync Gate 2 & Segment Synthesis (Phase 3B)
 
 - **Scripts:**
-  - [`scripts/world/gen/mesh_builders.gd`](file:///g:/Coding/ACADEMIC/csc317-alexandria-line-game/scripts/world/gen/mesh_builders.gd)
-  - [`scripts/world/gen/build_segment.gd`](file:///g:/Coding/ACADEMIC/csc317-alexandria-line-game/scripts/world/gen/build_segment.gd)
+  - [`tools/world/gen/mesh_builders.gd`](file:///g:/Coding/ACADEMIC/csc317-alexandria-line-game/tools/world/gen/mesh_builders.gd)
+  - [`tools/world/gen/build_segment.gd`](file:///g:/Coding/ACADEMIC/csc317-alexandria-line-game/tools/world/gen/build_segment.gd)
 - **Commands:**
 
   ```powershell
-  & "H:\Tools\Godot_v4.8-stable_win64_console.exe" --headless --path . --script res://scripts/world/gen/landmark_builder.gd
-  & "H:\Tools\Godot_v4.8-stable_win64_console.exe" --headless --path . --script res://scripts/world/gen/build_segment.gd -- --all --build-world
+  & "H:\Tools\Godot_v4.8-stable_win64_console.exe" --headless --path . --script res://tools/world/gen/landmark_builder.gd
+  & "H:\Tools\Godot_v4.8-stable_win64_console.exe" --headless --path . --script res://tools/world/gen/build_segment.gd -- --all --build-world
   ```
 
 - **Passes Executed (A → F):**
@@ -161,13 +161,13 @@ This document records the complete end-to-end (E2E) world-generation pipeline ex
 ### Stage 5 — Sync Gate 3: Automated 5-Gate QA & Self-Healing Loop (Phase 4)
 
 - **Scripts:**
-  - [`scripts/world/qa/run_qa_gates.gd`](file:///g:/Coding/ACADEMIC/csc317-alexandria-line-game/scripts/world/qa/run_qa_gates.gd) (Gates 1–4 static/geometric/contract checks)
-  - [`scripts/world/qa/render_qa_views.gd`](file:///g:/Coding/ACADEMIC/csc317-alexandria-line-game/scripts/world/qa/render_qa_views.gd) (Gate 4 live OpenGL 3.3 metrics + Gate 5 Day `15:30` & Evening `19:45` multi-camera renders)
+  - [`tools/world/qa/run_qa_gates.gd`](file:///g:/Coding/ACADEMIC/csc317-alexandria-line-game/tools/world/qa/run_qa_gates.gd) (Gates 1–4 static/geometric/contract checks)
+  - [`tools/world/qa/render_qa_views.gd`](file:///g:/Coding/ACADEMIC/csc317-alexandria-line-game/tools/world/qa/render_qa_views.gd) (Gate 4 live OpenGL 3.3 metrics + Gate 5 Day `15:30` & Evening `19:45` multi-camera renders)
 - **Commands:**
 
   ```powershell
-  & "H:\Tools\Godot_v4.8-stable_win64_console.exe" --headless --path . --script res://scripts/world/qa/run_qa_gates.gd
-  & "H:\Tools\Godot_v4.8-stable_win64_console.exe" --path . --rendering-method gl_compatibility --windowed --resolution 1280x720 --script res://scripts/world/qa/render_qa_views.gd
+  & "H:\Tools\Godot_v4.8-stable_win64_console.exe" --headless --path . --script res://tools/world/qa/run_qa_gates.gd
+  & "H:\Tools\Godot_v4.8-stable_win64_console.exe" --path . --rendering-method gl_compatibility --windowed --resolution 1280x720 --script res://tools/world/qa/render_qa_views.gd
   ```
 
 #### Key Issues Caught & Resolved During Self-Healing QA

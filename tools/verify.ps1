@@ -24,7 +24,7 @@ try {
     if ($Suite -ne "Gameplay") {
         Invoke-GodotCheck "editor import and shutdown" @("--editor","--quit")
         Invoke-GodotCheck "scene boot" @("--quit-after","12")
-        Invoke-GodotCheck "visual audit syntax" @("--check-only","--script","res://scripts/world/qa/render_qa_views.gd")
+        Invoke-GodotCheck "visual audit syntax" @("--check-only","--script","res://tools/world/qa/render_qa_views.gd")
         Invoke-GodotCheck "project scripts and runtime node paths" @("--script","res://tools/editor_check.gd") "Project scripts and nodes passed"
         python -B tools/map_compiler/verify_compiled.py
         if ($LASTEXITCODE -ne 0) { throw "Compiled map failed" }

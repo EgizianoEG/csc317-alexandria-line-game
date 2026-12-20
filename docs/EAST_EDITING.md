@@ -59,17 +59,17 @@ Run from the repository root in PowerShell with Godot 4.8 configured in .env.
 
 ~~~powershell
 $godot = ((Get-Content .env | Select-String '^GODOT_CONSOLE_BIN=').Line -split '=',2)[1]
-& $godot --headless --path . --script res://scripts/world/gen/build_segment.gd -- --segment seg_01_raml_to_qaed_ibrahim --segment seg_02_qaed_ibrahim_to_azarita
+& $godot --headless --path . --script res://tools/world/gen/build_segment.gd -- --segment seg_01_raml_to_qaed_ibrahim --segment seg_02_qaed_ibrahim_to_azarita
 & $godot --headless --path . --script res://tools/east/bake_preview.gd
 & $godot --headless --path . --script res://tools/east/preview_check.gd
-foreach ($check in 'scripts/world/east/rail_check','scripts/world/east/street_check','tools/east/station_check','tools/east/mosque_review','scripts/world/raml/rail_check','scripts/world/raml/review','scripts/world/qa/run_qa_gates') {
+foreach ($check in 'scripts/world/east/rail_check','scripts/world/east/street_check','tools/east/station_check','tools/east/mosque_review','scripts/world/raml/rail_check','scripts/world/raml/review','tools/world/qa/run_qa_gates') {
     & $godot --headless --path . --script "res://$check.gd"
     if ($LASTEXITCODE) { throw "Check failed in $check" }
 }
-& $godot --path . --rendering-method gl_compatibility --windowed --resolution 1280x720 --script res://scripts/world/east/review.gd
+& $godot --path . --rendering-method gl_compatibility --windowed --resolution 1280x720 --script res://tools/world/east/review.gd
 ~~~
 
-The review writes 38 views to .godot/east_views. The full [camera audit](../scripts/world/qa/render_qa_views.gd) uses the same window settings and 30 standard views. The assembly uses the world lighting rig alone. The preview sun remains in the standalone Raml scene.
+The review writes 38 views to .godot/east_views. The full [camera audit](../tools/world/qa/render_qa_views.gd) uses the same window settings and 30 standard views. The assembly uses the world lighting rig alone. The preview sun remains in the standalone Raml scene.
 
 ## Evidence and limits
 

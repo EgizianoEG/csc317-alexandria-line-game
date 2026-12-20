@@ -2,11 +2,11 @@ extends SceneTree
 ## Headless segment synthesizer (Phase 3B, Passes A-F) for Alexandria Line (Godot 4.8).
 ##
 ## Usage:
-##   Godot_v4.8-stable_win64_console.exe --headless --path . --script res://scripts/world/gen/build_segment.gd -- --segment seg_00_raml_terminus
-##   Godot_v4.8-stable_win64_console.exe --headless --path . --script res://scripts/world/gen/build_segment.gd -- --all --build-world
+##   Godot_v4.8-stable_win64_console.exe --headless --path . --script res://tools/world/gen/build_segment.gd -- --segment seg_00_raml_terminus
+##   Godot_v4.8-stable_win64_console.exe --headless --path . --script res://tools/world/gen/build_segment.gd -- --all --build-world
 
-const MeshBuildersScript := preload("res://scripts/world/gen/mesh_builders.gd")
-const PropMeshFactoryScript := preload("res://scripts/world/gen/prop_mesh_factory.gd")
+const MeshBuildersScript := preload("res://tools/world/gen/mesh_builders.gd")
+const PropMeshFactoryScript := preload("res://tools/world/gen/prop_mesh_factory.gd")
 const BakedMultiMeshInstanceScript := preload("res://scripts/world/baked_multimesh_instance.gd")
 
 const MANIFEST_PATH: String = "res://assets/map_data/blueprints/route_manifest.json"

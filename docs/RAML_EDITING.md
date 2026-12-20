@@ -32,11 +32,11 @@ The normal segment build mounts the saved precinct scenes. It does not write the
 Run these commands at the project root with the Godot 4.8 executable on your path.
 
 ```powershell
-godot --headless --path . --script res://scripts/world/gen/build_segment.gd -- --segment seg_00_raml_terminus
-godot --headless --path . --script res://scripts/world/raml/rail_check.gd
-godot --headless --path . --script res://scripts/world/raml/review.gd
-godot --headless --path . --script res://scripts/world/qa/run_qa_gates.gd
-godot --path . --windowed --resolution 1440x900 --script res://scripts/world/raml/review.gd
+godot --headless --path . --script res://tools/world/gen/build_segment.gd -- --segment seg_00_raml_terminus
+godot --headless --path . --script res://tools/world/raml/rail_check.gd
+godot --headless --path . --script res://tools/world/raml/review.gd
+godot --headless --path . --script res://tools/world/qa/run_qa_gates.gd
+godot --path . --windowed --resolution 1440x900 --script res://tools/world/raml/review.gd
 ```
 
 Rendered views go to `.godot/raml_views`. For comparison with the original seed, run `python -B tools/raml/seed.py street rail urban station cecil precinct`. It writes review copies in `.godot/raml_review`. The optional `--publish` flag replaces the named editor scenes and discards manual changes in them. Blender generator scripts likewise reset the corresponding source library.

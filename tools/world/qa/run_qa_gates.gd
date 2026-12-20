@@ -2,7 +2,7 @@ extends SceneTree
 ## Headless Automated QA Verifier (Gates 1-4) for Alexandria Line (Godot 4.8).
 ##
 ## Usage:
-##   Godot_v4.8-stable_win64_console.exe --headless --path . --script res://scripts/world/qa/run_qa_gates.gd
+##   Godot_v4.8-stable_win64_console.exe --headless --path . --script res://tools/world/qa/run_qa_gates.gd
 
 const WORLD_SCENE_PATH: String = "res://scenes/world/alexandria_world.tscn"
 const COMPILED_DIR: String = "res://assets/map_data/compiled/"

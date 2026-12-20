@@ -1,4 +1,4 @@
-extends "res://scripts/world/east/street_check.gd"
+extends "res://tools/world/east/street_check.gd"
 
 
 ## Exercise the compact scene that actually opens on F5.

@@ -2,7 +2,7 @@ extends SceneTree
 ## Live OpenGL 3.3 (gl_compatibility) Gate 4 & Gate 5 QA Visual Auditor.
 ##
 ## Usage (must run WITHOUT --headless so OpenGL 3.3 renders frames and draw metrics):
-##   Godot_v4.8-stable_win64_console.exe --path . --rendering-method gl_compatibility --windowed --resolution 1280x720 --script res://scripts/world/qa/render_qa_views.gd
+##   Godot_v4.8-stable_win64_console.exe --path . --rendering-method gl_compatibility --windowed --resolution 1280x720 --script res://tools/world/qa/render_qa_views.gd
 
 const MAIN_SCENE_PATH: String = "res://scenes/main.tscn"
 const SCREENSHOTS_DIR: String = "res://assets/map_data/qa/screenshots/"

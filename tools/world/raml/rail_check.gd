@@ -1,5 +1,5 @@
 extends SceneTree
-## Run with --headless --script res://scripts/world/raml/rail_check.gd.
+## Run with --headless --script res://tools/world/raml/rail_check.gd.
 ## Check the actual generated mesh vertices, then reshape one curve in memory.
 
 const PREFIX := "seg_00_raml_terminus__"

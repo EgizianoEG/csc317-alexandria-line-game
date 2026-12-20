@@ -2,9 +2,9 @@ extends SceneTree
 ## Builds and saves all modular prop .res meshes and packs all 6 hero landmark .tscn scenes.
 ##
 ## Run headlessly at Sync Gate 2:
-##   godot --headless --path . --script res://scripts/world/gen/landmark_builder.gd
+##   godot --headless --path . --script res://tools/world/gen/landmark_builder.gd
 
-const PropMeshFactoryScript := preload("res://scripts/world/gen/prop_mesh_factory.gd")
+const PropMeshFactoryScript := preload("res://tools/world/gen/prop_mesh_factory.gd")
 
 const PROP_OUTPUT_DIR: String = "res://assets/models/world/props/"
 const PROP_GLB_DIR: String = "res://assets/models/world/props_glb/"

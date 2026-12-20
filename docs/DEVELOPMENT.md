@@ -23,7 +23,7 @@ For a lower-cost rendering check use `& $godot --path . --rendering-method gl_co
 | Movement, routing, doors, station detection body and horn | [scripts/tram](../scripts/tram) |
 | Departure controls, HUD, scoring and result overlays | [scripts/ui](../scripts/ui) |
 | Authored maps and shared resources | [scenes/world](../scenes/world), [assets/models/world](../assets/models/world) |
-| Segment generation and map validation | [scripts/world/gen](../scripts/world/gen), [tools/map_compiler](../tools/map_compiler) |
+| Segment generation and map validation | [tools/world/gen](../tools/world/gen), [tools/map_compiler](../tools/map_compiler) |
 | Compact gameplay bake and regression tests | [tools/east](../tools/east) |
 
 ### Editing the train and screens
@@ -71,7 +71,7 @@ For streets, platforms and buildings, open only the relevant editable source sce
 If segment inputs or mounts changed, regenerate the affected wrappers first. This example regenerates all three. Omit this first command for a simple source-mesh rebake.
 
 ```powershell
-& $godot --headless --path . --script res://scripts/world/gen/build_segment.gd -- --all --build-world
+& $godot --headless --path . --script res://tools/world/gen/build_segment.gd -- --all --build-world
 & $godot --headless --path . --script res://tools/east/bake_preview.gd
 git status --short
 ```
@@ -98,12 +98,11 @@ The editor suite imports the project, boots the main scene, parses the visual au
 - Drive each departure, inspect opening doors and check the opposite side stays shut. Reopen within 20 seconds to check the cooldown.
 - Check the Raml crossover, Qaed loop and both Azarita transitions in cab and external views. Check that the train stays level, follows the rails and clears fences. Repeat with the opposite cab.
 - Check a successful run, an invalid turn and a parked-tram impact. Repeat the incident in free drive and verify that resuming works.
-- Capture FPS in the densest view. Headless clearance and memory measurements do not establish rendering performance. The optional rendered audit in `scripts/world/qa/render_qa_views.gd` writes screenshots and QA reports. Review the resulting Git diff before committing.
+- Capture FPS in the densest view. Headless clearance and memory measurements do not establish rendering performance. The optional rendered audit in `tools/world/qa/render_qa_views.gd` writes screenshots and QA reports. Review the resulting Git diff before committing.
 
 ## Troubleshooting and handoff
 
 - **Missing classes or dependencies** — finish the editor import first. Check the first parser error, then the path and the paired `.gd.uid` file.
 - **Old map still visible** — confirm the source scene was saved and the compact world rebaked in the correct checkout.
 - **Cannot accelerate** — wait for the doors to close fully, check the active cab and dismiss the menu or result screen.
-- **Shutdown leaks after an add-on update** — run `& $godot --headless --editor --path . --quit --verbose`. The local road generator changes make the connection helper reference counted and give lane-divider nodes a parent. Recheck those fixes when upgrading the add-on.
 - **Before sharing** — keep generated caches, private tool paths and scratch renders out of commits. Review `git status -sb` and `git diff --cached --stat`. Preserve the original history of Toqa Mohsen's commit with `git merge-base --is-ancestor d95e6ca main` (exit code 0). Avoid squashing away that commit when publishing.
