@@ -28,7 +28,6 @@ Qaed Ibrahim has one Bahri platform. Qibly bypasses it, so take Bahri for the sc
 | C or 1 / 2 / 3 | Cycle cameras or select cab, chase or orbit. |
 | P | Toggle perspective and orthographic projection. |
 | T | Override the automatic day, evening and night progression with a manual lighting preset. |
-| F1 / F2 / F3 | Developer shortcuts to the departure, mosque approach or Azarita approach. They do not reset the score or timetable. |
 
 ![Folding panels, central rail and boarding steps](tram_preview/doors.jpg)
 

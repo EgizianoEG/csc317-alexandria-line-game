@@ -2,7 +2,6 @@ class_name TramDriver
 extends Node
 # Drives the tram along a chain of track edges (Path3D) with W/S control.
 
-signal route_finished
 signal derailed(reason: String)
 
 const MAX_SPEED := 16.6  # m/s
@@ -41,7 +40,6 @@ var pending: int:
 var lost := false
 var serving_qibly := false
 var parallel: Path3D
-var _finished := false
 var _lengths: Array = []
 
 
@@ -156,7 +154,7 @@ func jump(dest: float) -> void:
 	advance(0)
 
 
-## Resolve signed travel, synchronize the station sensor and report failures or a normal track end.
+## Resolve signed travel, synchronize the station sensor and report failures at the track boundary.
 func advance(distance: float) -> void:
 	if lost:
 		return
@@ -178,17 +176,11 @@ func advance(distance: float) -> void:
 	_pose()
 	if lost:
 		derailed.emit(network.failure)
-	elif network.stopped and not _finished:
-		_finished = true
-		route_finished.emit()
 
 
 ## Return progress in metres along the reference route, including all preceding segments.
 func route_s() -> float:
-	var distance := offset
-	for i in edge_index:
-		distance += _lengths[i]
-	return distance
+	return network.progress()
 
 
 ## Sum the three reference lengths used to normalize route progress for lighting.

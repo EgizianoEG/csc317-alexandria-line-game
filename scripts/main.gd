@@ -270,17 +270,7 @@ func _process(_delta: float) -> void:
 ## Move Azarita's detector and stopping target together when the route changes tracks.
 func _update_platform() -> void:
 	if qibly != driver.serving_qibly:
-		qibly = driver.serving_qibly
-		var zone := _graph.get_station("azarita")
-		if qibly:
-			zone.platform_side = "QIBLY"
-			var point := driver.parallel.curve.sample_baked(AZARITA_QIBLY_OFFSET)
-			zone.global_position = driver.parallel.to_global(point) + Vector3.UP * SENSOR_HEIGHT
-			_station_distances[2] = driver.network.east_start + AZARITA_QIBLY_OFFSET
-		else:
-			zone.platform_side = "BAHRI"
-			zone.global_position = bahri_position
-			_station_distances[2] = bahri_stop
+		_move_azarita_sensor()
 
 	# Only Raml Rail 2 and the Qibly stop at Azarita use the right-hand doors.
 	var right_platform := (_inside == 0 and departure_bay == 2) or (_inside == 2 and qibly)
@@ -288,6 +278,22 @@ func _update_platform() -> void:
 	doors.in_station = _inside >= 0
 	# The panels still block traction while closing.
 	driver.traction_enabled = not doors.is_open()
+
+
+## Keep the stopping target and collision sensor on the same track.
+func _move_azarita_sensor() -> void:
+	qibly = driver.serving_qibly
+	var zone := _graph.get_station("azarita")
+	if qibly:
+		zone.platform_side = "QIBLY"
+		var point := driver.parallel.curve.sample_baked(AZARITA_QIBLY_OFFSET)
+		zone.global_position = driver.parallel.to_global(point) + Vector3.UP * SENSOR_HEIGHT
+		_station_distances[2] = driver.network.east_start + AZARITA_QIBLY_OFFSET
+	else:
+		zone.platform_side = "BAHRI"
+		zone.global_position = bahri_position
+		_station_distances[2] = bahri_stop
+
 
 
 ## Show station distance, timetable and switch choices using the same route state.
@@ -423,12 +429,7 @@ func _unhandled_input(event: InputEvent) -> void:
 		return
 	match key:
 		KEY_RIGHT, KEY_LEFT, KEY_Q, KEY_E:
-			if driver.upcoming() < 0:
-				hud.show_message("No junction ahead", 2)
-			elif key in [KEY_RIGHT, KEY_E]:
-				driver.toggle_turn(TramDriver.Turn.RIGHT)
-			else:
-				driver.toggle_turn(TramDriver.Turn.LEFT)
+			_request_turn(key)
 		KEY_R:
 			if driver.speed == 0 and not doors.is_open():
 				_select_cab(not driver.reverse)
@@ -436,15 +437,6 @@ func _unhandled_input(event: InputEvent) -> void:
 				hud.show_message("Stop and close doors to switch cabs", 2)
 		KEY_HOME:
 			_center_cab_view()
-		# Debug jumps start at Raml or a segment boundary with the forward cab selected.
-		KEY_F1, KEY_F2, KEY_F3:
-			driver.speed = 0
-			_select_cab(false)
-			driver.pending = 0
-			var dest := START_OFFSET_M if key == KEY_F1 else float(driver._lengths[0])
-			if key == KEY_F3:
-				dest += driver._lengths[1]
-			driver.jump(dest)
 		KEY_C:
 			var next_mode := (int(_camera_mode) + 1) % CameraMode.size()
 			_apply_camera_mode(next_mode as CameraMode)
@@ -465,6 +457,16 @@ func _unhandled_input(event: InputEvent) -> void:
 				Input.mouse_mode = Input.MOUSE_MODE_VISIBLE
 			else:
 				Input.mouse_mode = Input.MOUSE_MODE_CAPTURED
+
+
+## Queue a single request for the next junction.
+func _request_turn(key: Key) -> void:
+	if driver.upcoming() < 0:
+		hud.show_message("No junction ahead", 2)
+	elif key in [KEY_RIGHT, KEY_E]:
+		driver.toggle_turn(TramDriver.Turn.RIGHT)
+	else:
+		driver.toggle_turn(TramDriver.Turn.LEFT)
 
 
 ## Change all three lenses together so a camera change preserves the selected projection.
