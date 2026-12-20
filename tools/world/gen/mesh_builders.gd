@@ -14,7 +14,6 @@ const CURB_BLACK := Color("#222428")
 const CURB_YELLOW := Color("#D6A428")
 
 const SHADER_FACADE_PATH: String = "res://shaders/alexandria_facade.gdshader"
-const SHADER_WATER_PATH: String = "res://shaders/water_seafront.gdshader"
 const SHADER_WIRE_PATH: String = "res://shaders/catenary_wire.gdshader"
 
 const TEX_FACADE_ALB: String = "res://assets/textures/world/alexandria_facade_albedo.png"
@@ -56,13 +55,12 @@ func get_facade_material() -> Material:
 	return mat
 
 
-## Creates the shared zero-copy opaque seafront ShaderMaterial.
+## Creates the shared plain seafront material.
 func get_water_material() -> Material:
 	if _mat_cache.has("water"):
 		return _mat_cache["water"] as Material
-	var shader: Shader = load(SHADER_WATER_PATH) as Shader
-	var mat := ShaderMaterial.new()
-	mat.shader = shader
+	var mat := StandardMaterial3D.new()
+	mat.albedo_color = Color("367e92")
 	_mat_cache["water"] = mat
 	return mat
 
